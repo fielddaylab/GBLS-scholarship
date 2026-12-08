@@ -17,17 +17,17 @@ Confidence: high
 
 ## Method
 None. This is a practitioner perspective/opinion essay, not an empirical study.
-Evidence: The article contains no research design, data collection, or analysis; it is written as a reflective argument in a professional newsletter format.
+Evidence: The article contains no research design, data collection, or analysis; it is written as a two-page reflective argument in a professional association magazine (*The Teaching Librarian* 30.3, 26–27).
 Confidence: high
 
 ## Population and Data
-Not applicable. No empirical study is conducted. The article discusses youth in libraries and gaming communities generally, and mentions 2SLGBTQ+ youth as an example of marginalized players who may project themselves into D&D characters.
+Not applicable. No empirical study is conducted and no sample, corpus, or site is reported. The article discusses youth in libraries and gaming communities generally, and names 2SLGBTQ+ youth as an illustrative example of marginalized players who may project themselves into Dungeons and Dragons characters.
 Evidence: "for some marginalized youth, for example those from the 2SLGBTQ+ community, the roleplaying of a D&D character is not just that of a make-believe character but also a projection of themselves"
-Confidence: medium
+Confidence: high
 
 ## Findings
-The article asserts (rather than measures) that: (1) gaming provides social currency that youth can carry into other social contexts; (2) library gaming programs offer access to gaming for youth who lack resources at home; (3) gaming environments create safe spaces where youth, particularly marginalized ones, can explore identity and build community; (4) gaming programs give youth pride, self-accomplishment, and a sense of ownership over their own voice.
-Evidence: "gaming comes with its own wealth of language and meaning-making that, when cultivated by youth, can be used to develop a social currency"; "for some youth, gaming programs at the library are the only way they will get to partake in these experiences"
+The article asserts (rather than measures) that: (1) gaming carries its own language and meaning-making that youth can convert into "social currency"; (2) library gaming programs may be the only avenue through which some youth gain access to games, devices, or connectivity and therefore to these shared experiences; (3) gaming environments, including tabletop roleplaying, create safe spaces where youth—particularly marginalized youth—can explore identity and build community; (4) gaming programs give youth pride, self-accomplishment, and "a sense of ownership and authority over their own voice."
+Evidence: "gaming comes with its own wealth of language and meaning-making that, when cultivated by youth, can be used to develop a social currency"; "for some youth, gaming programs at the library are the only way they will get to partake in these experiences themselves; outside of the library, they may not have ready access to the games, devices, or connectivity to play them."
 Confidence: high
 
 ## Implications
@@ -37,30 +37,28 @@ Confidence: high
 
 # Summary
 
-Christopher Knapp's 2023 article "Gaming in the Library: Creating Human Narratives Through Community Gaming," published in *The Teaching Librarian* (an Ontario School Library Association publication), is a practitioner-oriented essay arguing for the integration of gaming into youth library programming. The piece is not an empirical study but rather a reflective and advocacy-oriented argument grounded in the author's professional perspective on school and public library services.
+Christopher Knapp's 2023 article "Gaming in the Library: Creating Human Narratives Through Community Gaming," published in *The Teaching Librarian* (the magazine of the Ontario School Library Association), is a short practitioner-oriented essay arguing for the integration of gaming into youth library programming. The piece is not an empirical study; it is a reflective, advocacy-oriented argument addressed to librarians working with youth, and it reports no data, sample, or site.
 
-Knapp begins by framing the evolving landscape of storytelling media, noting that gaming—both video games and tabletop games such as Dungeons and Dragons—has become one of the most successful contemporary forms of narrative storytelling. He argues that librarians must evolve alongside youth engagement with new mediums, and that gaming should be recognized not as a mere pastime but as a form of interactive literature capable of giving youth voice. The article emphasizes that the narrative value of gaming extends beyond the fictional stories embedded in games to include the real-life, community-level narratives that develop among players and gaming communities.
+Knapp begins by framing the evolving landscape of storytelling media, noting that "the ways in which we, as librarians, view the practice of reading, the elements of immersive storytelling, and the skills upon which youth find and process meaning-making" are "forever evolving." Because youth engage new mediums daily, whether analog or digital, librarians should evolve as well. He observes that gaming is more accessible and bountiful than ever—consoles such as the Nintendo Switch and PlayStation 5 are in more households than before, and board and tabletop games such as Dungeons and Dragons are enjoying a resurgence—and argues that gaming is "quickly becoming one of the most successful forms of narrative storytelling." Where gaming was once dismissed as a pastime with negative associations, Knapp contends it should be regarded as "a form of interactive literature that can be utilized by youth to give them voice."
 
-A significant portion of the article addresses the role of gaming in creating safe and inclusive spaces, particularly for marginalized youth. Knapp highlights Dungeons and Dragons as an example, noting that for youth from the 2SLGBTQ+ community, roleplaying a character can serve as a projection of their present self or an aspirational identity. He positions library gaming programs as environments where youth can meet peers, share lived experiences, and recognize that they are not alone in their struggles and interests.
+A core move in the essay is to extend narrative value beyond the fictional stories embedded in games to "a living, real-life narrative being developed amongst the players and larger communities playing these games." For many youth, Knapp writes, these communities are "places of safety, inclusion, and belonging, where they know they can be themselves around others without concern of stigma or judgement." Dungeons and Dragons serves as his extended example: although at its core a dice-driven "pen and pencil game," it depends on players' roleplay to build the game world, and for some marginalized youth—he names those from the 2SLGBTQ+ community—roleplaying a character becomes "a projection of themselves, either their present selves or of someone they wish to be." Used in a programming or group setting, both tabletop and video games offer "safe ground" where youth introduce themselves, share experiences, discover shared interests beyond the game itself, and "see their own selves in others and know that they are not alone."
 
-The central conceptual contribution of the article is the notion of "social currency" derived from gaming. Knapp argues that gaming generates its own language, references, and shared knowledge—whether about Fortnite, Super Smash Bros. Ultimate, or Among Us—and that youth who acquire this knowledge gain a form of social capital. This social currency allows youth to connect with peers at home, in classrooms, and in friend groups without feeling excluded. For youth who lack access to gaming devices or connectivity outside the library, library gaming programs may be their sole avenue for acquiring this social currency. Knapp contends that this access levels social playing fields and gives youth a sense of pride, accomplishment, and authority over their own narratives.
+The article's most distinctive conceptual contribution is the notion of gaming as "social currency." Knapp argues that the safer youth feel in a gaming environment, the more willing they are to expand their gaming repertoire, which builds knowledge and the potential for social capital. Gaming carries "its own wealth of language and meaning-making"—the newest Fortnite pop-culture reference, the latest fighter in Super Smash Bros. Ultimate, who is "sus" in Among Us—that youth can cultivate and then spend inside and outside the library. Crucially, he frames this as an equity argument: while some youth acquire such currency at home, "for some youth, gaming programs at the library are the only way they will get to partake in these experiences," because outside the library "they may not have ready access to the games, devices, or connectivity to play them." Carrying that knowledge into homes, classrooms, and friend groups lets youth participate "without feeling 'out of the loop'" and "connect and socialize on more equal footing with their peers," while also giving them pride and "a sense of ownership and authority over their own voice."
 
-Knapp does not present empirical data to support these claims. The article is structured as a professional argument rather than a research report, and its assertions about the benefits of gaming programs are presented as professional observations and reasoned positions rather than measured outcomes. The references to specific games (Fortnite, Super Smash Bros. Ultimate, Among Us, Dungeons and Dragons) serve as illustrative examples rather than case studies.
+Knapp offers no empirical support for these claims; the named games function as illustrations rather than cases, and the outcomes described are presented as professional observation and reasoned argument rather than measured results. The essay closes by asserting that in 2023 gaming "transcends past the traditional box and controller" and is "more than ever, a social activity and communal experience" in which youth can be creative, gain agency over their own voice, and in exceptional cases "discover who they truly are or want to be." His overall recommendation is that libraries provide gaming access and programming, which in turn "transforms the library into a safe and inclusionary space for all" and equips youth with tools, "both tangible and intangible in nature," for navigating a hybrid physical and digital social world.
 
-The article concludes with a forward-looking statement that in 2023, gaming has transcended its traditional forms and become a social and communal activity where youth can be creative, gain agency over their voice, and in some cases discover their identity. Knapp's overall recommendation is that libraries should actively provide gaming access and programming, which transforms library spaces into inclusive environments and equips youth with tools—both tangible and intangible—for navigating an increasingly hybrid physical and digital social world.
-
-The article is relevant to games-based library services in that it provides a philosophical and practical rationale for incorporating gaming into youth programming, with particular attention to equity, inclusion, social connection, and the development of cultural literacy through gaming knowledge.
+For games-based library services, the article is useful chiefly as a clearly articulated practitioner rationale: it frames games as interactive literature and community narrative, ties library game programming to belonging and identity exploration for marginalized youth, and names device and connectivity access as an equity reason for libraries to host play. Its evidential weight is limited to practitioner knowledge.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua
-Version: 1.0
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.2
 
 ## Source_Type
 Value: professional_publication
 Confidence: high
-Evidence: Published in *The Teaching Librarian*, 30.3, 26–27, an Ontario School Library Association publication; short practitioner-oriented essay format with no research design.
-Reason_For: The article appears in a professional association newsletter/journal aimed at school librarians, not a peer-reviewed scholarly journal.
+Evidence: Published in *The Teaching Librarian*, 30.3, 26–27, the magazine of the Ontario School Library Association; short practitioner-oriented essay with no research design.
+Reason_For: The article appears in a professional association publication aimed at school/teacher librarians, not a peer-reviewed scholarly journal.
 Reason_Against: None.
 
 ## Evidence_Type
@@ -68,34 +66,32 @@ Value:
 - practitioner_reflection
 - theoretical_or_conceptual
 Confidence: high
-Evidence: The article is a reflective argument by a librarian ("Christopher Knapp") making professional recommendations about gaming programming; it introduces the concept of "social currency" without empirical grounding.
-Reason_For: The piece is grounded in practitioner experience and professional perspective rather than formal research, fitting practitioner_reflection. It also advances a conceptual argument about gaming as narrative and social currency, fitting theoretical_or_conceptual.
-Reason_Against: The boundary between practitioner_reflection and theoretical_or_conceptual is somewhat blurred; the social currency concept is more theoretical than purely reflective.
+Evidence: A reflective professional argument by a librarian recommending gaming programming, which also advances the conceptual notion of gaming as "interactive literature" and as "social currency" with no empirical test.
+Reason_For: The piece is grounded in practitioner perspective and best-practice advocacy (practitioner_reflection) while also making a conceptual argument about what games are and do for youth (theoretical_or_conceptual).
+Reason_Against: The conceptual claims are brief and informal rather than a developed framework, so theoretical_or_conceptual is secondary to practitioner_reflection.
 
 ## Primary_Methodology
 Value: none
 Confidence: high
-Evidence: The article contains no research design, data collection, or analysis; it is written as a reflective argument in a professional newsletter format.
-Reason_For: No identifiable research method was used; the source is purely argumentative and advocacy-oriented.
+Evidence: The article contains no research design, data collection, or analysis; it is written as a reflective argument in a professional magazine format.
+Reason_For: No identifiable research method was used; the source is descriptive, argumentative, and advocacy-oriented.
 Reason_Against: None.
 
 ## Library_Context
-Value:
-- school_library
-- public_library
+Value: school_library
 Confidence: medium
-Evidence: Published by the Ontario School Library Association, suggesting a school library orientation. However, the article discusses gaming programs "at the library" generically and references youth accessing games they cannot access at home, which could apply to public libraries as well. The author's specific institutional context is not explicitly stated.
-Reason_For: The publication venue strongly suggests school library context. The discussion of youth gaming access and programming is consistent with both school and public library settings.
-Reason_Against: The article does not explicitly identify which library type it is discussing; the school library association publication may reflect the audience rather than the specific setting discussed.
+Evidence: Published by the Ontario School Library Association in *The Teaching Librarian* and addressed to "we, as librarians" working with youth; youth are described as carrying gaming knowledge into "the classroom" as a setting distinct from the library.
+Reason_For: The venue and intended professional audience are explicitly school/teacher librarians, and the examples (youth programming, transfer of knowledge to the classroom) fit a K–12 library serving students.
+Reason_Against: The body text refers only generically to "the library" and never names a library type; the youth-programming and home-access framing would read equally well as public library teen service, so `unspecified_library_context` is a defensible alternative. `multiple_library_types` was rejected because the article does not explicitly address or compare two or more types.
 
 ## Game_Format
 Value:
 - digital_game
 - tabletop_roleplaying_game
 Confidence: high
-Evidence: The article explicitly discusses video games (Fortnite, Super Smash Bros. Ultimate, Among Us, Nintendo Switch, PlayStation 5) and tabletop roleplaying games (Dungeons and Dragons, described as "a pen and pencil game with players rolling multi-sided dice").
-Reason_For: Both digital games and tabletop roleplaying games are directly named and discussed as examples of gaming relevant to library programming.
-Reason_Against: None.
+Evidence: Video games and consoles are named throughout (Fortnite, Super Smash Bros. Ultimate, Among Us, Nintendo Switch, PlayStation 5), and Dungeons and Dragons is described at length as "a pen and pencil game with players rolling multi-sided dice" that "relies just as much on the player's ability to roleplay."
+Reason_For: Both formats are directly named and used as the article's central examples of gaming relevant to library programming.
+Reason_Against: "Board and tabletop games" are mentioned once in passing, which could support adding `tabletop_game`; it was omitted because no non-roleplaying tabletop game is discussed.
 
 ## Service_Area
 Value:
@@ -103,52 +99,48 @@ Value:
 - community_and_inclusion
 - collections_and_access
 Confidence: high
-Evidence: The article advocates for "gaming programs at the library" (programming_and_facilitation), emphasizes creating "safe and inclusive spaces" for marginalized youth including 2SLGBTQ+ youth (community_and_inclusion), and discusses youth lacking "ready access to the games, devices, or connectivity to play them" outside the library (collections_and_access).
-Reason_For: The article's primary focus is on gaming programming as a library service that fosters inclusion and belonging, with a secondary emphasis on equitable access to gaming resources.
-Reason_Against: The access discussion is brief and more about equity rationale than detailed collection development practices.
+Evidence: "gaming programs at the library" used "in a programming or group setting" (programming_and_facilitation); "safe and inclusionary space for all" with attention to 2SLGBTQ+ youth (community_and_inclusion); youth may not have "ready access to the games, devices, or connectivity to play them" outside the library (collections_and_access).
+Reason_For: The article's focus is gaming programming as a library service fostering inclusion and belonging, with a secondary equity-of-access rationale for providing games and devices.
+Reason_Against: The access discussion is brief and argues rationale rather than collection development or circulation practice.
 
 ## Audience
 Value: teens
-Confidence: high
-Evidence: The article consistently refers to "youth" throughout, discusses gaming programs for young people, and is published in a school library association journal. Examples include 2SLGBTQ+ youth exploring identity through D&D and youth gaining social currency to use "at home, in the classroom, or amongst personal friend groups."
-Reason_For: The article's focus on youth in educational and social contexts, published in a school library venue, clearly targets adolescent-aged participants.
-Reason_Against: The article uses "youth" broadly and does not specify an exact age range; some discussion could apply to older children as well.
+Confidence: medium
+Evidence: The article refers to "youth" throughout and describes them moving among home, "the classroom," and "personal friend groups"; it is published in a school library association magazine.
+Reason_For: The consistent focus on youth in school and peer social contexts, and the games used as examples, best match adolescent and secondary-school-aged participants.
+Reason_Against: "Youth" is never age-bounded, and one passage notes that tabletop gaming is "starting to capture the attention of even the youngest generations," so `children` or `students` could also be argued.
 
 ## Intended_Outcome
-Value:
-- belonging_and_community
-- equitable_access
-Confidence: high
-Evidence: The article argues gaming programs create "safe and inclusive spaces" where youth "can be themselves," "meet other peers and potential friends," and "know that they are not alone" (belonging_and_community). It also emphasizes that "for some youth, gaming programs at the library are the only way they will get to partake in these experiences" and that access "allows them the opportunity to connect and socialize on more equal footing" (equitable_access).
-Reason_For: The two dominant outcomes claimed are social connection/belonging and equitable access to gaming experiences.
-Reason_Against: The article also touches on engagement_and_participation and creativity_and_production, but these are secondary to the belonging and access arguments.
+Value: belonging_and_community
+Confidence: medium
+Evidence: Gaming programs offer "safe and inclusive spaces which youth can use as an opportunity to meet other peers and potential friends"; youth "can see their own selves in others and know that they are not alone"; roleplay allows identity exploration and projection of a desired self.
+Reason_For: Social connection, inclusion, identity exploration, and a sense of belonging are the article's dominant and most sustained claimed outcomes.
+Reason_Against: `equitable_access` is a strong secondary outcome—library programs may be the only place some youth can access games, devices, or connectivity—and the field permits only one value, so the access outcome is captured instead under Service_Area and Service_Conditions_Addressed.
 
 ## Evidence_Confidence
 Value: practitioner_knowledge
 Confidence: high
-Evidence: The article makes claims about benefits of gaming programs (social currency, inclusion, identity exploration) based entirely on professional perspective and reasoning rather than formal assessment or data collection.
-Reason_For: All outcome claims are grounded in practitioner reasoning and professional observation rather than empirical evidence.
+Evidence: Claims about social currency, inclusion, and identity exploration rest entirely on professional perspective and reasoning; no assessment, data, or participant report is presented.
+Reason_For: The article describes what a practitioner believes works and recommends, without formal evaluation.
 Reason_Against: None.
 
 ## Service_Conditions_Addressed
 Value:
 - access_infrastructure_required
 - inclusive_design_or_accessibility
-- skilled_facilitation_required
-Confidence: medium
-Evidence: The article discusses youth lacking "ready access to the games, devices, or connectivity to play them" outside the library (access_infrastructure_required). It emphasizes creating "safe and inclusionary space for all" with specific attention to 2SLGBTQ+ youth (inclusive_design_or_accessibility). The discussion of gaming programs as facilitated group settings where "youth can introduce themselves and share their own experiences" implies the role of programming structure (skilled_facilitation_required), though facilitation is not explicitly discussed as a condition.
-Reason_For: Access to hardware and connectivity is explicitly raised as a barrier. Inclusive design for marginalized youth is a central theme. The programming context implies facilitation, though it is not deeply elaborated.
-Reason_Against: Skilled facilitation is implied rather than explicitly discussed as a necessary condition; the article does not address staff training or facilitation quality directly.
+Confidence: high
+Evidence: "outside of the library, they may not have ready access to the games, devices, or connectivity to play them" (access_infrastructure_required); "places of safety, inclusion, and belonging, where they know they can be themselves... without concern of stigma or judgement" and the 2SLGBTQ+ roleplay example (inclusive_design_or_accessibility).
+Reason_For: Hardware, game, and connectivity barriers are explicitly named, and safety/inclusion for marginalized youth is a central condition the article argues libraries must create.
+Reason_Against: `skilled_facilitation_required` was removed on audit: the article mentions "a programming or group setting" but never discusses trained staff, facilitation technique, or staff development, so facilitation is at most implied. The article likewise does not address sustainability or evaluation.
 
 ## Conceptual_Theme
 Value:
 - social_equity_and_access
 - games_as_cultural_media
-- conditional_benefits
 Confidence: high
-Evidence: The article centers equity and inclusion for marginalized youth, particularly 2SLGBTQ+ youth (social_equity_and_access). It argues gaming is "a form of interactive literature" and "one of the most successful forms of narrative storytelling" (games_as_cultural_media). Benefits are framed as conditional on access and context: "for some youth, gaming programs at the library are the only way they will get to partake" and the safer youth feel, "the more open they will be to exploring new games" (conditional_benefits).
-Reason_For: The article integrates equity concerns, treats games as legitimate cultural media, and frames benefits as dependent on access and safety conditions.
-Reason_Against: The conditional_benefits theme is present but not as explicitly theorized as in some other sources; it is more implicit in the access-dependent framing.
+Evidence: Equity and inclusion for marginalized youth, including 2SLGBTQ+ youth and youth without devices or connectivity at home, are central (social_equity_and_access); gaming is framed as "a form of interactive literature" and "one of the most successful forms of narrative storytelling" comparable to reading (games_as_cultural_media).
+Reason_For: The essay's two explicit intellectual commitments are that games are legitimate narrative media and that library access to them is an equity matter.
+Reason_Against: `conditional_benefits` was removed on audit: the article's claims are largely unconditional advocacy, and the one qualifying passage ("The safer youth feel in a gaming environment, the more open they will be") is too slight to constitute a conditional-benefits framing. `multiple_themes` was not used because the two specific themes are identifiable.
 
 ## Coding_Confidence
 Value: high
@@ -156,21 +148,24 @@ Value: high
 # Potential Contributions to Review
 
 ## Community, Belonging, Wellness, and the Public Commons
-Contribution_Text: Knapp (2023) contributes a practitioner-grounded argument for how library gaming programs—particularly tabletop roleplaying games like Dungeons and Dragons—create safe, inclusive spaces where youth, especially those from marginalized communities such as 2SLGBTQ+ youth, can explore identity, build social connections, and experience belonging. The article introduces the concept of "social currency" derived from gaming knowledge, arguing that youth who acquire this currency through library programs gain social capital they can carry into other contexts (home, school, friend groups), reducing exclusion and enabling more equal social participation. While the article offers no empirical evidence, its conceptual framing of gaming as a site for narrative-making and community-building adds practitioner-informed perspective to the review's discussion of how games support belonging and social connection in library settings.
+Contribution_Text: Knapp (2023) contributes a practitioner-grounded argument for how library gaming programs—particularly tabletop roleplaying such as Dungeons and Dragons—create safe, inclusive spaces where youth, especially those from marginalized communities such as 2SLGBTQ+ youth, can explore identity, meet peers, and experience belonging. The article introduces the notion of "social currency": gaming's language, references, and shared knowledge constitute a form of social capital that youth acquire in library programs and carry into home, classroom, and friendship contexts so they do not feel "out of the loop." The claim rests on professional observation rather than evidence, but it articulates a clear mechanism linking play programs to belonging and peer standing that the review can set alongside empirically evaluated accounts.
 
 ## Games as Cultural Media and Heritage
-Contribution_Text: Knapp (2023) argues that gaming should be recognized as "a form of interactive literature" and "one of the most successful forms of narrative storytelling," positioning games alongside traditional literary media in the librarian's professional framework. The article extends this framing beyond embedded game narratives to include the "living, real-life narrative being developed amongst the players and larger communities," suggesting that the cultural value of games in libraries encompasses both the media text and the community meaning-making that surrounds it. This contributes to the review's discussion of how libraries and professionals conceptualize games as legitimate cultural media worthy of collection, programming, and institutional support.
+Contribution_Text: Knapp (2023) argues that gaming should be recognized as "a form of interactive literature" and "one of the most successful forms of narrative storytelling," placing games alongside reading in the librarian's professional frame and explicitly rejecting the older view of gaming as a pastime with negative associations. The article extends this framing beyond in-game narrative to "a living, real-life narrative being developed amongst the players and larger communities," suggesting that games' cultural value in libraries includes the community meaning-making around them as well as the media text. This supports the review's discussion of how practitioners legitimize games as cultural media deserving collection, programming, and institutional support.
+
+## Collections, Circulation, and Equitable Access
+Contribution_Text: Knapp (2023) frames library provision of games and gaming hardware as an equity measure, noting that for some youth "gaming programs at the library are the only way they will get to partake in these experiences" because outside the library "they may not have ready access to the games, devices, or connectivity to play them," and that such access lets them "connect and socialize on more equal footing with their peers." The article offers no collection-development detail, but it supplies a concise practitioner rationale for treating games, devices, and connectivity as access infrastructure rather than amenities.
 
 ## Facilitate Inclusive and Meaningful Participation
-Contribution_Text: Knapp (2023) provides a practitioner perspective on why inclusive design matters in gaming programming, with specific attention to marginalized youth. The article argues that gaming environments in libraries can serve as "safe ground upon which youth can introduce themselves and share their own experiences and narratives," and that for 2SLGBTQ+ youth, roleplaying a D&D character can be "a projection of themselves, either their present selves or of someone they wish to be." While the article does not detail specific facilitation strategies, it establishes a rationale for why library gaming programming must be designed with inclusion and safety as foundational conditions rather than afterthoughts, contributing to the review's cross-cutting discussion of inclusive participation.
+Contribution_Text: Knapp (2023) argues that inclusion and psychological safety are preconditions rather than by-products of youth game programming: gaming offers "safe ground upon which youth can introduce themselves and share their own experiences and narratives," and for 2SLGBTQ+ youth, roleplaying a D&D character can be "a projection of themselves, either their present selves or of someone they wish to be." He also notes a reinforcing dynamic—the safer youth feel, the more willing they are to try new games and build knowledge. The article does not describe facilitation techniques, staff training, or accommodation practices, so its contribution here is a rationale for designing for safety and inclusion rather than guidance on how to do so.
 
 ## Productive Incongruences
-The article's primary value is as a practitioner advocacy piece rather than a research contribution. Its lack of empirical grounding limits its evidential weight but does not diminish its usefulness for understanding professional rationales for gaming services. The "social currency" concept is introduced without empirical validation but offers a potentially useful framework for thinking about gaming's social function in library contexts. The Library_Context coding (school_library + public_library) reflects ambiguity in the source; the article does not clearly specify which library type it addresses, though the publication venue suggests school libraries. No "other" values were assigned in Service_Conditions_Addressed.
+The article's primary value is as practitioner advocacy rather than research; its lack of empirical grounding limits evidential weight but not its usefulness for documenting professional rationales for games-based services. The "social currency" concept is asserted without validation yet offers a usable frame for gaming's social function in library contexts. Library_Context remains the main coding ambiguity: the body text refers only to "the library," so `school_library` was assigned on the basis of the Ontario School Library Association venue and intended audience, with `unspecified_library_context` as the defensible alternative; `multiple_library_types` does not apply because no comparison across types is made. On audit, `skilled_facilitation_required` was dropped from Service_Conditions_Addressed (facilitation is implied by "programming or group setting" but never discussed) and `conditional_benefits` was dropped from Conceptual_Theme (the article's claims are largely unconditional). Intended_Outcome is a single-value field, so the article's strong secondary equity-of-access outcome is recorded under Service_Area and Service_Conditions_Addressed. No "other" values were assigned.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
+Audited: yes
+Audited_By: claude-opus-5
+Audit_Action: revised classifications; revised summary
+Audit_Notes: Audited for low/medium-confidence fields against the source text. Revised: Library_Context from the non-conforming two-value list (school_library + public_library) to the single value school_library at medium confidence, with the ambiguity documented; Intended_Outcome from two values to the single value belonging_and_community per the single-value field spec; Service_Conditions_Addressed dropped skilled_facilitation_required (not discussed in source — only "programming or group setting" is mentioned), raising confidence to high; Conceptual_Theme dropped conditional_benefits as unsupported by the largely unconditional text, raising confidence to high; Audience confidence lowered high -> medium because "youth" is never age-bounded and the text references "even the youngest generations"; Population and Data confidence raised medium -> high since "not applicable" is unambiguous for a non-empirical essay. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Game_Format, Service_Area, and Evidence_Confidence. Summary revised to remove the unsupported claim that the author writes from experience in "school and public library services," to add the article's framing of reading and media evolution and its reinforcing safety/repertoire claim, and to quote the source more precisely; it now meets 5/5 on factual accuracy and 4-5/5 on coverage and clarity. Added one contribution block for "Collections, Circulation, and Equitable Access" (exact manuscript heading) to capture the device/connectivity access argument displaced from Intended_Outcome; all four Target_Sections verified as exact manuscript headings. Overall Coding_Confidence retained as high.
 Sampled_For_Quality: no

@@ -11,139 +11,134 @@ Attachment_Key: 89Q6MGCQ
 # Structured Extraction
 
 ## Purpose
-The article is a book review within the "Editor's Pick" section of *School Librarian* (Volume 70, Number 1, Spring 2022). Its purpose is to review and recommend Sarah Pavey's book *Playing Games in the School Library* (Facet Publishing, 2021) to school librarian readers, highlighting its value for introducing gamification and game-based learning in school library settings.
-Evidence: The review appears under the heading "Pavey, Sarah / Playing Games in the School Library / Facet Publishing / 2021" within the "Editor's Pick" section, and the reviewer states the book "will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification."
+The article is a short professional book review published in *School Librarian* (Volume 70, Number 1, Spring 2022, p. 71) within the journal's professional books review pages. Its purpose is to review and recommend Sarah Pavey's *Playing Games in the School Library* (Facet Publishing, 2021) to school librarian readers, presenting it as a resource that can move school librarians from admiration of game-based learning to actual practice.
+Evidence: The review appears under the entry "Pavey, Sarah / Playing Games in the School Library / Facet Publishing / 2021, pp171, £45 / 9781783305339 / Gamification. Libraries. Development," on a page footed "Books: Professional"; the reviewer states the book "will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification."
 Confidence: high
 
 ## Method
-None. This is a practitioner book review/opinion piece, not an empirical study.
-Evidence: The text is a first-person editorial review ("I have been admiring, for several years now…") with no research design, data collection, or analysis.
+None. This is a practitioner book review, not an empirical study.
+Evidence: The text is a first-person evaluative review ("I have been admiring, for several years now, the possibilities of game-based learning within libraries") with no research design, data collection, or analysis.
 Confidence: high
 
 ## Population and Data
 Not applicable. No empirical study is conducted; the article reviews a single book.
-Evidence: The entire text is a subjective review of one publication with no participants, samples, or datasets.
+Evidence: The entire text is an evaluative review of one publication with no participants, samples, or datasets.
 Confidence: high
 
 ## Findings
-The reviewer reports that Pavey's book explains pedagogical learning theories underlying game-based learning, includes case studies of games created and implemented in school libraries, and offers both physical and digital game ideas. The reviewer highlights a chapter on "live games" and escape rooms as particularly inspiring for future library events. The reviewer notes that most prior case studies in game-based learning have been focused in higher education, making this school-library-focused book especially valuable. The reviewer concludes the book has inspired a personal "can do" attitude toward beginning gamification work.
-Evidence: "The author begins by explaining the numerous pedological learning theories"; "There are case studies, illustrating how games are created and implemented within school libraries"; "There's a useful chapter on 'live games' and creating escape rooms"; "This book has given me a 'can do' attitude – and so my gaming journey begins."
+The reviewer reports that Pavey's book begins by explaining numerous pedagogical learning theories; that it includes case studies illustrating how games are created and implemented within school libraries; that it offers plenty of physical games alongside digital ones for schools "where the 'computers don't always work'"; and that it contains a useful chapter on "live games" and creating escape rooms that may inspire future library events. The reviewer also observes that his own hesitation about game-based learning stemmed partly from existing case studies being "predominately focussed within higher education." He concludes that the book has given him a "can do" attitude.
+Evidence: "The author begins by explaining the numerous pedological learning theories"; "There are case studies, illustrating how games are created and implemented within school libraries"; "there are lots of physical games, alongside the digital"; "There's a useful chapter on 'live games' and creating escape rooms, which may inspire future library events"; "This book has given me a 'can do' attitude – and so my gaming journey begins."
 Confidence: high
 
 ## Implications
-The reviewer implies that school librarians should feel encouraged and equipped to experiment with gamification in their libraries, drawing on Pavey's combination of pedagogical grounding, practical case studies, and both physical and digital game formats. The review suggests that the relative lack of school-library-focused game-based learning resources (compared to higher education) has been a barrier, and this book helps overcome it.
-Evidence: "This book, however, will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification"; "I've never been adventurous enough to sail in these uncharted waters, possibly due to many case studies being predominately focussed within higher education."
+The reviewer implies that school librarians should feel encouraged and equipped to experiment with gamification, drawing on Pavey's combination of pedagogical grounding, school-library case studies, and both physical and digital formats. He also notes that the success and impact of gaming depends on attending to emotional and social factors as well as theoretical pedagogy when devising games, and that the relative scarcity of school-library-focused resources (compared with higher education) has been a barrier the book helps overcome.
+Evidence: "the success and impact of gaming, as it's consistently pointed out, depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games"; "This book, however, will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification."
 Confidence: high
 
 # Summary
 
-This article is a book review by Kevin Sheehan, published in the Spring 2022 issue of *School Librarian* (Volume 70, Number 1, page 71) as part of the journal's "Editor's Pick" section. The review covers Sarah Pavey's *Playing Games in the School Library*, published by Facet Publishing in 2021 (171 pages, ISBN 9781783305339, priced at £45). The book is tagged with the keywords "Gamification," "Libraries," and "Development."
+This source is a short professional book review by Kevin Sheehan, published in the Spring 2022 issue of *School Librarian* (Volume 70, Number 1, p. 71) among the issue's professional book reviews. It covers Sarah Pavey's *Playing Games in the School Library* (Facet Publishing, 2021; 171 pp.; £45; ISBN 9781783305339), indexed with the keywords "Gamification," "Libraries," and "Development."
 
-Sheehan opens by disclosing his own long-standing admiration for the possibilities of game-based learning within libraries, admitting that he had never ventured into this area himself. He attributes this hesitation partly to the fact that most existing case studies in game-based learning have been concentrated in higher education settings, leaving school librarians without readily applicable models. He positions Pavey's book as the resource that will change this dynamic, stating that it "will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification."
+Sheehan opens by disclosing his own long-standing admiration for "the possibilities of game-based learning within libraries," while admitting he has "never been adventurous enough to sail in these uncharted waters." He attributes this hesitation partly to the fact that many existing case studies are "predominately focussed within higher education," leaving school librarians without directly applicable models. He positions Pavey's book as the resource that changes this, stating that it "will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification."
 
-Sheehan highlights several strengths of the book. First, he notes that Pavey begins by explaining the numerous pedagogical learning theories that underpin game-based approaches. He expresses particular gratitude for this theoretical grounding, emphasizing that the success and impact of gaming in educational contexts depends on considering not only emotional and social factors but also theoretical pedagogy when designing games. This suggests that Pavey's book is not merely a collection of activity ideas but is rooted in a principled understanding of how learning works.
+The review identifies three strengths. First, Pavey "begins by explaining the numerous pedological [pedagogical] learning theories." Sheehan is explicitly grateful for this theoretical grounding, noting that "the success and impact of gaming, as it's consistently pointed out, depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games" — a conditional framing of game-based learning rather than a claim of automatic benefit. Second, he points to case studies "illustrating how games are created and implemented within school libraries," which supply the school-library-specific models he found lacking elsewhere. Third, he highlights the book's practicality for under-resourced settings: "If you work in a school where the 'computers don't always work' there are lots of physical games, alongside the digital," so implementation is not contingent on functioning hardware. Sheehan singles out "a useful chapter on 'live games' and creating escape rooms, which may inspire future library events."
 
-Second, Sheehan points to the book's case studies, which illustrate how games have been created and implemented specifically within school libraries. This school-library focus is presented as a significant contribution to the field, addressing a gap left by the predominance of higher-education case studies. Third, he notes the book's practical accessibility: in school settings where technology is unreliable ("where the 'computers don't always work'"), Pavey provides plenty of physical games alongside digital ones, ensuring that librarians are not dependent on functioning hardware to implement game-based activities.
+The review closes on a personal note: the book "has given me a 'can do' attitude – and so my gaming journey begins." This testimonial functions as both an endorsement of the book's motivational value and an implicit invitation to other school librarians who share his hesitations.
 
-Sheehan singles out a chapter on "live games" and the creation of escape rooms as particularly inspiring for future library events, suggesting that these formats offer exciting possibilities for school library programming beyond traditional digital gamification.
-
-The review concludes with a personal note: Sheehan states that the book has given him a "can do" attitude and that his own "gaming journey begins." This personal endorsement serves as both a testimonial to the book's motivational value and an implicit recommendation to fellow school librarians who may share his hesitations about entering the space of game-based learning.
-
-Overall, the review is enthusiastic and positions Pavey's book as an essential and accessible entry point for school librarians interested in gamification. It emphasizes the book's combination of theoretical grounding, practical case studies, and format flexibility (physical and digital) as key strengths. The review does not engage in critical analysis of the book's limitations but instead functions as a promotional recommendation within the professional library community. Its primary contribution to the literature on games-based library services is as a practitioner endorsement that signals growing interest in gamification among school librarians and the availability of resources to support that interest.
+Because the review runs to roughly 200 words, it offers no empirical findings, no evaluation of outcomes, and no critical assessment of the book's limitations; it is an enthusiastic practitioner recommendation. Its relevance to games-based library services is therefore evidentiary in a narrow sense. It documents (1) a practitioner-perceived gap between higher-education and school-library game-based learning literature, and the professional-development need that gap creates; (2) practitioner recognition that pedagogical grounding and facilitation knowledge, not just activity ideas, condition the success of games in libraries; (3) awareness of infrastructure constraints in school settings and the role of analog formats as a hedge against unreliable technology; and (4) the circulation of escape rooms and "live games" as emerging school library programming formats. As a signal of professional interest and resource availability in school library gaming around 2021–2022 — rather than as a source of findings — it is best cited alongside other practitioner literature rather than as evidence of impact.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua
-Version: 1.0
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.1
 
 ## Source_Type
 Value: professional_publication
 Confidence: high
-Evidence: The article appears in *School Librarian*, Volume 70, Number 1, Spring 2022, page 71, under the "Editor's Pick" section—a practitioner-oriented journal for school librarians.
-Reason_For: *School Librarian* is a professional association journal (published by the School Library Association), not a scholarly peer-reviewed journal. The "Editor's Pick" format is a curated book recommendation for practitioners.
+Evidence: Published in *School Librarian*, Volume 70, Number 1, Spring 2022, p. 71, on a page footed "Books: Professional"; the copyright notice identifies *School Librarian* as "the property of School Library Association."
+Reason_For: *School Librarian* is the professional journal of the School Library Association, a practitioner-oriented publication not subject to scholarly peer review; the item is a professional book review.
 Reason_Against: None.
 
 ## Evidence_Type
 Value:
 - practitioner_reflection
 Confidence: high
-Evidence: The review is a first-person endorsement ("I have been admiring, for several years now…"; "This book has given me a 'can do' attitude") with no research design, data, or systematic analysis.
-Reason_For: The article is a practitioner's reflective recommendation based on professional experience and personal enthusiasm, fitting the definition of practitioner reflection.
-Reason_Against: None.
+Evidence: First-person reflective endorsement ("I have been admiring, for several years now…"; "This book has given me a 'can do' attitude") with no research design, data, or systematic analysis.
+Reason_For: The review is a practitioner's reflective recommendation grounded in professional experience and reading, matching practitioner_reflection.
+Reason_Against: It is a review of a published book rather than of practice, but it reports no systematic analysis of the text, so content_or_artifact_analysis does not apply.
 
 ## Primary_Methodology
 Value: none
 Confidence: high
-Evidence: The entire text is a subjective book review with no identifiable research method—no data collection, no systematic analysis, no interviews, no surveys.
-Reason_For: The source is descriptive and opinion-based; it reviews a single book and offers a personal endorsement without any research methodology.
+Evidence: The text is a brief evaluative book review with no data collection, sampling, instrument, or systematic analytic procedure.
+Reason_For: The source is descriptive and opinion-based; schema reserves "none" for descriptive, opinion-based, or non-research sources.
 Reason_Against: None.
 
 ## Library_Context
 Value: school_library
 Confidence: high
-Evidence: The book reviewed is titled *Playing Games in the School Library*; the reviewer explicitly addresses "school librarians" and school settings ("If you work in a school where the 'computers don't always work'").
-Reason_For: The entire discussion is framed around school library practice and the needs of school librarians implementing game-based learning.
-Reason_Against: None.
+Evidence: The book under review is *Playing Games in the School Library*; the reviewer addresses "school librarians" and school conditions ("If you work in a school where the 'computers don't always work'").
+Reason_For: The entire discussion is framed around school library practice and the needs of school librarians.
+Reason_Against: Higher education is mentioned, but only as the setting of prior literature the reviewer contrasts against school libraries.
 
 ## Game_Format
 Value:
 - gamification
 - escape_room_or_breakout_box
 - digital_game
-- tabletop_game
 Confidence: medium
-Evidence: The review mentions "gamification" as the book's keyword and primary focus; highlights "a useful chapter on 'live games' and creating escape rooms"; notes "lots of physical games, alongside the digital."
-Reason_For: Gamification is the dominant format discussed. Escape rooms are explicitly mentioned. Physical and digital games are both referenced as covered in the book.
-Reason_Against: The review is very brief and does not elaborate on specific game formats beyond these mentions; the breadth of formats listed may overstate what the review itself actually discusses versus what it reports the book covers.
+Evidence: "Gamification" is the entry's indexed keyword and the reviewer's framing term ("push school librarians into experimenting with gamification"); "There's a useful chapter on 'live games' and creating escape rooms"; "there are lots of physical games, alongside the digital."
+Reason_For: Gamification is the dominant framing; escape rooms and digital games are named explicitly.
+Reason_Against: "Physical games" and "live games" are not specified further, so tabletop_game, live_action_roleplaying_game, and pervasive_game are plausible but unnamed; the earlier coding of tabletop_game was removed as an inference the text does not support verbatim. Confidence held at medium for this reason.
 
 ## Service_Area
 Value:
 - programming_and_facilitation
 - learning_and_literacy
 - professional_capacity
-Confidence: medium
-Evidence: The review discusses games "created and implemented within school libraries" (programming), "pedagogical learning theories" underlying game-based learning (learning), and the book giving librarians a "can do" attitude to begin experimenting (professional capacity).
-Reason_For: Programming and facilitation is central (implementing games as library events). Learning and literacy is supported by the pedagogical grounding discussion. Professional capacity is addressed through the motivational and skill-building framing.
-Reason_Against: The review is so brief that these service areas are inferred from the book's described contents rather than from the review's own analysis; collections_and_access could also apply given the book's practical resource nature.
+Confidence: high
+Evidence: "case studies, illustrating how games are created and implemented within school libraries" and escape rooms that "may inspire future library events" (programming); "the numerous pedological learning theories" underpinning game-based learning (learning and literacy); "push school librarians into experimenting with gamification" and "This book has given me a 'can do' attitude" (professional capacity).
+Reason_For: Each of the three areas has direct textual support: delivery of game events, pedagogical/learning purpose, and the building of practitioner confidence and skill.
+Reason_Against: The review is very brief, so these areas are partly inferred from the reported contents of the book; collections_and_access is not supported by the text and was not coded.
 
 ## Audience
 Value: educators
 Confidence: high
-Evidence: The reviewer explicitly addresses "school librarians" and positions the book as pushing "school librarians into experimenting with gamification."
-Reason_For: The intended audience of the review and the book it covers is school librarians—educational professionals.
-Reason_Against: None.
+Evidence: "confidently push school librarians into experimenting with gamification"; "If you work in a school where the 'computers don't always work'."
+Reason_For: The review and the book it covers are addressed to school librarians — educational professionals — rather than to pupils directly.
+Reason_Against: The ultimate beneficiaries are school students, but no student audience is described or assessed.
 
 ## Intended_Outcome
 Value: institutional_capacity
-Confidence: medium
-Evidence: "This book, however, will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification"; "This book has given me a 'can do' attitude."
-Reason_For: The primary outcome described is building staff confidence and capacity to implement game-based services—motivating and equipping librarians to begin practice.
-Reason_Against: The review also implies learning outcomes (pedagogical grounding) and programming outcomes (escape rooms, live games), but these are reported from the book rather than assessed as outcomes of the review itself.
+Confidence: high
+Evidence: "This book, however, will definitely put the 'wind in the sail' and confidently push school librarians into experimenting with gamification"; "This book has given me a 'can do' attitude – and so my gaming journey begins."
+Reason_For: The outcome the review actually claims is improved practitioner confidence and readiness to implement game-based services, which is institutional_capacity.
+Reason_Against: learning_and_literacy is implied by the emphasis on pedagogical theory, but the review reports no learning outcomes; single-value field resolved in favour of the capacity claim the reviewer makes about himself and his peers.
 
 ## Evidence_Confidence
 Value: practitioner_knowledge
 Confidence: high
-Evidence: The review is based entirely on the reviewer's personal reading and professional enthusiasm; no formal assessment, outcome data, or systematic evaluation is presented.
-Reason_For: The source reflects practitioner experience and recommendation rather than formal research or outcome assessment.
-Reason_Against: None.
+Evidence: The review rests entirely on the reviewer's reading and professional judgement; no assessment, measurement, or outcome data appears.
+Reason_For: Matches practitioner_knowledge: a statement of what a practitioner believes will work and recommends.
+Reason_Against: descriptive_only is close, but the reviewer does make capacity and inspiration claims rather than merely describing, so practitioner_knowledge fits better.
 
 ## Service_Conditions_Addressed
 Value:
-- skilled_facilitation_required
 - access_infrastructure_required
+- skilled_facilitation_required
 Confidence: medium
-Evidence: The review notes that "the success and impact of gaming…depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games" (facilitation/expertise). It also observes that "If you work in a school where the 'computers don't always work' there are lots of physical games, alongside the digital" (infrastructure constraints).
-Reason_For: The review addresses the need for pedagogical knowledge (skilled facilitation) and acknowledges infrastructure limitations (unreliable computers) as conditions affecting implementation.
-Reason_Against: These conditions are mentioned only in passing as features of the book rather than as conditions the review itself systematically examines.
+Evidence: "If you work in a school where the 'computers don't always work' there are lots of physical games, alongside the digital" (infrastructure); "the success and impact of gaming… depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games" (facilitator/designer expertise).
+Reason_For: Infrastructure limitation is stated explicitly and treated as a design consideration; the pedagogy statement locates success in the knowledge the librarian brings to devising and running games.
+Reason_Against: Both conditions are raised in passing as features of the reviewed book rather than examined; the pedagogy point concerns game design knowledge as much as live facilitation, so skilled_facilitation_required is the closer but not exact fit. Confidence held at medium.
 
 ## Conceptual_Theme
 Value:
 - educational_psychology
 - conditional_benefits
 Confidence: medium
-Evidence: The reviewer emphasizes "pedagogical learning theories" and notes that "the success and impact of gaming…depends on the need to consider not just emotional and social factors but also theoretical pedagogy."
-Reason_For: Educational psychology is clearly foregrounded through the emphasis on learning theories. Conditional benefits are implied by the statement that success depends on multiple factors (pedagogy, emotional/social considerations, infrastructure).
-Reason_Against: The review is too brief to constitute a sustained conceptual argument; these themes are reported from the book rather than developed by the reviewer.
+Evidence: "The author begins by explaining the numerous pedological learning theories. This I was very thankful for, as the success and impact of gaming, as it's consistently pointed out, depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games."
+Reason_For: Learning theory is explicitly foregrounded as the book's grounding and as the reviewer's reason for valuing it (educational_psychology); the reviewer frames impact as contingent on pedagogy and on emotional/social factors rather than automatic (conditional_benefits).
+Reason_Against: At roughly 200 words the review develops no sustained conceptual argument; both themes are reported from the book and asserted rather than elaborated, so neither is coded at high confidence. multiple_themes was considered but the two specific themes are more informative.
 
 ## Coding_Confidence
 Value: medium
@@ -151,21 +146,21 @@ Value: medium
 # Potential Contributions to Review
 
 ## Programming Formats and Service Models
-Contribution_Text: This brief practitioner review signals the availability and accessibility of resources for school librarians interested in gamification and game-based programming. Sheehan's endorsement of Pavey's *Playing Games in the School Library* highlights that the book covers both physical and digital game formats, includes case studies of games implemented specifically in school libraries, and dedicates a chapter to escape rooms and live games—formats directly relevant to school library programming. The review also notes the relative scarcity of school-library-focused resources compared to higher education, identifying a gap that this publication helps address.
+Contribution_Text: This brief practitioner review documents the kinds of game programming formats circulating in school library practice literature around 2021–2022. Sheehan's endorsement of Pavey's *Playing Games in the School Library* notes that the book spans both physical and digital games, supplies case studies of games "created and implemented within school libraries," and devotes a chapter to "live games" and escape rooms that "may inspire future library events." The review also records a practitioner perception that comparable case studies have been "predominately focussed within higher education," positioning school-library programming models as comparatively underserved.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
-Contribution_Text: Sheehan's review underscores two conditions relevant to effective games-based library services: (1) the need for pedagogical grounding rather than purely activity-based approaches, noting that "the success and impact of gaming…depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games"; and (2) infrastructure realities in school settings, where unreliable technology necessitates physical game alternatives alongside digital options. These observations, though brief, reflect practitioner awareness of conditions that affect implementation success.
+Contribution_Text: Sheehan's review registers two implementation conditions from a practitioner standpoint. First, it treats pedagogical grounding as a prerequisite rather than an optional extra: "the success and impact of gaming… depends on the need to consider not just emotional and social factors but also theoretical pedagogy when devising games." Second, it names infrastructure as a real constraint in schools "where the 'computers don't always work'," valuing analog game options as a hedge against unreliable technology. Both are brief, unevidenced observations, but they illustrate that conditional, capacity-aware framing of game-based services appears in practitioner as well as research literature.
 
 ## Professional Practice, Education, and Training Gaps
-Contribution_Text: The review identifies a gap in the literature—most game-based learning case studies have been "predominately focussed within higher education," leaving school librarians without applicable models. Sheehan positions Pavey's book as filling this gap and notes its value in providing both theoretical grounding and practical case studies for school library contexts. This contributes to understanding the professional development needs of school librarians entering the space of game-based services.
+Contribution_Text: The review offers first-person testimony to a professional development gap: an experienced school librarian reports admiring game-based learning for years without attempting it, attributing his hesitation partly to the concentration of available case studies in higher education. He credits a single school-library-specific handbook with supplying the theory, examples, and confidence ("a 'can do' attitude") needed to begin. This supports characterizing school librarians' entry into games-based services as constrained less by interest than by context-appropriate models, training, and confidence.
 
 ## Productive Incongruences
-No substantial incongruence identified. The article is a very brief book review (approximately 150 words of substantive content) that fits within the schema but contributes limited depth. Its primary value is as a signal of practitioner interest and resource availability rather than as a source of findings or analysis.
+No substantial incongruence with the schema was identified. The practical limitation is scale rather than fit: the item is a roughly 200-word book review, so its classifications describe the reviewed book's reported contents and the reviewer's stance rather than any study. Game_Format is necessarily partial, since "physical games" and "live games" are named without specifying tabletop, roleplaying, or pervasive formats; tabletop_game was removed in audit as an unsupported inference. The source is best used as evidence of practitioner interest, perceived gaps, and resource availability, not as evidence of service outcomes.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
+Audited: yes
+Audited_By: claude-opus-5
+Audit_Action: revised classifications and summary
+Audit_Notes: Re-decided all medium-confidence fields against the source text. Game_Format: dropped tabletop_game (source says only "physical games" / "live games"), kept gamification, escape_room_or_breakout_box, digital_game at medium. Service_Area (medium -> high) and Intended_Outcome (medium -> high) confirmed with tightened reasoning; removed unsupported collections_and_access speculation. Service_Conditions_Addressed and Conceptual_Theme confirmed at medium, with reasons documenting why they cannot be high given the review's length. Corrected a factual error carried in Purpose, Source_Type evidence, and the summary: the page is footed "Books: Professional" and the "Editor's Pick" header applies to the first entry (Barton, *Reading Recharged*), not to the Pavey review. Summary revised for accuracy, trimmed of padding and of interpretive claims not in the source, and refocused on GBLS relevance; all quotations re-verified against the source. Contribution targets verified as exact manuscript headings. Article confirmed in scope. Overall Coding_Confidence held at medium because the ~200-word source caps what can be determined, not because of coder disagreement.
 Sampled_For_Quality: no

@@ -31,7 +31,7 @@ Confidence: high
 ## Findings
 The report finds that the Our Story database system has been successful in generating community interest and enabling Indigenous communities to access, preserve, and manage their own digital cultural heritage. Key findings include: (1) the system is user-friendly and relatively simple to maintain; (2) digital repatriation has been effectively facilitated through the LKC model; (3) offline databases have been preferred over web-enabled systems due to community concerns about unregulated access; (4) significant limitations exist in the software including inability to modify metadata structure, lack of proper annotation fields, and no incorporation of Indigenous knowledge structures; (5) copyright and intellectual property issues around user-contributed annotations require careful management, as illustrated by a case study where a community member's trust was damaged; (6) the digital divide persists with very low computer ownership and Internet access in remote communities; and (7) a next-generation system (Community Stories) is being developed with improved specifications.
 
-Evidence: "The level of interest that Our Story has generated and the ease with which it can be used indicates that the system is working satisfactorily in the LKC context." "The underlying metadata structure cannot be modified by anyone other than the original developer." "Poor literacy, while certainly a major barrier to the take-up of computer and Internet related technologies in the remote indigenous context, is not a reason to stall the delivery of ICT services."
+Evidence: "The level of interest that Our Story has generated and the ease with which it can be used indicates that the system is working satisfactorily in the LKC context." "The underlying metadata structure cannot be modified by anyone other the original developer." "Poor literacy, while certainly a major barrier to the take-up of computer and Internet related technologies in the remote indigenous context, is not a reason to stall the delivery of ICT services."
 Confidence: high
 
 ## Implications
@@ -42,97 +42,98 @@ Confidence: high
 
 # Summary
 
-Jason Gibson's 2009 report, published by UTSePress, provides a comprehensive exploration of the Our Story database system as implemented across 14 Indigenous Libraries and Knowledge Centres (LKCs) in the Northern Territory. The report was commissioned to advise the development of the Aboriginal and Torres Strait Islander Data Archive (ATSIDA) and to inform protocols for digital repatriation to Indigenous communities.
+Jason Gibson's 2009 report, published by UTSePress, provides a comprehensive exploration of the Our Story database system as implemented across 14 Indigenous Libraries and Knowledge Centres (LKCs) in the Northern Territory. The report was written to advise the development of the Aboriginal and Torres Strait Islander Data Archive (ATSIDA) and to inform protocols for digital repatriation to Indigenous communities. The broad objectives of the LKC program itself are to provide access to knowledge and information through core library services, support information literacy programs, provide access to recreational activities, enable the acquisition and preservation of local knowledge, and provide training and support to community members engaged in acquiring and preserving knowledge.
 
-The Our Story database originated as the Ara Irititja system, developed by the Social History Unit of the Anangu Pitjantjatjara Yankunytjatjara Council in the mid-1990s in response to requests from senior Anangu people for improved access to records held by past anthropologists and missionaries. After a two-year pilot program, Galiwinku was chosen in 2002 as the site for the first formal Indigenous Knowledge Centre. The concept drew on a vision developed by Galiwinku residents since the late 1970s for a physical space that would celebrate and revitalise local culture, combining traditional knowledge keeping with modern library services. The Northern Territory Library adopted this concept and, after an earlier custom-built database at Galiwinku proved unwieldy, selected the Pitjantjatjara Council's Ara Irititja system, rebranding it as "Our Story."
+The Our Story database originated as the Ara Irititja system, developed by the Social History Unit of the Anangu Pitjantjatjara Yankunytjatjara Council in the mid-1990s in response to requests from senior Anangu people for improved access to records held by past anthropologists and missionaries. The LKC concept itself drew on a vision developed by Galiwinku residents since the late 1970s for a physical space combining an interpretative centre, keeping place, museum, and library — described by Richard Gandhuwuy Garrawurra as "breathing places…they keep our culture strong for our children." Following a two-year pilot, Galiwinku was chosen in 2002 as the site of the first formal Indigenous Knowledge Centre; after a custom-built "42 level relational database" there proved too unwieldy and fell into disuse, the Northern Territory Library audited available systems and adopted the Pitjantjatjara Council's Ara Irititja software, rebranding it as "Our Story."
 
-The Our Story system is essentially a FileMaker Pro application that required modifications for the NT Library context, including enhanced import/export functionality, customisable interfaces for different linguistic communities, and a PC version. Each community creates its own unique database administered by a locally employed Community Library Officer (CLO). Unlike the Ara Irititja model, where most content is entered centrally, the LKC model places responsibility for database population with local staff. The databases have been populated with repatriated digital content from cultural institutions and private collections, as well as born-digital materials from local schools, researchers, and community members.
+Our Story is essentially a FileMaker Pro application that required modifications for the NTL context, including enhanced import/export functionality, interfaces customisable by each community in relevant local Indigenous languages, and a PC version. Each community creates its own database, administered by a locally employed Community Library Officer (CLO). Unlike the Ara Irititja model, in which most content is entered centrally and synchronised outward, the LKC model places responsibility for populating the database with local staff, supported by NTL training, digitisation equipment funding, and a simple-English procedures manual. The databases hold repatriated digital content from cultural institutions and private collections alongside born-digital material deposited by local schools, researchers, community members, and visitors; because each item carries both original catalogue information and locally added annotations, Gibson describes the resulting collections as "organic."
 
-Gibson identifies several key implementation issues. Digital repatriation has emerged as a natural consequence of the system's implementation, with communities increasingly aware that research and cultural institutions hold materials relevant to their heritage. The report outlines a four-step repatriation process: research and awareness-raising, identification of relevant materials, request and retrieval from copyright holders, and importing and promoting new materials. The process requires careful attention to cultural protocols, including ensuring that materials are relevant to specific cultural and linguistic regions.
+Gibson identifies several key implementation issues. Digital repatriation emerged as a natural consequence of the system's implementation, even though it is not a formal objective of the LKC program. The report outlines a four-step process — research and awareness-raising, identification of relevant materials, request and retrieval from institutional or private copyright holders, and importing and promoting the new data — stressing that identification requires knowledge of local place names, languages, orthographies, and sensitivities, since material belonging to a neighbouring group may be regarded as inappropriate or irrelevant. He notes that most Australian cultural institutions are willing to repatriate digitally but lack well-defined protocols, and that conventional research-and-publication agreements do not cover printing, annotating, exporting, redistributing, or remixing.
 
-The report discusses the importance of principles and protocols, noting that the LKC program's success derives from emphasising local access, locally determined management, facilitation of repatriation, encouragement of community annotations, and provision of safe preservation. However, the program had not yet formalised its own guidelines for managing Indigenous digital collections, though draft guidelines were under review. The report highlights the need for protocols that address access negotiation, Indigenous-specific metadata schemas, procedures for capturing relevant information at the point of deposit, and policies for restricting and removing content.
+The report attributes the program's success to a combination of technical fit and cultural protocol: emphasising local access, locally determined day-to-day management usually by an Indigenous person, facilitating return of materials with some community control over dissemination, encouraging community annotation, and providing a safe place for preservation. NTL had not yet formalised its own guidelines, though draft program-specific guidelines were under review, and the report lists the elements such protocols would need, including Indigenous-appropriate metadata schemas, audit trails of "reasons for restriction," take-down policies, and fact sheets for donors.
 
-A significant portion of the report addresses annotations and contextual information, noting that the Our Story databases contain "organic" data that expands and changes over time through community contributions. The current system's limitation of recording all annotations in a single "Information" field without clear attribution is identified as a serious weakness. Two case studies illustrate the complexities: one shows how elders at Mer Ilpereny supplemented archival photographs with valuable Anmatyerr perspectives through recorded stories, while another demonstrates how a misunderstanding about copyright ownership of annotations severely damaged community trust and enthusiasm for contributing to the database.
+A substantial portion of the report addresses annotations and contextual information. The absence of a distinct annotation field — all contextual material is typed into a single "catch-all" Information field without clear attribution — was flagged in the 2006 evaluation as likely to "affect the quality and reliability of information contained in the databases." Two case studies illustrate the stakes: at Mer Ilpereny, elders viewing repatriated State Library of South Australia photographs supplied place names, people's names, kinship links, and historical context (including the 1928 Coniston massacre) that the original catalogue records entirely lacked; in another community, a key contributor discovered that copyright in the images was attributed to a donor organisation he considered antagonistic, wrongly assumed his annotations would also become its property, withdrew his collaboration, and community enthusiasm for annotating slowed considerably.
 
-The report also examines technological issues, noting the persistent digital divide in remote Indigenous communities, with home computer ownership estimated at as low as four percent. Offline databases have been preferred over web-enabled systems due to community concerns about unregulated access. The report discusses digitisation standards, metadata management challenges, and backup procedures.
+Technological constraints form the report's third section. A persistent digital divide — home computer ownership among Aboriginal people outside Darwin estimated at four per cent in 2005, and 78.4 per cent of Indigenous people in remote areas not using the Internet — together with fears about unregulated web access, has made standalone offline databases the preferred option, at the cost of cumbersome synchronisation. The report also discusses access levels ("sorrow" and "sensitive" restrictions, the deliberate absence of a ceremonial/restricted category, and the Mukurtu project's finer-grained profile-based restrictions), digital preservation standards chosen for low resource intensity, unresolved metadata interoperability, backup routines, and growing pressure on LKCs to house original physical items.
 
-Looking forward, the report describes the development of a next-generation system called Community Stories, funded by a Bill and Melinda Gates Foundation award. The new system specification includes twelve core requirements addressing Indigenous-specific metadata fields, flexible customisable interfaces, map search tools, distinct annotation fields, XML-based export/import, and entity linking capabilities. Gibson concludes that the LKC model's strength lies in placing responsibility with locally employed Community Library Officers who act on behalf of their communities, and that future success depends on developing suitable software while facilitating information flow between collecting institutions and communities.
+Looking forward, Gibson describes the next-generation Community Stories system, funded through NTL's 2007 Bill and Melinda Gates Foundation "Access to Learning Award," and lists twelve core requirements including Indigenous-specific fields, customisable multilingual interfaces, a map search tool, a distinct annotation field, XML import/export, and entity linking. He concludes that the LKC model's distinctive strength is placing responsibility with locally employed CLOs acting on behalf of their communities, and that future success depends on both suitable software and improved information flow between collecting institutions and communities.
+
+For the purposes of a games-based library services review, it should be noted that the report contains no discussion of games, play, gamification, or game-based programming; "recreational activities" appears only once, as a general LKC program objective, and is not elaborated. Its relevance is to Indigenous data governance, digital repatriation, access restriction design, and community-controlled collections rather than to GBLS as such.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua
-Version: 1.0
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.1
 
 ## Source_Type
 Value: government_or_foundation_report
-Confidence: high
-Evidence: Published by UTSePress (University of Technology Sydney), commissioned to advise the development of ATSIDA and inform digital repatriation protocols. The report draws on institutional documentation, program evaluations, and the author's professional involvement with the LKC program.
-Reason_For: The report is a research output produced by a university research unit for a specific institutional and policy purpose, fitting the "government or foundation report" category as a commissioned research report.
-Reason_Against: UTSePress is a university press rather than a government agency or foundation; the report could alternatively be classified as an unpublished_document or professional_publication.
+Confidence: medium
+Evidence: "This report was written in order to advise the development of the Aboriginal and Torres Strait Islander Data Archive (ATSIDA)." Published by UTSePress, University Library, University of Technology Sydney; cited as "Gibson, J. (2009) Managing Indigenous Digital Data..."
+Reason_For: The schema's government_or_foundation_report category explicitly includes reports produced by "research institutes." This is a commissioned institutional research report advising the development of a national Indigenous data archive and drawing on Northern Territory Library program documentation.
+Reason_Against: UTSePress is a university press rather than a government agency or foundation, and the document is formally published with an ISBN and NLA cataloguing, so unpublished_document does not fit; professional_publication is a weaker alternative because the report is not a trade or association periodical.
 
 ## Evidence_Type
 Value:
 - implementation_case
 - practitioner_reflection
 Confidence: high
-Evidence: The report describes, analyzes, and evaluates the Our Story database system as implemented across 14 Indigenous Libraries and Knowledge Centres. It draws heavily on the author's direct professional involvement and program documentation rather than formal empirical data collection from participants.
-Reason_For: The primary function is to describe and analyze a specific program/service in practice (implementation_case). The author's professional involvement and reflective analysis of strengths, weaknesses, and lessons learned also fits practitioner_reflection.
-Reason_Against: The report does include some documentary analysis of institutional protocols and case studies, which could suggest content_or_artifact_analysis as a secondary type, but this is not the primary orientation.
+Evidence: The report describes, analyzes, and evaluates the Our Story database system as implemented across 14 Indigenous Libraries and Knowledge Centres, including two embedded case studies. It draws on the author's direct professional involvement (he authored an earlier NTL readiness review) and program documentation rather than original data collection from participants.
+Reason_For: The primary function is to describe and analyze a specific program in practice (implementation_case); the reflective assessment of strengths, weaknesses, protocols, and lessons learned based on field experience fits practitioner_reflection.
+Reason_Against: Sections on protocols and guidelines involve analysis of institutional documents, which could support content_or_artifact_analysis as a secondary type, but document analysis is not the report's primary orientation.
 
 ## Primary_Methodology
 Value: case_or_design_study
 Confidence: high
-Evidence: The report provides an in-depth examination of the Our Story database system within the LKC program across 14 sites, including two detailed case studies (Mer Ilpereny photo elicitation and annotation copyright conflict). It synthesizes program documentation, institutional reports, and the author's professional experience.
-Reason_For: The methodology is best described as an in-depth case examination of a specific program within its real-world context, with illustrative case studies embedded.
-Reason_Against: The report also synthesizes existing scholarship and institutional documents, which could suggest evidence_synthesis as a secondary methodology, but the primary orientation is case examination.
+Evidence: The report provides an in-depth examination of the Our Story system within the LKC program across 14 sites, including two detailed case studies (the Mer Ilpereny photo-elicitation exercise and the annotation copyright conflict), and discusses design specifications for the successor system.
+Reason_For: The work is an in-depth examination of a specific program and its supporting technology within its real-world context, with illustrative embedded cases and forward-looking design requirements.
+Reason_Against: The report also reviews comparable projects (Ara Irititja, Mukurtu, TAMI, NRP protocols), which edges toward evidence_synthesis, but that comparison is contextual rather than the method itself.
 
 ## Library_Context
 Value: public_library
 Confidence: high
 Evidence: "The Northern Territory Library, in partnership with Local Government Shires, provides public library services to Territorians. In a number of remote communities, usually with high indigenous populations, library services are delivered through the NTL's Libraries and Knowledge Centres (LKC) Program."
-Reason_For: The LKC program is explicitly a public library service delivery model operated by the Northern Territory Library, a publicly funded state library providing services to remote Indigenous communities.
-Reason_Against: The LKC sites function as hybrid knowledge centres combining library, museum, archive, and community meeting functions, which could suggest cultural_heritage_institution as a secondary context. However, the primary framing is public library service delivery.
+Reason_For: The LKC program is explicitly a public library service-delivery model operated by a publicly funded state library for remote community populations, staffed by Community Library Officers.
+Reason_Against: LKCs are deliberately hybrid — the Galiwinku concept combined "an interpretative centre, a keeping place, a museum and a library" — so cultural_heritage_institution is a defensible secondary reading; however, the report's framing throughout is public library service delivery.
 
 ## Game_Format
 Value:
-- not_applicable
-Confidence: high
-Evidence: The source text contains no discussion of games, play, gamification, or game-based activities. The report concerns digital database management, Indigenous data repatriation, and library service delivery in remote communities.
-Reason_For: No game format is present or relevant to this article.
-Reason_Against: None — the absence of games is unambiguous.
+- unspecified_game_format
+Confidence: low
+Evidence: The source text contains no discussion of games, play, gamification, or game-based activities. The single relevant phrase is the LKC program objective to "Provide access to recreational activities for all groups within the community," which is never elaborated.
+Reason_For: The Game_Format schema offers no not_applicable option, so unspecified_game_format is the least inaccurate available value for a source that does not identify any game format.
+Reason_Against: The label is still misleading, because unspecified_game_format presumes the source "discusses games or play," which this report does not do at all. Recorded as an incongruence below.
 
 ## Service_Area
 Value:
 - collections_and_access
 - cultural_heritage_and_research
 - space_and_infrastructure
+- professional_capacity
 Confidence: high
-Evidence: The report centers on building and managing digital collections of Indigenous cultural heritage (collections_and_access), preserving and providing research access to cultural materials as heritage artifacts (cultural_heritage_and_research), and addressing digital infrastructure including hardware, software, offline systems, and digitisation standards (space_and_infrastructure).
-Reason_For: The Our Story database is fundamentally a collection-building and access-provision system for Indigenous cultural heritage. The report extensively discusses digital infrastructure (hardware, software, backup, digitisation standards) and the preservation of cultural materials.
-Reason_Against: The report also touches on professional_capacity (training of CLOs) and community_and_inclusion (serving Indigenous communities), but these are secondary to the primary collection, heritage, and infrastructure focus.
+Evidence: The report centers on building, populating, and managing digital collections of Indigenous material and governing access to them (collections_and_access); on preserving, documenting, and providing community and researcher access to cultural heritage (cultural_heritage_and_research); on hardware, software, offline systems, digitisation standards, backup, and the digital divide (space_and_infrastructure); and on CLO training and support, a stated LKC objective with a dedicated section 2.4 (professional_capacity).
+Reason_For: Each area is sustained across whole sections: digital repatriation and access restrictions (collections/heritage), Section 3 on technological issues (infrastructure), and Section 2.4 on training and support plus NTL's ongoing on-site advisory role (professional capacity).
+Reason_Against: community_and_inclusion is also arguably engaged through community ownership and annotation practices, but it is a consequence of the collection work rather than a distinct service area the report develops.
 
 ## Audience
 Value: underserved_or_special_population
 Confidence: high
-Evidence: The LKC program serves remote Indigenous communities in the Northern Territory, described as communities with "high indigenous populations" facing significant digital divides, with home computer ownership "estimated to be as low as four per cent."
-Reason_For: The service is explicitly designed for a specifically identified population — remote Indigenous Australian communities — who face documented barriers to information access and technology.
-Reason_Against: None — the targeting of a specific underserved population is clear.
+Evidence: The LKC program serves remote Northern Territory communities "usually with high indigenous populations"; home computer ownership among the Aboriginal population outside Darwin was "estimated to be as low as four per cent" and "78.4 per cent of Indigenous people in remote areas do not use the Internet."
+Reason_For: The service targets a specifically identified population — remote Indigenous Australian communities facing documented infrastructure, literacy, and access barriers.
+Reason_Against: None; the targeting is explicit throughout.
 
 ## Intended_Outcome
-Value:
-- equitable_access
-- cultural_stewardship_and_preservation
-Confidence: high
-Evidence: The report describes improving Indigenous access to cultural and historical materials through digital repatriation (equitable_access) and enabling communities to preserve, manage, and control their own cultural heritage collections (cultural_stewardship_and_preservation). "The creation of these digital collections has enabled marginalised and isolated communities to access and preserve materials that are extremely important to the cultural and historical identity of the user base."
-Reason_For: The primary outcomes are improving access to culturally relevant materials for underserved communities and enabling the preservation and stewardship of Indigenous cultural heritage.
-Reason_Against: The report also discusses belonging_and_community (community engagement, cultural revitalisation) and institutional_capacity (training, software development), but these are means to the primary ends of access and preservation.
+Value: cultural_stewardship_and_preservation
+Confidence: medium
+Evidence: "The Northern Territory Library has promoted Our Story as a way of preserving cultural heritage." "The creation of these digital collections has enabled marginalised and isolated communities to access and preserve materials that are extremely important to the cultural and historical identity of the user base." LKC objectives include "Enable the acquisition and preservation of local knowledge."
+Reason_For: The dominant intended outcome is collecting, describing, repatriating, preserving, and providing controlled access to Indigenous cultural materials — the schema's cultural_stewardship_and_preservation.
+Reason_Against: equitable_access is an equally defensible single value, since the report frames Our Story as "an excellent example of the way in which an Australian library service can make serious attempts to improve Indigenous access to information via digital technology"; the field permits only one value, and preservation/stewardship is the broader frame within which access is pursued.
 
 ## Evidence_Confidence
-Value: promising_evidence
+Value: practitioner_knowledge
 Confidence: high
-Evidence: The report describes a real implementation across 14 sites with over 45,000 digitised items, drawing on program documentation, institutional evaluations (Nakata et al. 2006), and the author's professional experience. It includes two illustrative case studies. However, it does not present formal outcome measurement with validated instruments or comparison groups.
-Reason_For: The evidence is based on a real, multi-site implementation with documented outcomes (community engagement, database population, repatriation success), but the evidence is primarily descriptive and practitioner-informed rather than rigorously measured.
-Reason_Against: The report could be classified as descriptive_only since it does not make specific causal outcome claims with measured results. However, the multi-site implementation and documented challenges/successes provide more than pure description.
+Evidence: "The level of interest that Our Story has generated and the ease with which it can be used indicates that the system is working satisfactorily in the LKC context." "This approach has been tremendously successful in terms of community support and confidence." No instruments, samples, comparison groups, or measured outcomes are reported; outcome claims rest on field observation, program documentation, and the author's involvement.
+Reason_For: The report states what practitioners believe works and recommends, grounded in multi-site field experience and an external program evaluation, rather than in formal assessment of outcomes.
+Reason_Against: Scale indicators (14 sites, 45,000+ items, four years of backups) and the cited Nakata et al. (2006) evaluation give the account more empirical grounding than a pure reflection, so promising_evidence is arguable; but no outcome is measured, so promising_evidence overstates the design. descriptive_only understates it, because the report does advance evaluative claims.
 
 ## Service_Conditions_Addressed
 Value:
@@ -141,19 +142,20 @@ Value:
 - community_assessment_needed
 - sustainable_operations
 - inclusive_design_or_accessibility
+- evaluation_or_reflection
 Confidence: high
-Evidence: The report extensively discusses: hardware/software infrastructure and the digital divide (access_infrastructure_required); training and support for Community Library Officers (skilled_facilitation_required); the need for protocols reflective of local cultural and linguistic contexts (community_assessment_needed); long-term software development and funding through the Gates Foundation award (sustainable_operations); and access restrictions for sensitive/sorrow content and Indigenous-specific design principles (inclusive_design_or_accessibility).
-Reason_For: Each condition is explicitly addressed in the report with substantial evidence. The digital divide discussion, CLO training program, community-specific protocol development, Community Stories software development, and access restriction systems all map directly to these conditions.
-Reason_Against: None — all five conditions are clearly and extensively addressed.
+Evidence: Section 3.1 on the digital divide, satellite outages, and equipment (access_infrastructure_required); Section 2.4 on CLO ICT and database training, including annual intensive training in Darwin (skilled_facilitation_required); the requirement that interfaces and protocols reflect approximately fifteen distinct cultural and linguistic regions and that identification work requires local knowledge (community_assessment_needed); software succession, NTL support models, backup regimes, Gates Foundation funding, and the shift of collection "ownership" to Shire Councils (sustainable_operations); "sorrow"/"sensitive" access levels, low-literacy-aware design, and local-language interfaces (inclusive_design_or_accessibility); and the use and recommendations of the Nakata et al. (2006) LKC evaluation and the NTL internal review (evaluation_or_reflection).
+Reason_For: Each condition is addressed substantively and with specific detail rather than in passing; the report is largely organised around implementation prerequisites.
+Reason_Against: None material. evaluation_or_reflection is the lightest of the six, since the report cites and responds to an external evaluation rather than conducting its own assessment.
 
 ## Conceptual_Theme
 Value:
 - social_equity_and_access
 - service_ecology
 Confidence: medium
-Evidence: The report centers equity and access as service purposes for Indigenous communities facing documented barriers (social_equity_and_access). It also emphasizes interconnections among collections, digital infrastructure, community protocols, institutional partnerships, and training (service_ecology): "The future success of the LKC program will depend not only upon its ability to develop suitable software but also its ability to facilitate a flow of information between the various collecting institutions and communities."
-Reason_For: The report's primary conceptual grounding is in equity and access for underserved Indigenous communities. The service ecology theme is also present in the emphasis on how outcomes depend on the fit among multiple elements (software, training, protocols, partnerships, infrastructure).
-Reason_Against: The report does not engage with games or play in any way, so neither theme is applied in a games-based context. The conceptual grounding is in Indigenous data management and library service delivery rather than in games scholarship.
+Evidence: The report centers equity of access for communities facing documented barriers ("This inequity in access, and the difficulties associated with maintaining telecommunications infrastructure in remote areas, provides an important backdrop..."). It also stresses interdependence among software, training, protocols, partnerships, and local governance: "The future success of the LKC program will depend not only upon its ability to develop suitable software but also its ability to facilitate a flow of information between the various collecting institutions and communities."
+Reason_For: social_equity_and_access is explicit and sustained. service_ecology fits the report's repeated argument that success derives from the combination of technical solutions and cultural protocol rather than from the database alone.
+Reason_Against: The report does not foreground named theoretical frameworks, and both themes are applied to Indigenous data governance rather than to games or play, so their usefulness for the GBLS review is limited; not_identified is a weaker but arguable alternative given the absence of explicit theory.
 
 ## Coding_Confidence
 Value: medium
@@ -162,20 +164,20 @@ Value: medium
 
 ## Productive Incongruences
 
-This article is fundamentally about Indigenous digital data management, cultural heritage preservation, and library service delivery in remote Australian communities. It contains no discussion of games, play, gamification, or any game-based activity. The Game_Format field is coded as not_applicable, and the article's subject matter falls entirely outside the scope of Games-Based Library Services.
+The schema's Game_Format field offers no `not_applicable` option, yet this source discusses no games, play, or gamification whatsoever. `unspecified_game_format` has been recorded as the least inaccurate available value, but it is formally misleading, since the schema definition presumes the source "discusses games or play without identifying a specific game format." This is a schema gap rather than an ambiguity in the source: Game_Format needs a `not_applicable` value for out-of-scope or non-game sources retained in the corpus.
 
-The conceptual themes (social_equity_and_access, service_ecology) are present but are applied to Indigenous digital heritage management rather than to games-based services. The service conditions addressed (infrastructure, facilitation, community assessment, sustainability, inclusive design) are relevant to library services generally but are not connected to any game-based context.
+A second, lesser incongruence: the Intended_Outcome field permits only one value, but this report pursues `equitable_access` and `cultural_stewardship_and_preservation` as genuinely co-primary ends (digital repatriation serves both simultaneously). The single-value constraint forces a choice that the source does not make.
 
-No "other" value was assigned in Service_Conditions_Addressed. The incongruence is not with the schema but with the article's fundamental subject matter, which has no connection to games.
+The remaining codes (service areas, service conditions, conceptual themes) are accurate descriptions of the source but describe Indigenous digital heritage management rather than any game-based service, so they should not be read as GBLS findings. No `other` value was assigned in any field.
 
 ## Out of Scope
 
-This article is out of scope for the GBLS review. It concerns the management of Indigenous digital data through the Our Story database system in the Northern Territory's Libraries and Knowledge Centres program. There is no discussion of games, play, game-based activities, gamification, or any related concept anywhere in the source text. The article's focus on digital repatriation, Indigenous cultural heritage preservation, database management, and library service delivery in remote communities, while potentially valuable for broader library services literature, does not intersect with the games-based library services domain that this review addresses. Including it would require a conceptual stretch that the source text does not support.
+This article is out of scope for the GBLS review. It concerns the management of Indigenous digital data through the Our Story database system in the Northern Territory's Libraries and Knowledge Centres program. A full read of the source confirms there is no discussion of games, play, game-based activities, gamification, esports, game collections, or game design anywhere in the text; the only adjacent phrase is the LKC program objective to "Provide access to recreational activities for all groups within the community," which is never elaborated and is not connected to games. Its substantive contributions — digital repatriation workflow, Indigenous metadata and access-restriction design, community-controlled collections, copyright in user-contributed annotations, and offline infrastructure in remote settings — are valuable to cultural-heritage and Indigenous data-governance literature, and are thematically adjacent to the review's cataloguing, metadata, licensing, and preservation discussions, but connecting them to games-based library services would require a conceptual stretch the source does not support. No contribution blocks are therefore recorded. If the review team wishes to cite it as an analogue for Indigenous metadata and access-protocol design, that should be an explicit editorial decision rather than a coding inference.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
+Audited: yes
+Audited_By: claude-opus-5
+Audit_Action: revised classifications; revised summary
+Audit_Notes: Audit triggered by medium-confidence Conceptual_Theme and medium overall Coding_Confidence. Read the full source text first. Revisions: (1) Game_Format `not_applicable` -> `unspecified_game_format`, because `not_applicable` is not a Game_Format value in the schema; the real problem is a schema gap, now documented under Productive Incongruences, and field confidence lowered to low to flag the forced fit. (2) Evidence_Confidence `promising_evidence` -> `practitioner_knowledge`: the report reports no measured outcomes, samples, or comparisons; its evaluative claims ("working satisfactorily," "tremendously successful") rest on field observation and program documentation. (3) Intended_Outcome reduced from two values to the single value the template permits (`cultural_stewardship_and_preservation`), with `equitable_access` recorded as the near-equal alternative in Reason_Against and in Productive Incongruences. (4) Service_Area: added `professional_capacity`, which the source supports with a stated program objective and a dedicated section on CLO training and support. (5) Source_Type confirmed as `government_or_foundation_report` (research-institute report) but confidence lowered high -> medium given the university-press imprint. Confirmed without change: Evidence_Type, Primary_Methodology, Library_Context, Audience, Service_Conditions_Addressed (added `evaluation_or_reflection`, supported by the report's use of and response to the Nakata et al. 2006 evaluation), Conceptual_Theme. Verified the out-of-scope determination by searching the full text for game, play, gamification, and recreation terms; only the unelaborated "recreational activities" program objective appears, so out-of-scope stands and no contribution blocks were added. Summary revised for coverage (added LKC program objectives, the Galiwinku Knowledge Centre origin and Garrawurra quotation, the failed 42-level database, the four-step repatriation detail, access-level and Mukurtu restriction discussion, preservation standards, and the 2005/78.4% digital-divide figures with their dates) and for usefulness (added an explicit closing note that the report contains no games or play content). All classification values verified verbatim against the schema; no human review flag required.
 Sampled_For_Quality: no

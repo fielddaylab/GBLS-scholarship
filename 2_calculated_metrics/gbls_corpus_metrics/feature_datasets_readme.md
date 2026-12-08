@@ -1,7 +1,7 @@
 # GBLS Feature Datasets
 
-Generated: 2026-06-26 13:28
-Articles: 227 | Feature assignments: 3640
+Generated: 2026-12-08 16:18
+Articles: 336 | Feature assignments: 5622
 
 ## Quick start (Python / Colab)
 
@@ -48,4 +48,4 @@ matrix   = pd.read_csv(f"{metrics_dir}/article_feature_matrix.csv")
 
 ## Undated records
 
-1 article(s) have no year and are labelled `n.d.` in year summaries.
+5 article(s) have no year and are labelled `n.d.` in year summaries.

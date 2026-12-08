@@ -1,15 +1,18 @@
 {
-  "source_markdown_count": 227,
-  "parsed_article_count": 227,
-  "unique_article_id_count": 227,
+  "source_markdown_count": 336,
+  "parsed_article_count": 336,
+  "unique_article_id_count": 336,
   "duplicate_article_id_count": 0,
-  "missing_year_count": 1,
-  "article_feature_assignment_count": 3640,
-  "feature_counts_sum": 3640,
-  "matrix_row_count": 227,
-  "binary_feature_column_count": 127,
+  "missing_year_count": 5,
+  "article_feature_assignment_count": 5622,
+  "feature_counts_sum": 5622,
+  "matrix_row_count": 336,
+  "binary_feature_column_count": 133,
   "parse_warnings": [
+    "amey(HCVAZW7T).md: Unparseable year: 'unknown (source references events through 2008; likely published circa 2009\u20132010)'",
+    "baker(39PW4V35).md: Unparseable year: 'unknown'",
+    "earp(JF46AL63).md: Unparseable year: 'unknown (event took place 2004\u201305; publication date not stated in source)'",
     "statistaunknown(XEC7KLHI).md: Unparseable year: 'unknown'"
   ],
-  "generated_at": "2026-06-26T18:28:57.144157+00:00"
+  "generated_at": "2026-12-08T22:18:30.425311+00:00"
 }

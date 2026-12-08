@@ -1,11 +1,11 @@
 {
-  "total_articles": 227,
-  "earliest_year": 1950,
+  "total_articles": 336,
+  "earliest_year": 1852,
   "latest_year": 2026,
-  "unique_feature_labels": 109,
-  "total_article_feature_assignments": 3640,
-  "mean_features_per_article": 16.035,
-  "median_summary_word_count": 488.0,
-  "articles_with_contributions": 225,
-  "not_dated_articles": 1
+  "unique_feature_labels": 112,
+  "total_article_feature_assignments": 5622,
+  "mean_features_per_article": 16.732,
+  "median_summary_word_count": 526.5,
+  "articles_with_contributions": 325,
+  "not_dated_articles": 5
 }
