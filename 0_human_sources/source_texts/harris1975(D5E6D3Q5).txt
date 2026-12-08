@@ -1,0 +1,1882 @@
+I L I N I
+UNIVERSITY OF ILLINOIS AT URBANA-CHAMPAIGN
+PRODUCTION NOTE
+University of Illinois at
+Urbana-Champaign Library
+Large-scale Digitization Project, 2007.
+S
+
+
+
+
+I APP
+THE ROLE OF THE PUBLIC LIBRARY IN AMERICAN LIFE:
+A SPECULATIVE ESSAY
+by The LIuhrrv " the
+Michael H. Harris
+Associate Professor NOV 9 1976
+College of Library Science
+University of Kentucky Urbana.Champign
+CONTENTS
+INTRODUCTION. .... **.. *.*..** **......**................*.............. 1
+THE MYTH OF PUBLIC LIBRARY ORIGINS.•**.***.*****.*******..******..***** 2
+EVERETT, TICKNOR AND THE COMMON MAN.......................b....*....... 4
+ENTER THE TECHNICIANS............................********************** 9
+IMMIGRANTS, CARNEGIE, AND DISILLUSIONMENT....... ..********************* 13
+RISE OF THE NEW LIBRARY--GUARDIAN OF THE PEOPLE'S RIGHT TO KNOW * ........17
+REFERENCES.....** ***..*....... **...*........**.*.**s********************22
+ADDITIONAL REFERENCES...................-..-...-........-........-..-.. 35
+APPENDIXO ...................... ....... ....... .. .. .... * ....* . ****** .40
+VITA...................................................-...............42
+INTRODUCTION
+This essay is intended to serve as a guide to the literature treating
+the historical development of the American public library.1 It is also
+intended to serve as a selective analysis of the extensive literature dealing
+with the role of the public library. Its third and principle purpose is to
+serve as a vehicle for the author's interpretation of the public library's
+role in American history.
+For nearly a decade I have been studying the historical development of
+American libraries; this paper represents a synthesis of my findings relative
+to one aspect of the library's history in this country. In some cases I have
+been unable, in the space available, to document adequately what may appear to
+many to be pure intuition. Some may argue that I should have avoided analysis
+of motives and intentions under these circumstances. But such an approach
+would have led to an additional straight description of the variety so common
+to the literature. The hope is that this essay will generate the detailed re-
+search necessary to confirm, modify, or refute its general interpretive framework.
+In many ways this essay is little more than an exploratory hypothesis, and
+
+
+as such is selective and interpretive in nature. While my interpretation
+appears to be unique to library literature, it is quite in line with revi-
+sionist studies of American social reform. I have systematically read the
+recent literature on American social history, and this has doubtlessly
+influenced my work. I have chosen to only briefly document this debt in
+my already too abundant footnotes, but I do feel that the serious scholar
+deserves some introduction to the literature that was found to be of parti-
+cular importance to this study. I have therefore included an appendix which
+contains a short critical essay on the literature on American social history,
+especially the literature dealing with reform in America.
+This essay was originally prepared for the ERIC Clearinghouse for
+Library and Information Science. A short summary of this study appeared in
+Library Journal.2
+It is a pleasure to acknowledge the help of several colleagues who read
+a draft of this paper and prepared lengthy critiques of my work. These
+critiques were at once tough-minded and thorough, and while a number of the
+authors did not agree with my basic thesis, their suggestions proved extremely
+useful in the revision of this essay. I wish to thank them, while at the
+same time reminding the reader that I alone am responsible for the final
+version of this paper. Those who read the paper and offered many useful sug-
+gestions are George Bobinski, State University of New York at Buffalo, Wayne
+Cutler, University of Kentucky, Donald Davis, University of Texas, Edward
+Holley, University of North Carolina, Haynes McMullen, University of North
+Carolina, Francis Miksa, Louisiana State University, and William Williamson,
+University of Wisconsin.
+THE MYTH OF PUBLIC LIBRARY ORIGINS
+American librarians have been generally convinced of the truth of a
+warm and comforting explanation of the origins and consequent growth of the
+American public library.3 They believe that although the first public library
+was founded in a small town in New Hampshire in 1833, the public library move-
+ment really was launched in the 1850s when the Boston Public Library was es-
+tablished by an intelligent middle class led by a group of enlightened civic
+leaders. In those early years, it is said, the library movement was in danger
+of being captured by an aristocratic intellectual class designing to make
+the public library an elitist center for scholarly research.
+However, this attempt was countered by a group of humanitarian and
+liberal reformers led by George Ticknor, who insisted that the public library
+be dedicated to the continuing education of the common man and that its
+collections and services be as broadly popular as possible. They based their
+demands, we are told, on the beliefs that (1) man was infinitely perfectible;
+(2) books were the primary means for the intellectual perfection of man; and
+(3) books were too expensive for the average man to afford.4 These basic
+assumptions, it is generally agreed, are still widely accepted by public
+librarians whose liberal and idealistic commitment to the public library as
+a "people's university" has never faltered from that day to now.
+
+
+It is not surprising that librarians and library boosters find this
+rendition of the public library story comforting, for it is quite fashionable
+to be identified with idealistic and humanitarian reform in this country. Yet,
+anyone at all familiar with the history and current status of public libraries
+realizes that much of the above story simply does not correspond to the facts.
+One is to believe, for instance, that the public library movement began in a
+passion of liberal and humanitarian zeal; yet public libraries were generally
+cold, rigidly inflexible, and elitist institutions from the beginning. It
+is also commonly believed that the origins of the public library movement
+testify to the power of popular democracy in this country. Yet, historically,
+only a very small portion of the eligible users have ever crossed the thresh-
+old of a public library.
+These contradictions give one cause to question the public library myth.
+In the following pages we will attempt to discover the motives of those who
+founded, nurtured, and guided the public library movement in the United States.
+But before we begin that exploration it is essential to consider several pro-
+cedural questions. A serious problem with most historical research on the
+origins of public libraries in this country is that most scholars have rather
+indiscriminately lumped favorable conditions and motivations under the rubric
+"causal factors." The causal factors most generally are: (1) the economic
+ability to support a library; (2) the rise of universal education; (3) the
+rise of an urban and industrialized population; (4) vigorous and enlightened
+civic leadership; (5) interest in self-improvement, etc. Unfortunately, few
+of these studies bother to separate and analyze the reasons why people wanted
+to establish libraries.5
+A second problem relates to the fact that historians and librarians seem
+to have badly confused the definition of "purpose." The purpose of any insti-
+tution is the result or effect that is intended or desired. However, many
+seem to consider function to be synonymous with purpose. They seem to view
+functions such as information services or acquisitions as purposes, i.e.,
+ends in themselves. We'would argue that these functions were intended as
+means to ends, and that no early librarian or trustee really considered, e.g.,
+recreational reading as a purpose.
+Recreational reading was acceptable because it would eventually raise
+the individual's reading tastes (the uplift theory) or because it was a
+harmless form of entertainment--it contributed to the maintenance of order.
+As the Trustees of the Boston Public Library wrote in their twenty-third
+Annual Report (1875), "it is no part of the duty of the municipality to
+raise taxes for the amusement of the people, unless the amusement is tolera-
+bly clearly seen to be conducive to higher ends of good citizenship, like
+the encouragement of patriotism, the promotion of public health, or the
+undermining of immorality."6
+It would seem that library historians have been too quick to define
+functions--the means of achieving purposes or ends--as the purposes them-
+selves. If historians had asked why functions such as the provision of re-
+creational reading, information services and acquisitions were offeredt-for
+what purpose--would have been forced to more thoroughly explore the
+motives of those who founded and managed America's first public libraries.
+
+
+EVERETT, TICKNOR AND THE COMMON MAN
+Library historians have sought long and widely for the first appearance
+of the "public library type" in American library history, but sooner or la-
+ter they all converge on Boston, for everyone agrees that it was the establish-
+ment of the Boston Public Library which really heralded the beginnings of the
+public library movement. Since Boston was the unrivaled arbiter of social
+and intellectual matters in the nation, what it did in the area of intellec-
+tual affairs was sure to find imitators throughout the land.
+There is also remarkable agreement among all concerned regarding the
+events leading to the establishment of the Boston Public Library.7 The
+first developments were sparked in 1841 by a speech delivered by the arti-
+culate and entertaining French ventriloquist turned intellectual missionary,
+Alexandre Vattemare. His comments, delivered to a capacity crowd at the
+Boston Mercantile Library, outlined his scheme for the international exchange
+of publications and initiated a slow but steady stream of events which even-
+tually led to the establishment of the Boston Public Library.
+The next series of pivotal developments in the library's history occurred
+in 1850-51, when two prominent and extremely influential Bostonians took an
+interest in the new institution. The first to show a serious concern was
+Edward Everett, formerly a professor at Harvard, mayor of Boston, governor
+of Massachusetts, minister to the Court of St. James, just retired president
+of Harvard, and soon to be U.S. Secretary of State. On June 7, 1851, Everett
+sent Mayor Bigelow a long letter containing his thoughts on the public library
+then being considered by the city administration, along with a catalog of
+his government documents collection, which he proposed to give to the people
+of Boston.8 In this letter, Everett outlined his thoughts on the library,
+and suggested that it should provide access to the intelligent of all classes,
+but be principally a scholarly research library.9
+George Ticknor, the leader of the Boston "Brahmins," the intellectual
+class of that city, now entered the picture and wrote to Everett arguing good
+naturedly, but firmly, that the new library should indeed be the "crowning
+glory of the school system," but that a novel approach was needed in Boston--
+one which would be aimed at the common man and would provide a wide range of
+popular and contemporary works to Boston's citizenry. Ticknor's proposal,
+it is argued, was based on his deep-seated optimism respecting human nature,
+and his commitment to equalitarianism and democracy.
+Despite his doubts as to the efficacy of such a plan, Everett was per-
+suaded by the force of Ticknor's argument and agreed to allow the library to
+become a democratic and popular institution for continuing education. This
+democratic and optimistic pattern, earlier historians generally conclude,
+was widely influential and generally thereafter set the tone for the develop-
+ment of the philosophy of service in public libraries.
+Thus, one might be led to believe that George Ticknor, the man who stood
+at the head of Boston's Brahmins, almost single-handedly overcame the aris-
+tocratic leanings of his fellow trustees, and was able to establish a library
+which was largely democratic and equalitarian in nature. Ticknor, we are
+
+
+told, was a liberal and a democrat who welcomed change and looked upon human
+nature with great optimism. Indeed, he is even compared favorably in this
+regard with Thomas Jefferson.
+Contemporary librarians and historians appear to have generally accepted
+the progressive historians' interpretation of the Boston Public Library's
+genesis and have proceeded from there to build their analysis of the public
+library's purpose on what now seems to be a mistaken assessment of Ticknor's
+reasons for supporting the public library idea.
+Historians have taken rather flimsy evidence--the librarian Jewett's
+remarks to Ticknor himself, and the thoughts of Ticknor's partisan bio-
+grapher--and built their whole case for the liberal and democratic nature
+of public library origins upon it.1 0 Study after study contrasts the
+liberal humanitarian Ticknor with the arch-conservative and aristocratic
+Everett. In his biography of Jewett, Joseph Borome notes that the liberal
+sentiments expressed in the report of 1852 could never have been uttered
+"had Ticknor not been a member of the Board of Trustees." William Isaac
+Fletcher, in his popular Public Libraries in America, noted that in the
+victory of "Mr. Ticknor's views over the skeptical and conservative opin-
+ions of his associates" one finds the concept of the "library of the people,
+by the people, and for the people."1' And so it goes with hardly a pause
+for reflection on the ridiculous nature of the claim that Ticknor was a
+leading liberal in Boston society. Indeed, Ticknor himself would probably
+have resented the suggestion that he was a radical reformer, a democrat,
+and a liberal, for he prided himself on being the leader of Boston's Brahmin
+class, and his hallmark was a conservative and aristocratic style of life.12
+He and Everett were in reality quite good friends. Neither man was a liberal,
+and neither had much faith in the common man. Perhaps a careful look at
+Ticknor's life will alleviate some of the confusion.
+George Ticknor was the son of Elisha Ticknor, a Calvinist and Federalist
+who, after teaching school for a number of years, left this low-paying pro-
+fession for the grocery business and became a prosperous, if not wealthy
+merchant. Elisha, a graduate of Dartmouth College, sent his precocious son,
+then eleven years old, to his alma mater. Later, the elder Ticknor arranged
+to have George tutored in the classics by George Sylvester Gardiner, the
+acknowledged master of Latin and Greek in Boston. After several years of
+careful study, followed by several more rather desultory years of study of
+the law, young Ticknor made the fateful decision to abandon the legal pro-
+fession and simultaneously dismissed the idea of a political career like
+those chosen by his friends Joseph Story, Daniel Webster, and Edward Everett.
+Instead, he turned to a life of research and writing--to a life of letters--
+and, as a preliminary to this career, went abroad for nearly four years of
+study.
+Returning to Boston in 1819, George became the Abiel Smith Professor of
+the French and Spanish Languages and Literatures and Professor of Belles
+Lettres at Harvard, while his friend Edward Everett became Professor of Greek
+at the same institution. Ticknor held his post, somewhat uncomfortably at
+times, until 1835 when, with his fortunes bolstered by his wife's inheritance,
+
+
+he resigned to devote himself to research and writing, especially on his
+monumental history of Spanish literature. From the impressive library of
+his mansion on Boston's Beacon Hill, Ticknor ruled over the city's intel-
+lectual life. By the late 1840s he was firmly established as the head of
+the Boston Brahmin class and was looked to as the leading arbiter of intel-
+lectual and social life in that great city. 1 3
+Scholar's have repeatedly described Ticknor's class as conservative in
+politics, aristocratic in social affairs, and characteristically well bred,
+well educated, well housed, and well healed. Clinton Rossiter presents an
+informal inventory of conservative principles in vogue around the middle of
+the nineteenth century which nicely fit Ticknor's thinking, and the thinking
+of Boston's Brahmin class in general. They believed in the "inevitability of
+stratification, persistence of natural inequalities, necessity of aristocracy,
+importance of religion and morality, sanctity of property, unwisdom of major-
+ity rule, urgency of constitutionalism, and folly of all attempts at social
+and economic leveling."14  Furthermore, Boston's "best men" generally agreed
+that Jacksonian democracy was a dangerous experiment indeed, and many aspects
+of American life disturbed and frightened them.
+Boston's Brahmins were especially unhappy about the flood of ignorant
+and rough immigrants into this country. The Standing Committee of the
+Boston Public Library noted that the people of Boston spent large sums of
+money on education each year, and their reasons were quite explicit: "We
+educate to restrain from vice, as much as to inculcate sentiments of virtue;
+we educate to enable men to resist the temptation to evil, as well as to
+encourage and strengthen the incentives to do good." But, the committee
+continued, these times require special vigilance. For the "census report
+of last year," clearly shows that the increase in foreign population is
+alarming, and that in time "the preponderance in our city at least will be
+largely in their favor." It was obvious to the committeemen that these
+new residents of Boston were generally unlettered, and "think little of
+moral and intellectual culture." The report concludes with the anxious query,
+"Where is the remedy for this influx of ignorance?" 1 5
+George Ticknor agreed with the members of the select committee, for he
+noted that this flood of new immigrants "at no time, consisted of persons
+who, in general, were fitted to understand our free institutions or to be
+intrusted with the political power given by universal suffrage." He saw an
+urgent need to "assimilate their masses" and bring "them in willing subjec-
+tion to our own institutions." 1 6. He felt that the "remedy for this influx
+of ignorance" was education: education through schools, through the church,
+and any other institution that might be effective in this important crusade. 1 7
+Ticknor's belief in the library's potential as one means of restraining
+the "dangerous classes" and inhibiting the chances of unscrupulous politi-
+cians who would lead the ignorant astray explains his insistence that the
+public library be as popular in appeal as possible. He was committed to the
+idea that the library's purpose should be to "train up its members in the
+knowledge which will best fit them for the positions in life to which they
+may have been born, or any others to which they may justly aspire."18
+
+
+"It is of paramount importance," Ticknor wrote in the 1852 report,
+"that the means of general information should be so diffused that the
+largest possible number of ersons should be induced to read and understand
+questions of social order." 9 His disagreement with Everett, a disagree-
+ment which has been often distorted by Ticknor partisans, was only over
+the question of whether or not the library could have any real impact on
+the masses who, in Everett's mind, had never been particularly interested
+in books.20
+Everett calmly replied on July 26, 1851 to Ticknor's suggestion of a
+popular lending library. He wrote: "The extensive circulation of new and
+popular works is a feature of a public library which I have not hitherto
+much contemplated." Admitting that the idea "deserves to be well weighed,"
+he still would lean towards making "the amplest provision in the library
+for the use of books there." However, he concluded, Ticknor's plan applied
+only "to a particular class of books, and does not contemplate the unres-
+trained circulation of those of which the loss could not be easily replaced,"21
+and so he agreed to support the proposal.
+Ticknor's scheme was intended to satisfy the public's taste--"unless it
+should demand something injurious"--for healthy general reading" which would
+contribute to "moral and intellectual improvement" among the "middling
+classes."22 His goal was to contribute to the "uplift" of the masses and
+to make men sober, righteous, conservative, patient, and devout--in short,
+to make others more like himself.
+Ticknor was a product of his age. He was a "frank elitist, he lived in
+an age of rampant equalitarianism."L3 Sidney Ditzion's assessment of Ticknor
+as a man who "loved and trusted the great majority of his fellow citizens"
+just will not stand the test when compared with the testimony of Ticknor's
+contemporaries .24
+In his own day Ticknor was known for what he was--an arrogant patrician.
+Theodore Parker, one of the leading radical reformers of the age, labeled
+Ticknor as the "arch-devil of the aristocracy," and John Sibley, the Harvard
+librarian, considered Ticknor a narrow-minded bigot.25 Anecdotes relating to
+Ticknor's elitist attitudes and his aristocratic demeanor abound. One example
+is the story told by Charles Eliot, the president of Harvard, who once re-
+called that Ticknor, who was his uncle, had considered it "unseemly" for Samuel
+Eliot (Charles' father) to sing in the little chapel choir and to invite its
+humbler members to practice in his home.26
+Ticknor also excluded many prominent Bostonians from his home--men whose
+influence or opinions he resented. One who suffered ostracism from his home
+was Charles Sumner. George Hillard, a friend of both men, protested Sunner's
+social excommunication and received a curt reply from Ticknor, who pointed
+out that the system for disciplining wayward Bostonians worked nicely and
+"its severity towards disorganizers and social democracy in all its forms, is
+just and wise. It keeps our standard of public morals where it should be...
+and is the circumstance which distinguishes us favorably from New York and
+
+
+8
+the other large cities of the Union, where demagogues are permitted to
+rule."27
+Ticknor is often compared with Thomas Jefferson, another immortal
+name in the pantheon of those who significantly shaped the course of Ameri-
+can library history. For instance, one writer suggests that the two men
+"were inheritors of the eighteenth century belief in the perfectibility of
+man. 28 This is true only to a certain degree; Ticknor's cynicism where
+human nature was concerned is readily discernable. Jefferson was more opti-
+mistic, but not unrealistic, for as he noted, man's development "may proceed
+to an indefinate (sic) tho' not to an infinate (sic) degree."29  Both men
+felt that man could improve through education, but neither had any illusions
+about his perfectability.
+At the same time, both men did agree on one point--one frequently over-
+looked by library historians: that there would always be an "aristocracy
+of talent and virtue" which would serve and lead the people. These "best
+men" must be nurtured and encouraged so that in time they can be charged
+with the administration of the affairs of their fellows. Occasionally,
+these "aristocrats of talent and intellect" would be found among the lower
+classes in society, and it was essential that they be given the means to
+rise to their natural station. Accordingly, in his Act for the More General
+Diffusion of Knowledge (1799), Jefferson outlined an educational scheme which
+was continually more selective as the student proceded through the years, and
+was designed so that "twenty of the best geniuses will be raked from the rub-
+bish annually."30
+Both men were elitists who supported libraries and education as one means
+of raising up an "aristocracy of talent and intellect" which would provide
+benign and enlightened leadership to the masses. However, a basic difference
+between the two men lies in the fact that while Jefferson was a Virginia
+patrician he was not an authoritarian. He was what Ticknor was not--a lib-
+ertarian.1
+Thus, in Ticknor's life and thought we see the basic elements of a phil-
+osophy which was to dictate the "purpose" of the public library for more than
+a century. His authoritarianism and elitism were reflected in his goals for
+the library: (1) to educate the masses so that they would follow the "best
+men" and not demagogues; to "stabilize the republic and to keep America from
+being a second Carthage;" 32 and (2) to provide access to the world's best
+books for that elite minority who would someday become leaders of the politi-
+cal, intellectual, and moral affairs of the nation.
+The idea was to induce people to pull themselves upward--morally and in-
+tellectually--by their bootstraps. It was only right, of course, that the
+Brahmins should establish the nature and direct the course of such institutions.
+The rather naive belief in the library's potential as "conservator of
+order" in an ever-more chaotic world partially explains the care with which
+the upper classes in American society have retained control of its development.3
+
+
+The selection of men for the boards of American public libraries was rarely
+an, exercise in democracy. The trustee was generally male, "past his prime,"
+white, Protestant, well educated, wealthy, a member of the social elite, and
+usually a member of a profession, or a business executive.35
+This elitism is still apparent to anyone examining the nature of public
+library boards. Perhaps the most telling criticism of the myth regarding
+the public library is the unrepresentative nature of library boards. Only
+in isolated instances have public library boards provided representation to
+all racial, social, religious, and economic groups. Indeed, anyone familiar
+with the attitudes and motives of those who were generally appointed to guide
+the development of America's public libraries should not be at all surprised
+at the fact that these same libraries were characteristically inflexible,
+coldly authoritarian, and elitist.
+The aristocratic and elite nature of the first trustees of America's
+public libraries was often reflected in the men and women they selected to
+run their libraries. 3 6 Out of the characteristics of early trustees and
+libraries--their education, color, religion, social stature, and wealth--
+grew the library's basic inability to achieve its clearly articulated purpose.
+For how could these men hope to reach the masses and guide them through lit-
+erature when they were not of the masses, and very rarely understood the
+common people?
+In short, the essential problem facing early librarians and trustees,
+most of them totally unfamiliar with the needs, capabilities, and aspirations
+of the common man, was how to operationalize the library's purposes. That is,
+they now had to design services--functions--which would contribute to the ful-
+fillment of the library's purposes. This was to prove an impossible task for
+Ticknor and his counterparts throughout the country in the third quarter of
+the nineteenth century.,
+While most librarians and trustees conceded the need, for instance, to
+make plenty of light fiction available to readers if the "middling classes"
+were to be lured off of the streets and into the library, few were able to
+conceive of other steps that might be taken to increase library patronage.38
+It remained for a second generation of library managers to design the services
+which were to characterize public libraries to the present day.
+ENTER THE TECHNICIANS
+The men chosen to direct the growing public libraries of the country
+were dedicated to the founders' conception of the library as a stabilizing
+agent in society. They were convinced that the library could, and should, be
+one of the great civilizing forces in American life. Justin Winsor, the pa-
+trician who headed the Boston Public Library, compared the library to a great
+"engine" which could be wielded for "good or evil" among the "masses of the
+people." 3 9 Using a similar analogy later in a presidential address to the
+ALA, he said that he thought of the public library as "a derick, lifting the
+
+
+10
+inert masses and swinging them round to the sure foundations upon which the
+national character shall rise."4 0
+Winsor's sentiments were repeated again and again in the literature of
+librarianship prior to 1900. The trustees of the Leonminster, Massachusetts
+Public Library felt that the library held great potential for keeping the
+peace and disciplining the masses. They concluded that "our citizens may
+rationally prefer to check crime and disorder by ounces of educational pre-
+vention, than by pounds of cure in the shape of large 'lockups' and expensive
+suits before the law."4 1
+Similarly, in the influential report on Public Libraries in the United
+States (1876), J.P. Quincy, writing on "free libraries," noted that: "When
+Thomas Hobbes declared that democracy was only another name for an aristo-
+cracy of orators, he never conceived of a democracy which should be molded
+by the daily journal and the free library. To the latter agency we may hope-
+fully look for the gradual deliverance of the people from the wiles of the
+rhetorician and stump orator, with their distorted fancies and one-sided
+collection of facts."42 In the same year, librarians meeting in convention
+in Philadelphia claimed just compensation for "keeping order in the community
+by giving people a harmless source of recreation."' 3 One year later, the
+Library Journal noted that every book "that the public library circulates
+helps to make Alderman O'Brien and the railroad rioters impossible."44
+Thus, the public remarks of librarians and trustees were heavily freighted
+with references to the important stabilizing role the public library could
+play in the United States. But how exactly was their vision to be made a
+reality? Providing the answer to that question was to prove a considerable
+problem.
+Everyone involved generally agreed that if the public library was to be
+a force for good in American life it was essential that the masses be induced
+to utilize the libraries being established in their communities. As one
+librarian declared, it was his "duty" to "make" people use his library.
+William Fletcher suggested that the librarian was in a position similar to
+that of the cook wanting to follow an old recipe for cooking a hare. The
+initial step in the recipe was elemental: "first catch your hare."45
+It was further agreed that the most sensible way to entice the "middling
+classes" into the library was to stock one's shelves with numerous popular
+works, especially fiction. The inclusion of light fiction in the library's
+collection sparked a lively debate during the nineteenth century.46 A few
+librarians argued that there was no justification for having fiction within
+the walls of the public library. Most, however, maintained that fiction was
+to be the carrot with which the librarian could catch his hare. It was what
+was done with the "hare" after it was caught that counted most.
+The principle task was to "improve" his taste for reading. Winsor and
+Poole wrote frequently and influentially on this subject. As Winsor noted:
+"Librarians do not do their whole duty unless they strive to elevate the taste
+of their readers, and this they can do, not by refusing to put within their
+
+
+11
+reach the books which the masses of readers want, but by inducing a habit
+of frequenting the library." Once they are in the library, "you must foster
+the instinct for reading, and then apply the agencies for directing it. You
+can allure, you can imperceptably guide, but you make poor headway if you
+try to compel....Let the attention be guided, as unwittingly as possible,
+from the poor to the indifferent, from this to the good, and so on to the
+best."4 7 It was their conviction that if the common man could be induced to
+read the "best" books, he would be more inclined to be conservative, patrio-
+tic, devout, and respectful of property.
+But fiction in libraries had another use as well. In the eyes of many,
+even the most desultory reading of fiction was preferable to the "vicious"
+entertainments designed to satisfy the "lower impulses in human nature."
+Thus, librarians like Samuel Green saw fiction as an aid in keeping order in
+the community by giving people a harmless source of recreation.48
+Being thus convinced of the value of good books, librarians were also
+quick to see the potential danger that "bad" books held for the nation. Con-
+sequently they were careful to select only those books best suited for the
+purpose they had in mind. The word censorship, now considered taboo by li-
+brarians, was frequently used in the pages of the professional literature.
+It connoted the idea that the librarian was responsible for keeping certain
+books from the public. As Fletcher noted, the librarian must "accept and
+exercise full responsibility for the moral character and influence of the
+library.4 9 Thus, the so-called "recreational function" of the public library
+was introduced as one means of improving and controlling the people.
+The authoritarian nature of the librarians' attitude towards the common
+man was also frequently evident in the way librarians dealt with their pa-
+trons. In the 1880s, William Frederick Poole, one of the nation's leading
+librarians--a man considered a progressive by many--noted in a speech that he
+considered reference work one of his strengths, and he emphasized the fact
+that "my office door is always open, and anybody seeking for information is
+encouraged to come to me directly and without formality."50 What he didn't
+say in that speech was that he also had a sign placed over his door, which
+was obviously intended to discourage informality. It read: "Be Short."51
+Earlier, the same librarian had issued the following directive to his staff:
+"Ample arrangements having been made for washing, the attendants are instruc-
+ted to deliver no periodical or book into unclean hands."52 Men would learn
+to treat public property with respect; that is, they would, if they intended
+to use Poole's library.
+In 1897, a young boy, sixteen years old, had been caught stealing a
+few books from the New York Public Library. He argued that he needed the
+books for his studies and faced ruination if convicted; nevertheless, the
+Board of Trustees, with librarian John Shaw Billings's blessings, pressed
+charges. Much ill will was generated by the library's harsh treatment of the
+young man, and the newspapers criticized Billings and the board. None of
+this appears to have bothered Billings much. After all, the boy had to be
+taught respect for the law.53 Public libraries everywhere were characterized
+by such rigid inflexibility and arrogant authoritarianism, and it was not long
+
+
+12
+before the public began to suspect the motives of librarians and trustees.
+The library's credibility problem was further compounded by the librar-
+ian's vigorous implementation of programs intended to fulfill the library's
+second purpose--service to the community's leadership. Most librarians were
+committed to the idea that the capabilities of men varied and were controlled
+by nature's laws. It was obvious to men like William Frederick Poole that
+"the masses of a community have very little of literary and scholarly cul-
+ture," and while the library should attempt to reach the masses with "redeem-
+ing" literature, it must also dedicate itself fully to serving the intellec-
+tual leadership of the community. As one influential writer suggested,
+much of the library's "highest usefulness must reach the tax-payer indirectly,
+and through vicarious channels....The free library will benefit many of its
+supporters through the minister's sermon and the physician's practice."55
+According to the trustees of the Boston Public Library, the librarian
+and his assistants had a special responsibility to the more "ernest and
+thoughtful readers" in the community.56 H.L. Mencken was even more candid
+when he wrote in defense of the autocratic and aristocratic librarian of the
+Enoch Pratt Free Library in Baltimore. The library, Mencken said, should
+serve a "relatively civilized minority," and he advised ignoring the "boobs"
+who only clammered for the latest popular works.57
+In the light of the continuing authoritarianism and elitism demonstrated
+by most librarians toward their patrons, it is small wonder that so few peo-
+ple patronized America's public libraries.58 But the lack of patronage
+rarely caused the librarian much concern, for his administrative functions
+were becoming so extensive that he had less and less time for reflection on
+either his clientele or the library's purpose.
+Pressed on the one hand by ever-expanding responsibilities and drawn,
+on the other, by a general fascination for administration, the "new" librar-
+ian began to lose touch with the vision of the founders. Shera described
+it this way: "The old scholarly librarian of the nineteenth century was
+passing from the scene, and in his place came administrators and organizers....
+A new age of preoccupation with the techniques and economics of the profession
+had begun."59
+These new librarians frowned on the "unsympathetic fossils" (as Melvil
+Dewey called them) who frequently ran libraries. Their dedication was to
+modern management and efficiency and their days were frequently devoted ex-
+clusively to the "practical necessities" of locating space for burgeoning
+collections and providing for their care.
+The librarian's increasing obsession with detail and technique is evi-
+denced in the literature of librarianship for the period.6 0 Annual reports
+took on an increasingly quantitative emphasis with much attention to each
+year's new record circulation, and with less and less said about the quali-
+tative aspects of the library's program.61 Librarians, led by men like
+Dewey, spent the majority of their waking hours attempting to reduce library
+
+
+13
+work to a "mechanical art," and their mind-numbing articles weighed heavily
+upon the pages of the Library Journal. As Butler noted in his classic
+little Introduction to Library Science, the librarian appeared to stand
+alone in the "simplicity of his pragmatism: a rationalization of each imme-
+diate technical process by itself" was challenge enough for him.62
+So, as the turn of the century approached, librarians like Dewey had
+nearly succeeded in their goal of making the library a new bureaucracy ad-
+hering to more and more inflexible rules of operation. As a result, librar-
+ians thought less and less about theoretical questions--especially those
+dealing with philosophy--and spent more and more time dealing with organiza-
+tional matters.
+The American public librarian was beginning to lose touch with the
+founders' vision of the library's purpose. But the authoritarian and elitist
+program so consciously pursued by nineteenth-century librarians did not
+disappear. It simply became less obvious in the increasingly aimless and
+bureaucratic nature of public library service.6 3 However, as we shall see,
+the public librarian's dedication to his civilizing and stabilizing role in
+society was to surface with a vengeance in those times when the nation
+appeared threatened.
+IMMIGRANTS, CARNEGIE, AND DISILLUSIONMENT
+In the 1890s came the onset of the "new" immigration from eastern and
+southern Europe, and an enormous wave of newcomers from Russia, Poland, Aus-
+tria-Hungary, the Balkans, and Italy arrived in America and settled in the
+nation's larger metropolitan areas. Many Americans viewed this influx of
+strangers with alarm and were soon asking the same question that George
+Ticknor and his fellows had asked some thirty years earlier: "Can we afford
+to let the foreigner remain uneducated?" 6 4
+Convinced that education would be the panacea for all their ills, Ameri-
+cans answered with vigorous action. As E.L. Godkin, powerful editor of the
+Nation, pointed out, these new immigrants were frequently of the lower
+classes, socially and educationally, and education appeared essential if we
+were to "keep the immigrants from becoming the tools with which unscrupulous
+politicians might undermine the foundations of the Republic." 6 5
+Librarians, like all educators, rose to this new challenge, and programs
+designed to Americanize the immigrant, thus rendering him harmless to the
+American way, sprang up in all the major libraries in the country. Librarians
+generally noted such positive aspects of this new service such as broadening
+the mind, deepening the sympathies, allowing each individual to capitalize on
+his potential excellence, etc. However, they left little doubt as to the true
+purpose of their aggressive new programs directed at the immigrants. One ap-
+propriately named librarian, Miss Countryman, proclaimed in 1903: "I believe
+still that the library should be an Americanizing institution....Discontent
+with surroundings and ignorance are the causes of rebellion and disloyalty to
+one's country, and both of these the library may help to dispel from the
+
+
+14
+foreigner."66
+Later, the American Library Association issued a pamphlet entitled
+Why Do We Need A Public Library? This little book was intended to stimu-
+late interest in libraries and was filled with suggestions for use in
+fund drives. It was sprinkled throughout with quotes which reflected the
+thinking of American librarians, such as the one from Winston Churchill:
+"To a very great extent, the librarian is custodian of public morals and
+the moulder of public men."67 W. Irene Bullock of the Carnegie Library
+of Pittsburgh noted the role of the public library in "making good citizens,"
+and added that this was a "form of patriotism made imperative, by the mil-
+lions of foreigners coming yearly to our shores." 6 8
+That the library's services to the immigrant had definite positive
+values for those able to take advantage of them cannot be denied. However,
+these positive values were the result of the immigrant's persistence and
+not the librarian's conscious attitude.69 Most librarians appear to have
+viewed this new thrust in a negative light and the individual programs
+were often repressive and autocratic. Librarians seemed to feel that they
+enjoyed a mandate from God to enlighten the immigrant and went about their
+various tasks in a spirit of authoritarianism that reminds one of the "moral
+stewardship" of an earlier generation of librarians. 7 0
+The authoritarian nature of the public library was made further evident
+in the librarian's reaction to the frequent depressions that swept the coun-
+try, and the profession's public statements were in much the same vein rela-
+tive to these crises as they had been vis-a-vis the immigrant "problem."
+For instance, in 1893, when the nation was deep in one of its worst finan-
+cial crises, librarians across the land were emphasizing the public library's
+role as a conservator of order.
+As one librarian put it, "If society cannot provide work for all, the
+idle--chronic or temporary--are much safer with a book in the library than
+elsewhere."71 In these trying times librarians and educators everywhere
+stressed the importance of their respective institutions in the "war" to
+preserve democratic ideas and institutions from demagoguery, communism, and
+other subversive doctrines. -
+At the same time, the librarian's superficial dedication to serving the
+common man became more and more obvious. As financial support diminished,
+the library consistently struggled to maintain its services to the scholar
+and ernest reader, doing so at the expense of popular library programs.7 2
+Librarians were further encouraged in their conservative, authoritarian,
+and elitist stance by the philanthropy of hundreds of wealthy Americans, most
+notably of Andrew Carnegie. Carnegie and his fellows considered the library
+a wise investment in order, stability, and sound economic growth. Carnegie
+invested in libraries to a greater degree than any of his wealthy friends,
+and by 1917 he had given some $41 million for the erection of 1,679 public
+library buildings throughout the land. The impact of this philanthropy on
+public library development in the United States has been the subject of a
+
+
+15
+number of recent, and excellent, studies.73 Thus, it is not necessary for
+us to analyze the impact of his philanthropy on the growth of the public
+library system, but it is appropriate to consider the impact of Carnegie's
+philanthropy upon the American library profession.
+Carnegie was a conservative, rigidly moralistic, and tough-minded
+individualist who once noted that Spencer's works on social Darwinism had
+had a profound effect on his life. The Spencerian influence is readily
+seen in Carnegie's insistence that those communities which received his
+libraries commit themselves to their continued support. As he noted in
+his widely read Gospel of Wealth, the main consideration should be to help
+those who will help themselves and to provide part of the means by which
+"those who desire to improve may do so." The idea was to give the "best
+and most aspiring poor" the opportunity to improve; the not so good and
+less aspiring be damned.
+In these statements, Carnegie added strong confirmation to the librar-
+ian's long-held elitist views. They must have found it reassuring when
+Carnegie, after applauding Enoch Pratt for his generosity in Baltimore, con-
+cluded: "It is safe to say that [the3 37,000 frequenters of the Pratt Library
+[in 18883 are of more value to Baltimore, to the State, and to the country,
+than all the inert, lazy, and hopelessly poor in the nation."74 He also
+reinforced their authoritarianism. In an address delivered in 1894, Carnegie
+revealed his motivation for funding thousands of libraries when he said,
+"the result of knowledge [gleaned from libraries] is to make men not violent
+revolutionists, but cautious evolutionists; not destroyers, but careful
+improvers.",75
+Carnegie's sentiments were shared by philanthropists everywhere. For
+instance, when Enoch Pratt decided to "give" the people of Baltimore a
+library, he insisted that its management reflect his values. As a result
+he selected his friend, Lewis Steiner, to run the library and appointed a
+decidedly conservative board of trustees; their charge was to "guard" Balti-
+more's citizens for "democracy."76
+The big philanthropy of the nineteenth and twentieth centuries came as
+a mixed blessing to the American library profession, for it brought increased
+demands from wealthy and aggressive patrons who looked to librarians to
+provide considerable evidence of their success in fulfilling the purpose of
+the public library in American life. Those who viewed the library as a
+stabilizing agent in society assumed that the common man, if properly moti-
+vated and rewarded, could learn; not infrequently this faith in the common
+man's capacity to learn was exaggerated. CarnegLe, for instance, once wrote
+in his popular Triumphant Democracy, that the "farmer who threshes his own
+corn .and cuts his firewood has very likely a piano in his family-sitting
+room, with the Atlantic Monthly on the table, and Tennyson, Gibbon and Macau-
+lay, on his shelves." /
+Such a naive and generally unfounded belief in the average American's
+interest in cultural matters led men like Carnegie to scrutinize insistently
+the statistical records of public libraries seeking evidence of a general
+elevation of the masses. Librarians in turn were forced to analyze carefully,
+
+
+16
+for the first time, the nature of their audience, and to assess their suc-
+cesses and failures in reaching the common man. This self-examination pre-
+cipitated a serious professional crisis--a loss of confidence--as more and
+more public librarians began to compile the dismal facts relating to the
+extent and nature of public library use.
+The public librarian, pressed by benefactors and reacting to problems
+which were regarded as dangerous to society, designed and initiated a number
+of new functions and services. These functions included the adding of ref-
+erence/information services, the initiation of service to children, and the
+introduction of readers' advisors. Unfortunately, these new services seemed
+to contribute little to an increase in use or financial support from a gen-
+erally disinterested public.78
+Dorothy Canfield Fisher portrayed the grim mood of many librarians
+when she noted that the founders thought,
+or no, they did not think, they took for granted--that an
+educated citizenry...would spontaneously and eagerly throng
+into the public library in knowledge-hungry crowds, if the
+doors could be opened to them, using books as tools to ad-
+vance themselves steadily year by year in good taste, culti-
+vation, good judgement, sound information. There is no doubt
+that they would be aghast to see that this is not exactly what
+happens--to put it mildly. They would be horrified by the sta-
+tistics showing the percentage of our population which cannot
+read with ease....They would be staggered by the small proportion
+of the population of any community which uses the books so freely
+offered by the public libraries.79
+Several years earlier, Grace 0. Kelly came to the conclusion that:
+On the whole, the public library has presented the curious
+anomaly of an institution which has been established for the
+people and supported by the people, but whose direction has
+been left almost entirely in the hands of independent library
+boards; or, for most practical purposes, to individual librar-
+ians who have ruled according to personal convictions, opinions,
+or even idiosyncracies. Wise and scholarly librarians they have
+often been, but pastors of the people, benign rulers, who have
+not necessarily been agents of demonstrated social needs.80
+Finally, Clarence Sherman sounded the note of defeat when he wrote that
+librarians had been forced to abandon
+the long-cherished hope that the free public library would
+press on from the environment of its earlier years to reach a
+constantly expanding population, book-conscious and reading-
+desirous, until every person who has acquired the mechanics of
+how to read almost automatically becomes a frequenter of public
+libraries.81
+
+
+17
+The librarian's disenchantment with the library's invisible public washeightened by the fact that so few actual users made "efficient" use oftheir local public libraries. They were frustrated by evidence demonstrating
+that the "uplift theory" was proving inoperative and that people apparently
+did not progress from the reading of light fiction to ever more respectable
+fare. Studies of library circulation figures showed that from 70 to 80 per-cent of public library circulation in the 1920s and 1930s was made up offiction.A2
+Discouraged on the one hand by their inability to increase library usesignificantly, and on the other hand by their seeming failure to elevate
+those who did use the library, American public librarians began slowly,almost imperceptably, to abandon their mission as originally defined by thefounders. They were less and less able to provide reasons for processes
+that were being performed in their libraries, and began to define functions
+such as recreational reading or informational service as ends in themselves.They had lost their way; most had completely lost sight of the founders'
+vision, and the few who could still see it had lost their faith in its po-tential for fulfillment.
+The library had proven to be an imperfect panacea, and the librarian
+had suffered a definite loss of mastery. Beaten and demoralized, librar-
+ians drew further into their bureaucratic shells. Convinced that most
+Americans were unappreciative and unreachable they became increasingly auto-
+cratic and elitist, and made their libraries even less appealing to the
+common man. At the same time, afraid to make an open proclamation of their
+covert design to concentrate on the elite because they feared it would cost
+them public support, librarians were forced to put up a rhetorical smoke-
+screen which only partially succeeded in hiding the library's true nature.83
+The American public library had become a bureaucracy--a social institution
+without a purpose--except perhaps to preserve itself. Nearly two decades
+would pass before the actions of Hitler and Mussolini would provide thepublic library with a new and viable justification for its existence.
+RISE OF THE NEW LIBRARY--GUARDIAN OF THE PEOPLE'S RIGHT TO KNOW
+In the 1930s a few librarians began to sense the mindlessness of pub-
+lic librarianship in the United States. They were concerned with the librar-
+ian's seeming inability to think constructively about theoretical questions,
+and consequently they initiated a dialog which eventually produced a new
+philosophy of public library service in America. Any present analysis of
+that dialog must be impressionistic and incomplete, for it is difficult to
+place exact boundaries on the arguments presented and upon the precedence
+of certain writers over others.84
+Nevertheless, it is obvious that for the first time in the history of
+library literature, librarians were being regularly exposed to articles with
+the word "philosophy" prominently displayed in their titles.8 5 This period
+also witnessed the publication of Butler's brilliant little book, Introduc-
+tion to Library Science (1933),86 which dealt with the philosophy of library
+
+
+18
+science (perhaps better than any book before or since) in a cooly analyti-
+cal and provocative fashion.
+The content of the published works on the philosophy of library science
+was relatively uniform. The author would begin by lamenting the lack of a
+philosophy, gently chide librarians for the "simplicity of their pragmatism,"
+and then turn to a more or less logical discussion of what he felt the philo-
+sophy of librarianship should be. With increasing frequency these works
+stressed the importance of the library's role as a guardian of the people's
+right to know.
+World events appear to have been largely responsible for the emerging
+concensus. In Germany Hitler's propaganda machine was proving alarmingly
+successful while, in Italy, Mussolini was burning books and suppressing
+libraries with appalling regularity. In the light of these developments
+the free access to information on social and political matters suddenly
+took on new significance.8 7
+The library was now portrayed as an institution which could play a
+vital role in promoting and preserving democracy in America by assisting
+the successful working of self-government. This was to be done by giving
+all the people free and convenient access to the nation's cultural heritage
+and the day's social intelligence. In accepting this conception of the li-
+brary's role, public librarians were forced to drop, publicly at least,
+their commitment to authoritarianism, for the idea was to facilitate the demo-
+cratic process by making the whole spectrum of human knowledge readily avail-
+able to all who might seek it--no one could be excluded and no authoritarian
+pressures were to be brought to bear on the user, for he was to examine the
+information available and decide for himself.88
+Indeed, the librarian was suddenly asked to become completely neutral
+on social, economic, and political questions--at least on the job--and was
+expected to provide ample information on both sides of the issue in order
+to enable the user to make an informed decision. Butler made the point with
+vigor: "The library is no mission station for the promulgation of an estab-
+lished library gospel that is eternally true. The librarian's duty is not
+to entice men, against their wills if need be, to convert themselves to his
+way of thinking. He is merely society's custodian of its cultural archives."89
+The new approach was different from the old in that it insisted that
+the librarian discard his authoritarian attitude toward his patrons. Author
+after author emphasized this point: the librarian must not force the patron
+to learn; he must "allow" him to learn. Earlier librarians had had a different
+view .of the librarian's responsibilities.
+This new philosophy had great appeal to librarians for several reasons.
+First, the conviction that people will make the right decisions if only they
+have access to the information upon which a wise decision can be based was
+a welcome idea. Librarians have always had a deepseated, often irrational
+faith in educationa-especially bookcentered informal education--as a panacea
+for society's ills. This new philosophy reaffirmed their faith in education's
+importance in a democratic society. Wheeler and Goldhor, in their popular
+
+
+19
+text on public library administration, summarize this view when they note
+that the "public library's functions and programs derive from the conviction
+that books and other printed matter...are powerful, indispensable, agents
+for bringing enlightenment, new knowledge, encouragement, and inspiration
+to every member of the community." 9 0
+A second reason for the new philosophy's appeal to librarians was that
+it was a mission which appeared at the outset to be viable and achievable.
+As most librarians interpreted the library as a guardian of the people's
+right to know, the principle task was to acquire and organize information
+on all sides of social, political, and economic issues. This, reasoned
+many librarians, should not be too difficult and would allow librarians to
+continue to indulge their penchant for technical and organizational matters.
+A third reason was that it allowed librarians, who were not noted for
+possessing aggressive and extroverted personalities, to continue their pas-
+sive approach to library service. They could now justify their passivity
+by pointing out that they were bound by the library's new philosophy not to
+try to influence the user's opinions. Their task was to provide the mater-
+ials upon which the reader could base his own decisions. As a result, they
+were obligated to remain generally uninvolved in the patron's efforts to
+make a decision.
+A fourth reason for its popularity was that this philosophy placed the
+responsibility for library use on the patron--not on the librarian. The li-
+brarian need only provide access to the information; the user was responsible
+for coming to the library to acquire it. The emphasis was on the library as
+guardian of the information; very little attention was devoted to the dissem-
+ination of this information once acquired by the library. Librarians no
+longer need worry about their inability to interest large numbers of people
+in their services. All of their attention could be focused on acquiring,
+organizing and preserving the library materials. This, of course, was simply
+more business as usual, but now librarians had a rationale for their action.
+Finally, this new philosophy did not conflict with the librarian's
+elitist leanings. While they were charged with providing access to library
+materials on a broad and liberal basis, they knew that in reality the au-
+dience for the book is self limiting, and that the nature of the library's
+actual clientele could remain basically unchanged. This suited librarians,
+for they felt much more comfortable with the middle-class patrons who made
+up the majority of the library's clientele, than they did with the rough,
+inarticulate, poorly educated, and unappreciative masses of the country. And
+so the public library's principle purpose wasnow defined as the protection
+of the people's right to know. This new philosophy, accepted by most librar-
+ians, controls most thinking about public libraries to this day. However,
+to say this is not to suggest that there was no dissatisfaction, or that the
+new purpose did not garner its critics.
+In fact, critics of the library as a guardian of the people's right to
+know attacked along many fronts. However, most of them reacted negatively
+not so much to the definition of purpose, which most thought was laudable,
+
+
+20
+but rather to the librarian's attitudes and behavior in reaction to the
+fulfillment of this purpose.
+Particularly damaging, based as it was on the impressive Public
+Library Inquiry of 1947-50, was Robert Leigh's contention that the public
+library was really a failure as a popularly based institution. Using
+statistics gathered in the two-year study, he concluded that only 10 per-
+cent of the members of the average community made active use of the public
+library. Furthermore, he noted that these active users did not represent
+a cross-section of the general population, but represented more "than a
+numerical proportion of those who serve voluntarily on all levels as lea-
+ders of opinion and culture in their communities."91
+The facts and figures hurt, but even more startling was Leigh's insis-
+tence that the library should reconsider the notion of open and broadly
+based programs directed at the total population, and instead initiate
+aggressive and publicly avowed programs intended to meet the information
+needs of the elite leadership in each community--the library's "natural
+audience." Librarians in general reacted negatively to Leigh's suggestion.
+Unfortunately, their rejection of his proposal seems to have been based
+more on their fear of public disapproval than on any real commitment to
+serve the total community equally.92
+The librarian's obvious but often unconscious elitism prompted some
+critics of the profession to suggest that the public library had lost touch
+with the lower class.93 Such a criticism was rather uninformed, of course,
+since the public librarian had never really been in touch with the lower
+classes. Nevertheless, critics of the library's elitism insist that the
+public library should attempt to stimulate library use by the lower classes.
+Librarians generally rejected this call to action because they did not want
+to extend their services to the lower classes: it was expensive, less re-
+warding and, besides, it was well known that the lower classes had little
+or no interest in libraries.
+Librarians' passivity has been continually attacked, but is the center
+of a considerable debate today. Activists argue that the library must re-
+channel its energies into an active information dissemination program in
+place of the passive book-centered approach so common to public libraries.
+Books, however, remain the librarian's favorite package for information, and
+service remains in a category legitimately labeled "passive."
+Finally, another group of critics attacked the library's purpose as
+not really being a purpose at all. Writers like Paul Wasserman maintain
+that purpose must be specifically defined before any meaningful evaluation
+of the public library's success can be made. These critics, mainly scholars
+interested in quantitative measures of public library effectiveness, disagree
+about what the library's purpose should be, but they all agree that it must
+be more carefully defined before it will be really achievable.9
+And so the public library, conceived as a deterrent to irresponsibility,
+
+
+21
+intemperance, and rampant democracy, and administered in an elitist and
+authoritarian fashion by librarians and trustees from the middle and
+upper classes, came in time to be viewed by librarians as a guardian of
+the people's right to know.
+Unfortunately, librarians were unable to bring themselves to whole-
+heartedly accept and implement this new philosophy, and as a result it
+has never been carefully thought out or thoroughly tested. At the same
+time, there appears to be a relentlessly spreading indifference, if nothostility, to the public library in the minds of Americans. The American
+public seems disenchanted with the public library. People no longer see
+the library as important--at least not in relation to other community ser-
+vices--and public libraries everywhere find themselves in a precarious fi-
+nancial situation as a result.
+The very existence of the public library appears to be in jeopardy;
+public librarians appear both concerned and confused. They find themselves
+asking, as did their predecessors more than 100 years ago, "What is the
+purpose of the public library?" What the library's purpose will be is a
+question which must be openly, honestly, and systematically debated.9 5 It
+is hoped that the present study can stimulate and serve this dialog by
+emancipating the library profession, at least for a moment, from its depen-
+dency on an idealized history.96
+
+
+22
+REFERENCES
+1. This essay cannot hope to cover all of the voluminous literature
+dealing with American public library history. Our approach will be critical
+and analytic. Readers who prefer an in-depth look at the sources should
+see the notes and bibliographies in: Collier, Francis G. "A History of the
+American Public Library Movement through 1880." Unpublished Ph.D. disser-
+tation prepared for Harvard University, 1953; Ditzion, Sidney H. Arsenals
+of a Democratic Culture; A Social History of the American Public Library
+Movement in New England and the Middle Atlantic States From 1850 to 1900.
+Chicago, ALA, 1947; Shera, Jesse H. Foundations of the Public Library: The
+Origins of the Public Library Movement in New England, 1629-1855. Chicago,
+University of Chicago Press, 1949; Lee, Robert E. Continuing Education for
+Adults Through the American Public Library, 1833-1964. Chicago, ALA, 1966;
+and Bobinski, George S. Carnegie Libraries; Their History and Impact on
+American Public Library Development. Chicago, ALA, 1969. For coverage of the
+extensive body of unpublished graduate research see: Harris, Michael H.
+Guide to Research in American Library History. 2d ed. Metuchen, N.J., Scare-
+crow Press, 1974. For an impressionistic critique of historical literature
+in library science, especially the antiquarian works not analyzed here, see:
+Shera, Jesse H. Knowing Books and Men, Knowing Computers Too. Littleton,
+Colo., Libraries Unlimited, 1973, pp. 124-61 (Chapter 9, "The Literature of
+American Library History"). For an annotated bibliography of the literature
+dealing with contemporary public libraries see: Martin, Allie B. A Strategyfor Public Library Change: Proposed Public Library Goals, Feasibility Study.
+Chicago, ALA, 1972.
+2. Harris, Michael H. "The Purpose of the American Public Library: A
+Revisionist Interpretation of History," Library Journal, 98:2509-14, Sept.
+15, 1973.
+3. Library historians have contributed mightily to the myth of public
+library origins. However, only a few works have had seminal importance in
+directing the interpretation of American public library development. All of
+these works are written in the progressive tradition, and view the library
+as part of a liberal reform movement idealistic, equalitarian, and humani-
+tarian in nature. The works in question, ranked in order of their impact,
+are: Shera, op. cit.; Ditzion, op. cit.; Garceau, Oliver. The Public Library
+in the Political Process. New York, Columbia University Press, 1949; and Lee,
+op. cit. Library historians have generally followed the standard interpreta-
+tions of reform which, until a few years ago, defined American reform as
+"liberal," i.e., democratic, humanitarian, and altruistic. For an example
+of the interpretation applied to the situation in Boston see: Commager,
+Henry S., ed. Living Ideas in America. New York, Harper, 1951. Commagernotes that the library movement grew out of the general reform movement, and
+"it was all part of that faith in democracy and the perfectibility of man."
+(p. 572.)For samples of the work of Shera, Ditzion, and Lee see: Harris,Michael H., ed. Reader in American Library History. Washington, D.C., NCR,1971.
+4. Lee, op. cit., is not familiar with a single work on public libraryhistory which does not attribute much of the motivation for the founding of
+
+
+23
+public libraries to the founders' faith in the perfectibility of man. The
+nice logic of the argument stated in the text above falls to pieces if the
+founders did not believe in the perfectibility of man. The cynicism of the
+"founders," so unanimously overlooked by historians in their attempt to
+place the library movement in the liberal reform tradition, negates most of
+their arguments.
+5. The studies which make the most progress along these lines are:
+Shera, op. cit., chapter 7, pp. 200-44; and Spencer, Gladys. The Chicago
+Public Library. Chicago, University of Chicago Press, 1943. For a search
+for factors common to "a society which establishes a public library," see:
+Stieg, Lewis, "Notes on the Origins of Public Libraries in California, 1850-
+1900," Library quarterly, 22:263-69, 1952.
+6. Trustees of the Public Library of the City of Boston. Twenty-Third
+Annual Report. Boston, 1876, p. 17. The history of the Boston Public Library
+is summarized in: Whitehill, Walter M. The Boston Public Library: A Centennial
+History. Cambridge, Mass., Harvard University Press, 1956. For a fuller quo-
+tation of the early reports and correspondence see: Wadlin, Horace G. The
+Public Library of the City of Boston; A History. Boston, Printed by the Trus-
+tees, 1911.
+7. For a critical analysis of the founding of the Boston Public Library
+see: Harris, Michael H. and Spiegler, Gerrard. "Everett, Ticknor and the
+Common Man; the Fear of Societal Instability as the Motivation for the Found-
+ing of the Boston Public Library," Libri, 24:249-76, 1974.
+8. This letter is quoted in full in Wadlin, op. cit., pp. 23-26. Ever-
+ett was rather irritated at Bigelow, for it seems that the mayor had ignored
+Everett's earlier attempts to give his documents collection to the city.
+Everett appears to have felt that this was an attempt to rob him of the honor
+of being the founder of the Boston Public Library.
+9. Ibid., pp. 27-28.
+10. Charles Coffin Jewett wrote to Ticknor on May 15, 1867, giving him
+credit for the basic structure and services of the Boston Public Library.
+Jewett's letter is quoted in: Osgood, James R. Life, Lettersy and Journals
+of George Ticknor. Vol. 11. Boston, 1876, p. 304.
+11. Quoted in: Borome, Joseph. Charles Coffin Jewett. Chicago, ALA, 1951,
+p. 76; and Fletcher, William I. Public Libraries in America. Boston, Roberts
+Brothers, 1904, p. 17.
+12. For a modern study based on a careful analysis of Ticknor's letters
+and a thorough knowledge of the Boston of his day see: Tyack, David. George
+Ticknor and the Boston Brahmins. Cambridge, Mass., Harvard University Press,
+1967.
+13. We know a great deal more about the Boston of Ticknor and Winsor's
+day, and of the patrician class that lived there, than did earlier library
+
+
+24
+historians like Shera and Ditzion. Especially important in this regard is
+Tyack's biography of Ticknor, and the following works: Amory, Cleveland.
+The Proper Bostonians. New York, E.P. Dutton, 1947; Connolly, Mary A. "Bos-
+ton Schools in the New Republic." Unpublished Ph.D. dissertation prepared
+for Harvard University, 1963; Goodman, Paul. "Ethics and Enterprise; The
+Values of a Boston Elite," American Quarterly, 18:437-51, 1966; Graff, Harvey
+J. "Patterns of Dependency and Child Development in the Mid-Nineteenth Cen-
+tury City; A Sample from Boston, 1860," History of Education Quarterly, 13:
+129-44, 1973; Green, Martin B. The Problem of Boston: Some Readings in Cul-
+tural History. New York, W.W. Norton, 1966; Handlin, Oscar. Boston's Immi-
+grants: A Study in Acculturation. Rev. ed. Cambridge, Mass., Harvard Univer-
+sity Press, 1959; Harris, Neil. "The Gilded Age Revisited; Boston and the
+Museum Movement," American Quarterly, 14:545-56, 1962; Huggins, Nathan I.
+Protestants Against Poverty; Boston's Charities, 1870-1900. Westport, Conn.,
+Greenwood Press, 1971; Jaher, Frederic C. "Nineteenth Century Elites in Bos-
+ton and New York," Journal of Social History, 6:32-77, 1972; Katz, Michael.
+The Irony of Early School Reform: Educational Innovation in Mid-Nineteenth
+Century Massachusetts. Cambridge, Mass., Harvard University Press, 1968;
+."The Emergence of Bureaucracy in Urban Education: The Boston Case, 1850-
+1884," History of Education Quarterly, 8:155-88, 1968; Knights, Peter R.
+The Plain People of Boston, 1830-1860: Study in City Growth. New York, Oxford
+University Press, 1971; Lane, Roger. Policing the City of Boston, 1822-1885.
+Cambridge, Mass., Harvard University Press, 1967; Lazerson, Marvin. Origins
+of the Urban School: Public Education in Massachusetts, 1870-1915. Cambridge,
+Mass., Harvard University Press, 1971; Mann, Arthur. Yankee Reformers in the
+Urban Age; Social Reform in Boston, 1880-1900. Cambridge, Mass., Harvard
+University Press, 1954; Pessen, Edward, "The Lifestyle of the Antebellum
+Urban Elite," Mid-America, 55:163-83, 1973; Rich, Robert "A'Wilderness of
+Whigs': The Wealthy Men of Boston," Journal of Social History, 4:263-76, 1971;
+Schreiber, Henry M. "The Working People of Boston in the Middle of the Nine-
+teenth Century." Unpublished Ph.D. dissertation prepared for Boston Univer-
+sity, 1950; Schultz, Stanley K. The Culture Factory; Boston Public Schools;
+1789-1860. New York, Oxford University Press, 1973; Ward, David. "Nine-
+teenth Century Boston: A Study of the Role of Antecedent and Adjacent Condi-
+tions in the Spatial Aspects of Urban Growth." Unpublished Ph.D. dissertation
+prepared for the University of Wisconsin, 1963; Warner, Sam B. Street Suburbs;
+The Process of Growth in Boston, 1870-1900. Cambridge, Mass., Harvard Univ-
+ersity Press, 1962; and Whiteside, William B. "The Boston Y.M.C.A. and Commu-
+nity Need: A Century's Evolution, 1851-1951." Unpublished Ph.D. dissertation
+prepared for Harvard University, 1952.
+14. Rossiter, Clinton. Conservation in America: The Thankless Persuasion.
+2d ed. New York, Random House, 1962, p. 154.
+15. Quoted in: Wadlin, op. cit., pp. 27-28.
+16. Quoted in: Tyack, op. cit., p. 222.
+17. The dominant and conservative elements in American society have al-
+ways seen education as essential to any program of action directed at pre-
+serving the status quo. As Rossiter notes, "education looms importantly in
+
+
+25
+the literature of conservatism...its great mission...is to act as a con-
+serving, civilizing force; to convey to each man his share of the inherited
+wisdom of the race, to train him to lead a moral, self-disciplined life,
+and to foster a love of order and respect for authority." Rossiter, op.
+cit., p. 158.
+18. The famous Boston Public Library Report is officially cited as
+City Document No. 37, Report of the Trustees of the Public Library of the
+City of Boston, July 1852. Boston, 1852. It is reproduced in full in: Shera,
+Foundations of the Public Library, op. cit., Appendix V, pp. 280-81. Shera
+considers this report the "first real credo of the relation of the library
+to the social order. What was said then has been repeated many times since,
+but seldom with equal clarity and precision" (p. 181). The report's wide-
+spread influence probably derived from its conservative appeal, which pro-
+mised that public libraries would contribute to the stabilization of socie-
+ty and to the control of the masses. It was only later that librarians and
+historians began to read a liberal tone into the report.
+19. Ibid., p. 281.
+20. This seems to be the basic disagreement between the two men, Ever-
+ett leaned naturally toward an audience made up of Boston's intellectual
+elite, while Ticknor wanted the library to serve the "less favored classes
+of the community." See: Osgood, op. cit., p. 304.
+21. Quoted in: Whitehill, op. cit., p. 25. Many historians, most
+notably Shera, have attributed part or most of the motivation for the public
+library to the desire of a few prominent scholars to acquire large research
+collections from which they might mine their scholarly works. But Ticknor
+does not appear to have viewed the library as being first and foremost a
+research institution. Everett did, however, and considerable progress was
+made in that direction while he was President of the Board of Trustees.
+22. Ibid., p. 24.
+23. Tyack, op. cit., p. 2.
+24. Ditzion, op. cit., pp. 16-17.
+25. Green, op. cit., p. 84; and Tyack op. cit., p. 186.
+26. Tyack, op. cit., p. 157.
+27. Osgood, op. cit.
+28. Garceau, op. cit., pp. 20-21.
+29. Quoted in: Benson, C. Randolph. Thomas Jefferson as Social Scien-
+tist. Rutherford, N.J., Farleigh Dickinson University Press, 1971, p. 179,
+
+
+26
+30. Ibid., pp. 159-60.
+31. Jefferson rarely demonstrated any desire to control or dictate the
+behavior of others as Ticknor did. However, perhaps it is fair to note that
+the situation might have been different had Jefferson lived in the mid-
+nineteenth century. Jefferson would probably have been just as suspicious
+of the new urban immigrants as Ticknor was. After all, Jefferson often ex-
+pressed his uneasiness for the urban industrialized populations; the yeoman
+farmer was his choice as the ideal citizen for a democracy.
+32. Quoted in: Tyack, op. cit., p. 212.
+33. Ibid., p. 181. One scholar, Phillip Ennis, seems to have intui-
+tively hit upon the truth that public libraries, like education in general,
+were intended to resist "the forces which had been threatening the bounda-
+ries of social order since the beginning of the industrial order." Those
+evils include crime, intemperance, promiscuous sex, ignorance, poverty,
+insanity and a host of lesser evils. Unfortunately Ennis does not develop
+his conception at any length. Ennis, Phillip H. "The Library Consumer:
+Patterns and Trends," Library Quarterly, 34:176, 1964.
+34. Few historians have seriously suggested that the public library was
+the product of a desire on the part of the masses for library service. Most
+historians have reached the conclusion reached by Collier, that: "it is clear
+that there was little evidence of popular demand for free public libraries...
+in most cases the town libraries were established by a group of scholarly
+and influential citizens." Collier, op. cit., p. 87. Our contention that
+public libraries were not viewed as "democratic" institutions by librarians
+and trustees is documented in reference 36 below. But perhaps the most
+obvious and corclusive evidence of the undemocratic nature of the American
+public library is to be found in the history of the exclusion of Blacks from
+public library service--overtly in the South, covertly in the North. This
+story still needs telling for the North; for the South see: Atkins, Eliza.
+The Government and Administration of Public Library Service to Negroes in
+the South. Chicago, University of Chicago Press, 1943.
+35. Studies which analyze the American public library trustee abound.
+Two of the most substantial are: Joeckel, Carleton. The Government of the
+American Public Library. Chicago, University of Chicago Press, 1939, espe-
+cially Chapter 8; and Garceau, op. cit., Chapter 2. Garceau concludes that
+"all of the fifty boards analyzed are under the control of people from the
+middle class and up," and goes on to say that the two groups lacking any
+substantive representation are agriculture and labor. Histories of public
+libraries which devote some space to study of the board are: Dain, Phillis.
+The New York Public Library: A History of its Founding and Early Years. New
+York, New York Public Library, 1972, especially Chapter 3; and Cramer, C.H.
+Open Shelves and Open Minds: A History of the Cleveland Public Library.
+Cleveland, Case Western Reserve University, 1972. Despite the extent of the
+evidence available on twentieth-century public library trustees, no systema-
+tic study of nineteenth-century trustees has yet been undertaken. Such a
+study will be necessary before any final conclusions can be drawn.
+
+
+27
+36. There is a great deal of evidence suggesting that librarians and
+trustees never really accepted Ticknor's commitment to "uplifting" the
+masses, a fact most historians overlook. The Boston Public Library was, for
+instance, one of the last libraries in the country to liberalize loan res-
+trictions;to open its stacks; to institute Sunday hours. Furthermore, the
+punitive measures taken against individuals who "abused" their library priv-
+ileges by library administrations were certainly unjustified, and unthinkable,
+in a liberal and democratic institution. Examples abound; one need only
+examine the early reports of public libraries. For the developments in
+Boston see: Borome, Joseph. "The Life and Letters of Justin Winsor."Unpub-
+lished Ph.D. dissertation prepared for Columbia University, New York, 1950,
+especially pp. 131-33. During the Sunday opening controversy in Boston a
+liberal proponent of Sunday opening noted that the recalcitrant trustees
+were not known to "mix with or have any confidence in the plain people."
+Quoted in: Borome, Joseph. Charles Coffin Jewett. Op. cit., p. 139. The most
+famous illustration of the librarians' disdain for the working man is the
+case of "Duncan's Cloths." In the 1890s James Duncan, the President of
+the Baltimore Federation of Labor, claimed that he had been "sneered at" by
+the staff of the Peabody Library when he entered the library in his working
+clothes. See: Kalisch, Phillip. The Enoch Pratt Free Library: A Social
+History. Metuchen, N.J., Scarecrow Press, 1969, p. 84.
+37. Ticknor failed on a number of occasions in his attempts to reach
+the common man. He often noted that he wanted his volume, History of
+Spanish Literature (New York, Gordan Press, 1965) to be a book of "interest
+and moral utility" to the general reader, and yet it turned out to be so
+pedantic and difficult that even scholars had difficulty wading through it.
+Thackary once noted that Ticknor's History had become the book that everyone
+owns but nobody reads. Tyack, op. cit., p. 142.
+38. It does not appear necessary to outline the experiments undertaken
+at Boston and elsewhere in order to increase use or entice more people into
+the library. For the details on these matters see: Whitehill, op. cit.;
+Borome, Charles Coffin Jewett, op. cit.; and Collier, op. cit.
+39. Winsor, Justin. "Conference on Librarians, Boston, June-July, 1879,"
+Library Journal, 4:225, 1879.
+40. . "Conference of Librarians, Washington, February, 1881,"
+Library Journal, 6:63, 1881. Numerous early presidential speeches hit this
+theme. Herbert Putnam wrote in 1904 that "the duty of our libraries is to
+let no guilty ignorance escape." Putnam, Herbert. "Address of the President,"
+Library Journal, 29:c26, 1904. For an analysis of the presidential addresses
+see: Sparks, C.G. "Presidential Addresses Made to the American Library Associ-
+ation, 1876-1951," Unpublished master's thesis prepared for the University
+of Texas, 1952.
+41. Quoted in: Collier, op. cit., p. 280.
+42. Quincy, J.P. "Free Libraries." In William I. Fletcher. Public Libra-
+ries in the United States of America. Washington, D.C., GP.O., 1876, p. 402.
+
+
+28
+43. Quoted in: Ditzion, op. cit., p. 108.
+44. Things went fairly well at the Boston Public Library until 1877when the Board of Trustees found itself beset by critics. Alderman O'Brienhad the audacity to suggest that there were "hundreds of citizens who couldfill the position of librarian after a few weeks experience with just asmuch ability as Mr. Winsor." An editorial writer in the Library Journalexpressed resentment at the suggestion. See: "The Change at Boston,"
+Library Journal, 1:401-2, 1877.
+45. Fletcher, William I. "Public Libraries in Manufacturing Communi-ties." In Fletcher, Public Libraries, op. cit., p. 410. See also: Bobinski,
+George S. "William Isaac Fletcher, An Early American Library Leader," Jour-nal of Library History, 5:101-18, 1970.
+46. For a comprehensive description of the controversy see: Carrier,Esther J. Fiction in Public Libraries, 1876-1900. New York, Scarecrow Press,1965.
+47. Winsor, Justin. "Free Libraries and Readers," Library Journal, 1:63-67, 1876.
+48. Green, Samuel. "Mr. President," Library Journal, 1:99-100, 1876.In many circles the issue was reduced to a simple contest: "beer vs. books."The Rev. J.F. Clarke noted that recreational reading is provided to the citi-zens of Boston for the same reason that the city provides public gardens,
+public baths, or music on the Common: "because they tend to refine and ele-
+vate the people...to make them contented, cheerful and happy...[they] make
+the whole community more safe and peaceful." Clarke, Rev. James F. "Address
+of James Freeman Clarke," Library Journal, 4:356, 1879.
+49. Fletcher, William I. Public Libraries in America, op. cit., p. 32.As late as 1918 librarians were taking strong stands on the choice of books
+for libraries. Cornelia Marvin Pierce, the pioneering and plucky state li-
+brarian of Oregon wrote: "Remember that bad books make criminals, 'wrecks,
+and useless men and women. Cast out every book not wholly true and fine."
+In Brisley, Melissa. "Cornelia Marvin Pierce: Pioneer in Library Extension,"Library Quarterly, 38:144, 1968. Since those days librarians have backed
+themselves into a real dilemma. They argue for public support on the groundsthat reading books can have a positive beneficial impact on the individual
+and society at large. At the same time they resist the'censor with the argu-
+ment that books cannot hurt anyone. Poole, Winsor, and their colleagues
+would never have gotten caught in such a contradiction.
+50. Poole, William F. "Proceedings." Library Journal, 7:201, 1882.
+51. Williamson, op. cit., p. 120. The arrogance of public librarians
+is sometimes overwhelming. Samuel Sweet Green, writing in 1876, noted thatthe librarian should approach his work with a "democratic spirit." However,
+he continues, just "because artificial distinctions of rank have been abolished
+
+
+29
+here," one should not be led to believe that "there need be no recognition
+of the real differences among men in respect to taste, intellect, and char-
+acter." The librarian, he concludes, will always be above most--"the
+superiority of his culture will always enable him to secure the respectful
+treatment which belongs to him." Green, Samuel S., "Personal Relations Be-
+tween Librarians and Readers," Library Journal, 1:80, 1876.
+52. Quoted in: Williamson, op. cit., p. 51.
+53. Dain, op. cit., p. 260. For a careful study of another librarian
+of the period see: Ditzion, Sidney H. "The Social Ideas of a Library Pio-
+neer: Josephus Nelson Lamed, 1836-1913," Library Quarterly, 13:113-31, 1943.
+54. Poole, William F. "Some Popular Objections to Public Libraries,"
+Library Journal, 1:49, 1876.
+55. Quincy, J.P., oD cit., p. 399.
+56. Quoted in: Whitehill, op. cit., p. 51.
+57. Kalisch, op. cit., p. 121.
+58. There were, of course, other factors which influenced use: literacy,
+the availability of other outlets for books, the growth of the other media,
+etc. Two illustrations of public library registration in the nineteenth
+century might be useful. In 1867-68 Boston was spending some $30,000 on its
+public library with only 12,000 of its 250,000 inhabitatns registered as
+borrowers. In 1890 the Chicago Public Library had less than 30,000 regis-
+tered borrowers and was serving a population of nearly 500,000.
+59. Shera, "The Literature of American Library History," op. cit., p.
+137. Since I am now describing what I feel to be the various "stages" in
+public library development, it might be well to cite works which present
+other interpretations of the various stages. John Cotton Dana lists five,
+concluding with the "critical, evaluative, and educating stage," the latter
+his own era, of course. Dana, John C. Libraries; Addresses and Essays. New
+York, Wilson, 1916, p. 66. Learned sees three stages, the last being "mo-
+dern," self-assured, and eager to serve. Learned, William S. The American
+Public Library and Diffusion of Knowledge. New York, Harcourt and Brace,
+1924, p. 66. Lee, Robert E. op. cit., presents yet another list.
+60. A number of studies analyze the nature of this literature. All
+conclude that librarians were increasingly concerned with technical and or-
+ganizational matters. See for example: Foreman, Carolyn. "An Analysis of
+Publications issued by the American Library Association, 1907-1957." Unpub-
+lished master's thesis prepared for the University of Texas, 1959; Hankins,
+Frank D. "The Treatment of Basic Problems in the Library Journal, 1900-1930."
+Unpublished master's thesis prepared for the University of Texas, 1951;
+Maddox, Lucy J. "Trends and Issues in American Librarianship as Reflected in
+the Papers and Proceedings of the American Library Association, 1876-1885."
+Unpublished Ph.D. dissertation prepared for the University of Michigan, 1958;
+and Sparks, C.G., op. cit.
+
+
+30
+61. The American mind of this period had a "quantitative cast." The
+American's solution for most problems was quantitative and, as Commager
+has noted, everything in American life "yielded to the sovereign remedy of
+numbers." It should come as no surprise that librarians were forced "to
+play the numbers game" as well. Commager, Henry S. The American Mind. New
+Haven, Yale University Press, 1950, p. 7.
+62. Butler, op. cit., p. 12.
+63. Historians are fond of citing this period (1876-1920) as the time
+when the "tradition of democratic service" was established. While it is
+true that an increased number of functions were being carried out, there is
+very little evidence attesting to a change in the librarian's attitude to-
+wards his clientele. For studies of the new functions see: Rothstein, Samuel.
+The Development of Reference Services Through Academic Traditions, Public
+Library Practice, and Special Librarianship. Chicago, ALA, 1955; Long,
+Harriet. Public Library Service to Children; Foundation and Development.
+Metuchen, N.J., Scarecrow Press, 1969; and Monroe, Margaret. Library Adult
+Education: The Biography of an Idea. New York, Scarecrow Press, 1963.
+64. The question was asked frequently in the literature. See, for
+example: Campbell, J.M. "Books in Foreign Languages," In Harriet P. Sawyer,
+ed. The Library and Its Contents. New York, Wilson, 1925, p. 76.
+65. Quoted in: Curti, Merle. Growth of American Thought. 3d ed. New
+York, Harper & Row, 1964, p. 479. The History of American nativism during
+the period under consideration here is summarized in: Higham, John. Strangers
+in the Land: Patterns of American Nativism, 1860-1925. New Brunswick, Rutgers
+University Press, 1955.
+66. Quoted in: Wellard, James A. Book Selection. London, Grafton, 1937,
+p. 56.
+67. Hadley, Chalmers, comp. Why Do We Need A Public Library? Chicago,
+ALA, 1910, p. 18.
+68. Timothy L. Smith notes that the immigrants were often highly moti-
+vated toward education for economic, communal, and civic reasons. It probab-
+ly was not too difficult to incorporate them in the "Americanization" pro-
+cess. Smith, Timothy L. "Immigrant Social Aspirations and American Education,
+1880-1930," American Quarterly, 21:523-43, 1969.
+69. One need only read the articles scattered through the pages of the
+literature to sense this attitude. One comes away with the feeling thattheirs-was a missionary zeal rarely equaled in the professional history of
+librarianship. One quotation might help to convey the intensity of their
+belief in the importance of their work. William S. Learned wrote in 1924
+that "the habitual activities of the modern public librarian exhaust them-
+selves in pure service of a high order voluntarily sought by every age and
+grade of individual for almost every public and private purpose--a service
+rendered without pose or pressure, solely on its merits." In Learned, Wil-
+
+
+31
+liam S. The Public Library and the Diffusion of Knowledge. New York, Har-
+court and Brace, 1924, p. 52.
+70. Kelso, T. L. "Some Economical Features of Public Libraries,"
+Arena, 7:711, 1893.
+71. Curti, op. cit., p. 579. World War I provided another cause for
+the zealous public librarian. A book whichmirrors the librarian's commit-
+ment and is aptly subtitled "The Romance of Library War Service" is: Koch,
+Theodore W. Books in the War; The Romance of Library War Service. Boston,
+Houghton Mifflin, 1919. See also: Woodford, Frank B. Parnassus on Main
+Street: A History of the Detroit Public Library. Detroit, Wayne State Univ-
+ersity Press, 1965.
+72. Again, to document this case would require too much space. The
+facts are clear, however, to anyone familiar with public library annual
+reports for the periods 1893-95 and 1929-35. In each period public libraries
+were forced to curtail services. Ordinarily the services cut were those
+which had the most appeal to the library's lower- and middle-class audience.
+That is, branch library service, children's services, the purchase of fic-
+tion (quality nonfiction was always given priority), and all types of exten-
+sion services. It is interesting to note that the report literature being
+issued today indicates that the same process is underway in the current
+financial crisis.
+73. Two critical studies on Carnegie philanthropy have recently appeared.
+They are: MacLeod, David I. Carnegie Libraries in Wisconsin. Madison, State
+Historical Society, 1968; and Bobinski, George S. Carnegie Libraries: Their
+History and Impact on Public Library Development. Chicago, ALA, 1969. At
+first reading, these books would appear to present conflicting interpreta-
+tions of the Carnegie gifts and their impact. Actually the difference lies
+in the scope of the two studies. Bobinski exhaustively examines Carnegie's
+giving in relation to its impact on the growth of the American public library
+and concludes, rightly we think, that it was extensive. He does not, how-
+ever, consider Carnegie's motives, nor does he deal with the impact of Carne-
+gie's thinking on the public library's purpose. MacLeod, on the other hand,
+devotes considerable space to the latter two subjects using Wisconsin as a
+test case. The two books, taken together, constitute a major contribution
+to American public library history. Also important in understanding Carnegie
+is the biography: Wall, Joseph. Andrew Carnegie. New York, Oxford University
+Press, 1970.
+74. Kirkland, Edward C., ed. Andrew Carnegie, The Gospel of Wealth and
+Other Timely Essays. Cambridge, Mass., Harvard University Press, 1965, p.
+38. In the same tract Carnagie argues that the "man of wealth" should become
+a "trustee" for his "poor brethren, bringing to their service his superior
+Wisdom...doing for them better than they would or could do for themselves"
+(p. 25).
+75. Quoted in: Wall, op. cit, p. 821.
+
+
+32
+76. Kalisch, op. cit., p. 70.
+77. Carnegie, Andrew. Triumphant Democracy: Or Fifty Year March of the
+Republic. New York, 1886, p. 106. It is difficult to say how much of this
+is pure rhetoric. However, one of the tragedies of American public library
+history is the librarian's continuing inability to understand the average
+American, while at the same time over-estimating the library's ability to
+solve his problems. Heartrending examples abound in the literature. One
+is William Howard Brett, the Director of the Cleveland Public Library,
+addressing the Ohio Library Association and saying (and believing!) that if
+the library's critics would just consider the good the public library does:
+"they would be more ready to tax themselves to build libraries, than to
+build almshouses, for there certainly is a relationship between intelligence
+and thrift. They would be more ready to tax themselves for libraries and
+collections of books, than for insane asylums... (It is quite likely that
+if there had been more traveling libraries and more books throughout the
+farming townships of Ohio, there would be fewer farmers' wives in the in-
+sane asylum....)"Quoted in: Eastman, Linda. Portrait of a Librarian: William
+Howard Brett. Chicago, ALA, 1940, pp. 33-34.
+78. We do not mean to suggest, of course, that circulation figures
+were not rising; they were. But the problem, more and more obvious, was
+that the percentage of the total population using the library was remaining
+constant. Studies of public library use abound. Useful summaries of these
+studies are found in: Berelson, Bernard. The Library's Public. New York,
+Columbia University Press, 1949; and Knight, Douglas M. and Nourse, E.
+Shepley. Libraries at Large; Tradition, Innovation, and National Interest.
+New York R.R. Bowker, 1969. Public librarians were devastated when they
+found that they had been completely ignored. For the debate over the sig-
+nificance of this omission see: Bowerman, George F. "Library Representation
+in Recent Social Trends," Library Journal, 58:259-61, 1933; and Shera, Jesse
+H. "Recent Social Trends and Future Library Policy," Library quarterly, 3:339-53, 1933.
+79. Fisher, Dorothy C. "The Stronghold of Freedom." In Henry S. Commager,
+ed. Living Ideas in America. New York, Harper and Brothers, 1951, p. 600.
+80. Kelly, Grace 0. "The Democratic Function of Public Libraries, "Library Quarterly, 4:7-8, 1934.
+81. Sherman, Clarence. "The Definition of Library Objectives." In
+Carleton Joeckel, ed. Current Issues in Library Administration. Chicago,
+University of Chicago Press, 1931, p. 26-27. Alvin Johnson s report to theCarnegie Corporation in 1916, often considered a boost to public libraries,was In reality a rather dismal assessment. For a while some libraries ap-
+peared to be having a salutory impact on their communities; most people
+seemed uninterested in reading, and those who were checked out mostly fic-
+tion. See MacLeod, op. cit., p. 101.
+82. A typical example is that in 1930 the circulation of the Enoch Pratt
+
+
+33
+Library was 83 percent fiction. Kalisch, op. cit., p. 153.
+83. Some librarians, especially a few library educators, refused to
+take this approach. Douglass Waples maintained in 1939 that "the librar-
+ian's first responsibility is to satisfy the demands of scholarship ast
+fully as he can." He suggests that the masses should get their reading
+at the corner drugstore and that the following sign should be placed in
+the library: "Mike Flanagan's drugstore, for obvious reasons of self-
+interest, has agreed to stock no books of importance to the serious rea-
+der, and we, for the same reason, have agreed to stock nothing else."
+Waples, Douglass. "People in Libraries." In Joeckel, ed., op. cit., p. 370.
+84. A good bibliography of this literature can be found in Pierce,
+Patricia. "A Study of the Philosophy of Librarianship; A Review of the
+Relevant Literature, 1930-1950," Unpublished master's thesis prepared for
+Drexel Institute of Technology, 1951.
+85. Among the most influential of these papers are: Borden, Arnold K.
+"We Need a Philosophy," Libraries, 26:175-76, 1931; Wellard, James H. "A
+Philosophical Approach to Library Science," Wilson Library Bulletin, 9:206-
+07, 1934; Laski, Harold J. "Uses of the Public Library," Library Journal,
+60:909-12, 1935; Orman, Oscar C. "The Philosophy of Librarianship," ALA
+Bulletin, 29:820-27, 1935; Bliss, Henry E. "As to a Philosophy for Librarian-
+ship," Library Quarterly, 5:232-35, 1935; Miller, Robert A. "Search for Fun-
+damentals," Library Journal, 61:298, 1936; MacLeish, Archibald. "The Librar-
+ian and the Democratic Process," ALA Bulletin, 34:085-88, 1940; Kolitsch,
+Myra. "Toward a Philosophy of Librarianship," Library Quarterly, 15:25-31,
+1945.
+86. Butler, op cit.
+87. Ogilvie, Ruth A. "Keeper of the Keys," Wilson Library Bulletin,.
+14:640-41, 1940; and MacLeish, Archibald. "The Library and the Nation." In.
+Pierce Butler, ed. Books and Libraries in Wartime. Chicago, University of.
+Chicago Press, 1945. See also: Berninghausen, David K. "The Librarian's
+Commitment to the Library Bill of Rights," Library Trends, 19:19-38, July 1970,
+88. For a concise statement of this philosophy as applied to book selec-
+tion see: Bixler, Paul. "Censorship and Selection: The Librarian as a Trustee
+of the Public's Right to Know." Ja Park, Robert A. The Nature and Development
+of the Library Collection. Champaign, Ill., Illini Union Bookstore, Unicvert-
+sity of Illinois Library School, 1957, pp. 117-31. There is sqme doubt
+about how seriously librarians took this new philosophy. For a case study
+of the situation in California see: Fiske, Marjorie. Book Selection and Cen-
+sorship; A Study of School and Public Libraries in California. Berkeley,
+University of California Press, 1959.
+89. Butler, op. cit., p. 105.
+90. Wheeler, Joseph L. and Goldhor, Herbert, Practical Administration
+of Public Libraries. New York, Harper, 1962, p. 3.
+
+
+34
+91. Leigh, Robert D. The Public Library in the United States. New York,
+Columbia University Press, 1950, p. 49. Leigh based his comments on findings
+reported in Bernard Berelson's The Library's Public, op. cit. This argument
+is gaining strength. See, for example, the papers in: Conant, Ralph W. ed.
+The Public Library and the City. Cambridge, Mass., M.I.T. Press, 1965. One
+of the most articulate and persuasive proponents of this approach is Dan
+Lacy who recently wrote: "It is extremely important that the library be avail-
+able and be greatly strengthened to offer its diversity to the lone inquirer,
+to the small but levening number who will seek to shape a more valid image
+of the realities we must encounter--the writers, the speakers, the leaders
+who will guide our nation's response." Lacy, Dan. "Social Change and the
+Library; 1945-1980." In Knight and Nourse, eds., op. cit., p. 15.
+92. The Inquiry findings were met with stony silence by the majority of
+American librarians. Only a few welcomed the results and supported Leigh's
+suggestions for "alternative plans." For a recent analysis of this matter
+see: Hilliard, James M. "A Profession Gods Mad," Library Journal, 95:42-43,
+Jan. 1970.
+93. The best statement of this case, although there are many, is: Molz,
+Kathleen. "The Public Library: The People's University?" American Scholar,
+34:95-102, 1965.
+94. See: Wasserman, Paul. "Methodology for the Formulation of Objectives
+in Public Libraries." In Paul Wasserman and Mary L. Bundy, eds. Reader in
+American Library Administration. Washington, D.C., NCR, 1968, pp. 141-45;
+and Blasingame, Ralph. "Libraries in a Changing Society," Library Journal,
+97:1667-71, May 1972. Both would maintain that the statements of basic
+objectives of public libraries as found in the various public library stan-
+dards are so vague as to be meaningless.
+95. The debate seems to have begun. For critiques of my interpretation
+see: Harwell, Richard, and Michener, Roger. "As Public as the Town Pump,"
+Library Journal, 99:959-63, April 1974; and Geller, Evelyn. "Intellectual
+Freedom; Eternal Principle of Unanticipated Consequence," Library Journal,
+99:1364-67, May 1974. For my response to Harwell and Michener see: Harris,
+Michael H. "Everett and Ticknor," Library Journal, 99:1500-01, June 1974.
+96. For an analysis of the recent studies of the public library both
+here and abroad see: Davis, Donald B. Jr., and Harris, Michael H. "Three
+Years Work in American Library History, 1971-1973," Journal of Library His-
+tory, 9:296-317, Oct. 1974.
+
+
+ADDITIONAL REFERENCES
+A bibliography of all the works relevant to the study of American publiclibraries could run to over 1,000 items. The following short list is,therefore, quite selective. The intent has been to include a selection ofitems which proved useful, but were not cited in the text.
+Allred, John R. "The Purpose of the Public Library: The Historical View,"
+Library History, 2:185-204, Spring 1972.
+Anders, Mary E. "The Development of Public Library Services in the South-
+western States, 1895-1950." Unpublished Ph.D. dissertation prepared forColumbia University, 1958.
+Asheim, Lester. "A Survey of Recent Research." In Jacob M. Price, ed,
+Reading for Life. Ann Arbor, University of Michigan Press, 1959.
+Best, John H. "A History of the Development of the Concept of Citizenship
+Education in America, 1900-1950." Unpublished Ph.D. dissertation pre-
+pared for the University of North Carolina, 1960.
+Bode, Carl. The American Lyceum: Town Meeting of the Mind. Carbondale,
+Southern Illinois University Press, 1968.
+Borden, Arnold K. "Sociological Beginnings of the Library Movement,"
+Library Quarterly, 1:278-82, July 1931.
+Bundy, Mary L., andWasserman, Paul. "Professionalism Reconsidered,"
+College & Research Libraries, 29:5-26, Jan. 1968.
+Burke, John E. "The Role of the Librarian in the Development of Taste,"
+Peabody Journal of Education, 28:277-83, 1950.
+Busha, Charles A. Freedom Versus Suppression and Censorship. Littleton,
+Colo., Libraries Unlimited, 1972.
+_ "Intellectual Freedom and Censorship: The Climate of Opinion
+in Midwestern Public Libraries," Library Quarterly, 42:283-301, July 1972,
+Byrnes, Hazel W. "The Library Movement in the United States: Social and
+Economic Trends; Indicating the Purpose and Growth of the Library inDemocracy," Franklin Lectures, 1:48-68, 1935.
+Carlson, Robert A. "Americanization as an Early Twentieth-Century Adult
+Education Movement," History Education Quarterly, 10:440-64, April 1970.
+Carnegie, Andrew. The Gospel of Wealth and Other Timely Essays. Edward C.
+Kirkland, ed. Cambridge, Mass., Harvard University Press, 1965.
+Carnovsky, Leon. "Community Studies in Reading. II. Hinsdale, a Suburb
+of Chicago," Library Quarterly, 5:1-30, 1935.
+
+
+36
+Collins, L.M. "Foundations for Standards in Librarianship: Problems and
+Philosophy of Librarians, 1876-1886," Wilson Library Bulletin, 29:
+64-65+, Sept. 1954.
+Colson, John. "The Public Library Movement Wisconsin, 1836-1900." Un-
+published Ph.D. dissertation prepared for the University of Chicago,
+1973.
+Conner, Martha. Outline of the History of the Development of the American
+Public Library. Chicago, ALA, 1931.
+Cramer, C.H. Open Shelves and Open Minds: A History of the Cleveland Pub-
+lic Library. Cleveland, Case Western Reserve University Press, 1972.
+Dana, John C. "Changing Ideals in Librarianship." In John C. Dana, ed.
+The Backs of Books. Baltimore, Williams and Wilkins, 1926.
+Danton, J. Periam. "Plea for a Philosophy of Librarianship," Library
+Quarterly, 4:527-51, 1934.
+Daniel, Hawthorne. Public Libraries for Everyone: The Growth and Develop-
+ment of Library Services in the United States, Especially Since the
+Passage of the Library Services Act. Garden City, N.Y., Doubleday, 1961.
+Ditzion, Sidney H. "The Research and Writing of Library History." In
+Conrad Rawski, ed. Toward a Theory of Librarianship; Papers in Honor
+of Jesse Hauk Shera. Metuchen, N.J., Scarecrow Press, 1973.
+. "Social Reform, Education, and the Library, 1850-1900,"
+Library Quarterly, 9:156-84, 1939.
+Eaton, F. Thelma, ed. Contributions to American Library History. Champaign,
+Ill., Illini Union Bookstore, 1961.
+Egan, Margaret E. "The Library and the Social Structure (1929-54)," Library
+Quarterly, 25:15-22, 1955.
+Ennis, Phillip H., and Fryden, Floyd N. "Library in the Community: Use
+Studies Revisited," Library Quarterly, 30:253-65, 1960.
+_. "Study of the Use and Users of Recorded Knowledge," Library
+Quarterly, 34:305-14, 1964.
+Epstein, Jacob S. "History of Urban Main Library Service," Library Trends,
+20:698-24, April 1972.
+Esterquest, Ralph T. "War Attitudes and Activites of American Libraries,
+1914-18," Wilson Library Bulletin, 15:621-36, March 1941.
+Fairchild, Salome C. "Function of the Library," Public Libraries, 6:527-32,
+1901.
+
+
+37
+Fleming, E. McClurg. "The Publishers' Weekly and the Library Movement, 1882-
+1900." In E. McClurg Fleming, ed. R.R. Bowker, Militant Liberal.
+Norman, University of Oklahoma, 1952.
+Fletcher, William I. "The Public Library Movement," Cosmopolitan, 18:99-
+106, 1894.
+Frantz, Ray W., Jr. "A Re-examination of the Influence of Literary National-
+ism on the Public Library," Journal of Library History, 1:182-86, July
+1966.
+Gambee, Budd L. "'An Alien Body': Relationships Between the Public Library
+and the Public Schools, 1876-1920." Ball State University Library Science
+Lectures. First Series. Muncie, Ind., Department of Library Science,
+1973.
+Garrison, Dee. "Culture Custodians of the Gilded Age," Journal of Library
+History, 6:327-36, Oct. 1971.
+. "Culture Missionaries: A Study of American Public Library Lead-
+ers, 1876-1910." Unpublished Ph.D. dissertation prepared for the
+University of California, 1973.
+_ "The Tender Technicians: The Feminization of Public Librarian-
+ship, 1876-1905," Journal of Social History, 6:131-59, Jan. 1973.
+Gladden, George W. "Free Library as a Civilizing Agent," Outlook, 51:1131-
+32, 1895.
+Green, Samuel S. The Public Library Movement in the United States, 1853-
+1893. Boston, The Boston Book Company, 1913.
+Grotzinger, Laurel A. The Power and the Dignity: Librarianship 'and Katherine
+Sharp. New York, Scarecrow Press, 1966.
+Hankins, Frank D. "The Treatment of Basic Problems in the Library Journal,
+1900-1930." Unpublished master's thesis prepared for the University of
+Texas, 1951.
+Harris, Michael H. "The Purpose of the American Public Library; A Revisionist
+Interpretation of History," Library Journal, 98:2509-14, Sept. 1973.
+Harrison, Joseph L. "Movement for Public Libraries in the United States,"
+New England Magazine, N.S., 10:709-22, 1894.
+Hassenforder, Jean. Development compare des bibliotheques publiqcues en
+France, en Grand-Bretagne et aux Etats-Unis dans la second moitie du
+XIXe siecle (1850-1914). Paris, Cerele de la Librairie, 1967.
+._______ "Comparative Studies and the Development of Public Libraries,"
+Unesco Bulletin for Libraries, 22:13-19, Jan. 1968.
+
+
+38
+._____ . "Trois Pionniers des Bibliotheques Publiques: Edward Edwards,
+M. Dewey, Eugene Morel; Etude Biographique Comparee," Education et
+Bibliotheque, 11:11-40, 1964.
+Haywood, William C. Who Uses the Public Library? A Survey of the Patrons of
+the Circulation and Reference Department of the New York Public Library.
+Chicago, University of Chicago Press, 1938.
+Held, Ray. The Rise of the Public Library in California. Chicago, ALA, 1973.
+Herdman, Margaret M. "The Public Library in Depression," Library Quarterly,
+13:310-34, 1943.
+Jackson, Sidney. Libraries and Librarianship in the West: A Brief History.
+New York, McGraw-Hill, 974.
+Jewett, Charles. Notices of Public Libraries in the United States of America.
+Washington, D.C., Smithsonian Institution, 1851.
+Johnson, Alvin. The Public Library--A People's University. New York, American
+Association for Adult Education, 1938.
+Kaiser, Walter H. "Statistical Trends of Large Public Libraries, 1900-
+1946," Library Quarterly, 18:278-79, 1948.
+Kelso, James G. "The Lyceum and the Mechanics' Institutes: Pre-Civil War
+Ventures in Adult Education." Unpublished Ph.D. dissertation prepared
+for Harvard University, 1953.
+Koch, Theodore W. A Book of Carnegie Libraries. White Plains, N.Y,,
+H.W. Wilson Co., 1917.
+Landheer, Bartholomeus. Social Functions of Libraries. New York, Scarecrow
+Press, 1957.
+Leigh, Robert D. "Changing Concepts of the Public Library's Role (since 1935),"
+Library Quarterly, 27:223-34, 1957.
+Lincoln, Sister Mary E. "Cultural Significance of the Minneapolis Public
+Library and its Origins and Development." Unpublished Ph.D. dissertation
+prepared for the University of Minnesota, 1958.
+Lydenberg, Harry M. History of the New York Public Library. New York, New
+York Public Library, 1923.
+McCauley, Elfrieda B. "The Manufacturers' and Village Library in Somerswirth,
+New Hampshire," Historical New Hampshire, 27:89-107, 1972.
+. "The New England Mill Girls; Feminine Influence in the Develop-
+ment of Public Libraries in New England." Unpublished Ph.D. dissertation
+prepared for Columbia University, 1971.
+
+
+39
+McKelvey, Blake. "The Semi-Centennial of the Rochester Public Library,"
+Rochester History, 23:1-24, 1961.
+MacLeish, Archibald. Champion of a Cause; Essays and Addresses on Librar-
+ianship. Eva W. Goldschmidt, ed. Chicago, ALA, 1971.
+McMullen, Haynes. "The Prevalence of Libraries in the United States Before
+1876: Some Regional Differences." In Harold Goldstein and John Goudeau,
+eds. Proceedings of the Fourth Library History Seminar, 1971. Talla-
+hassee, Florida State University, 1972, pp. 115-39.
+Martin, Lowell. "The American Public Library as a Social Institution,"
+Library Quarterly, 7:546-53, 1937.
+. "The Twentieth Century Concept of Public Library Service." In
+Roberta Bowler, ed. Local Public Library Administration. Chicago,
+International City Managers Association, 1964.
+Miksa, Francis. "The Making of the 1876 Special Report on Public Libraries,"
+Journal of Library History, 8:30-40, Jan. 1973.
+O'Laughlin, Sister M.A.J. "Emergence of American Librarianship: A Study of
+Influence Evident in 1876." Unpublished Ph,D. dissertation prepared
+for Columbia University, 1971.
+Poll, Bernard. "Working People and Their Relationship to the American Public
+Library: History and Analysis." Unpublished master's thesis prepared
+for the Univerity of Washington, 1950.
+Predeek, Albert, "The Idea of the American Library," Library Quarterly,
+9:445-76, 1939.
+Rathbone, Josephine A. "Modern Library Movement," Public Libraries, 13:197"
+201, 1908.
+Richards, Elizabeth M. "Alexander Vattemare and His System of International
+Exchanges," Medical Library Association Bulletin, 32:413-48, 1944.
+Rider, Freemont. Melvil Dewey. Chicago, ALA, 1944.
+Rose, Ernestine. The Public Library in American Life. New York, Columbia
+University Press, 1954.
+Rossel, Beatrice S. Public Libraries in the Life of the Nation. Chicago, ALA,
+1943.
+Schiller, Anita R. "Women in Librarianship," Advances in Librarianship,
+4:103-47, 1974.
+Shera, Jesse H. "The Public Library in Perspective." In Ralph W. Conant
+and Kathleen Molz, eds. The Metropolitan Library. Cambridge, Mass.,
+M.I.T. Press, 1972, pp. 101-22.
+
+
+40
+Spofford, Ainsworth R. "The Public Libraries of the United States," Journal
+of Social Science, 2:112-14, 1850.
+Sullivan, Peggy. "Carl H. Milam and the American Library Association."
+Unpublished Ph.D. dissertation prepared for the University of Chicago, 1972.
+Thomison, Dennis V. "The History and Development of the American Library
+Association, 1876-1957." Unpublished Ph.D. dissertation prepared for
+the University of Southern California, 1973.
+Thompson, C. Seymour. Evolution of the American Public LibraryX 1653-1876.
+Washington, D.C., Scarecrow Press, 1952.
+Tyler, Moses C. "The Historic Evolution of the Free Public Library in America
+and Its Functions," Library Journal, 9:40-47, 1884.
+Ulrich, Carol. "The Role of the Library in Public Opinion Formation During
+World War I," MnU Bulletin, 2:91-104, 1971.
+Waples, Douglas. People and Print: Social Aspects of Reading in the Depres-
+sion. Chicago, University of Chicago Press, 1938.
+Wasserman, Paul. "Professional Adaptation: Library Education Mandate,"
+Library Journal, 95:1281-88, April 1970.
+Wells, S.B. "The Feminization of the American Library Profession." Unpub-
+lished master's thesis prepared for the University of Chicago, 1967.
+Wood, M.E. "Library as a Phase of Mission Work," Outlook, 86:618, 1907.
+APPENDIX
+A NOTE DEALING WITH THE LITERATURE ON REFORM IN AMERICA
+Historians have always attempted to interpret the history of the library
+in relation to its coeval culture, and most have related the rise of the pub-
+lic library to the reform movement of the nineteenth century. Thus, pivotal
+interpretations of American reform have had considerable influence on the
+writing of American library history.
+Library historians have generally been in agreement with the standard
+interpretation of American reform as a struggle for human betterment and a
+challenge to injustice and a repressive status quo. The movement was seen
+as liberal, humanitarian, and idealistic. This view is concisely presented
+in Arthur M. Schleslnger's The American as Reformer (Cambridge, Mass., Har-
+vard University Press, 1951), and in Henry S. Commager's The Era of Reform:
+1830-1860 (Princeton, Van Nostrand, 1960).
+
+
+41
+Recently, historians have begun to question this view of American reform.
+For an attempt to sort out the various interpretations of reform see The
+Ferment of Reform, 1830-1860, by G.S. Griffin (New York, Crowell, 1967);
+and for two comprehensive, but unannotated, bibliographies of the literature
+dealing with the social history of America from the colonial period to the
+present see: Gerald A. Grob, American Social History Before 1860 (New York,
+Appleton-Century-Crofts, 1970), and Robert H. Bremner, American Social
+History Since 1860 (New York, Appleton-Century-Crofts, 1971).
+More specifically, library historians have usually pictured the public
+library movement as part of the educational reform movement which swept the
+country near the middle of the nineteenth century. In the past, historians
+viewed this movement as a victory for an intelligent and enlightened lower
+class, under the leadership of romantic and benevolent intellectuals deter-
+mined to tear the control of public education from the hands of an authori-
+tarian and wealthy elite. The revisionist scholars contend that this inter-
+pretation is little more than a regressive fantasy.
+By far the most influential of these revisionists is Michael B. Katz.
+His various works are considered models of the new approach to the history of
+education. His most important book is The Irony of Early School Reform;
+Educational Innovation in Mid-Nineteenth Century Massachusetts (Cambridge,
+Mass., Harvard University Press, 1968); but also see: Class, Bureaucracy, and
+Schools; The Illusion of Educational Change in America (New York, Praeger,
+1971), and School Reform: Past and Present (Boston, Little, Brown, 1971).
+Also provacative in this regard, but far less respectable as historical
+scholarship, is Colin Greer's The Great School Legend; A Revisionist Inter-
+pretation of American Public Education (New York, Basic Books, 1971). For
+two particularly tough-minded and thorough reviews of Katz's work, combined
+with perceptive analyses of the revisionist movement in general, see Karl
+Kaestle's "Social Reform and the Urban School; an Essay Review" (History of
+Education Quarterly, 12:211-28, 1972), and Marvin Lazerson's "Revisionism
+and American Educational History" (Harvard Educational Review, 43:269-83,
+1973).
+Five further studies of the history of education in America which break
+with the traditional view were especially provactive: Raymond E. Callahan,
+Education and the Cult of Efficiency; A Study of the Social Forces that have
+Shaped the Administration of the Public Schools (Chicago, University of
+Chicago Press, 1963); Karl Kaestle, The Evolution of an Urban School System:
+New York City, 1750-1850 (Cambridge, Mass., Harvard University Press, 1973);
+Marvin Lazerson, Origins of the Urban School; Public Education in Massachu-
+setts, 1870-1915 (Cambridge, Mass., Harvard University Press, 1971); Henry
+J. Perkinson, The Imperfect Panacea: American Faith in Education 1865-1965
+(New Xyork, Random House, 1968); and Stanley K. Schultz, The Culture Factory:
+Boston Public Schools; 1789-1860 (New York, Oxford University Press, 1973).
+Finally, a number of works which influenced my view of American social
+history, but which cannot be so easily categorized, are the following:
+George M. Frederickson, The Inner Civil War; Northern Intellectuals and the
+Crisis of the Union (New York, Harper & Row, 1968); Eric Goldman, Rendezvous
+
+
+42
+With Destiny; A History of Modern American Reform (New York, Alfred Knopf,
+1952); John Higham, "From Boundlessness to Consolidation; The Transformation
+of American Culture, 1848-1860" (Ann Arbor, William L. Clements Library,
+1969); Richard Hofstadter, Anti-Intellectualism in American Life (New York,
+Alfred Knopf, 1969); Roy Lubove, The Professional Altruist; The Emergence of
+Social Work as a Career, 1880-1930 (Cambridge, Mass., Harvard University
+Press, 1965); John G. Sproat, The Best Men; Liberal Reformers in the Gilded
+Age (New York, Oxford University Press, 1968); Stephan Thernstrom, Poverty
+and Progress; Social Mobility in a Nineteenth Century City (Cambridge, Mass.,
+Harvard University Press, 1964); and R. Jackson Wilson, In Quest of Community;
+Social Philosophy in the United States, 1860-1920 (New York, Oxford University
+Press, 1968).
+VITA
+Michael H. Harris is a graduate of the University of North Dakota, the
+University of Illinois (MSLS), and the Graduate Library School at Indiana
+University (Ph.D.). Dr. Harris is presently on the faculty of the college of
+Library Science at the University of Kentucky where he teaches courses on
+library history, research methods, and the philosophical foundations of librar-
+ianship. He has been active in library association affairs, serving as
+Chairman of the Library Research Round Table of ALA in 1970-71; Chairman of
+the American Library History Round Table in 1972-73; and President of the
+Kentucky Library Association in 1973.
+Professor Harris is a member of the editorial board of College & Research
+Libraries and is co-editor of Advances in Librarianship. He has authored
+over two dozen articles and several books including a Guide to Research in
+American Library History (2d ed.), and A Reader in American Library History.
+Dr. Harris and his wife Linda Harris are also preparing the Checklist of
+American Imprints for 1860-1870.
+While a student at the University of Illinois Graduate School of Library
+Science, Dr. Harris won the Sol Shapiro Award. He was a U.S.O.E. Fellow at
+Indiana University, and in 1972 he was an American Antiquarian Society
+Fellow. Also in 1972, the ALA awarded him the Herbert Putnam Honor Fund
+Award for his continuing research on the impact of reading on behavior.
+Final paper submitted May 1974
+
+
+** *** *** ** ** * * * * *** * * *
+OCCASIONAL PAPERS deal with any aspect of librarianship and consist
+of manuscripts which are too long or too detailed for publication in a
+library periodical or which are of specialized or temporary interest.
+Manuscripts for inclusion in this series are invited, and should be sent
+to: OCCASIONAL PAPERS, Publications Office--249 Armory Bldg., University
+of Illinois Graduate School of Library Science, Champaign, Illinois 61820.
+Papers in this series are issued irregularly, and no more often than
+monthly. Subscriptions can be established for $5.00 per year. At least
+five papers will be issued annually, beginning with number 117 for 1975.
+Individual copies of current or back numbers may be ordered: prices are
+$1.00 (prepaid) or $.50 each for orders of ten or more. Send orders to:
+OCCASIONAL PAPERS, Publications Office--249 Armory Bldg., University of
+Illinois Graduate School of Library Science, Champaign, Illinois 61820.
+PUBLICATIONS COMMITTEE
+Herbert Goldhor, Chairman and Editor
+Arlynn Robertson, Associate Editor
+George Bonn Cora Thomassen
+Kathryn L. Henderson Lucille Wert
+F. Wilfrid Lancaster Lucien W. White

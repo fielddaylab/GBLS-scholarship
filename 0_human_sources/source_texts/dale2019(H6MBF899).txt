@@ -1,0 +1,704 @@
+College & Undergraduate Libraries
+ISSN: 1069-1316 (Print) 1545-2530 (Online) Journal homepage: www.tandfonline.com/journals/wcul20
+Hitting it out of the park with game-based
+learning for FYEs and libraries
+Melody Dale, Denise Wetzel & Justin Kani
+To cite this article: Melody Dale, Denise Wetzel & Justin Kani (2019) Hitting it out of the park
+with game-based learning for FYEs and libraries, College & Undergraduate Libraries, 26:3,
+205-220, DOI: 10.1080/10691316.2019.1650683
+To link to this article:  https://doi.org/10.1080/10691316.2019.1650683
+Published online: 23 Aug 2019.
+Submit your article to this journal 
+Article views: 419
+View related articles 
+View Crossmark data
+Citing articles: 4 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wcul20
+
+Hitting it out of the park with game-based learning for
+FYEs and libraries
+Melody Dale a , Denise Wetzel b , and Justin Kani c
+aMitchell Memorial Library, Mississippi State University, Starkville, Mississippi, USA; bDirac Library,
+Florida State University, Tallahassee, Florida, USA; cIUPUI University Library, Indiana University-
+Purdue University, Indianapolis, Indiana, USA
+ABSTRACT
+Mississippi State University (MSU) Libraries recently held its
+first library-centered First-Year Experience course. To develop
+an appealing class for first-semester students, the authors
+turned to game-based learning in conjunction with a portion
+of the school identity to teach the ACRL Framework for
+Information Literacy that they hoped would resonate with the
+students. This article discusses the games that were imple-
+mented along with the corresponding IL framework and
+assessment of the course. The authors were able to increase
+student scores from 66.4% (pretest average) to 84.31% (post-
+test average).
+ARTICLE HISTORY
+Received 15 May 2019
+Revised 15 July 2019
+Accepted 28 July 2019
+KEYWORDS
+Case-study; First-Year
+Experience; game-based
+learning; informa-
+tion literacy
+Introduction
+How can libraries implement a successful information literacy program for
+First-Year Experience (FYE) students? How can game-based learning support
+the development of information literacy (IL) for freshmen? These were the
+questions considered when creating the course assignments for a semester
+long information literacy-based FYE course at Mississippi State University
+(MSU) Libraries. While librarians often led one-shot sessions in FYE courses,
+they found that a game-based course allowed for a more meaningful, relatable,
+and interactive experience for students new to college and IL. As detailed
+below, MSU has a strong emphasis on sports; therefore, the game-based
+learning assignments were designed around popular sports at the university.
+As evidenced by its name, game-based learning involves the use of
+games to encourage one or more learning outcomes. Wilson et al.
+(2017) recognized the effectiveness of game-based learning in improving
+information literacy and engagement among high-school students, and
+other studies have yielded similar positive results among various age
+groups (Barab, Pettyjohn, Gresalfi, Volk, and Solomou 2012; Wu, Li,
+CONTACT Melody Dale mdale@library.msstate.edu Mitchell Memorial Library, Mississippi State University,
+Starkville, Mississippi, 39762-5408 USA.
+Published with license by Taylor & Francis /C223 2019 Melody Dale
+COLLEGE & UNDERGRADUATE LIBRARIES
+2019, VOL. 26, NO. 3, 205 –220
+https://doi.org/10.1080/10691316.2019.1650683
+
+and He 2015). According to Dickey ( 2005, 72), “the positioning of the
+learner in the learning environment is only one example of how game
+design might inform instructional design. ” With evidence of this success
+in other classroom settings, it seemed likely that this learning method
+would be beneficial in FYE courses because of its ties to stu-
+dent engagement.
+Numerous studies that have documented the high number of college
+freshmen who do not return to college after their first year and FYE
+courses were initially founded to remedy this issue (Hurford, Ivy, Winters,
+and Eckstein 2017; Radunzel 2016). Because a sense of belonging correlates
+closely to academic motivation and other retention factors, FYE courses are
+meant to cultivate positive experiences between students, their university,
+and their learning environment (Freeman, Anderman, and Jensen 2007).
+Miller and Lesik ( 2014) noted a marked increase in both first-year
+retention rate and fourth-year graduation rate for students participating in
+first-year seminars over students who did not participate, although the dif-
+ference was less statistically significant in second and third-year retention
+rate, and fifth- and sixth-year graduation rate.
+Students who attend a university with an emphasis on information liter-
+acy tend to be more critical of sources and will make better judgments
+about the quality of resources (Kuh and Gonyea 2003). Libraries often serve
+as gatekeepers for information literacy instruction, and thus, the integration
+of information literacy into FYE courses – beyond one-shot sessions –
+should ideally come from libraries. The majority of first-year experiences
+have a library or IL component (Boff and Johnson 2002) and, as a result,
+the integration of library instruction into FYE has become standard.
+Library Journal ’s (2017) FYE survey found that 97 percent of libraries
+offered IL instruction in the first year. Of the first-year courses where
+librarians were embedded, 70 percent of the respondents identified the
+first-year seminar as the course where embeddedness happened (Dixon
+2017). Prior to the implementation of the library-centric FYE course devel-
+oped for the Fall 2017 semester at MSU, librarians were embedded in
+many of the university ’s FYE courses, but, generally, via one-shot sessions.
+The university library thus decided that a library- and information literacy-
+based FYE would fill a need for more in-depth information literacy instruc-
+tion and to help students reach key learning outcomes.
+The MSU FYE overview
+In 2017, a one-credit hour library-centered FYE course at MSU was suc-
+cessfully proposed and implemented. In order to pilot the scalability for the
+first year, the number of students was limited to fifteen. All incoming
+206 M. DALE ET AL.
+
+freshmen are required by the university to take a one-hour FYE course,
+and seminar topics span a variety of disciplines. Since MSU is a compre-
+hensive research university, information literacy is a necessary skill that stu-
+dents will use as they move through their undergraduate studies. For the
+course to be compelling to freshmen, it was decided to teach information
+literacy through game-based learning. Knapp ( 2014) writes that “Game-
+based learning uses an actual game to teach knowledge and skills. A learn-
+ing game is a self-contained unit with a definitive start, game play and
+ending” (44). Using Knapp ’s approach, to make sure students could use
+decision-making skills to fully engage with the course curriculum in a var-
+iety of team-based games was paramount to the success of the class. Teams
+worked together to win as a group.
+Using games within the class structure itself assisted students in connect-
+ing the ACRL Framework for Information Literacy for Higher Education
+(Association of College and Research Libraries 2016) with popular sports in
+the Southeastern Conference (SEC). Because of the popularity of sports on
+campus, and within the wider community, it made choosing sports as the
+games’ themes an easy choice. MSU history was also an integral component
+of the course. Because over half of MSU ’s first-year students come from
+Mississippi and often have deep ties to the university via the vibrant sports
+program, it was important to link MSU and SEC sports to MSU history
+(Wetzel, Kani, and Dale 2017).
+A major component of the class was the Final Capstone Project. This
+project allowed students to synthesize the information literacy skills
+acquired throughout the class with the history of the University in both a
+written and creative format in a group setting. Throughout the discussion
+of the games in this article, references will be made to the Capstone Project
+to share why the game was important to the overall course development
+and facilitation. These activities could be easily adapted by other FYE
+instructors, either over the course of a class or for a one-shot instruc-
+tion session.
+Description of the games
+In preparation for our course, the authors made the conscious choice to
+engage students with the ACRL Framework. The FYE course included a set
+of activities that coincided with each frame at least once throughout the
+course, which allowed students to gain a better understanding of informa-
+tion literacy by the end of the semester. Some activities listed in this article
+could make the argument for multiple frames, but the course tried to focus
+on individual frames to ensure that the frameworks were fully addressed.
+These activities were meant to last 10 –15 minutes and took place at the
+COLLEGE & UNDERGRADUATE LIBRARIES 207
+
+start of a class meeting. Many times, the content of the activity directly
+related to a previous week ’s class subject and was meant to help in the
+facilitation of student recall. In looking at Figure 1 , the ACRL Frameworks
+are not listed in alphabetical order, but rather the order they were used
+throughout the FYE course. As mentioned above, SEC sports are popular
+on campus and are closely related to school spirit and a sense of belonging
+on campus. The content of the course was developed in three stages: first
+around general topics, then development of games, and then finally focus-
+ing on specific sports ’ features to narrow and shape each individual game.
+Choosing the theme of sports allowed the students to engage in a topic
+that is part of the fabric of campus. Some of the games and lessons related
+to the students ’ capstone projects: a project comprising 30% of the stu-
+dents’ grades in which they researched topics related to MSU history and
+submitted a research paper and creative component (e.g. poster, 3D
+printed object).
+Golf
+Golf was chosen because MSU ’s Professional Golfers ’ Association of
+America (PGA) Golf Management Program is the second oldest program
+accredited by the PGA, and the golf program has received several honors
+in its history (Mississippi State University 2018). Since this was the first
+activity of the FYE course, it served as an opportunity to both gauge the
+students’ familiarity with basic library concepts and introduce the ACRL
+“Authority is Constructed and Contextual ” Frame during the activity. This
+activity provided valuable information on the differing levels of library
+knowledge possessed by the students in the class and provided an oppor-
+tunity to adjust upcoming activities to fit the needs of the class.
+To begin the activity, students were divided into three groups, and each
+group was provided with a small whiteboard and marker. The class instruc-
+tors then described a common library term to the students. An example of
+Order of Games MSU Sports Corresponding ACRL Framework 
+1 Golf Authority is Constructed and Contextual
+2 Basketball Scholarship as conversation
+3 Baseball Information Creation as a Process
+4 Track & Field Information has Value
+5 Football Searching as Strategic Exploration
+6 Volleyball Research as Inquiry 
+Figure 1. Coordinating Sports to the ACRL Frameworks.
+208 M. DALE ET AL.
+
+this activity would be to ask, “What is a process by which research is eval-
+uated by experts in the field? ” Each group would confer and write out their
+answer on the whiteboard. Because the related sport was golf, the team
+with the lowest number of points won. To achieve this, the group that gave
+the correct answer first would “win” the hole and the other two teams
+would get a point. Figure 2 is a chart of some general library terminology
+used during the Golf Activity, but additional terminology could be added
+or molded to fit any institutional needs.
+Baseball
+Another sport featured during class was baseball. Baseball was chosen due
+to students ’ familiarity with the sport. Baseball at MSU was founded in
+1885. MSU ’s team has won eleven SEC championships, and they came in
+second at the College World series in 2013. While going over the history of
+MSU, Dudy Noble played a key role. This activity occurred in week four of
+the semester-long course, the week after the focusing on MSU history,
+which was a key part of the course content. By this point in the semester,
+the course had also introduced library terms and discussed different themes
+related to course content. This activity fits the ACRL “Information
+Creation as a Process ” Frame because students would be able to recognize
+that information may be perceived differently based on the format in which
+it is packaged. Students also assessed the fit between an information prod-
+uct creation process and a particular information need.
+Students would soon be splitting into groups to work on a final capstone
+project that used their learned research skills to explore school history
+Answer Question
+Peer-
+review
+What is a process by which research is evaluated by experts in the field?
+Keyword What is a significant or memorable word or term in the title, abstract, or text of 
+an information resource that indicates its subject and is often used as a search 
+term?
+Call 
+numbers
+What are a group of letters and/or numbers that identifies a specific item in a 
+library and provides a way for organizing library holdings?
+Database What is a collection of information stored in an electronic format that can be 
+searched by a computer?
+Citation What is a reference to a book, maga zine or journal article, or other work 
+containing all the information necessary to identify and locate that work?
+Plagiarism What is the act of appropriating the wo rk or ideas of others and presenting it as 
+one’s own?
+Figure 2. Golf activity terminology.
+COLLEGE & UNDERGRADUATE LIBRARIES 209
+
+further, while also engaging with learned information literacy skills. In
+order to gauge recall of the previous week ’s course content, the class was
+split into two groups. One student, the batter, would pick a card from a
+box and have the other students in his or her group guess what was on the
+card. In many ways, this was library Pictionary! The student that guessed
+what was written on the card correctly would then become the next batter
+(drawing student). Each correct guess was a “run.” If no student guessed
+correctly within 30 seconds of when the batter started drawing, it was an
+“out.” A new card was chosen, and the 30 seconds began again. At the end
+of the allotted game time frame, the team with the most “runs” won the
+game. It was important to take time after the game to discuss what was an
+easy “run” and what was a hard “run”/”out” in order to review content
+before moving forward. Figure 3 shares example terms used for this activ-
+ity. Some terms were related to research (e.g. database), while others were
+related to MSU (e.g. Bully). Bully is the MSU Mascot and was discussed in
+the MSU history lesson. “Ulysses S. Grant ” was also used because MSU
+Libraries houses the Ulysses S. Grant Presidential Library.
+Basketball
+One of the primary reason ’s basketball was chosen as a game for the course
+was because of its prominence in MSU history. For instance, “The Game of
+Change” is a reference to a 1963 game when Coach Babe McCarthy and
+the MSU Basketball team snuck out of the state in order to play against
+Loyola (Chicago) in the NCAA Tournament against the wishes of then-
+governor Ross Barnett, who would not allow Mississippi teams to play
+against integrated schools (O ’Neil 2018). The “Game of Change ” was a seg-
+ment of MSU history discussed within the class itself and also a topic that
+a group of students chose to explore for their final capstone project in the
+course. The activity fits the ACRL “Scholarship as Conversation ” Frame
+because students were asked to critically evaluate contributions made by
+others in participatory information environments.
+This activity occurred during week five of the semester-long course, after
+the Research Services Skills Day, which provided students with an oppor-
+tunity to learn more about the research process and the resources available
+to them through the library. The students were given topics and asked to
+Example Terms Used
+Ulysses S. Grant Database
+Bully Citation
+Figure 3. Baseball activity example terms.
+210 M. DALE ET AL.
+
+find scholarly articles on their topic. After finding an article, each team had
+to justify their choice to make a basket (one, two, or three points depend-
+ing on the number of articles they found and could justify as relevant to
+the topic). The team with the most baskets at the end of the game won.
+This game helped with the recall of the previous week ’s course material,
+but also helped to prepare students for the paper and research portion of
+the upcoming group capstone project. By having our students justify the
+reasoning behind choosing their article and finding various perspectives on
+the different topics, they began to understand the value of reading about
+many viewpoints when forming opinions and how to find supporting
+articles. Figure 4 shares a few given topics that students focused on to find
+supporting scholarly articles in order to score baskets for each team.
+Track and field
+Track and field was chosen due to increased interest around campus after
+the women ’s track and field team broke numerous school records in the
+2016–2017 season. For the first time in program history, the women ’s team
+qualified for all three parts of the NCAA Championship (cross country,
+indoor track and field, and outdoor track and field), and several members
+of the women ’s team broke records for high jump, shot put, and weight
+throw, as well as other categories (Mississippi State University Athletics
+2017a, 2017b). Track and field was also a natural choice for a “citation
+relay.” This activity was based around the ACRL “Information has Value ”
+Frame, as it taught students the importance of giving credit to the original
+researchers and respecting original ideas through proper attribution, and
+occurred in week nine. This gave students exposure to citing sources before
+beginning in-depth research for their capstone projects.
+At first, the authors discussed Modern Language Association (MLA) cita-
+tions for books, articles, and newspapers and showed students the citation
+resources available through the library ’s website. Students were provided
+with an MLA practice template to help recognize the parts of the resource
+necessary for creating a citation (author, title, publisher, publication date,
+etc.). Even though the students had varying majors, each would need to
+take a composition course due to curriculum requirements, so this
+Example Topics:
+Capital Punishment
+Income Inequality
+Social Media
+Figure 4. Basketball sample topics.
+COLLEGE & UNDERGRADUATE LIBRARIES 211
+
+assignment would give them an introduction to MLA. To start the activity,
+students were divided into three groups, and each group was given a small
+whiteboard and marker. Students evaluated a variety of materials and had
+to create citations for different formats, including a book, journal article,
+and newspaper article. The first student in each group, as if in a relay race,
+started writing the citation and, if stumped, had to pass the marker to the
+next student. Figure 5 shares two examples of correct MLA citations stu-
+dents needed to produce in order to finish the relay. The first team to fin-
+ish all of their team ’s citations correctly won the game. This helped
+students to recognize the different pieces of a citation and allowed them to
+work together socially as a team to win the game.
+Football
+Football was chosen because of the prominence of football in the SEC. In
+fact, the Davis Wade Football Stadium at MSU is the second oldest
+Division 1 stadium in the United States (Goldberg 2017, par. 7). Many
+schools, especially those in the Power Five or the Group of Five conferen-
+ces, will be able to use this with their students. In addition to learning
+about the research process, the authors also focused on how to use the
+library Web site. The activity fits the ACRL “Searching as Strategic
+Exploration” Frame because students had to use the appropriate search
+tools and strategies to match their information needs, while managing their
+search processes and results effectively. This activity also occurred after the
+Research Services Skills Day.
+This is a team-based activity that can be compared to “research tele-
+phone.” It occurred a little over halfway through the course during week 9.
+Students broke out into two teams that were based on MSU ’s school colors
+(the Maroon Team or the White Team) and then lined up from the front
+of the room to the back of the room. The student in the front of each line
+then would search the library ’s Web site to find an answer to a given ques-
+tion. Students then shared the answers through their teammates, telephone
+style, until it reached the final person in line. That student wrote the
+answer on a portable whiteboard. The first team with the correct answer
+Format Citation
+Book Minter, David L. William Faulkner, His Life      
+     and Work. Baltimore: Johns Hopkins UP,      
+     1997. Print.
+Newspaper Article Adams, Lee. "IHL Board Approves Design for
+     MSU Facility." Bulldog Beat [Starkville]  24 Aug.
+     2011: 9. Print. 
+Figure 5. Track and field sample MLA citations.
+212 M. DALE ET AL.
+
+scored a touchdown (seven points). The team with the most touchdowns at
+the end of the game won. Students really enjoyed this activity and the com-
+petitive nature came out, particularly when asked questions that required
+precise answers, such as call numbers. Figure 6 shares a few examples of
+questions from the game.
+Volleyball
+Volleyball was featured as a sport for our final game due to its popularity
+on campus. This activity is adapted from Todd Heldt ’s( 2017) Discussion
+Activity for Visual Literacy from the ACRL Framework for Information
+Literacy Sandbox. It occurred closer to the end of the semester, during
+week 11, when the students were more established in their outside courses
+and assignments. It also provided a change of pace from previous activities.
+This activity fits the ACRL “Research as Inquiry ” Frame because students
+formulated their own questions and answers based on a reexamination of
+existing, and possibly conflicting, information.
+Students were paired (modeled after Pairs Volleyball) and asked to dis-
+cuss the aspects of visual literacy as they progressed through the activity.
+As a class, the students were shown three commercials on YouTube to get
+them thinking about how they process visual information. After each indi-
+vidual commercial, students answered three questions about what they had
+just watched. Students were then asked to develop one question for their
+team to answer. Figure 7 shows a table of the three questions all teams
+answered; the fourth question varied for each pair and is not included.
+After discussing questions and answers with their paired partner after each
+commercial, partners shared their answers with the class.
+Here’s how the activity was structured: First, students watched a sixty-
+second promotional commercial for MSU. Since these were all MSU
+students, the authors thought this would be a good starting point. Then,
+Question Answer
+What is the call number for Bully is Our Mascot? GV958.M577 
+W45 2013
+When is the library open on Sunday, October 15th? 1 p.m. – 1:45 
+a.m.
+What database starts with a K on the MSU Libraries website? Kanopy
+Who’s the author of the Starkville Daily News September 17th  
+article, “From the Sideline.” (Use Access World News Research 
+Collection Database)
+Joel Coleman
+Figure 6. Football sample questions.
+COLLEGE & UNDERGRADUATE LIBRARIES 213
+
+the class watched Eash ’s( 2014) three-minute video. This is a Generic
+Brand Video, by Dissolve recommended by Heldt from his activity. Finally,
+the class watched a sixty-second promotional commercial for The
+University of Mississippi, an in-state rival of MSU. This activity made the
+students think critically and evaluate the elements of each of these videos
+for application in their own lives.
+Assessment
+The instructors used various methods of assessment in the course. Self-
+assessment was performed by annotating the syllabus with notes and sug-
+gestions based on observations of student engagement. After each class, the
+instructors would meet and discuss the in-class activities and lessons. First,
+there was a review of general observations of how the in-class activity
+went. This included looking at questions or game tasks, the students ’
+apparent enjoyment of the activity, and student questions during and after
+the activity. Many times, a note was made to restructure an activity/ques-
+tion based on student feedback. These notes were used to adjust and
+update activities for later semesters.
+Additionally, students took a pretest, labeled as Appendix A, on the first day
+of class and post-test, labeled as Appendix B, on the last day of class to gauge
+student recall of information covered in the course. The average pretest score
+was 16.6/25 (66.4%), while the average post-test score was 21.08/25 (84.31%).
+This indicates a marked improvement in the students ’ understanding of the
+material covered in the FYE course. The pretest included a series of ethno-
+graphic questions that were not duplicated on the post-test in order to allow us
+to gain a better understanding of the class population and their background.
+Conclusion
+Overall, the use of game-based learning, the borrowing of certain gaming
+principles and applying them to real-life settings to engage users (Trybus
+2015) throughout the course gave the facilitators the opportunity to scale
+Questions each pair answered after viewing a video
+1. Name one specific image in the commercial. What does it make you think of?
+2. What emotional response does the commercial evoke in you personally?
+3. Do you believe that this was the intended response?
+Figure 7. Volleyball questions.
+214 M. DALE ET AL.
+
+information literacy in a way that gradually introduced concepts to first-
+year students and that provided many opportunities for high-impact
+learning. According to Kuh ( 2008, par. 2), “The highest-quality first-year
+experiences place a strong emphasis on critical inquiry, frequent writing,
+information literacy, collaborative learning, and other skills that develop
+students’ intellectual and practical competencies. ” By introducing skills dur-
+ing one class session and then using those learned skills in a game the fol-
+lowing week, students scaffolded their information literacy learning
+through fun and educational activities.
+Students gave encouraging feedback to the instructors throughout the
+semester, as well as after the conclusion of the class. In addition to this anec-
+dotal evidence of success, student evaluations for the course were overwhelm-
+ingly positive. Thirteen of the fifteen students filled out evaluations, with an
+average rating of 4.5 out of 5. Because of this, the FYE course was taught
+again in the Fall 2018 semester. Although the questions will be updated, the
+instructors plan to use the same games in the upcoming semester. By using
+these frameworks in a new, exciting way, the instructors hope to not only
+expand students’ library skills, but also to reinforce information literacy.
+Disclosure statement
+No potential conflict of interest was reported by the authors.
+Notes on Contributors
+Melody Dale is an Associate Professor/Education and Business Librarian at Mississippi
+State University Libraries. She received her BA in English from Mississippi State University
+and her Master of Library and Information Science (MLIS) from the University of
+Southern Mississippi. Her research interests include open access, information literacy, and
+the academic library ’s role in first year experience.
+Denise A. Wetzel is a STEM Research & Learning Librarian at Florida State University
+Libraries. She holds a B.H. in Interdisciplinary Studies from the Pennsylvania State
+University and a Masters in Library and Information Studies from the University of
+Alabama. Her research interests include undergraduate information literacy, patent search-
+ing in STEM, terminology usage disparities by researchers across STEM disciplines, and
+meteorology resources and their use.
+Justin Kani is a business and public and environmental affairs librarian at IUPUI. His
+research interest includes first year experience, information literacy, and open education.
+ORCID
+Melody Dale http://orcid.org/0000-0002-2801-2324
+Denise Wetzel http://orcid.org/0000-0002-5332-2287
+Justin Kani http://orcid.org/0000-0002-9119-997X
+COLLEGE & UNDERGRADUATE LIBRARIES 215
+
+References
+Association of College and Research Libraries (ACRL). 2016. “Framework for Information
+Literacy for Higher Education. ” Accessed 26 July 2018. www.ala.org/acrl/standards/
+ilframework.
+Barab, Sasha, Patrick Pettyjohn, Melissa Gresalfi, Charlene Volk, and Maria Solomou. 2012.
+“Game-Based Curriculum and Transformational Play: Designing to Meaningfully
+Positioning Person, Content, and Context. ” Computers & Education 58 (1):518 –533. doi:
+10.1016/j.compedu.2011.08.001.
+Boff, Colleen, and Kristin Johnson. 2002. “The Library and First-Year Experience Courses:
+A Nationwide Study. ” Reference Services Review 30 (4):277 –287. doi: 10.1108/
+00907320210451268.
+Dickey, Michele D. 2005. “Engaging by Design: How Engagement Strategies in Popular
+Computer and Video Games Can Inform Instructional Design. ” Educational Technology
+Research and Development 53 (2):67 –83. doi: 10.1007/BF02504866.
+Dixon, Jennifer. 2017.“First Impressions: LJ’sF i r s tY e a rE x p e r i e n c eS u r v e y .” Accessed April 13, 2017.
+https://www.libraryjournal.com/?detailStory=first-impressions-ljs-first-year-experience-survey.
+Eash, Kendra. 2014. “This Is a Generic Brand Video, by Dissolve. ” Accessed March 21,
+2014. YouTube Video, 2:49. https://youtu.be/2YBtspm8j8M.
+Freeman, Tierra M., Lynley H. Anderman, and Jane M. Jensen. 2007. “Sense of Belonging
+in College Freshmen at the Classroom and Campus Levels. ” The Journal of Experimental
+Education 75 (3):203 –220. doi: 10.3200/JEXE.75.3.203-220.
+Goldberg, Jeff. 2017. “Five Oldest NCAA Division I FBS Stadiums. ” https://footballstadium-
+digest.com/2017/05/five-oldest-ncaa-division-i-fbs-stadiums/.
+Heldt, Todd. 2017. “Discussion Activity for Visual Literacy, ” ACRL Framework for
+Information Literacy Sandbox. Accessed July 13, 2017. http://sandbox.acrl.org/library-col-
+lection/discussion-activity-visual-literacy.
+Hurford, David P., William A., Ivy, Bobby Winters, and Heather Eckstein. 2017. “Examination
+of the Variables That Predict Freshman Retention.” Midwest Quarterly 58 (3):302–317.
+Library Journal. 2017. “First Year Experience Survey Information Literacy in Higher
+Education 2017. ” Accessed 24 July 2018. https://s3.amazonaws.com/WebVault/research/
+LJ_FirstYearExperienceSurvey_Mar2017.pdf
+Knapp, Karl. March 2014. “Gamification: Separating Fact from Fiction. ” Chief Learning
+Officer 13 (3):42 –45:52. www.CLOmedia.com.
+Kuh, George D. 2008. “High-Impact Educational Practices: What They Are, Who Has
+Access to Them, and Why They Matter. ” High-Impact Educational Practices. Accessed
+23 June 2018. https://www.aacu.org/leap/hips.
+Kuh, George D., and Robert M. Gonyea. 2003. “The Role of Academic Library in
+Promoting Student Engagement in Learning. ” College & Research Libraries 62 (4):
+256–282. doi: 10.5860/crl.64.4.256.
+Miller, John W., and Sally S. Lesik. 2014. “College Persistence over Time and Participation
+in a First-Year Seminar. ” Journal of College Student Retention: Research, Theory &
+Practice 16 (3):373 –390. doi: 10.2190/CS.16.3.d.
+Mississippi State University. 2018. MSU Golf Course: History . Accessed 16 July 2018.
+https://www.golf.msstate.edu/golf/history/
+Mississippi State University Athletics. 2017a. Women End Season with Highest Overall
+Ranking in Program History . Accessed 16 July 2018. http://hailstate.com/news/2017/6/13/
+track-field-women-end-season-with-highest-overall-ranking-in-program-history.aspx?path=
+track
+216 M. DALE ET AL.
+
+Mississippi State University Athletics. 2017b. Women’s Track & Field Earns Highest
+Ranking Since 2015 . Accessed 16 July 2018. http://hailstate.com/news/2017/2/13/track-
+field-bulldogs-ranked-inside-ustfccca-top-25-for-first-time-since.aspx?path=track
+O’Neil, Dana. 2018. Game Of Change Cannot Be Forgotten. ESPN.Com. Accessed 16 July 2018.
+http://www.espn.com/mens-college-basketball/story/_/id/8741183/game-change-mississippi-state-
+loyola-cannot-forgotten-college-basketball
+Radunzel, Justine. 2016. “Using Incoming Student Information to Identify Students at-Risk
+of Not Returning to Their Initial Institution in Year Two. ” ACT Working Paper 2016
+(4):1–46. https://eric.ed.gov/?id=ED573779.
+Trybus, Jessica. 2015. Game-Based Learning: What it is, Why it Works, and Where it ’s
+Going. New York: New Media Institute.
+Wetzel, Denise, Justin Kani, and Melody Dale. 2017. “Envisioning the Library-Centric First
+Year Experience: A Case Study about Mississippi State University Libraries ’ Course
+Proposal Process. ” Internet Reference Services Quarterly 22 (2 –3):73–81. doi: 10.1080/
+10875301.2017.1379455.
+Wilson, Scott Neal, Caroline E. Engler, Jessica E. Black, Derik K. Yager-Elorriaga,
+William Michael Thompson, Andrae McConnell, Javier Elizondo Cecena, Ryan Ralston,
+and Robert A. Terry. 2017. “Game-Based Learning and Information Literacy: A
+Randomized Controlled Trial to Determine the Efficacy of Two Information Literacy
+Learning Experiences. ” International Journal of Game-Based Learning 7 (4):1 –21. doi: 10.
+4018/IJGBL.2017100101.
+Wu, Jianhua, Xue Li, and Xiuling He. 2015. “The Development of Story and Learning
+Driven by Assessment in Information Literacy Educational Game Wisdom Town. ” Paper
+presented at the 2015 International Conference of Educational Innovation through
+Technology, EITT, 2015: 68 –71. doi: 10.1109/EITT.2015.21.
+Appendix A
+Pretest
+1. Gauge Info. Literacy (5)
+a. From the list of items below, choose those you can find at Mississippi State
+University Libraries.
+i. DVDs
+ii. Books
+iii. Bound Journals
+iv. Newspapers
+v. Current Journals
+vi. Government Documents
+vii. Maps
+viii. Yearbooks
+ix. Clothing
+x. 9-piece screwdriver set
+b. From the list below, choose all the ways to ask for help at MSU Libraries.
+i. Chat
+ii. In-person
+iii. Phone
+iv. Text
+v. Consultation
+vi. Email
+COLLEGE & UNDERGRADUATE LIBRARIES 217
+
+vii. Twitter
+viii. Facebook
+ix. Sleep
+c. There is a link to the MSU Libraries homepage on the main MSU page.
+i. True
+ii. False
+d. What type of call numbers does MSU Libraries use?
+i. Dewey Decimal Classification System
+ii. Library of Congress Classification System
+e. How long can undergraduate students check out a library book?
+i. 1 day
+ii. 1 week
+iii. 28 days
+iv. 28 weeks
+v. forever
+2. Ethnographic questions (6)
+a. What type of school did you previously attend?
+i. Private School
+ii. Public School
+iii. Homeschool
+iv. Transfer Student
+v. Other
+b. Describe the library at your previous school?
+i. open-ended responses
+c. What do you think libraries are for?
+i. open-ended responses
+d. How often did you visit the library before coming to MSU?
+i. Never
+ii. 1 –2 times
+iii. 3 –5 times
+iv. 6 –10 times
+v. 11 or more times
+e. What expectations do you have for MSU Libraries?
+i. open-ended responses
+f. What do you want to learn about MSU Libraries?
+i. open-ended responses
+3. Knowledge of MSU history (5)
+a. In what year was Mississippi State University established?
+i. 1860
+ii. 1878
+iii. 1902
+iv. 1912
+b. What was notable about the “Game of Change” between MSU and Loyola University?
+i. open-ended responses
+c. What is the name of MSU ’s fight song?
+i. True Maroon
+ii. Hail State
+iii. Maroon and White
+iv. Bulldogs Fight
+218 M. DALE ET AL.
+
+d. Who was the first president of MSU?
+i. Stephen D. Lee
+ii. John K. Bettersworth
+iii. Mark Keenum
+iv. Robert E. Lee
+e. What was the first name of MSU when it was established?
+i. Mississippi State University
+ii. The Agricultural and Mechanical College of the State of Mississippi
+iii. Mississippi State College
+iv. Mississippi Farming College
+Appendix B
+Post-Test
+1. Gauge Info. Literacy (5)
+a. From the list of items below, choose those you can find at Mississippi State
+University Libraries.
+i. DVDs
+ii. Books
+iii. Bound Journals
+iv. Newspapers
+v. Current Journals
+vi. Government Documents
+vii. Maps
+viii. Yearbooks
+ix. Clothing
+x. 9-piece screwdriver set
+b. From the list below, choose all the ways to ask for help at MSU Libraries.
+i. Chat
+ii. In-person
+iii. Phone
+iv. Text
+v. Consultation
+vi. Email
+vii. Twitter
+viii. Facebook
+ix. Sleep
+c. There is a link to the MSU Libraries homepage on the main MSU page.
+i. True
+ii. False
+d. What type of call numbers does MSU Libraries use?
+i. Dewey Decimal Classification System
+ii. Library of Congress Classification System
+e. How long can undergraduate students check out a library book?
+i. 1 day
+ii. 1 week
+iii. 28 days
+iv. 28 weeks
+v. forever
+COLLEGE & UNDERGRADUATE LIBRARIES 219
+
+2. Knowledge of MSU history (5)
+a. In what year was Mississippi State University established?
+i. 1860
+ii. 1878
+iii. 1902
+iv. 1912
+b. What was notable about the “Game of Change ” between Mississippi State University
+and Loyola University?
+i. open-ended responses
+c. What is the name of MSU ’s fight song
+i. True Maroon
+ii. Hail State
+iii. Maroon and White
+iv. Bulldogs Fight
+d. Who was the first president of MSU?
+i. Stephen D. Lee
+ii. John K. Bettersworth
+iii. Mark Keenum
+iv. Robert E. Lee
+e. What was the first name of MSU when it was established?
+i. Mississippi State University
+ii. The Agricultural and Mechanical college of the State of Mississippi
+iii. Mississippi State College
+iv. Mississippi Farming College
+3. Ethnographic (2)
+a. What do you think libraries are for?
+i. open-ended responses
+b. What did you learn about MSU Libraries?
+i. open-ended responses
+220 M. DALE ET AL.

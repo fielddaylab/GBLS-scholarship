@@ -1,0 +1,1065 @@
+The Effects of Incorporating an Electronic Book into Digital Game-Based
+Learning: A Prior Knowledge Perspective
+Sherry Y. Chen a,b and Tzu-Chun Hsiao a
+aGraduate Institute of Network Learning Technology, Taoyuan, Taiwan; bResearch Center for Science and Technology for Learning, National
+Central University, Taoyuan, Taiwan
+ABSTRACT
+Digital game-based learning (DGBL) and electronic books (E-books) can provide students with dif-
+ferent benefits. Accordingly, one aim of this study was to incorporate an E-book into DGBL to
+develop a Digital Entertaining English Learning (DEEL). However, individual differences exist
+among learners, especially prior knowledge. To this end, the other aim of this study was to pro-
+vide a complete understanding of the effects of prior knowledge on student learning in the con-
+text of DEEL. Hence, we conducted empirical investigation, where learners ’ reactions to the DEEL
+were analyzed with quantitative methods and the lag sequential analyses. An independent vari-
+able was prior knowledge while dependent variables were test performance, task performance
+and learning behavior. Regardless of test performance or task performance, results indicated that
+high prior knowledge learners (HPK) performed better than low prior knowledge learners (LPK).
+Regarding learning behavior, LPK more frequently used the grammar E-book than HPK, especially
+pictorial illustration. Additionally, LPK moved between the text description and pictorial illustration
+with a bidirectional approach while HPK viewed the text description and pictorial illustration with
+a unidirectional approach. Based on these findings, we developed a framework, which can be
+applied to personalize the DEEL so that learners ’ learning experience can be improved.
+KEYWORDS
+Electronic books;
+game-based learning;
+prior knowledge
+1. Introduction
+Digital game-based learning (DGBL) includes various game
+elements (Shang et al., 2019), such as competition, feedback,
+and rules, which can provide learners with a joyful experi-
+ence (Chen & Chang, 2020). However, some learners may
+need detailed guidance during their learning process
+(Henderson et al., 2019). The lack of detailed guidance in
+DGBL may make them have low interests and participation
+(Hsu et al., 2017). To address this issue, there is a need to
+use an effective tool to offer detailed guidance in the context
+of DGBL. On the other hand, Electronic books (E-books),
+which can deliver lots of feedback (Stone & Baker-Eveleth,
+2013), can supply such detailed guidance. Moreover, E-
+books can include a variety of mechanisms, such as annota-
+tions, hyperlinks, and bookmarks, so that learners can have
+interactive engagement (Jou et al., 2016).
+In brief, both DGBL and E-books are useful digital learn-
+ing tools (Wang, 2020) but few works integrated these two
+useful tools together. To this end, this study incorporated an
+E-book into DGBL. More specifically, we developed a
+Digital Entertaining English Learning (DEEL), where learn-
+ers could obtain detailed guidance via the E-book in the
+context of DGBL. Nevertheless, diversities exist among
+learners. Thus, individual differences also need to be consid-
+ered. Among a variety of individual differences, previous
+studies indicated that prior knowledge could be an essential
+factor of how students learn in a course (eg, Brod, 2021).
+However, most of such previous studies mainly considered
+independent learning environments. In other words, they
+might not take into account integrative learning environ-
+ments. In particular, such studies possibly ignore how prior
+knowledge affects learners ’ reactions to the integration of
+DGBL and E-books. In consequence, the aim of this study
+was two-folded. One aim was to develop the DEEL, where
+an E-book and DGBL were integrated together. The other
+aim was to provide a complete understanding of the effects
+of prior knowledge on student learning in the context of
+DEEL. To provide such a complete understanding, we con-
+ducted an empirical study, where five research questions
+were examined:
+1. How prior knowledge affects students ’ test performance
+in the DEEL context?
+2. How prior knowledge affects students ’ task performance
+in the DEEL context?
+3. How prior knowledge affects students ’ learning behavior
+in the DEEL context?
+4. How students ’ learning behavior is associated with their
+test performance in the DEEL context?
+5. How students ’ learning behavior is associated with their
+task performance in the DEEL context?
+CONTACT Sherry Y. Chen sherry@cl.ncu.edu.tw Graduate Institute of Network Learning Technology, Taoyuan, Taiwan
+/C223 2023 Taylor & Francis Group, LLC
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION
+2024, VOL. 40, NO. 19, 6015 –6026
+https://doi.org/10.1080/10447318.2023.2247595
+
+2. Theoretical background
+On the basis of the aforementioned aims, this study involved
+three main topics, ie, DGBL, E-books, and prior knowledge.
+Accordingly, we conducted a literature search using a snow-
+balling approach to identify currently available studies on
+these three topics. Subsequently, two criteria were applied to
+select studies, ie, language and timeline. Regarding language,
+our selection was limited to studies presented in English,
+which is an international language. Regarding the timeline,
+studies from 2000 to 2022 were selected to keep pace with
+current trends. We then moved to use studies selected based
+on these two criteria to build theoretical background, which
+is described below.
+2.1. Digital game-based learning
+DGBL refers to educational games, where learning materials
+and digital games were loosely or tightly integrated together
+(Prensky, 2001). Previous research found that DGBL could
+enhance students ’ learning motivation. For example, Wang
+and Khambari ( 2020) developed a game-based AR learning
+model (GBARLM) for university students in China and
+investigated how the GBARLM affected students to learn the
+construction of English sentences. The results revealed that
+the GBARLM not only enhanced students ’ learning motiv-
+ation but also reduced their pressure. Thereafter, Khalilian
+et al. ( 2021) employed a Kahoot DGBL application to help
+Mashhad’s female students learn English grammar. The
+results showed that their learning motivation was signifi-
+cantly enhanced via this DGBL application. Additionally,
+Hao and Lee ( 2021) investigated the influences of digital
+games on English learning. Their results showed that stu-
+dents with digital games demonstrated significantly higher
+learning motivation than those with traditional instruction.
+In addition to learning motivation, DGBL can also
+improve students ’ learning performance. For instance,
+Khowaja and Salim ( 2019) used a serious game to help
+Children with Autism to learn vocabulary and they found
+that these children made great improvement after using the
+serious game. Thereafter, Lin et al. ( 2020) not only proposed
+a contextual GBL approach for college students in an
+English grammar course but also investigated the effects of
+such an approach on students ’ learning performance. The
+results revealed that students with a contextual game-based
+learning approach performed better than those with a trad-
+itional technology-assisted learning approach. Furthermore,
+Sermsook et al. ( 2020) developed an error self-correcting
+game to help Thai students revise the errors of English sen-
+tences in a writing course. The results indicated that the
+error self-correcting game could facilitate students to revise
+errors in written English sentences by themselves. Shi et al.
+(2022) designed an intrinsic integration educational game to
+help students gain the knowledge of quadratic functions.
+The results indicated that students could make significant
+improvement via the intrinsic integration educational game.
+The aforementioned studies suggested that DGBL is useful
+to enhance student learning. However, detailed guidance
+may be necessary for some learners and such guidance can
+be delivered via E-books.
+2.2. Electronic books
+E-books, which refer to the digital versions of books with
+educational purposes, contain textual and graphical descrip-
+tion or both (Adeyinka et al., 2018). In addition, readers are
+provided with text navigation and ease of reading
+(Almekhlafi, 2021) so E-books are popular with students.
+Owing to such popularity, E-books have been applied to
+support English learning. For example, Hsieh and Huang
+(2020) used E-books to help students learn English
+listening. They found that E-books were helpful to improve
+students’ English listening, especially low-ability learners.
+Subsequently, Chen et al. ( 2023) compiled 53 empirical stud-
+ies on the application of E-books in English learning, and
+the results showed that more than 50% of these studies
+found that E-books had positive impacts on English learn-
+ing. Meanwhile, Kaban ( 2021) investigated the effects of an
+E-book on English reading in a secondary school. The
+results showed that E-books could not only result in high
+reading comprehension levels, but also make them have
+positive reading attitude.
+The aforementioned studies demonstrated that E-books
+could effectively facilitate students to learn English. Thus,
+this study used an E-book to present detailed guidance in
+the context of DGBL. In other words, the E-book and
+DGBL were integrated together. Such integration presented
+a variety of elements. On the other hand, learners also have
+various characteristics and background (Chen & Macredie,
+2010). In consequence, there is a need to take into account
+individual differences.
+2.3. Prior knowledge
+Among various individual differences, prior knowledge has
+considerable impacts on student learning, including learning
+performance and learning behavior. Regarding learning per-
+formance, Yang and Quadir ( 2018) developed an
+MMORPG-based educational game for elementary students
+and investigated how prior knowledge affected students ’
+learning performance. The results showed that students with
+high prior knowledge (HPK) significantly performed better
+than those with low prior knowledge (LPK). Similar results
+were also found in Yang et al. ( 2018), which examined
+whether students ’ prior knowledge affected their learning
+performance in the context of Self-Regulated Learning. The
+results showed that HPK had higher post-test scores than
+LPK. Thereafter, Zambrano et al. ( 2019) examined whether
+students’ prior knowledge affected their learning perform-
+ance on individual learning and collaborative learning. The
+results indicated that HPK performed better than LPK,
+regardless of individual learning and collaborative learning.
+Regarding learning behavior, Li ( 2019) used video lec-
+tures to examine how prior knowledge affected students ’
+behavior and attitudes in a computer science course. The
+results indicated that HPK not only had a higher frequency
+6016 S. Y. CHEN AND T.-C. HSIAO
+
+of viewing strategies but also had a more positive attitude
+for watching the video lectures than LPK. Additionally,
+Tahir et al. ( 2021) developed an Intelligent Tutoring System
+and investigated the causal effects of gamification on stu-
+dents’ learning outcomes. The results showed that HPK
+spent more time on problem-solving than LPK. Recently,
+Wang et al. ( 2022) investigated learners ’ visual behavior
+with eye tracking in a physics game on Newtonian mechan-
+ics. Their results indicated that HPK made relatively high
+transactions between the physics representations AOI and
+the motion map AOI. In other words, prior knowledge
+greatly affected learners ’ visual processing of the game stim-
+uli. To sum up, the aforementioned research demonstrated
+that prior knowledge had great effects. Nevertheless, such
+research might neglect the effects of prior knowledge on
+learners’ reactions to the integration of DGBL and an E-
+book. Therefore, we conducted empirical investigation,
+where learners ’ reactions to the integration of DGBL and an
+E-book were examined from a prior knowledge perspective.
+3. Digital entertaining English learning
+English grammar plays an important role in the develop-
+ment of learners ’ English professional proficiency (Zhou,
+2018). Nonetheless, learning English grammar is difficult,
+especially for non-native English learners (Mirazna &
+Hikmah, 2019). To address this issue, the DEEL was devel-
+oped to facilitate students to gain an understandings of
+English grammar.
+The learning philosophy of the DEEL was task-based
+learning, where learners acquired the knowledge of a target
+language by undertaking various tasks (Richards and
+Rodgers, 2001). To achieve task-based learning, the DEEL
+consisted of four components, ie, Bingo Game, Grammar E-
+book, Scaffolding Hints, and Supportive Mechanisms. More
+specifically, learners attained the knowledge of English
+grammar via performing tasks presented in the Bingo Game.
+When they performed the tasks, they could actively seek
+additional guidance from the Grammar E-book, Scaffolding
+Hints and Supportive Mechanisms. The details of each com-
+ponent are described below.
+/C15 Bingo Game : Learners were provided with a 6 /C36 Bingo
+board ( Figure 1 ), where they needed to fill in 36 blanks
+with words recommended by the DEEL according to
+English grammatical rules. These 36 blanks were split
+into four tasks, in each of which a one-paragraph aca-
+demic writing was presented. Each paragraph included
+nine ordinary blanks ( Figure 2 ), each of which cost 20
+points. After they filled in one ordinary blank, they could
+get an “X” or “O” for a wrong answer or a right answer,
+respectively. In addition to the ordinary blanks, there
+was an additional bonus blank. When they gave the right
+answer for the bonus blank, they could have one add-
+itional chance to transform an “X” to an “O” on the
+Bingo board. When they achieved six “Os” in a row, they
+could obtain one Bingo point.
+/C15 Grammar E-Book : When learners played the Bingo game,
+they could seek detailed guidance from the grammar E-
+book. There were 27 chapters, each of which presented
+detailed explanations for the concepts of English gram-
+mar ( Figure 3 ). As suggested by the Dual-Code Theory
+(Clark & Paivio, 1991), where learners were relatively
+easy to recall relevant information via both verbal and
+visual channels (Bruny /C19e et al., 2008), the detailed explan-
+ations consisted of both text description and pictorial
+illustration ( Figure 4 ). Furthermore, example sentences
+were provided to assist learners to comprehend the con-
+cepts of English grammar, and chapters related to each
+task were highlighted so that learners could find relevant
+information effectively. It is worth noting that finding
+relevant information with one chapter of the grammar E-
+book cost five points. By doing so, the reliance of the
+grammar E-book could be minimized.
+/C15 Scaffolding Hints: The DEEL also provided learners with
+a variety of scaffolding hints during the process of play-
+ing the Bingo game. More specifically, there were the
+Chinese hint, brief grammar hint and detailed grammar
+Figure 1. Bingo game (1).
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION 6017
+
+hint. These three hints could not only help learners
+gain knowledge of English grammar but also decrease
+their frustration. As shown in Table 1 , these hints
+served different purposes and cost different points so
+that learners could not rely on scaffolding hints too
+much ( Table 1 ).
+/C15 Supportive Mechanism s: The DEEL also offered several
+supportive mechanisms, which could help learners mod-
+ify and check answers or make re-selection when they
+played the Bingo game. Furthermore, learners could
+check how many points each scaffolding hint cost via
+the assessment criteria. These supportive mechanisms
+did not cost any points, which, in turn, learners could
+play the Bingo game smoothly. Additionally, learners
+could be motivated to learn continually via instant
+feedback (Wu, 2020). Thus, the score that each learner
+obtained was displayed in the upper right of the Bingo
+game.
+4. Methodology design
+4.1. Participants
+A quasi-experimental design was adopted in this study,
+where a convenience sampling method was employed. More
+specifically, participants were selected from postgraduate stu-
+dents who studied in a university in northern Taiwan. Only
+those postgraduate students who took part in the entire
+experimental procedure were included in this study, result-
+ing in 58 participants (32 males and 26 girls, aged from 24
+to 40). They all possessed general English knowledge and
+basic abilities of using a tablet computer. Therefore, they
+could smoothly interact with the DEEL.
+4.2. Pre-test and post-test
+A pre-test and post-test were used to identify learners ’ test
+performance. More specifically, the pre-test was employed to
+Figure 3. Grammar E-book (1).
+Figure 2. Bingo game (2).
+6018 S. Y. CHEN AND T.-C. HSIAO
+
+measure learners ’ preliminary understandings of English
+grammar while the post-test was applied to assess the know-
+ledge that they acquired from the DEEL. Both tests were
+designed by professional English teachers.
+The pre-test and the post-test shared a similar format, ie,
+error correction. More specifically, each question presented
+one English sentence, which had two English grammatical
+errors. In total, there were 25 questions. Accordingly, each
+error cost two points and each question cost four points. In
+other words, the perfect score of the pre-test or the post-test
+was 100 points. On the other hand, sentences presented in
+the pre-test differed from those in the pre-test though the
+scope of both tests was limited to the concepts of English
+grammar used for academic papers in the areas of science
+and technology. Based on Cronbach ’s alpha, the reliability of
+the pre-test was 0.82, which showed good reliability, and it
+was 0.80 for the post-test, which also demonstrated good
+reliability.
+4.3. Experimental procedures
+In the first week, the pre-test was administered (30 min) so
+that learners ’ preliminary understandings of English gram-
+mar could be measured. Thereafter, instructions on how to
+interact with the DEEL were given for 10 min approxi-
+mately. In each of the subsequent three weeks, they had to
+undertake four tasks with the DEEL within 100 min. During
+the process of undertaking tasks, each learner was equipped
+with a tablet computer and his/her interaction with the
+DEEL was recorded in a log file. In the fifth week, learners
+spent 30 min for taking the post-test, which was employed
+to assess how much they had learned from the DEEL.
+4.4. Data analyses
+The independent variable in this study was learners ’ prior
+knowledge while the dependent variables were learners ’ test
+performance, task performance, and learning behavior. Test
+performance was evaluated according to the pre-test scores,
+post-test scores and gaining scores (score differences
+between the post-test scores and pre-test scores). Task per-
+formance was assessed based on the effectiveness of learners ’
+interaction with the DEEL, including the task scores, task
+time, and hint scores. Task scores pertained to scores that
+learners obtained during the processing of undertaking tasks
+with the DEEL. Task time was measured on the basis of
+time that learners spent for completing the tasks. Hint
+scores were calculated based on score differences between
+the original hint scores (ie, 5000 points) and scores deducted
+for the use of hints. On the other hand, learning behavior
+was analyzed based on the frequencies and sequences of
+using the grammar E-book, scaffolding hints and supportive
+mechanisms.
+Data analyses covered two aspects: quantitative analyses
+and lag sequential analyses.
+/C15 Quantitative Analysis: This study employed three quan-
+titative analysis methods. One was an independent t-test,
+which was conducted to measure the differences of test
+performance between HPK and LPK. Furthermore, the
+independent t-test was also undertaken to measure the
+differences of usage frequencies between HPK and LPK,
+in terms of the grammar E-book and various scaffolding
+hints. This was due to the fact that the independent t-
+test was applicable to compare the mean values of two
+independent samples (Choi et al., 2016). Another one
+Figure 4. Grammar E-book (2).
+Table 1. Scaffolding hints.
+Hints Purposes Points
+Chinese hint To display the Chinese translation of English Vocabulary presented in the paragraph 1
+Brief Grammar hint To give short explanations for the concept of English grammar addressed in each paragraph 3
+Detailed Grammar hint To give detailed explanation for the concept of English grammar addressed in each paragraph 5
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION 6019
+
+was a paired sample t-test, which was applied to measure
+differences between the pre-test scores and post-test
+scores, regardless of HPK or LPK. The other one was
+Pearson’s correlation, which was used to analyze whether
+significant relationships existed between test performan-
+ce/task performance and their learning behavior.
+Descriptive statistical analysis included the calculation of
+mean values and standard deviations (SDs).
+/C15 Lag Sequential Analyses (LSA): The fundamental ration-
+ale of the LSA is to code learners ’ behavior according to
+their chronological order (Bakeman & Gottman, 1997),
+which can facilitate to discover hidden relationships
+between each behavior sequence. Accordingly, the LSA
+was applied to analyze the learning behavior of learners
+recorded in the log files. Firstly, each behavior collected
+in the log files was defined based on a coding scheme.
+Subsequently, the frequency of each behavior sequence
+was calculated by the GSEQ5 software. Finally, the Z-
+score value of each behavioral category was calculated
+according to the results of the frequency transition. More
+specifically, the Z-score value which was greater than
+þ1.96 revealed that such a behavior sequence was signifi-
+cant (p < .05). Lastly, behavioral transition diagrams
+were employed to illustrate how prior knowledge affected
+learners’ learning behavior.
+5. Results and discussions
+Learners were classified as HPK and LPK based on the
+median of their academic scores obtained from the course
+of Academic English because the median could reduce the
+effects of extreme values. Learners who possessed the scores
+above the median were assigned to HPK while learners who
+possessed the scores below the median were allotted to LPK.
+According to these criteria, there were 30 HPK and 28 LPK.
+On the other hand, the following subsections present the
+reactions of HPK and LPK to the DEEL based on research
+questions listed in Section 1 (Figure 5 ).
+5.1. Test performance
+5.1.1. HPK vs. LPK
+The results from the independent t-test showed that HPK
+significantly performed better than LPK, regardless of the
+pre-test scores or post-test scores ( Table 2 ). On the other
+hand, the result from the independent t-test indicated that
+HPK and LPK obtained similar gaining scores. In other
+words, HPK and LPK made similar improvement.
+In spite of making similar improvement, the post-test
+scores of LPK were not as high as those of HPK. This might
+be because that HPK had better English abilities to absorb
+new knowledge (Arslan-Ari, 2018). Therefore, they could
+obtain high scores from the post-test. In contrast, LPK had
+relatively low English prior knowledge so their post-test
+scores were rather low.
+5.1.2. Pre-test vs. post-test
+The result from the paired sample t test indicated that there
+was a significant difference for HPK but no significant dif-
+ference was observed for LPK. As shown in Table 3 , a high
+SD was found for the post-test scores of LPK. In other
+words, there was a relatively large variability in the post-test
+scores of LPK. Thus, it could be inferred that the DEEL
+Figure 5. Relationships between result sections and research questions.
+Table 2. Test Performance of HPK and LPK.
+PK Mean SD T p
+Pre-test Scores HPK 73.20 10.16 8.649 /C3/C3/C3 0.001
+LPK 48.33 4.56
+Post-test Scores HPK 84.47 14.44 3.761 /C3/C3 0.003
+LPK 57.33 23.56
+Gaining Scores HPK 11.27 8.17 0.241 0.813
+LPK 9.00 2.71
+/C3/C3p < 0.01.
+/C3/C3/C3p < 0.001.
+6020 S. Y. CHEN AND T.-C. HSIAO
+
+could be advantageous to HPK but not all of LPK could
+benefit from the DEEL.
+5.2. Task performance
+The results from the independent t test showed that HPK
+showed better task performance than LPK, regardless of task
+scores, task time, or hint scores ( Table 4 ). These findings
+implied that high English preliminary understandings could
+not only make HPK perform better than LPK (Yang &
+Quadir, 2018) but also enable them to complete the tasks
+effectively. Such high English preliminary understandings
+also facilitated HPK not to depend on the hints too much
+so their hint scores were relatively high.
+5.3. Learning behavior
+5.3.1. Behavior frequencies
+As shown in Table 5 , no significant differences were found
+for the Chinese hint, brief grammar hint, and detailed gram-
+mar hint. On the other hand, the frequencies of LPK using
+the grammar E-book were significantly higher than those of
+HPK. The grammar E-book could provide complete explan-
+ations and specific example sentences for each grammatical
+concept. In other words, the grammar E-book could provide
+learners with comprehensive information. This might be the
+reason why LPK more frequently used the grammar E-book
+than HPK.
+In the grammar E-book, each grammar concept was pre-
+sented with both text description and pictorial illustration.
+To realize how HPK and LPK used the grammar E-book
+differently, the frequencies of viewing the text description
+and pictorial illustration were further analyzed. The results
+showed that no significant differences were found for the
+text description. Conversely, the frequencies of LPK viewing
+the pictorial illustration were significantly higher than those
+of HPK. These findings revealed that the pictorial illustra-
+tion might be appreciated by LPK.
+5.3.2. Behavior sequences
+In this study, the LSA was conducted to analyze learners ’
+behavior sequences with the coding scheme presented in
+Table 6 . Figure 6 illustrates their behavior sequences, of
+which the details are presented below.
+Similarities
+L ﬁ [S1/S2/S3]
+Learners used the Chinese hint, brief grammar hint or
+detailed grammar hint after selecting a task. In other words,
+learners started a task with a variety of hints.
+S1$S2$S3!S1, S4!S5, S6!S5
+Learners not only moved between the Chinese hint and
+the brief grammar hint but also used the brief grammar hint
+and detailed grammar hint together. Subsequently, they
+went back to use the Chinese hint, Furthermore, they
+viewed the pictorial illustration after they browsed the gram-
+mar E-book or read the text description. This might be
+because these scaffolding hints served different purposes.
+Thus, they used such scaffolding hints together.
+[S2/S3]! S4$S6
+After reading the brief grammar hint or detailed gram-
+mar hint, learners browsed the grammar E-book. Thereafter,
+they repeatedly browsed the grammar E-book and looked at
+the text description. This finding revealed that learners took
+a non-iterative approach to use the brief grammar hint or
+Table 4. Task Performance of HPK and LPK.
+PK Mean SD T p
+Task scores HPK 638.67 141.92 3.375 /C3/C3 0.002
+LPK 432.00 190.01
+Hint scores HPK 3229.33 330.13 2.341 /C3 0.032
+LPK 442.00 1143.76
+Task time HPK 2724.00 5.10 /C02.430/C3 0.022
+LPK 3095.40 8.44
+/C3p < 0.05.
+/C3/C3p<.01.
+Table 5. Behavior Frequencies of HPK and LPK.
+PK Mean SD t p
+Chinese hint HPK 8.13 7.69 /C00.156 0.318
+LPK 9.28 6.22
+Brief grammar hint HPK 12.80 15.89 /C00.997 0.327
+LPK 19.73 21.75
+Detailed grammar hint HPK 10.73 14.93 /C00.215 0.291
+LPK 17.06 19.68
+Grammar E-book HPK 23.53 3.25 /C02.890/C3 0.029
+LPK 31.61 8.50
+Pictorial illustration HPK 10.87 1.40 /C02.612/C3 0.019
+LPK 16.27 6.27
+Text description HPK 12.67 3.94 /C00.437 0.665
+LPK 15.34 4.40
+/C3p < 0.05.
+Table 6. Coding scheme of behavior sequences.
+Code Behavior
+L To select a task
+W To answer questions
+S1 To view the Chinese hint
+S2 To view the brief grammar hint
+S3 To view the detailed grammar hint
+S4 To browse the grammar E-book
+S5 To view the pictorial illustration of the grammar E-book
+S6 To view the text description of the grammar E-book
+K To check answers
+E To submit answers
+C To remove all answers
+I To view the assessment criteria
+Table 3. Pre-test scores vs. post-test scores.
+Mean SD T p
+HPK Pre-test scores 73.20 10.16 /C04.706/C3/C3 0.001
+Post-test scores 84.47 14.44
+LPK Pre-test scores 48.33 4.56 /C01.535 0.147
+Post-test scores 57.33 23.56
+/C3/C3p < 0.01.
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION 6021
+
+detailed grammar hint while they used an iterative approach
+to use the grammar E-book.
+[S1/S4/S5] !W! E
+Learners answered questions after using the Chinese
+hints, grammar E-book or viewing the pictorial illustration.
+Subsequently, they submitted answers. These behavior
+sequences suggested that the Chinese hints, grammar E-
+book and pictorial illustration could facilitate learners to
+find answers.
+W!S1$S1, S4$S4
+After learners answered questions, they repeatedly used
+the Chinese hint. Furthermore, they browsed the grammar
+E-book in a repeated way. These behavior sequences implied
+that learners relied on the Chinese hint and the grammar E-
+book very much.
+S4 $ I! W!K! E
+Learners moved between the grammar E-book and the
+assessment criteria. Subsequently, they went to answer ques-
+tions, checked answers, and submitted answers. Such behav-
+ior sequences revealed that learners could directly give
+answers without using other hints after looking at the
+assessment criteria. This might be because the assessment
+criteria let them realize that using the grammar E-book cost
+lots of points. Thus, they did not use other scaffolding hints
+so that their deducted points could be minimized.
+Differences
+S4 ! S2, S4 ! S3 (HPK) vs S5 ! S6, S5 ! S4 (LPK)
+HPK used the brief grammar hint or detailed grammar
+hint after browsing the grammar E-book. On the other
+hand, LPK attempted to use diverse tools provided by the
+grammar E-book. More specifically, LPK browsed the gram-
+mar E-book or read the text description after looking at the
+pictorial illustration. These findings implied that HPK com-
+bined to use various hints and the grammar E-book while
+LPK preferred to pay full attention to the grammar E-book.
+This might be due to the fact that HPK had sufficient prior
+knowledge so they intended to acquire information via vari-
+ous hints. However, LPK lacked prior knowledge so they
+might feel difficult to integrate information from various
+hints. Accordingly, they emphasize on the grammar E-book
+only.
+S4 ! E (HPK) vs L ! S4 (LPK)
+HPK submitted answers after browsing the grammar E-
+book. On the other hand, LPK browsed the grammar E-
+book after selecting a task. Such findings suggested that
+HPK and LPK used the grammar E-book in different ways.
+More specifically, HPK used the grammar E-book when
+they were ready to submit the answer. LPK used the gram-
+mar E-book when they started to undertake the task. In
+other words, the former used the grammar E-book at the
+final stage while the latter used this tool at the initial stage.
+This might be because HPK possessed sufficient prior know-
+ledge, which could support them to undertake the tasks
+without using the grammar E-book. Unlike HPK, LPK
+lacked prior knowledge so they had to rely on the grammar
+E-book at the beginning of undertaking the tasks.
+Figure 6. The behavioral transition diagram.
+6022 S. Y. CHEN AND T.-C. HSIAO
+
+S3 ! L (HPK) vs L ! L (LPK)
+HPK selected a task after using the detailed grammar
+hint. This finding implied that HPK could identify the diffi-
+culties of the task via the detailed grammar hint before
+selecting the task. Conversely, LPK moved between different
+tasks without seeking additional clues from any hints. In
+other words, LPK failed to use an effective strategy to select
+a task.
+None (HPK) vs I ! C ! S4 (LPK)
+LPK removed their answers after they read the assess-
+ment criteria; subsequently, they browsed the grammar E-
+book. This finding revealed that LPKs ’ confidence to their
+answers could be changed after they read the assessment cri-
+teria. After losing confidence, they sought extra support
+from the grammar E-book. Conversely, there was no corre-
+sponding behavior for HPK. In other words, LPK were not
+confident to themselves and needed additional guidance
+whereas HPK did not meet such problems.
+5.3.3. Relationships with test performance
+Pearson’s correlation was conducted to find relationships
+between test performance (ie, the pre-test scores, post-test
+scores and gaining scores) and the frequencies of using each
+hint. The result indicated that the post-test scores of LPK
+were positively related to the frequencies of using the
+Chinese hint ( r ¼ 0.536, p ¼ 0.039). That is to say, LPK could
+obtain relatively high post-test scores when they frequently
+used the Chinese hint. Additionally, the gaining scores of
+LPK were positively related to the frequencies of using the
+grammar E-book ( r ¼ 0.651, p ¼ 0.009). This result suggested
+that LPK could obtain relatively high gaining scores when
+they frequently viewed the grammar E-book. This might be
+owing to the fact that plentiful information was presented in
+the grammar E-book, including example sentences, text
+description, and pictorial illustration Such plentiful informa-
+tion could support LPK to learn English grammar.
+Unlike LPK, the test performance of HPK was negatively
+related to the frequencies of using the Chinese hint, in terms
+of post-test scores ( r ¼ –0.809, p <.001) and gaining scores
+(r ¼ –0.612, p ¼ 0.015). These findings suggested that the
+Chinese hint might not be suitable for HPK to learn English
+grammar.
+5.3.4. Relationships with task performance
+Pearson’s correlation was also conducted to find relation-
+ships between task performance (ie, the task scores, hint
+scores and task time) and the frequencies of using each hint.
+The result showed that the task time of LPK was positively
+related to the frequencies of using three hints, ie, the brief
+grammar hint ( r ¼ 0.519, p ¼ 0.045), the Chinese hint
+(r ¼ 0.662, p ¼ 0.007) and the grammar E-book ( r ¼ 0.523,
+p ¼ 0.046). These findings revealed that the more frequently
+LPK used these hints, the more task time they might need
+to spend. This might be due to the fact that LPK lacked
+English prior knowledge. Hence, they not only needed sup-
+port from these hints (van Riesen et al., 2018), but also
+spent a lot of time for using them. Conversely, no such sig-
+nificant relationships were found for HPK.
+On the other hand, the task scores of HPK were nega-
+tively related to the frequencies of using the Chinese hint
+(r ¼/C0 0.783, p ¼ 0.001). Such a result was in agreement with
+that of Section 5.3.3 , which indicated that the post-test
+scores of HPK were significantly negatively related to the
+frequencies of using Chinese hint.
+Figure 7. The framework of this study.
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION 6023
+
+5.4. Discussions
+According to findings mentioned in the previous subsec-
+tions, Figure 7 presents a framework to illustrate how prior
+knowledge influences learners ’ reactions to the DEEL. As
+shown in this framework, the results from this study yielded
+some interesting findings, which raise some educational
+implications. These educational implications are discussed
+below:
+5.4.1. Performance vs. Behavior
+The results from this study indicated that the test perform-
+ance and task performance of HPK were relatively good.
+Conversely, LPKs ’ test performance and task performance
+were relatively poor. These results, which were in accord-
+ance with those of Chen et al. ( 2022), suggested that prior
+knowledge greatly affected learners ’ performance. Unlike
+Chen et al. ( 2022), which was undertaken in an online test,
+the present study was conducted in the DEEL context,
+where an E-book and DGBL were integrated together.
+Accordingly, it can be inferred that the effects of prior
+knowledge need to be considered for the development of
+most digital learning tools, including online tests, DGBL and
+E-books.
+In addition to prior knowledge, such performance differ-
+ences might be also associated with their learning behavior
+(AdrianChin et al., 2019). More specifically, LPK focused on
+the grammar E-book only while HPK paid attention to
+diverse scaffolding hints. The grammar E-book provided
+abundant information. Therefore, LPK needed to spend rela-
+tively much time for processing such abundant information
+when undertaking the tasks. In addition, the grammar E-
+book cost many points so LPK possessed fewer hint scores
+than HPK. Nevertheless, using the grammar E-book also
+had positive effects because the gaining scores of LPK were
+similar to those of HPK. Such results revealed that the
+grammar E-book provided by the DEEL could minimize the
+differences of the gaining scores between HPK and LPK.
+5.4.2. Pictures vs. text
+HPK and LPK shared some similarities for the use of scaf-
+folding hints but there were also differences between them.
+Regarding the former, HPK and LPK demonstrated similar
+usage frequencies in three scaffolding hints, ie, the Chinese
+hint, the brief grammar hint, and the detailed grammar
+hint. Regarding the latter, LPK more frequently used the
+grammar E-book than HPK. Such a frequency difference
+was mainly caused by the fact that LPK more frequently
+viewed the pictorial illustration provided by the grammar E-
+book than HPK. A possible reason was that the pictorial
+illustration could provide LPK with concrete visual material
+to comprehend the concepts of English grammar effectively.
+This finding was in line with that of Kwak et al. ( 2020),
+which indicated that LPK preferred concrete visual
+materials.
+Further to the difference of usage frequencies, HPK and
+LPK also used the grammar E-book in different ways. These
+differences were mainly happened for the behavior sequen-
+ces of viewing the pictorial illustration and text description.
+More specifically, HPK showed a unidirectional sequence
+(ie, text description ﬁ pictorial illustration) while LPK dem-
+onstrated a bidirectional sequence (ie, text description $
+pictorial illustration). These findings were coherent with
+those shown in Cheng et al. ( 2023), which indicated that
+behavior sequences were greatly affected by learners ’ prior
+knowledge.
+5.4.3. Chinese vs. English
+HPK made great improvement for test performance while
+LPK did not make such great improvement. On the one
+hand, there was a high SD for LPKs ’ post-test scores. In
+other words, there was a relatively large variability in LPKs ’
+post-test scores. Thus, no great improvement was found for
+their test performance. On the other hand, LPKs ’ post-test
+scores were positively related to their usage frequencies of
+the Chinese hint. In other words, LPK who rarely used the
+Chinese hint might obtain relatively low post-scores. This
+finding might be able to explain why there was a high SD
+for LPKs ’ post-test scores.
+Such findings implied that LPKs ’ test performance was
+positively connected with the usage frequencies of the
+Chinese hint. However, the frequencies of HPK using the
+Chinese hint were not only negatively related to their test
+performance, but also were negatively associated with their
+task performance, ie, task scores. There was a big difference
+between Chinese and English (Supakorn et al., 2018).
+Therefore, HPK could be misguided by the Chinese hint,
+which, in turn, they gave wrong answers. In brief, LPK and
+HPK reacted to the Chinese hints differently. These findings
+were in harmony with those of (Arslan-Ari, 2018), which
+suggested that scaffolding hints that were helpful for LPK
+might not be useful for HPK.
+6. Conclusions
+On the one hand, this study integrated the E-book into
+DGBL to develop the DEEL. On the other hand, an empir-
+ical study was conducted to examine learners ’ reactions to
+the DEEL from a prior knowledge perspective. Five research
+questions were investigated in this study. The answers to
+these five research questions are presented below:
+/C15 Research Question 1 : HPK significantly obtained higher
+pre-test scores and post-test scores than LPK while HPK
+and LPK got similar gaining scores.
+/C15 Research Question 2 : HPK showed better task perform-
+ance than LPK, in terms of task scores, task time, or hint
+scores.
+/C15 Research Question 3 : LPK more frequently used the
+grammar E-book than HPK, especially the pictorial illus-
+tration. Additionally, LPK moved between the text
+description and pictorial illustration with a bidirectional
+approach while HPK viewed the text description and pic-
+torial illustration with a unidirectional approach.
+6024 S. Y. CHEN AND T.-C. HSIAO
+
+/C15 Research Question 4 : LPK who frequently used the
+Chinese hint could obtain relatively high post-test scores
+while HPK who often used the Chinese hint could obtain
+relatively low post-test scores.
+/C15 Research Question 5: LPK who frequently used the
+Chinese hint needed to spend much time for completing
+the tasks whereas HPK who often used the Chinese hint
+could get relatively low task scores.
+This study made contributions in two aspects, ie, digital
+learning and human-computer interaction. Regarding the
+former, this study developed the DEEL by incorporating the
+E-book and DGBL together to facilitate learners to learn
+English grammar. In other words, we contributed a new
+design approach for instructors to deliver knowledge of
+English grammar. Regarding the latter, this study proposed
+a framework to provide a new understandings of the influ-
+ences of prior knowledge in educational settings.
+Accordingly, designers can use this framework to implement
+personalization so that learners ’ learning preferences can be
+satisfied (Paraschos & Koulouriotis, 2023).
+In spite of the aforesaid contributions, several limitations
+should be noted. Firstly, this study used a small sample so
+follow-up studies should be conducted with larger samples.
+Secondly, only prior knowledge was investigated in this
+study. Further works should consider investigating other
+individual differences, such as cognitive styles or game
+experience, to broaden the understandings of the effects of
+individual differences in the contexts of DGBL and E-books.
+The other limitation was that there were no control groups
+in this study. Thus, the forthcoming investigation should
+consider having a control group. Moreover, scholars are rec-
+ommended to integrate animation and video into E-books
+in future research. Accordingly, additional empirical studies
+can be conducted to examine whether prior knowledge is
+still influential in such research.
+Acknowledgements
+The authors would like to thank support from the Ministry of Science
+and Technology of the Republic of China, Taiwan (MOST 111-2410-
+H-008-014-MY2 and MOST 108-2629-H-008-001-SS3).
+Disclosure statement
+No potential conflict of interest was reported by the author(s).
+References
+Adeyinka, T., Dare, O. O., Adebisi, O. S., & Lawal, A. ( 2018).
+Perception and usage pattern of e-books among library and infor-
+mation science students in selected universities in Nigeria.
+DESIDOC Journal of Library & Information Technology , 38(2), 132.
+https://doi.org/10.14429/djlit.38.2.11111
+AdrianChin, Y. K., JosephNg, P. S., Shibghatullah, A. S., & Loh, Y. F.
+(2019). JomDataMining: Learning behavior affecting their academic
+performance, really? [Paper presentation]. 2019 IEEE 6th
+International Conference on Engineering Technologies and Applied
+Sciences (ICETAS) (pp. 1 –4). IEEE. https://doi.org/10.1109/
+ICETAS48360.2019.9117453
+Almekhlafi, A. G. ( 2021). The effect of E-books on preservice student
+teachers’ achievement and perceptions in the United Arab Emirates.
+Education and Information Technologies , 26(1), 1001 –1021. https://
+doi.org/10.1007/s10639-020-10298-x
+Arslan-Ari, I. ( 2018). Learning from instructional animations: How
+does prior knowledge mediate the effect of visual cues? Journal of
+Computer Assisted Learning , 34(2), 140 –149. https://doi.org/10.1111/
+jcal.12222
+Bakeman, R., & Gottman, J. M. ( 1997). Observing interaction: An
+Introduction to sequential analysis (2nd ed.). Cambridge University
+Press.
+Brod, G. ( 2021). Toward an understanding of when prior knowledge
+helps or hinders learning. NPJ Science of Learning , 6(1), 24. https://
+doi.org/10.1038/s41539-021-00103-w
+Bruny/C19e, T. T., Taylor, H. A., & Rapp, D. N. ( 2008). Repetition and dual
+coding in procedural multimedia presentations. Applied Cognitive
+Psychology, 22(7), 877–895. https://doi.org/10.1002/acp.1396
+Chen, M. R. A., Hwang, G. J., Majumdar, R., Toyokawa, Y., & Ogata,
+H. ( 2023). Research trends in the use of E-books in English as a for-
+eign language (EFL) education from 2011 to 2020: A bibliometric
+and content analysis. Interactive Learning Environments , 31(4),
+2411–2427. https://doi.org/10.1080/10494820.2021.1888755
+Chen, S. Y., & Macredie, R. ( 2010). Web-based interaction: A review of
+three important human factors. International Journal of Information
+Management, 30(5), 379 –387. https://doi.org/10.1016/j.ijinfomgt.
+2010.02.009
+Chen, S. Y., Tseng, C. Y., & Cheng, C. Y. ( 2022). An investigation of
+personalized entertaining three-tier tests: A prior knowledge per-
+spective. Interactive Learning Environments ,1 –19. https://doi.org/10.
+1080/10494820.2022.2031226
+Chen, S. Y., & Chang, Y. M. ( 2020). The impacts of real competition
+and virtual competition in digital game-based learning. Computers
+in Human Behavior , 104(2), 106171. https://doi.org/10.1016/j.chb.
+2019.10617
+Cheng, C. Y., Chen, J. M., & Chen, S. Y. ( 2023). The influences of aca-
+demic emotion and prior knowledge in the context of online tests.
+Interactive Learning Environments , 31(5), 3257 –3272. https://doi.org/
+10.1080/10494820.2021.1924793
+Choi, E. T., Kim, Y. N., Cho, W. S., & Lee, D. K. ( 2016). The effects of
+visual control whole body vibration exercise on balance and gait
+function of stroke patients. Journal of Physical Therapy Science ,
+28(11), 3149 –3152. https://doi.org/10.1589/jpts.28.3149
+Clark, J. M., & Paivio, A. ( 1991). Dual coding theory and education.
+Educational Psychology Review , 3(3), 149 –210. https://doi.org/10.
+1007/BF01320076
+Hao, K. C., & Lee, L. C. ( 2021). The development and evaluation of an
+educational game integrating augmented reality, ARCS model, and
+types of games for English experiment learning: an analysis of learn-
+ing. Interactive Learning Environments , 29(7), 1101 –1114. https://
+doi.org/10.1080/10494820.2019.1619590
+Henderson, M., Ryan, T., & Phillips, M. ( 2019). The challenges of feed-
+back in higher education. Assessment & Evaluation in Higher
+Education, 44(8), 1237 –1252. https://doi.org/10.1080/02602938.2019.
+1599815
+Hsieh, Y., & Huang, S. ( 2020). Using an E-book in the secondary
+English classroom: Effects on EFL reading and listening. Education
+and Information Technologies , 25(2), 1285 –1301. https://doi.org/10.
+1007/s10639-019-10036-y
+Hsu, C. Y., Tsai, M. J., Chang, Y. H., & Liang, J. C. ( 2017). Surveying
+in-service teachers ’ beliefs about game-based learning and percep-
+tions of technological pedagogical and content knowledge of games.
+Journal of Educational Technology & Society , 20(1), 134 –143.
+Jou, M., Tennyson, R. D., Wang, J., & Huang, S. Y. ( 2016). A study on
+the usability of E-books and APP in engineering courses: A case
+study on mechanical drawing. Computers & Education , 92–93, 181 –
+193. https://doi.org/10.1016/j.compedu.2015.10.004
+Kaban, A. L. ( 2021). Gamified E-reading experiences and their impact
+on reading comprehension and attitude in EFL classes. International
+Journal of Mobile and Blended Learning , 13(3), 71 –90. https://doi.
+org/10.4018/IJMBL.2021070105
+INTERNATIONAL JOURNAL OF HUMAN –COMPUTER INTERACTION 6025
+
+Khalilian, B., Hosseini, H., & Ghabanchi, Z. ( 2021). On the effect of
+employing the online Kahoot game-based app on Iranian EFL learn-
+ers’ structural ability and their motivation. Journal of Language
+Teaching and Learning , 11(2), 42 –60.
+Khowaja, K., & Salim, S. S. ( 2019). Serious game for children with aut-
+ism to learn vocabulary: An experimental evaluation. International
+Journal of Human –Computer Interaction , 35(1), 1 –26. https://doi.
+org/10.1080/10447318.2017.1420006
+Kwak, O. K., Han, O. H., & Park, J. K. ( 2020). Difference between the
+types of visual materials preferred by students and those presented
+in the science textbooks. International Journal of Advanced Culture
+Technology, 8(2), 165 –175.
+Li, L. Y. ( 2019). Effect of prior knowledge on attitudes, behavior, and
+learning performance in video lecture viewing. International Journal
+of Human –Computer Interaction , 35(4–5), 415 –426. https://doi.org/
+10.1080/10447318.2018.1543086
+Lin, C. J., Hwang, G. J., Fu, Q. K., & Cao, Y. H. ( 2020). Facilitating
+EFL students ’ English grammar learning performance and behaviors:
+A contextual gaming approach. Computers & Education , 152(2),
+103876. https://doi.org/10.1016/j.compedu.2020.103876
+Mirazna, M. N., & Hikmah, N. ( 2019). Students ’ perceptions toward
+grammar in English classroom. PROJECT (Professional Journal of
+English Education) , 2(5), 682 –686. https://doi.org/10.22460/project.
+v2i5.p682-686
+Paraschos, P. D., & Koulouriotis, D. E. ( 2023). Game difficulty adapta-
+tion and experience personalization: A literature review.
+International Journal of Human –Computer Interaction , 39(1), 1 –22.
+https://doi.org/10.1080/10447318.2021.2020008
+Prensky, M. ( 2001). The games generations: How learners have
+changed. Digital Game-Based Learning , 1(1), 1 –26.
+Richards, J. C., & Rodgers, T. S. ( 2001). Approaches and methods in
+language teaching (Cambridge language teaching library) . Cambridge
+University.
+Sermsook, K., Liamnimitr, J., & Chantarangkul, V. ( 2020). Promoting
+Thai EFL learners ’ ability to self-correct errors in written english
+sentences through games. English Language Teaching , 13(6), 118 –
+126. https://doi.org/10.5539/elt.v13n6p118
+Shang, J., Ma, S., Hu, R., Pei, L., & Zhang, L. ( 2019). Game-based learn-
+ing in future school. In S. Yu, H. Niemi, & J. Mason (Eds.), Shaping
+future schools with digital technology (pp. 125–146). Springer.
+Shi, A., Wang, Y., & Ding, N. ( 2022). The effect of game –based immer-
+sive virtual reality learning environment on learning outcomes:
+Designing an intrinsic integrated educational game for pre –class
+learning. Interactive Learning Environments , 30(4), 721 –734. https://
+doi.org/10.1080/10494820.2019.1681467
+Stone, R. W., & Baker-Eveleth, L. ( 2013). Students ’ expectation, con-
+firmation, and continuance intention to use electronic textbooks.
+Computers in Human Behavior , 29(3), 984 –990. https://doi.org/10.
+1016/j.chb.2012.12.007
+Supakorn, P., Feng, M., & Limmun, W. ( 2018). Strategies for better
+learning of english grammar: Chinese vs. Thais. English Language
+Teaching, 11(3), 24 –39. https://doi.org/10.5539/elt.v11n3p24
+Tahir, F., Mitrovic, A., & Sotardi, V. ( 2021). Do gaming experience and
+prior knowledge matter when learning with a gamified ITS? [Paper
+presentation]. 2021 International Conference on Advanced Learning
+Technologies (ICALT), (pp. 75 –77). IEEE. https://doi.org/10.1109/
+ICALT52272.2021.00030
+van Riesen, S., Gijlers, H., Anjewierden, A., & de Jong, T. ( 2018).
+Supporting learners ’ experiment design. Educational technology
+research and development , 66(2), 475 –491. https://doi.org/10.1007/
+s11423-017-9568-4
+Wang, Y. H. ( 2020). Integrating games, e-books and AR techniques to
+support project-based science learning. Educational Technology &
+Society, 23(3), 53 –67.
+Wang, D., & Khambari, M. N. M. ( 2020). The application of a game-
+based AR learning model in english sentence learning. Malaysian
+Online Journal of Educational Technology , 8(1), 63 –71. https://doi.
+org/10.17220/mojet.2020.01.005
+Wang, J., Stebbins, A., & Ferdig, R. E. ( 2022). Examining the effects of
+students’ self-efficacy and prior knowledge on learning and visual
+behavior in a physics game. Computers & Education , 178, 104405.
+https://doi.org/10.1016/j.compedu.2021.104405
+Wu, S.-Y. ( 2020). Incorporation of collaborative problem solving and
+cognitive tools to improve higher cognitive processing in online dis-
+cussion environments. Journal of Educational Computing Research ,
+58(1), 249 –272. https://doi.org/10.1177/0735633119828044
+Yang, J. C., & Quadir, B. ( 2018). Individual differences in an English
+learning achievement system: gaming flow experience, gender differ-
+ences and learning motivation. Technology, Pedagogy and Education ,
+27(3), 351 –366. https://doi.org/10.1080/1475939X.2018.1460618
+Yang, T. C., Chen, M. C., & Chen, S. Y. ( 2018). The influences of self-
+regulated learning support and prior knowledge on improving learn-
+ing performance. Computers & Education , 126,3 7 –52. https://doi.
+org/10.1016/j.compedu.2018.06.02
+Zambrano, J., Kirschner, F., Sweller, J., & Kirschner, P. A. ( 2019).
+Effects of prior knowledge on collaborative and individual learning.
+Learning and Instruction , 63, 101214. https://doi.org/10.1016/j.lear-
+ninstruc.2019.05.011
+Zhou, Z. ( 2018). On the relationship of students ’ English learning
+beliefs and learning strategy in the university. Journal of Language
+Teaching and Research , 9(1), 175 –180. https://doi.org/10.17507/jltr.
+0901.22
+About the authors
+Sherry Y. Chen is currently a Chair Professor at Graduate Institute of
+Network Learning Technology, National Central University, Taiwan.
+She was granted an Outstanding Scholar Award from the Foundation
+for the Advancement of Outstanding Scholarship, Taiwan in 2010 and
+the Ministry of Science and Technology, Taiwan in 2017.
+Tzu-Chun Hsiao was a research student at the Graduate Institute of
+Network Learning Technology, National Central University, Taiwan.
+6026 S. Y. CHEN AND T.-C. HSIAO
+
+Copyright
+of
+International
+Journal
+of
+Human-
+Computer
+Interaction
+is
+the
+property
+of
+Taylor
+&
+Francis
+Ltd
+and
+its
+content
+may
+not
+be
+copied
+or
+emailed
+to
+multiple
+sites
+or
+posted
+to
+a
+listserv
+without
+the
+copyright
+holder's
+express
+written
+permission.
+However,
+users
+may
+print,
+download,
+or
+email
+articles
+for
+individual
+use.

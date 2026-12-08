@@ -1,0 +1,666 @@
+The Reference Librarian
+ISSN: 0276-3877 (Print) 1541-1117 (Online) Journal homepage: www.tandfonline.com/journals/wref20
+Referencing the Imaginary: An Analysis of Library
+Collection of Role-Playing Game Materials
+Edward Schneider & Brian Hutchison
+To cite this article: Edward Schneider & Brian Hutchison (2015) Referencing the Imaginary: An
+Analysis of Library Collection of Role-Playing Game Materials, The Reference Librarian, 56:3,
+174-188, DOI: 10.1080/02763877.2014.1002716
+To link to this article:  https://doi.org/10.1080/02763877.2014.1002716
+Published online: 11 Jun 2015.
+Submit your article to this journal 
+Article views: 1572
+View related articles 
+View Crossmark data
+Citing articles: 2 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wref20
+
+The Reference Librarian , 56:174–188, 2015
+Published with license by Taylor & Francis
+ISSN: 0276-3877 print/1541-1117 online
+DOI: 10.1080/02763877.2014.1002716
+Referencing the Imaginary: An Analysis
+of Library Collection of Role-Playing Game
+Materials
+EDW ARD SCHNEIDER and BRIAN HUTCHISON
+University of South Florida, Tampa, FL
+The most famous role-playing game, Dungeons & Dragons ,
+recently celebrated the fortieth anniversary of its release. The books
+that deﬁne the games in the role-playing genre function like sports
+rulebooks, contain entries like encyclopedias, or are based on col-
+lections of maps similar to those in atlases. In the library context,
+this places the books that deﬁne role-playing games in the domain
+of reference books. While currently divisions of the American
+Library Association encourage librarians to consider using the
+game in community-building and youth services, there was a time
+period where organized groups actively tried to discourage librari-
+ans from collecting materials associated with the genre. This study
+is an assessment of library holdings of role-playing game materi-
+als worldwide, detailing collection and cataloging issues associated
+with the genre.
+KEYWORDS Games, role-playing, rulebooks
+INTRODUCTION
+Gaming has been a part of library culture for decades (Nicholson, 2013).
+Library support for gaming continues into today, as a recent survey found
+that more than 70% of public libraries support gaming in some way and
+more than 40% of libraries actively host gaming activities such as board
+game tournaments and video gaming events (Nicholson, 2009).
+© Edward Schneider and Brian Hutchison
+Address correspondence to Edward Schneider, School of Information, University of South
+Florida, 4202 E. Fowler Avenue, CIS 1040, Tampa, FL 33620. E-mail: efschneider@usf.edu
+174
+
+Referencing the Imaginary 175
+Paper-based role-playing games have been available to consumers for
+more than 40 years, with the most widely known games marketed under
+the name Dungeons & Dragons . The early history of these games included
+a period where organized groups publicly described them as dangerous and
+demonic. In their more recent history, the play mechanics of the paper-
+based games were adapted to video games and are used as the foundation
+for some of the most valuable pieces of intellectual property in the video
+game industry. A recent article by The New York Times pointed out how
+inﬂuential the game has been in shaping a generation of writers and creatives
+(Gilsdorf, 2014). Gaming as an area of study has gone from a niche area to
+a full-ﬂedged ﬁeld of study, and therefore a review of library support is of
+interest.
+Before one can fully understand the classiﬁcation of role-playing game
+rulebooks as reference materials, it is important to ﬁrst discuss the concept
+of what is a source of reference within the library itself. As Archie G. Rugh
+states in his article “Toward a Science of Reference Work: Basic Concepts,” it
+is necessary to understand that reference books hold within them informa-
+tion that has meaningfulness to human thought. Readers choose reference
+materials because they choose to use the information, rather than simply
+enjoying the book for itself (Rugh, 1975, p. 294). Reference books serve
+the needs of a particular community of library users. They operate as conve-
+nient, quick sources of both bibliographic and nonbibliographic information.
+Books such as sports rulebooks, statistics books, and encyclopedias fall into
+category of nonbibliographic fact books. It is necessary to recognize that one
+library’s reference book is another library’s entry into a general collection.
+A reference book, per Rugh, is any book that has been selected by librarians
+to serve a particular community of library users as a convenient source of
+information (Rugh, 1975, p. 295).
+Role-playing game materials fall into the reference book category
+because of both form and function. In terms of form, they are a hybrid of
+many different genres that are consistently included in reference collections.
+On the widest level they are game rulebooks, but the genre also contains
+titles that are structured like encyclopedias and atlases. For example, the
+book Monster Manual (2014) by Wizards of the Coast is an encyclopedia of
+creatures from Dungeons & Dragons. By deﬁnition, a gazetteer is a geograph-
+ical dictionary to be used in conjunction with maps. Gazetteer (Holian et al.,
+2000) was published by Wizards of the Coast and contains maps and geo-
+graphic information about their ﬁctional worlds. In terms of function, these
+books meet Rugh’s deﬁnition of a reference book. They are used by a par-
+ticular community as a source of convenient information during game play.
+There is also a matter of precedent; classiﬁcation guidelines place sports
+rulebooks in reference materials, from national libraries to school libraries
+(“Sports: Reference Sources,” n.d.; Safford & Nichols, 1998).
+
+176 E. Schneider and B. Hutchison
+There is evidence that the relationship between libraries and role-
+playing games is growing. The top publisher in the genre and the American
+Library Association have collaborated to promote the use of gaming in
+libraries since 2007 (Heeger, 2008). A section of Scott Nicholson’s 2010 book,
+Everyone Plays at the Library: Creating Great Gaming Experiences for All
+Ages, serves as an introduction for librarians to the genre and points out
+that many games are based on the idea of interactive storytelling in famous
+literary worlds. It is not difﬁcult to imagine how games based on cooper-
+ative storytelling in worlds based on the literary writings of J.R.R. Tolkien,
+J.K. Rowling, or H.P . Lovecraft would be used for community building by
+progressive-minded librarians.
+During the 1980s, there were both organized groups and numerous
+media reports warning parents and education professionals about the hypo-
+thetical dangers of role-playing games. While the groups that opposed these
+games primarily focused on warning parents, efforts were also made to
+keep these materials out of schools and libraries. As part of this phe-
+nomenon, materials were made and distributed to discourage both public
+and school librarians from adding role-playing game materials to collections
+(Newitz, 2014). The book A Christian Response to Dungeons and Dragons:
+The Catechism of the New Age referred to the game as the “chief weapon used
+in this spiritual raid on our children” (Leithart & Grant, 1987) and warned that
+libraries were training children to play the game. A booklet distributed by
+the most high-proﬁle group campaigning against the game, titled Dungeons
+and Dragons: Witchcraft, Suicide, Violence , states on its ﬁrst page, “We have
+now witnessed libraries and educators taking on a great responsibility by
+allowing the game to become part of the curriculum or program” (Dempsey,
+Dempsey, & Pulling, n.d.).
+There are multiple reasons why a study on the collection and use of
+role-playing games in libraries is warranted. Although libraries may want to
+collect these materials for patron use, reference support is also needed in
+the realms of research and curriculum development. There is now an aca-
+demic journal speciﬁcally dedicated to role-playing games. First published in
+2009, the International Journal of Role-Playing presents an interdisciplinary
+approach to the study of the games. The Entertainment Software Association
+(n.d.) reports that there are at least 319 schools in the United States that now
+offer degrees in video game design. Gen Con, the largest annual conven-
+tion dedicated to the genre, has had steadily increasing attendance across
+its 42-year history, with more than 56,000 attendees in 2014. This is a 14%
+increase over 2013 (Gen Con, 2014). Library collection of these materials
+can aid researchers looking to study rules referenced in these books and
+help students and faculty looking to learn more about some of the gameplay
+mechanics that have shaped current digital games. Getting a general assess-
+ment of how frequently these titles are held in collections would also be
+
+Referencing the Imaginary 177
+helpful to researchers interested in the topic of libraries and gaming. While
+there is substantial documentation of progressive librarian attitudes toward
+the wider concept of games in libraries (Nicholson, 2013), there is little infor-
+mation available about the speciﬁcs of library collections of role-playing
+game materials (Sich, 2012).
+In the past, librarians were pressured by parent groups and media
+reports not to collect these materials. Currently librarians are encouraged
+by their central professional organization to both collect and use these mate-
+rials. In the future, more digital interactive media will be made that use the
+creative foundations of these games. Academic study related to these mate-
+rials is increasing. This assessment of the role of these materials in library
+collections is intended to be of interest to librarians as well as researchers
+and professionals in ﬁelds related to paper-based role-playing and digital
+entertainment games.
+RESEARCH QUESTIONS
+Searches for previous assessments of library collection of these materials
+turned up no results. Thus, as a beginning assessment on the topic, our
+research questions are broad.
+a. Q1: How widely are these materials collected by libraries?
+b. Q2: Are there differences by state or region?
+c. Q3: What are the most common archiving and collection issues?
+d. Q4: What publishers dominate?
+e. Q5: What libraries have the best collections?
+LITERATURE REVIEW
+The conceptual origins of the paper-based role-playing game genre can be
+traced back as far as the 19th century, as war gaming by Prussian ofﬁcers had
+been used as a training tool for the ofﬁcers in the military. In this setting,
+there were sets of metal miniatures that would simulate military units of
+various sizes, and rules for combat and conﬂict (Rausch, 2004a). Many years
+later, in the mid-1960s, these types of military exercises had evolved into a
+hobby of war gaming among civilians.
+The man generally credited with inventing the modern genre of these
+games, Gary Gygax, believed that a much smaller scale of gaming system
+that focused on individual characters rather than squads of military units
+would be compelling and interesting. He ﬁrst developed a game known as
+Chainmail, which would eventually evolve into the ﬁrst published edition
+of Dungeons & Dragons in 1974.
+
+178 E. Schneider and B. Hutchison
+Popularity of Dungeons & Dragons grew steadily throughout its ﬁrst
+decade. The ﬁrst edition printing was only of 1,000 copies. Some reports
+stated its publisher, Tactical Studio Rules (TSR), generated $2.3 million in
+sales by the end of the 1970s and peaked with more than $100 million in
+1985 (Leithart & Grant, 1987). The game’s popularity was spread rapidly
+through word of mouth. It became a phenomenon that moved from Gygax
+and a few close associates working out of his basement to a staff of 300 by
+1982 (Rausch, 2004b). While the game Dungeons & Dragons had been at
+the forefront of the tabletop role-playing game craze, many other variants of
+such games also were released as other publishers saw opportunities in this
+growing market.
+Efforts to discourage the playing of these games did little to diminish
+their popularity at the time, and the cultural legacy of the games continues
+today. Video games that feature game mechanics stemming from the role-
+playing game genre have sales that total into the billions of dollars, including
+Square/Enix’s Final Fantasy series, Nintendo’s Pokemon series, and Blizzard’s
+Diablo series (“Game Database,” n.d.). Video game developers have pointed
+out that it is difﬁcult to imagine how the video game industry would have
+evolved without the rules and mechanics of Dungeons & Dragons to operate
+as a guide (Frum, 2014).
+Despite their importance to the evolution of the multibillion-dollar video
+game industry and their 40-year history, titles in the role-playing game genre
+have not been comprehensively collected within the Library of Congress.
+A collections policy statement from 2008 clariﬁed the numerical system to
+deﬁne the extent of their collections in different areas. Five is the high-
+est level, known as “comprehensive level,” and zero is the lowest level,
+described as “out-of-scope.” Role-playing games were classiﬁed in a broadly
+deﬁned group titled “games and amusements” that also includes parlor magic
+and crossword puzzles. Of the ﬁve levels of collection, this group is classiﬁed
+as a three, “instructional support level.” As a point of comparison to other
+subjects in the sports, leisure, and recreation topic area, books on waxworks
+and fencing are collected at level four, known as “research level” (Library of
+Congress Collections Policy Statements, 2008).
+METHODOLOGY
+The ﬁrst step in assessing library collections of these materials was adapt-
+ing a research methodology from what is known as a test of collection
+strength (White, 2008). In a test of collection strength, a list is constructed of
+important books and then libraries’ collections are measured by how many
+of these titles are in their collections. Generally the books are ranked by
+importance from one to four. Early searches for role-playing game mate-
+rial in libraries revealed only four role-playing game titles with more than
+
+Referencing the Imaginary 179
+200 copies circulating within the entire Online Computer Library Center
+(OCLC) system, many titles were listed under multiple names within OCLC,
+and some titles were found not to have ISBN numbers. OCLC is a non-
+proﬁt computer library service and organization that provides bibliographic,
+abstract, and full-text information to the public. Founded in 1967 as the
+Ohio College Library Center, OCLC has since become a nonproﬁt member-
+ship cooperative that spans the world and changed its name to the Online
+Computer Library Center, Inc.
+OCLC and its member libraries maintain WorldCat, the largest online
+public access catalog (OPAC) in the world (“Find items in libraries near
+you,” n.d.). OCLC includes more than 72,000 libraries, archives, and muse-
+ums spread across 170 separate countries (“History of cooperation,” n.d.).
+As of February 2007, the OCLC database contained more than 1.1 billion
+catalogued items. The massive scope of the OCLC system is why it was
+selected for this research. The primary goal of this network and database is
+to bring libraries together to cooperatively keep track of the world’s informa-
+tion in order to best serve researchers and scholars. While most participating
+members of OCLC are libraries, there are vendors included in the system.
+Instead of performing this research exactly along a traditional collection
+strength test methodology, it was decided to adapt strength-testing method-
+ology into a wider survey on the collection of role-playing game materials
+based on the research methodology known as grounded theory. Grounded
+theory is based on putting data collection ﬁrst and then organizing ﬁndings
+into concepts, which then generate the ﬁnal hypotheses (Glaser & Strauss,
+2009).
+The ﬁrst step in this research was gathering a list of important titles in
+the role-playing game genre. The list of titles was built through player input,
+sales data, and academic papers providing professional advice to librarians.
+Gathering player input was done by starting a discussion in an online
+community on what titles the community members felt should be held in
+an ideal library collection. The social media website Reddit has a subdo-
+main devoted to role-playing games. There are more than 71,000 registered
+accounts subscribing to this subdomain. A post titled “Researcher asking for
+your RPG (role-playing game) knowledge: What books should a library have
+if they are interested in collecting RPG related materials?” was made to the
+subdomain, and it received 141 comments, including more than 200 sug-
+gested titles (Reddit.com, 2014). Users of this subdomain were also able to
+vote upward the titles they felt were important and vote down the titles they
+felt were not. More than 1,000 votes were cast. While this is not scientiﬁcally
+valid polling, it was useful in generating a list of potential titles as a starting
+point.
+A database of the titles suggested by the Reddit users was then com-
+pared to both historical and current lists of best-selling role-playing game
+titles. The retail Web site Amazon posts a list of its top-selling titles in the
+
+180 E. Schneider and B. Hutchison
+genre (“Best sellers in fantasy gaming,” 2014), and lists of top-selling titles
+from past decades were also considered (Appelcline, 2012). Advice on build-
+ing a role-playing game collection from articles in academic library journals
+w a sa l s ou s e d( S i c h ,2012; Snow, 2008). A synthesis of the player suggestions,
+sales charts, and the journal article yielded a list of 80 books.
+To assist in locating and gathering data about the 80 books, the titles
+were compiled into a database and paired with their ISBN numbers. At this
+point it was discovered that nine of the titles (11.2%) did not have ISBN
+numbers. While the books were catalogued on Amazon, and had Amazon
+book numbers, the lack of ISBN number excluded them from being tracked
+in OCLC. Some of the titles lacking ISBN numbers are considered very
+inﬂuential in the history of the genre. The ﬁrst editions of multiple titles
+published by TSR, such as Dungeons & Dragons and Boot Hill , did not
+have ISBN numbers. Unlike some reference books, where the older editions
+become less valuable once a newer edition is released, older editions of
+role-playing games have value to collectors, players, and researchers. Game
+players have been known to favor certain editions due to rule changes, and
+researchers could potentially want to study rule changes over time. TSR’s
+titles did not feature ISBN numbers until 1978. The books published in the
+Runequest series were considered to be in the top three best-selling systems
+of the 1970s and early 1980s (Livingstone & Guadalupi, 1986), but none
+of the titles from that period have ISBN numbers. The role-playing game
+series Shadowrun has a 25-year history that continues today, but the origi-
+nal book in the series, Shadowrun: Where Man Meets Magic and Machine ,
+was published without an ISBN. The role-playing game Traveller was also
+considered to be a top-three best-selling system of the early era, and the
+original books in the Traveller series were also published without ISBN
+numbers.
+The lack of ISBN numbers reduced the list of titles to 71, and each of
+these was searched for in OCLC by ISBN. Relevant data from the search
+results were recorded, including publisher, number of copies in the system,
+number of different titles the book was catalogued under, and the libraries
+and geographic locations where each book could be found.
+RESULTS OF DATA COLLECTION
+Basic Cataloguing Issues
+During the data collection phase, several issues of interest appeared. While
+the original list of researched books was reduced from 80 to 71 due to
+lack of ISBN numbers, the ﬁrst round of data collection revealed that
+seven of the 71 remaining titles had no circulating copies catalogued in
+the OCLC system. This then reduced the number of titles in our data
+collection to 64. It also quickly became apparent that books commonly
+
+Referencing the Imaginary 181
+were catalogued under multiple names. For example, the book titled Rules
+Compendium: An Essential Dungeons & Dragons Compendium (ISBN-10:
+9780786956210) is also catalogued under the names Rules Compendium:
+Roleplaying Game Core Rules, Dungeons & Dragons Rules Compendium ,a n d
+Rules Compendium . While no book was catalogued under more than four
+names, only 22 of the 64 remaining titles (30.9%) were catalogued under a
+single title. The average number of catalogue titles per ISBN number was
+1.96, when the result theoretically should be a single listing per ISBN. The
+problem of multiple cataloging titles per ISBN was exacerbated by the num-
+ber of titles circulating in the system. The number of different cataloging
+titles had a mild positive correlation (r = .667) with the average number of
+circulating copies. For example, the average number of circulating copies of
+a book catalogued under a single title was 15.54, while the average number
+of titles of a book catalogued under three different titles was 121.88. This is
+understandable, as the more copies of a book there are in circulation, the
+greater the chance of cataloguing error. See Table 1 for further details.
+Another item of interest to librarians was the frequency of the title
+“Dungeons & Dragons Publications” in search results. Nine of the ISBN
+numbers from the search list returned this, and it was listed as being in
+63 different library collections. For example, Dark Sun Campaign Setting: A
+4th Edition D&D Supplement (ISBN: 0786954930) and Monster Manual: Core
+Rulebook III (ISBN: 078692893X) both return this result. The details of the
+OCLC listing for “Dungeons and Dragons Publications” includes the ISBN
+numbers of 174 different titles. The entry is listed as a book, not a kit. Calls
+to libraries that list this item as being in their collections revealed differing
+results. Most commonly libraries digitally listed the entry as in their collec-
+tions but had nothing on the shelves. Some libraries had a single book under
+the entry, while others had a list of titles. The entry was connected to ran-
+dom individual items in some collections, such as laser discs and young adult
+ﬁction titles. This entry is found at the Library of Congress connected with a
+list of 83 related ISBN numbers. Similarly, the Library of Congress is also the
+only holder of an entry titled “Advanced Dungeons & Dragons Publications,”
+which holds a list of 30 related ISBN numbers.
+TABLE 1 Variations in Titles
+Number of OCLC
+variant titles
+Average number
+of OCLC
+circulating copies
+Number of
+researched books
+Total number of
+circulating titles
+00 7 0
+1 15.54 22 436
+2 75.87 23 1745
+3 121.88 16 1950
+4 76.50 2 153
+
+182 E. Schneider and B. Hutchison
+Publisher Dominance
+In the genre of paper-based role-playing games, the game Dungeons &
+Dragons is so dominant that it has become something of a genericized trade-
+mark. The game was originally published by TSR, and TSR was purchased by
+Wizards of the Coast in 1997. Of the 71 titles originally investigated, 31 titles
+(43.6%) are books published by TSR or Wizards of the Coast. The remain-
+ing 40 titles (56.3%) are from 27 different publishers, with the second most
+common publisher being White Wolf Publishing, creators of games such as
+Vampire: The Masquerade and Mage: The Ascension. As mentioned, seven of
+the 71 books had ISBN numbers but no circulating copies within OCLC. Each
+of these seven titles was from a different publisher, and none were from TSR
+or Wizards of the Coast.
+Analysis of the library collections by publisher revealed the dominance
+of TSR /Wizards of the Coast. As seen in Table 2 ,t h eT S R/Wizards of the
+Coast titles make up a majority of the books held in collections. In the scope
+of the search list, there are more TSR /Wizards of the Coast titles on library
+shelves than titles from all other publishers combined.
+Even though today Wizards of the Coast owns TSR, the breakdown
+of books published under each is of interest to get an approximate mea-
+surement of changes in collection over time, as all books published under
+the TSR name would date from before 1997. As seen in Table 3 , there
+is little difference in the average number of circulating copies for each
+publisher.
+TABLE 2 Prevalence of Materials in Libraries by Publisher
+Publisher
+Total number circulating
+copies found (%)
+Number of titles on search
+list from this publisher
+TSR/Wizards of the Coast 82.07 31
+White Wolf 6.86 8
+Paizo 4.52 3
+Steve Jackson Games 1.31 2
+All others combined 4.41 26
+TABLE 3 Number of Circulating Copies from TSR vs. Wizards of the Coast
+Publisher
+Average number of
+circulating copies per title
+Number of titles on search list
+from this publisher
+TSR 112.57 7
+Wizards of the Coast 109.12 25
+
+Referencing the Imaginary 183
+Dominance of Vendors over Libraries
+Each library or participant in OCLC is given a unique cataloging code, and
+as books from the list were searched, the codes indicating where the book
+was held were recorded. When the codes were sorted by how many of
+the 71 titles they held, it was discovered that the top three entries were
+not libraries but instead were vendors that serve libraries. Private entities,
+such as vendors, corporations, and publishers are allowed to have OCLC
+codes. The vendor Alibris (OCLC Code: ALBRS) had the widest collection
+of any single OCLC participant, with 53 out of 71 titles. Another vendor,
+Baker and Taylor, uses three OCLC codes for different subsidiaries (OCLC
+Codes: BCTCA, BAKER, and YDX) and these three combined had the highest
+number of items from the list with 63. Baker and Taylor had all but eight
+of 71 titles between the three codes. While the online retailer Amazon is
+not part of OCLC, a side query was done. Every title on the list, including
+the nine titles from the original list that did not have ISBN numbers, was
+available for sale on Amazon.com.
+The second pattern that appeared when looking at the data in the con-
+text of individual OCLC codes was the dominance of large library systems.
+Sorting the number of titles held by each code revealed that most of the
+larger collections of these materials are held in library systems with numerous
+branches or cooperatives of libraries working together. In terms of results per
+OCLC code, the top 20 include the Toronto Public Library (102 branch loca-
+tions), the South Central Library system in Wisconsin (53 associated libraries),
+and the Minuteman Library Network (62 locations) and the C/W Mars system
+in Massachusetts (144 member libraries). The average number of branches
+or cooperative libraries for each of the top 20 library-linked OCLC codes was
+35.53. The number of libraries or branches associated with each OCLC code
+becomes especially revealing in the context of the number of titles held by
+each code. The top 20 library collections held on average 19.76 titles out of
+71 from our search list. Thus the library systems with the widest collection of
+these materials averaged 0.52 titles from the search list per associated branch
+location or library.
+In geographic terms, most (87.04%) of the circulating copies found
+were located in the United States (3,110 copies), followed by the United
+Kingdom (123 copies), Canada (94 copies), New Zealand (43 copies),
+and Denmark (21 copies). Small numbers of books were also found in
+Germany (15 copies), Ireland (14 copies), Taiwan (3 copies), South Korea
+(2 copies) and Bulgaria (1 copy). Across the United States, collection was
+fairly consistent, with a mild positive correlation between the number of
+circulating copies found in each state and that state’s population (r = .73).
+However, signiﬁcant differences were found by region. Looking at collec-
+tion of these materials by US Census regions revealed that states found in
+the East North Central Region (including Illinois, Indiana, Ohio, Wisconsin,
+
+184 E. Schneider and B. Hutchison
+and Michigan) had the largest numbers of circulating copies, averaging
+192.2 copies per state. On the other end of the spectrum, states in the
+East South Central Region (Kentucky, Tennessee, Alabama, and Mississippi)
+averaged 18.5 copies per state.
+When the research data was compiled based on individual library hold-
+ings, the numbers indicated that substantial collections of these materials are
+very rare. Searching for these materials returned 953 OCLC libraries or par-
+ticipating organizations that held at least one title from the list. Of these, the
+average number of titles held was 3.67. The median number of titles held
+was 2, and the most common number of titles held (the mode) was 1. There
+are more than 11,831 OCLC codes registered in the United States, mean-
+ing that more than 90% of OCLC participants had nothing from the search
+list. According to the Institute of Museum and Library Services there are
+17,078 library branch locations and bookmobiles in the United States (IMLS,
+2010). The most commonly stocked book, the 2008 edition of the Dungeons
+& Dragons Players Handbook , only has 327 copies within the OCLC sys-
+tem worldwide. Considering that less than 10% of OCLC participants in the
+United States had any of these titles, only 3,493 titles were found within the
+entire OCLC system, and the larger systems that stock some of these mate-
+rials average less than one book per branch, it can safely be estimated that
+the average library location in the United States has no role-playing game
+materials.
+RESEARCH QUESTION ANSWERS
+Q1: How Widely Are These Materials Collected by Libraries?
+The answer to this question is clearly that these materials are not widely
+collected. Looking at only the 953 OCLC participants that had any of these
+titles, the average number of titles in a collection was 3.67, or 5.16% of the
+search list. More than 90% of OCLC participants in the United States had no
+materials from the search list.
+Q2: Are There Differences by State or Region?
+When comparing state population to the numbers of books from the search
+list found in collections, the books appear to be collected consistently across
+the United States. However, there were signiﬁcant differences when census
+regions were compared, with some regions having more than ten times as
+many titles as others. The census regions with the greatest number of titles
+in collections is the East North Central Region (WI, IL, IN, OH, and MI),
+averaging 192.3 copies of books from the search list circulating in each state.
+The Paciﬁc Region (HI, CA, OR, W A, and AK) averaged 110.4 copies per state,
+and the Middle Atlantic Region (NY, PA, and NJ) averaged 105.0 copies per
+
+Referencing the Imaginary 185
+state. The census region with the least number of books in OCLC collections
+is the East South Central Region (AL, MS, TN, and KY), averaging 18.5 copies
+per state. South Atlantic Region (WV, MD, DE, NC, SC, FL, GA, DC, and V A)
+averaged 32.3 copies per state, and the Midwest (KS, MO, MN, IA, SD, and
+ND) averaged 34.4 copies of books from the search list in collections from
+each state.
+Q3: What Are the Most Common Archiving and Collection Issues?
+The most common archiving issue was inconsistent naming in the OCLC sys-
+tem. Most titles from the search list were found under multiple names. Other
+issues include the use of the listing title “Dungeons and Dragons Materials”
+as a catchall for 147 different ISBN numbers, yet most commonly lead to
+nothing on library shelves.
+Q4: What Publishers Dominate?
+By far TSR/Wizards of the Coast is the most dominant publisher of materi-
+als held in library collections. While books from this publisher made up a
+signiﬁcant amount (43.66%) of the titles searched, they ended up producing
+more than 82% of the titles found within OCLC.
+Q5: What Libraries Have the Best Collections?
+The largest circulating collection found was in the Merril Collection of
+Science Fiction, Speculation, and Fantasy in the Toronto Public Library. While
+the system has 102 branches listed on its Web site, its role-playing game
+materials are held in this specialized collection. A search of its local catalog
+returned more than 300 items related to Dungeons & Dragons alone, as well
+as substantial amounts of other role-playing game material.
+Two other public library systems stood out in terms of the scale of
+collection. The two largest circulating collections in the United States were
+found in the Allen County Public Library in Fort Wayne, Indiana, and the
+Genesee District Library in Flint, Michigan. Both libraries had more titles
+from the search list (32 and 20 out of 71 titles respectively) than the Library
+of Congress (17 out of 71 items). Searches of each system’s individual cata-
+logs showed that both had more than 150 Dungeons & Dragons–related titles
+as well as other role-playing game materials in their collections. The largest
+academic collection was found at the Oberlin College Library. A search
+of their local catalog turned up 67 Dungeons & Dragons titles, and also
+contained other role-playing game materials. In terms of national libraries,
+both the Library of Scotland (21 of 71 titles) and the National Library of
+
+186 E. Schneider and B. Hutchison
+Denmark (18 of 71 titles) also had more from the search list than the Library
+of Congress.
+The Edwin and Terry Murray Collection of Role-Playing Games at Duke
+University’s Rubenstein Library is a massive collection of approximately
+13,000 items related to role-playing games (“Guide to the Edwin and Terry
+Murray Collection of Role-Playing Games,” n.d.). The collection was not
+included in our research results, as it is a noncirculating collection. No other
+library collection was found anywhere near the scale of this collection.
+CONCLUSION
+The most fundamental result of this research is that role-playing game mate-
+rials are not widely collected by libraries and are not catalogued well. Only a
+small percentage of libraries have any of these materials, and those that have
+them usually only have a small number of titles. In some areas of the United
+States, collection of these materials is virtually nonexistent. The materials col-
+lected are overwhelmingly from a single publisher. Except for a very small
+number of outstanding institutions, library collections of these materials are
+small and lack intellectual diversity.
+DISCUSSION
+It may be time to reconsider the role of role-playing games in collections.
+The academic study of games has steadily increased, both in research and in
+curriculum. Popular interest in the role-playing game genre shows no obvi-
+ous signs of subsiding. Library collection of these materials simply does not
+match these trends. A library with a single shelf of role-playing game books
+would be in the top 5% of library collections of these materials. A library
+with a single bookcase of role-playing game books would be in the top 1%
+of library collections of these materials. The American Library Association
+produces materials encouraging libraries to use these materials in community
+building, but players need to reference these titles to play. Many academic
+video game programs exist in states that have minimal numbers of these
+titles. Even with the advent of video games, paper-based role-playing games
+have remained popular, and their continued popularity can be seen as an
+indicator of their cultural importance.
+Anecdotal reports indicated that patron theft could potentially be dis-
+couraging librarians from collecting role-playing game materials, but no
+veriﬁed data could be found. The results from the comparison of TSR
+materials to Wizards of the Coast materials imply that this might be an unsub-
+stantiated fear. Digital circulation of materials could be a potential solution
+if theft is found to be a substantial issue. Future research could investigate
+
+Referencing the Imaginary 187
+the reality of theft problems with these materials and at the same time study
+their impact on patron engagement.
+REFERENCES
+Applecline, S. (2011, January 11). The best sellers of the ’70s and ’80s. RPG.net.
+Retrieved June 28, 2014, from http://www.rpg.net/columns/designers-and-
+dragons/designers-and-dragons4.phtml
+Best sellers in fantasy gaming. (n.d.). Amazon best sellers: Best fantasy gaming .
+Retrieved October 20, 2014, from http://www.amazon.com/Best-Sellers-Books-
+Fantasy-Gaming/zgbs/books/16211
+Dempsey, M., Dempsey, P ., & Pulling, P . (n.d.). Dungeons and Dragons: Witchcraft
+suicide violence. Retrieved August 16, 2014, from http://www.theescapist.com/
+BADDbook01.htm
+Dungeons & Dragons roleplaying game library Web page. (n.d.). Retrieved June 16,
+2014, from http://www.wizards.com/default.asp?x=dnd/library
+Entertainment Software Association. (n.d.). U.S. colleges and universities offering
+video game certiﬁcate and degree programs . Retrieved September 16, 2014, from
+http://www.theesa.com/games-improving-what-matters/schools.asp
+Find items in libraries near you. (n.d.). WorldCat.org. Retrieved June 25, 2014, from
+https://www.worldcat.org
+Frum, L. (1970, January 1). Forty years later, “Dungeons & Dragons” still inspiring
+gamers. CNN . Retrieved May 19, 2014, from http://www.cnn.com/2014/05/19/
+tech/gaming-gadgets/dungeons-and-dragons-5th-edition
+Game Database. (n.d.). Best selling video games, game sales, million sellers,
+top selling . Retrieved September 17, 2014, from http://www.vgchartz.com/
+gamedb/
+Gen Con LLC | Gen Con Indy 2015. (n.d.). Retrieved September 17, 2014, from
+http://www.gencon.com/
+Gilsdorf, E. (2014). A game as literary tutorial: Dungeons & Dragons
+has inﬂuenced a generation of writers. New York Times . Retrieved
+July 16, 2014, from http://www.nytimes.com/2014/07/14/books/dungeons-
+dragons-has-inﬂuenced-a-generation-of-writers.html
+Glaser, B. G., & Strauss, A. L. (1967). The discovery of grounded theory: Strategies for
+qualitative research . Chicago: Aldine.
+Guide to the Edwin and Terry Murray Collection of Role-Playing Games. (n.d.).
+Retrieved July 16, 2014, from http://library.duke.edu/rubenstein/ﬁndingaids/
+murrayrpg/
+Heeger, P . (2008). Y ALSA Board of Directors meeting: President’s annual
+report. Retrieved July 7, 2014, from http://www.ala.org/yalsa/sites/ala.
+org.yalsa/ﬁles/content/workingwithyalsa/board/boarddoc/annual/pdf08/
+38_PresidentsReport_.pdf
+History of Cooperation. (n.d.). About OCLC . Retrieved July 5, 2014, from http://
+www.oclc.org/about/cooperation.en.html
+Holian, G., Mona, E., Reynolds, S., Weining, F. (2000). Gazetteer. Renton, W A:
+Wizards of the Coast.
+
+188 E. Schneider and B. Hutchison
+IMLS. 2010. Public Library Survey Results Announced. (n.d.). Institute of Library
+and Museum Services . Retrieved August 5, 2014, from http://www.imls.gov/
+imls_2010_public_library_survey_results_announced.aspx
+International Journal of Role-Playing. (n.d.). Retrieved October 15, 2014, from http://
+ijrp.subcultures.nl/
+Leithart, P ., & Grant, G. (1987). A Christian response to Dungeons and Dragons: The
+catechism of the New Age . Fort Worth, TX: Dominion Press.
+Library of Congress Collections policy statements. (2008). Library of Congress col-
+lections policy statements and supplementary guidelines: Sports and recreation
+(classes GV (except GV1580-GV1799.4), and sections of SF, SH, SK and Z) .
+Retrieved August 5, 2014, from http://www.loc.gov/acq/devpol/sports.pdf
+Livingstone, I., & Guadalupi, L. (1986). Dicing with dragons: An introduction to
+role-playing games . New York: New American Library.
+Newitz, A. (2014, March 26). How we won the war on Dungeons & Dragons.
+io9. Retrieved October 20, 2014, from http://io9.com/how-we-won-the-war-on-
+dungeons-dragons-1550936588
+Nicholson, S. (2009). Go back to start: Gathering baseline data about gaming in
+libraries. Library Review, 58(3), 203–214.
+Nicholson, S. (2010). Everyone plays at the library: Creating great gaming experiences
+for all ages . Information Today.
+Nicholson, S. (2013). Playing in the past: A history of games, toys, and puzzles in
+North American libraries. Library Quarterly, 83(4), 341–361.
+Rausch, A. (2004a, August 16). Magic & memories: The complete history of
+Dungeons & Dragons. GameSpy. Retrieved July 17, 2004, from http://pc.
+gamespy.com/articles/538/538262p5.html
+Rausch, A. (2004b, August 16). Magic & memories: The complete history of
+Dungeons & Dragons, part II. GameSpy. Retrieved June 25, 2014, from http://
+pc.gamespy.com/articles/539/539197p2.html
+Reddit.com. (2014). Researcher asking for your RPG knowledge: What books
+should a library have if they are interested in collecting RPG related materials?
+Retrieved June 10, 2014 from http://www.reddit.com/r/rpg/comments/20t572/
+researcher_asking_for_your_rpg_knowledge_what/
+Rugh, A. (1975). Toward a science of reference work: Basic concepts. Reference
+Quarterly, 14(4), 293–299.
+Safford, B. R., & Nichols, M. I. (1998). Guide to reference materials for school library
+media centers (5th ed.). Englewood, CO: Libraries Unlimited.
+Sich, D. (2012). Dungeons and downloads: Collecting tabletop fantasy role-playing
+games in the age of downloadable PDFs. Collection Building, 31(2), 60–65.
+Snow, C. (2008). Dragons in the stacks: An introduction to role-playing games and
+their value to libraries. Collection Building, 27(2), 63–70.
+Sports: Reference sources. (n.d.). British Library Board . Retrieved September 16,
+2014, from http://www.bl.uk/reshelp/ﬁndhelprestype/refworks/sport/sportrefs.
+html#rules
+White, H. (2008). Better Than Brief Tests: Coverage Power Tests of Collection
+Strength, College & Research Libraries , 69(1), 155–174.
+Wizards RPG Team. (2014). Monster manual (5th ed.). Renton, W A: Wizards of the
+Coast.

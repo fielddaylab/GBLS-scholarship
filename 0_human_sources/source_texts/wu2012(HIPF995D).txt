@@ -1,0 +1,1315 @@
+Investigating the learning-theory foundations of
+game-based learning: a meta-analysis jcal_437 265..279
+W-H. Wu,*¶ H-C. Hsiao,† P-L. Wu,‡ C-H. Lin§ & S-H. Huang*
+*Department of Information Management, National Kaohsiung University of Applied Sciences, Kaohsiung, Taiwan
+†Graduate Institute of Business and Administration, Cheng Shiu University, Kaohsiung, Taiwan
+‡Department of Early Childhood Care and Education, Cheng Shiu University, Kaohsiung, Taiwan
+§Department of Information Management, Cheng Shiu University, Kaohsiung, Taiwan
+¶Department of Medical Information Management, Kaohsiung Medical University, Kaohsiung, Taiwan
+Abstract Past studies on the issue of learning-theory foundations in game-based learning stressed the
+importance of establishing learning-theory foundation and provided an exploratory examina-
+tion of established learning theories. However, we found research seldom addressed the devel-
+opment of the use or failure to use learning-theory foundations and categorized these learning
+theories into relative types and synthesized their development. We investigate this issue from
+the perspective of learning theories invoked to underpin educational computer game design
+and use based on the four types of learning theories: behaviourism, cognitivism, humanism
+and constructivism. Because the investigation needs to examine and analyse the results from a
+large number of independent previous studies, this study applied the meta-analysis method to
+present a more comprehensive description and discussion of the inﬂuence and implications of
+the ﬁndings. This study shows the distribution of development trends for the use of learning
+theory as a theoretical foundation, as opposed to those that fail to use learning theory in game-
+based learning, along with the distribution of types and principles of learning theories that used
+a learning-theory foundation. These new ﬁndings can supplement the results of previous
+studies with regard to the issue of learning-theory foundations in game-based learning. The
+contributions of this study for the issue of learning-theory foundations in game-based learning
+are discussed.
+Keywords game-based learning, learning theory, meta-analysis, pedagogy.
+Introduction
+Recent decades have seen the increased use of educa-
+tional computer games as instructional strategies to
+assist student learning (e.g., Emery & Enger 1972;
+Martin 1979; Perrone et al. 1996; Squire 2002; V ereni-
+kina & Herrington 2009). Technological developments
+such as the Internet and Web-based applications have
+accelerated this trend and game-based learning has
+recently become a signiﬁcant focus of attention in the
+ﬁeld of education (Garris et al. 2002; Gros 2007; Pivec
+2007; Hong et al. 2009).
+Previous studies of game-based learning mainly
+investigated its effectiveness; for example, focusing on
+students’ learning performance when using computer
+games. Although some studies showed a positive effect
+of computer game-assisted learning (McGarvey 1986;
+Laffey et al. 2003), other studies presented the contrary
+Accepted: 7 May 2011
+Correspondence: Wen-Hsiung Wu, Department of Information
+Management, National Kaohsiung University of Applied Sciences, No.
+415 Chien Kung Road, Kaohsiung 807, Taiwan. Email: whwu@
+cc.kuas.edu.tw
+bs_bs_banner
+doi: 10.1111/j.1365-2729.2011.00437.x
+Original article
+© 2011 Blackwell Publishing Ltd Journal of Computer Assisted Learning (2012), 28, 265–279 265
+
+results (Kim et al. 2002; Costabile et al. 2003).
+Some researchers, such as V ogelet al. (2006), have con-
+ducted meta-analyses to resolve whether the use
+of games and interactive simulations is more effective
+than traditional instruction methods, and under what
+contexts.
+The effectiveness of game-based learning is a signiﬁ-
+cant issue, and many researchers have stressed the
+importance of establishing a theoretical foundation for
+developing educational computer games and assisting
+game-based learning (Woodward et al. 1988; Thurman
+1993; de Jong & van Joolingen 1998; Tam 2000; Garris
+et al. 2002; Hays 2005; Kiili 2005; Squire 2005). Keb-
+ritchi and Hirumi (2008) raised an issue in that past
+studies did not synthesize information on how estab-
+lished learning theories could be applied to guide
+research and practice. They reviewed 50 studies and 55
+educational games to examine the pedagogical founda-
+tions behind modern educational computer games.
+Their results showed that 24 games were based on
+established learning theories (e.g. experiential learning)
+or their corresponding instructional strategies, whereas
+31 games provided no explicit information concerning
+their pedagogical foundations.
+Past studies have provided valuable insight into the
+issue of the learning-theory foundations in game-based
+learning. However, we found this research seldom pro-
+vided the development of using or failure to use
+learning-theory foundations and categorized these
+learning theories into relative types and synthesized
+their development. We investigate this issue from the
+perspective of the learning theories invoked to underpin
+educational computer game design and use, based on
+the four types of learning theories: behaviourism, cog-
+nitivism, humanism and constructivism (Smith 1999).
+The two main investigations cover: (1) the development
+of the use of learning theory as a foundation in game-
+based learning, or lack thereof; and (2) the nature of
+links between using learning theory and game-based
+learning. Because the investigations need to examine
+and analyse the results from a large number of indepen-
+dent previous studies, a systematic review method via
+meta-analysis is employed to provide more comprehen-
+sive descriptions and discussions of the inﬂuence and
+implication of the ﬁndings. This method is similar to the
+work of V ogelet al. (2006), which explored the devel-
+opment of the positive vs. negative effectiveness of
+game-based learning.
+In summary, regarding the issue of learning theories
+invoked to underpin educational computer game design
+and their use in game-based learning, this study con-
+ducts a meta-analysis to investigate both the develop-
+ment of the use of learning theory as a foundation in
+game-based learning, or lack thereof, and the nature of
+links between the use of learning theory and game-
+based learning. Speciﬁcally, this study investigates the
+following two research questions. (1) What is the
+developmental trend of the use of or failure to use a
+learning-theory foundation in game-based learning
+studies? (2) What are the common types and principles
+of learning theories used in game-based learning
+studies?
+Literature review
+Major learning theories and their
+representative principles
+Adapted from Smith (1999), four main learning theories
+and their representative principles are chronologically
+presented and identiﬁed as behaviourism, cognitivism,
+humanism and constructivism (see also Amstutz 1999;
+Guy 1999; Merriam 2001; Jarvis et al. 2003; Conole
+et al. 2004; Kirriemuir & McFarlane 2004). Each learn-
+ing theory has its own representative principles, which
+may be related to the surging interest in using computer
+games in learning.
+First, behaviourism is primarily associated with the
+work of Edward Thorndike (1913) and Ivan Pavlov
+(1927) and was among the ﬁrst learning theories to be
+developed. Behaviourists consider learning to be pro-
+duced by stimulation and reinforcement. Behaviourism
+is based on three main assumptions: ﬁrst, learning is
+manifested by a change in behaviour; second, the envi-
+ronment shapes behaviour; and third, the principles of
+contiguity and reinforcement are central to explaining
+the learning process (Grippin & Peters 1983; Shlechter
+1991; Watson 1997).
+The three representative principles of behaviourism
+are as follows. One is direct instruction, proposed by
+Zig Engelmann in 1964. This principle is a general
+term for explicit teaching using lectures rather than
+exploratory models such as inquiry-based learning.
+Next is the programmed instruction , proposed by
+Skinner in 1954, which typically consists of self-
+teaching with the aid of specialized textbooks or teach-
+ing machines that present materials structured in a
+266 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+logical and empirically developed sequence. Pro-
+grammed instruction allows students to progress
+through a unit of study at their own rates, checking
+their own answers and advancing only after answering
+correctly. The third one is the social learning theory ,
+which was proposed by Bandura in 1965. This theory
+posits that people learn from one another via observa-
+tion, imitation and modeling.
+Second, cognitivists consider learning not to be
+simply stimulation and reinforcement, but to involve
+thinking (Moore & Fitz 1993). Cognitivism is based on
+two main assumptions: that the memory system is an
+active, organized processor of information and that
+prior knowledge plays an important role in learning
+(Merriam & Caffarella 1999). In the cognitive para-
+digm, the mind is essentially a ‘black box’ that should
+be opened and understood. The learner is viewed as an
+information processor (Learning Theories Knowledge-
+base 2008).
+Cognitivism can be represented by the following
+principles. One is the attribution theory, developed by
+Weiner in 1974, which refers to the observation that
+learners attempt to explain the world and to determine
+the cause of an event or behaviour. This theory further
+divides the way people attribute causality into two
+types. External attribution assigns causality to an
+outside factor such as luck, whereas internal attribution
+assigns causality to factors within the person, such as
+their own level of intelligence or other variables that
+render the individual responsible for the event. Another
+is the elaboration theory , developed by Reigeluth in
+1983, which argues that content to be learned should be
+organized from simple to complex (Learning Theories
+Knowledgebase 2008). Elaboration theory posits three
+values: when used properly, instruction can foster
+meaning-making and motivation; it allows learners to
+learn at their own speed during the learning process; and
+it facilitates rapid prototyping in the instructional devel-
+opment process. Another principle is thestage theory of
+cognitive development , developed by Piaget in 1969,
+which describes cognitive development as four distinct
+stages in children: sensorimotor, preoperational, con-
+crete operational and formal operational. Another is the
+theory of conditional learning, developed by Gagne in
+1965, which stipulates several different types or levels
+of learning. The signiﬁcance of these classiﬁcations
+is that each different type requires a different type of
+instruction. Gagne identiﬁes ﬁve major categories of
+learning: verbal information; intellectual skills; cogni-
+tive strategies; motor skills; and attitudes. Different
+internal and external conditions are necessary for each
+type of learning.
+Third, humanism emerged after the 1960s and
+focuses on the freedom, value, dignity and potential of
+persons (Combs 1981). According to Huitt (2001), the
+central assumption of humanism is that individuals act
+with intentionality and values. This differs from the
+behaviourist notion of operant conditioning and the
+cognitivists’ belief that the discovery of knowledge or
+construction of meaning is central to learning (Learn-
+ing Theories Knowledgebase 2008). According to
+humanists, learning should be student centred and per-
+sonalized, and the educator should act as a facilitator.
+Affective and cognitive needs are considered key
+aspects of learning, and the goal is to develop self-
+actualized individuals in a cooperative, supportive
+environment. Humanism involves the principle of
+experiential learning (Kolb 1984). Experiential learn-
+ing requires no teacher and relates solely to the
+meaning-making process of the individual’s direct
+experience. According to Kolb (1984), knowledge is
+continuously gained through both personal and envi-
+ronmental experiences. In addition, Kolb (1985) differ-
+entiated four different learning styles through their
+associations with different abilities. These four learn-
+ing styles are diverger (prevalence of concrete experi-
+ence and reﬂective observation), assimilator (abstract
+conceptualization and reﬂective observation), con-
+verger (abstract conceptualization and active experi-
+mentation) and accommodator (concrete experience
+and active experimentation).
+Finally, constructivism considers learning to be an
+active, constructive process. Constructivists view the
+learner as an information constructor: individuals
+actively construct or create their own subjective repre-
+sentations of objective reality (Bednar et al. 1995).
+New information is linked to prior knowledge; thus,
+mental representations are subjective (Resnick 1987;
+Brown et al. 1989). The following are representative
+principles of cognitivism. Social development theory
+was developed by V ygotsky in 1962. V ygotsky focused
+on the connections between people and the socio-
+cultural context in which they act and interact in shared
+experiences (Crawford 1996). According to V ygotsky,
+humans use speech and writing to develop culture and
+employ these tools to mediate their social environ-
+Exploring the learning-theory bases of GBL 267
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+ments. Additionally, V ygotsky proposed the zone of
+proximal development (ZPD). The ZPD is the distance
+between a student’s ability to perform a task under a
+teacher’s guidance or with peer collaboration and his/
+her ability to solve a problem independently (Nassaji &
+Cumming 2000). According to V ygotsky, learning
+occurs in this zone. The process of helping students to
+learn is called scaffolding learning. Problem-based
+learning (PBL) was developed at medical schools in
+the 1960s and is characterized as an approach to learn-
+ing in which students are given more control over their
+learning, are asked to work in small groups and, most
+importantly, acquire new knowledge only as a neces-
+sary step in solving authentic, ill-structured and cross-
+disciplinary problems representative of professional
+practice. This approach to learning arose, in part, from
+the sharp contrast between experiences at the begin-
+ning and end of medical school (Walker & Leary
+2009). Cognitive apprenticeship is an approach in
+which students are enculturated into authentic practices
+through activity and social interaction (Brown et al.
+1989). Thus, this principle assumes that it is important
+not only to solve problems in a learning environment
+that uses real-world contexts and immerses the learner
+in the culture of a particular practice, but also
+to allow learners to witness the practitioners of that
+culture solving problems and carrying out tasks. Dis-
+covery learning is a method of inquiry-based instruc-
+tion that is considered a constructivist-based approach
+to education (Learning Theories Knowledgebase
+2008). It is supported by the work of learning theorists
+and psychologists Jean Piaget, Jerome Bruner and
+Seymour Papert (Mayer 2004). Case-based learning
+(CBL) is also an offshoot of constructivism. CBL has
+its roots in the well-proven apprenticeship method of
+learning by doing. It is a student-centred learning
+approach that allows students to take greater responsi-
+bility and play a more active role in the learning
+process than they do in traditional classroom learning
+(Powell 2000). CBL usually uses a guided-inquiry
+method and provides more structure during small-
+group sessions (Srinivasan et al. 2007). The idea of
+CBL emerged from PBL. Situated learning theory, pro-
+posed by Lave and Wenger (1990), sees learning as a
+phenomenon, that is, learning occurs within formal
+education systems as a product of the social practices
+of its educational professionals (Fox 1997). Moreover,
+learning is embedded within activity, context and
+culture. It is also usually unintentional rather than
+deliberate. Lave and Wenger (1990) call this a process
+of ‘legitimate peripheral participation’. Activity theory
+is based on the anthropological/psychological theories
+of Leont’ev (1978) § and V ygotsky (1978). Its utility
+when dealing with issues concerning the design and
+use of computer technology is described by Kuutti
+(1996). This theory is a very general philosophical
+framework for understanding the development of
+human culture and individual personality based on dia-
+lectical materialism. This theory can be seen as a
+framework for understanding the totality of human
+work and praxis and the deliberate processes of change
+(Bødker 1991). Actor–network theory was developed
+by Latour (1987) as an attempt to understand the pro-
+cesses of technological innovation and scientiﬁc
+knowledge creation (Learning Theories Knowledge-
+base 2008). Actor–network theory does not typically
+attempt to explain why a network exists; it is more
+interested in the infrastructure of actor networks, how
+they are formed and how they can fall apart (Learning
+Theories Knowledgebase 2008). Actor–network theory
+incorporates what is known as a principle of general-
+ized symmetry; that is, a principle for how human and
+non-human (e.g. artefacts, organizational structures)
+agents should be integrated into the same conceptual
+framework and assigned equal amounts of agency. In
+this way, one gains a detailed description of the con-
+crete mechanisms that hold a network together while
+allowing an impartial treatment of the actors (Giddings
+2005).
+Figure 1 and Table 1 present the classiﬁcation and
+characteristics of the four learning theories and their
+representative principles.
+How are learning theories instantiated within
+game-based learning?
+Game-based learning can provide a rich learning
+context to help learners construct higher-level knowl-
+edge through ambiguous and challenging trial-and-
+error opportunities (V an Eck 2007). Additionally, Pivec
+and Dziabenko (2004) indicated that pedagogy was one
+of the major components of successful game-based
+learning. However, the connection between learning
+theories and game-based learning is still vague. Hirumi
+et al. (2010) suggested, ‘For the most part, instructional
+designers know little about game development and
+268 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+video game developers may know little about training,
+education and instructional design.’ One way to sub-
+stantiate this argument is to demonstrate how effort-
+lessly good games can be shown to ﬁt into multiple
+of widely known and well-accepted instructional
+approaches (Becker 2007b).
+Game-based learning is ‘learning through the game’,
+rather than ‘learning to play the game’. Therefore, based
+on the four types of learning theories, researchers use
+‘game rules’, ‘game play’ and ‘game narratives’ (Ang
+et al. 2008) to explain the different aspects of game-
+based learning.
+Game rules
+Rules are one of the most prominent components of
+computer games. Frasca (1999) identiﬁes two kinds
+of game rules: ludus rules and paidea rules. Ludus
+rules refer to games whose result deﬁnes a winner
+and a loser, whereas paidea rules do not. For exam-
+ple, Civilization III (Squire et al. 2008) has no
+explicitly deﬁned ludus rules; the goal of play is to
+achieve a certain status for one’s citizens in a con-
+tinuum of satisfaction (i.e. happy, content, unhappy).
+Once one’s citizenry becomes unhappy, the city
+falls into disorder, production ceases and no food is
+stored.
+Game play
+Although game rules are an important component in
+computer games, game play is more than simply memo-
+rizing game rules (Anget al. 2008). Game play involves
+interaction with a game through its rules, the connection
+between the player and the game, challenges and solu-
+tions, the plot and the player’s emotional connection
+with the plot (Egenfeldt-Nielson et al. 2008). Paidea
+rules can not be broken; if the game rules that the game
+character can only move forward and backward, the
+player can not move in any other direction. Ludus rules
+are more ﬂexible, and can be changed by the player to
+result in game play other than that intended by the
+designer (Ang 2006).
+Game narratives
+A narrative is a story that is created in a constructive
+format (such as a video game) that describes a sequence
+of ﬁctional or non-ﬁctional events. In game narratives, it
+included setting, character and action.
+The instantiation of the four learning theories within
+game-based learning is described in the following.
+Behaviourism instantiated within game-based
+learning. Behaviourism considers learning to be pro-
+duced by stimulation and reinforcement; in addition, it
+proposes that learning is manifested by a change in
+behaviour.
+From the ‘game rule’ aspect, in behaviourism the
+player needs to learn the paidea and ludus rules as the
+mechanism of the game. Namely, players need to know
+what can be done and what cannot be done. Second,
+from the ‘game play’ aspect, behavioural learning plays
+an important role in all kinds of games. For example,
+players press button A to move forward and button B
+to jump. Behavioural learning is especially useful in
+explaining autonomous responses elicited in certain
+situations. Players need to know their goals and achieve
+these goals through stimuli–reaction process, such as in
+Four major learning theories Learning principles
+Behaviourism
+Cognitivism
+Humanism
+Constructivism
+Direct instruction
+Programmed instruction
+Social learning theory
+Attribution theory
+Elaboration theory
+Cognitive development
+Conditions of learning
+Experiential learning
+Social development theory
+Case-based learning
+Cognitive apprenticeship
+Discovery learning
+Problem-based learning
+Situated learning
+Activity theory
+Actor−network theory
+Fig 1 Classiﬁcation of learning principles.
+Exploring the learning-theory bases of GBL 269
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+Tetris. Third, from the ‘game narrative’ aspect, behav-
+iourists treat players as machines to be ﬁlled with
+information, and they are expected to passively absorb
+the narratives. This is usually accomplished through
+cut scenes or textual information from the nonplayer
+character (NPC) (Ang et al. 2008). Games like
+V ampire: The Masquerade (1998) is a multiplayer
+game (Wikipedia 2011) in which the player that acts as
+the game master can ‘possess’ both player and NPCs,
+controlling their actions to further the storyline.
+Cognitivism instantiated within game-based
+learning. Cognitivists consider learning not to be
+simply stimulation and reinforcement, but to involve
+Table 1. Types and characteristics of each learning principle.
+Learning principles Characteristics of each learning principle
+Direct instruction Representor: Zig Engelmann in 1960s (Engelmann & Carnine 1982)
+Keywords: Direct instruction, feedback, prior knowledge, speciﬁc teaching goal, distributed
+practice
+Programmed instruction Representor: Skinner (1954)
+Keywords: Sequence material, individualized instruction, feedback, initial behaviour, terminal
+behaviour, self-learning
+Social learning theory Representor: Bandura (1977)
+Keywords: Social learning, modeling, observation, imitation, self-regulation
+Attribution theory Representor: Weiner (1974)
+Keywords: Self-ascription, external attribution, internal attribution, self-attribution,
+motivation, reward or punishment
+Elaboration theory Representor: Reigeluth (1983)
+Keywords: Simple to complex, learner centred, analogies, elaboration
+Cognitive development Representor: Piaget (1969)
+Keywords: Cognitive development, schema, assimilation, accommodation, disequilibration,
+equilibration, sensorimotor period, preoperational period, concrete operational period,
+formal operational period
+Conditions of learning Representor: Gagne (1965)
+Keywords: Conditions of learning, transfer of learning, instructional event, diversity,
+reinforcement
+Experiential learning Representor: Kolb (1984)
+Keywords: Experiential learning, learning cycles, learning style, concrete experience, reﬂective
+observation, abstract conceptualization, active experimentation, diverger, assimilator,
+converger, accommodator
+Social development theory Representor: Vygotsky (1962)
+Keywords: Social culture, social development, zone of proximal development, scaffolding
+Problem-based learning Representor: None. Originally from medical school in 1960s.
+Keywords: Problem-based, authentic (real world), problem solving, teacher as facilitator,
+learner centred
+Cognitive apprenticeship Representor: Vygotsky (1978)
+Keywords: Learning by doing, cognitive apprenticeship, authentic practices, exploration,
+active learning, active thinking
+Discovery learning Representor: Bruner (1960)
+Keywords: Inquiry-based instruction, prior knowledge, discovery learning, trial and error
+Case-based learning Representor: None. Idea came from problem-based learning in 1990s.
+Keywords: Student-centred learning, critical thinking, problem solving
+Situated learning Representor: Lave and Wenger (1990)
+Keywords: Authentic activity, learning situation, situated learning, apprenticeship, legitimate
+peripheral participation, meaningful learning, socially shared, distributed
+Activity theory Representor: Leont’ev (1978)
+Keywords: Activity system, action, dynamic relations, mediated, structure, subject, objective
+Actor–network theory Representor: Latour (1987)
+Keywords: Actor–network, actors can be human or non-human
+270 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+thinking (Moore & Fitz 1993). In the cognitive para-
+digm, the mind is essentially a ‘black box’ that should
+be opened and understood. The learner is viewed as an
+information processor (Learning Theories Knowledge-
+base 2008).
+From the ‘game rule’ aspect, behaviourism is unable
+to explain all the rules in some games, especially in
+games that feature a more complex virtual world,
+which is usually composed of several micro-worlds.
+Super Mario Brothers 3 (1988) consisted many differ-
+ent micro-worlds (e.g. underwater world, desert, etc.)
+each of which have different game rules ranging from
+simple to complex (Ang et al. 2008). Players need to
+adapt to different situations through the original
+schema, which means the players are able to learn the
+rules by analysing new experiences in the context of
+previous situations. Cognitivism also stresses the
+importance of mental processing in that players
+need to predict or guess the rules through logical
+thinking, as in some puzzle in adventure games (Ang
+et al. 2008).
+As for the ‘game play’ aspect, cognitivism empha-
+sizes the context-dependent nature of knowledge
+where learning is promoted through scaffolding for
+task completion. In addition, player/learner control is
+an essential component of all games, players could play
+the game at their own pace or based on their mood.
+Some games include a ‘warm-up’ scenario, which
+gives the player basic knowledge about how the game
+is played and how it works. By interacting with the
+game, the player will observe, reﬂect and infer the rules
+underneath it. In terms of the ‘game narrative’ aspect,
+the setting can be sophisticated and involve emotio-
+nal conﬂicts among the game characters. Rather than
+learning to behave in a certain way, the players need to
+learn the meaning of the setting, events, characters,
+and so on. Early on, players will try tactics from
+similar games they have previously played and
+will try to apply old experiences into the new
+context.
+Humanism instantiated within game-based
+learning. The central assumption of humanism is
+that individuals act with intentionality and values.
+This differs from the behaviourist notion of operant
+conditioning and the cognitivists’ belief that the
+discovery of knowledge or construction of meaning
+is central to learning. According to humanists,
+learning should be student centred and persona-
+lized, and the educator should act as a facilitator.
+Affective and cognitive needs are considered key
+aspects of learning, and the goal is to develop self-
+actualized individuals in a cooperative, supportive
+environment.
+From the ‘game rule’ aspect, humanism emphasizes
+that learners should engage in direct experience and
+focus on learning reﬂection. In humanism, ludus
+rules and paidea rules are more learner centred, which
+means the players could set their own rules to win or
+lose the game. As in the Pediatric Board Game (Sward
+et al. 2008), the players can decide whether to take
+cards in the next round or not. From the ‘game play’
+aspect, the learner-centred approach is the most
+important component and players can play the games
+at their own pace and according to their mood.
+Global Conﬂicts: Palestine (Buch & Egenfeldt-Nielsen
+2006) presents an example of ‘game narrative’ in
+which the player assumes the role of a journalist and
+collects information. Through interacting with the
+other characters, the player learns about the Israeli–
+Palestinian conﬂict and some other issues in the
+Middle East.
+Constructivism instantiated within game-based
+learning. Constructivism focuses on the importance
+of socio-cultural context in understanding what occurs
+in the world through social interaction and constructing
+knowledge. ‘Game rule’ in constructivism stresses the
+interaction among players and games, which are
+socially constructed. From the ‘game play’ aspect, con-
+structivism views learning as a social process and
+is not limited to the individual. Like simSchool
+(Zibit & Gibson 2005), a player enters the simulated
+classroom with a limited understanding of teaching
+practice; through repeated cycles of decision making,
+experimentation and reﬁnement, the player builds
+expertise by developing new strategies and thinking
+like a teacher. It is a learning process that takes place
+through interaction with different kinds of students.
+From the ‘game narrative’ aspect, the individual’s per-
+ception of the game world is constructed by players
+interacting with each other. In this case, the world is
+constructed based on comprehension of the entire
+social interaction. As in simSchool, players design
+tasks, and mimic students respond to the task, teacher
+interaction and their own internal emotional states
+Exploring the learning-theory bases of GBL 271
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+according to their diverse personalities and learning
+preferences.
+Method
+The process involved the following: inclusion/
+exclusion criteria; data sources and search strategies;
+and data coding and extraction.
+Inclusion/exclusion criteria
+For inclusion in this meta-analysis, a study had to meet
+the criteria indicated in Table 2.
+Data sources and search strategies
+The studies included in this meta-analysis were located
+through a comprehensive search of the publicly avail-
+able literature, primarily through manual electronic
+search of the databases, such as ACM Digital Library,
+EBSCOhost-Electronic Journal Service, Elsevier,
+Emerald Management Xtra 140, ERIC [EBSCOhost],
+IEL Online (IEEE, IET Electronic Library Online),
+JSTOR, ProQuest, SAGE, Science Citation Index
+Expanded, ScienceDirect OnSite, SpringerLink, Social
+Science Citation Index, Taylor and Francis Online Jour-
+nals, Wiley InterScience and Wiley–Blackwell Journals.
+Manual searches were conducted for British Journal
+of Educational Technology, Computers and Education,
+Computers in Entertainment , International Journal of
+Learning Technology , Journal of Computer Assisted
+Learning and Simulation & Gaming , and several con-
+ference proceedings such as the ACM SIGCHI Inter-
+national Conference on Advances in Computer Enter-
+tainment Technology, ACM SIGCOMM Workshop on
+Network and System Support for Games and Workshop
+Exploring Ubiquitous Computing Entertainment.
+Although search strategies varied depending on the
+tool used, search terms included the keyword ‘game’
+with ‘pedagogy’, ‘instruct’, ‘learn’, ‘teach’, ‘training’,
+‘entertainment’, ‘play’, ‘computer game’, ‘learning
+strategies’ or ‘design’.
+Our examination of research addressing the learning-
+theory foundations of game-based learning initially
+included 3834 results from previously search terms. We
+then used keywords from each of the representative
+principles (see Table 1) to focus on the major topic of
+our research; this narrowed the results to 869 studies
+but, given that search was conducted across multiple
+databases, some of these search results were repeats.
+The duplicate studies were deleted, leaving a total of
+658 studies for analysis. Two researchers worked inde-
+pendently to conﬁrm the presence of a learning-theory
+foundation in each study. Of the 658 studies, only 91
+(13.83%) were based on learning theories.
+Data coding and extraction
+We developed a comprehensive codebook based on the
+criteria described previously and previous research (e.g.
+Lou et al. 2001, 2006; Bernard et al. 2004; Shachar
+2008). A broad coding scheme was developed outlining
+two categories of substantive study features that might
+interact with the effects of game-based learning, as
+listed below.
+Sixteen elements of the learning-theory foundations
+were coded including (1) direct instruction, (2) pro-
+grammed instruction, (3) social learning theory, (4)
+attribution theory, (5) elaboration theory, (6) stage
+theory of cognitive development, (7) conditions of
+learning, (8) experiential learning, (9) social develop-
+ment theory, (10) CBL, (11) cognitive apprenticeship,
+Table 2. Inclusion and exclusion criteria.
+Inclusion criteria Exclusion criteria
+a. Must involve game-based learning theories as a primary condition, including
+behaviourism, cognitivism, constructivism or humanism.
+a. Insufﬁcient data for
+effect-size calculations.
+b. Must be publicly available or archived. b. Involved simulations not used
+for educational purposes.
+c. Must have been published or presented no later than October 2009.
+d. Must include an identiﬁable learner level. All learner levels were admissible.
+e. Must involve situations in which students learned using computers.
+f. Must be of acceptable quality; only studies with no severe methodological
+ﬂaws were included (see Shachar 2008).
+272 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+(12) discovery learning theory, (13) PBL, (14) situated
+learning theory, (15) activity theory and (16) actor–
+network theory (see Fig 1 and Table 1).
+Study features were coded independently by two
+researchers and then compared for reliability. The inter-
+coder agreement rate by two raters for 91 studies was
+91.28%. Disagreements between the two coders were
+resolved through discussion and further review of the
+disputed studies. An exclusion study was performed
+based on the inclusion/exclusion criteria. From the
+results, 91 studies met all inclusion criteria and thus
+were included. To provide a clear overview of game-
+based learning studies that used a learning-theory foun-
+dation, descriptive statistics were used to present the
+collected data.
+Results
+Overall, the studies using a learning-theory founda-
+tion included 21 studies from published conference
+proceedings, two from book chapters, 58 from pub-
+lished journals and ten studies from game reports. The
+results of the meta-analysis were analysed further, as
+discussed in the following.
+Distribution of developmental trends of
+investigated studies
+Figure 2 presents the distribution of developmental
+trends in using or failing to use a learning-theory foun-
+dation in game-based learning studies. In terms of the
+trend for using a learning-theory foundation, six were
+published from 1971 to 1990, eight from 1991 to 1999,
+35 from 2000 to 2006 and 42 from 2007 to October
+2009, suggesting that use of learning-theory founda-
+tions for game design has been increasing over time
+based on the development of technology (e.g. the Inter-
+net). On the other hand, of the studies that failed to use a
+learning-theory foundation, 209 were published from
+1971 to 1990, 70 from 1991 to 1999, 137 from 2000 to
+2006 and 151 from 2007 to October 2009.
+Distribution of learning-theory types and
+their principles
+Figure 3 shows that, of the 658 studies, the learning-
+theory foundations of 12 studies could be classiﬁed as
+being based on behaviourism, 17 as cognitivism, 25 as
+humanism and 48 as constructivism, and 567 could be
+209
+70
+137 151
+68
+35 42
+1971-1990 1991-1999 2000-2006 2007 -2009
+Articles utilized a learning-theory foundation
+Articles failed to utilize a learning-theory foundation
+Fig 2 Distribution of the developmental
+trends of investigated studies. Note: After
+2000, new technological developments
+replaced the multi-user dungeon with
+online games.
+12 17 25 48
+567
+Behaviourism Cognitivism Humanism Constructivism Articles failing to use 
+a learning-theory 
+foundationFig 3 Types of learning theories.
+Exploring the learning-theory bases of GBL 273
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+classiﬁed as failing to use a learning-theory foundation.
+Therefore, most studies with a learning-theory founda-
+tion were classiﬁed as being based on constructivism,
+followed by humanism, cognitivism and, ﬁnally,
+behaviourism.
+Behaviourism encompasses three principles of learn-
+ing that appeared with the following frequencies: nine
+studies incorporated direct instruction; three incorpo-
+rated programmed instruction; and three incorporated
+social learning theory. Cognitivism comprises four
+principles, which appeared with the following frequen-
+cies: two studies incorporated attribution theory; seven
+incorporated elaboration theory; four incorporated a
+theory of cognitive development; and three incorpo-
+rated the theory of conditions of learning. Humanism
+emphasizes experiential learning, and 25 studies
+incorporated this principle. Constructivism includes
+eight principles of learning, which appeared with
+the following frequencies: ﬁve studies incorporated
+social development theory; three incorporated CBL;
+four incorporated cognitive apprenticeship; seven
+incorporated discovery theory; 13 incorporated PBL §;
+17 incorporated situated learning theory; eight incor-
+porated activity theory; and one incorporated actor-
+network theory. Figure 4 presents these results.
+In general, studies using learning-theory foundations
+disproportionately reﬂected constructivist principles;
+the principles represented most frequently were experi-
+ential learning theory (25 studies), situated learning
+theory (17 studies), and PBL (13 studies).
+Discussion
+Distribution of developmental trends of
+investigated studies
+Used learning-theory foundations vs. failed to use
+learning-theory foundations
+More published studies failed to use learning-
+theory foundations than used learning-theory
+Direct instruction
+Programmed instruction
+Social learning theory
+Attribution theory
+Elaboration theory
+Stage theory of cognitive development
+Theory of conditions of learning
+Experiential learning theory
+Social development theory
+Case-based learning
+Cognitive apprenticeship
+Discovery learning theory
+Problem-based learning
+Situated learning theory
+Activity theory
+Actor−network theory
+Behaviourism Cognitivism Humanism Constructivism
+9
+33
+2
+7
+44
+7 8
+1
+33
+5
+25
+13
+17
+Fig 4 Types of learning principles.
+274 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+foundations. The use of game-based learning has been
+an important trend in the ﬁeld of education (Becker
+2007a; Moreno-Ger et al. 2008), but researchers rarely
+focus on the learning-theory foundations of these edu-
+cational games. Our results revealed that 567 studies
+failed to use learning-theory foundations in their analy-
+ses, as opposed to only 91 studies, which were founded
+on learning theory. The results were similar to those of
+an exploratory study by Ke (2009), which explored
+game-based learning activities with or without a
+learning-theory foundation using qualitative and quan-
+titative meta-analysis and found little research concern-
+ing the learning-theory foundations of game-based
+learning.
+Development trends based on
+technological development
+Publication of relevant studies was concentrated
+between 1971 and 1992. As indicated by our results,
+most studies that used (or failed to use) learning-theory
+foundations were conducted between 1971 and 1992,
+primarily because the study of computers in education
+largely fell under the catch-all heading of computer-
+assisted learning . During the 1980s, the number of
+computers used in American schools increased (Becker
+1983), which prompted the publication of a greater
+number of studies. Following 1992, the development of
+technology coincided with the term computer-assisted
+learning being replaced by terms such as computer-
+based learning, Internet-based training and Web-based
+training.
+Changes in technology from 1980 to 1999 resulted in
+the publication of fewer studies that used or failed to
+use learning-theory foundations. While creative game
+techniques were evolving during the 1980s, an enthusi-
+astic emphasis on applying games to enhance learner
+interest overshadowed research on effectiveness
+(Randel et al. 1992). The scant research during this
+period may be related partly to the reduced support for
+research projects in which technology was being moved
+to the classroom and evaluated (U.S. Congress, Ofﬁce
+of Technology Assessment 1988).
+Through the gradual maturation of technology, studies
+using learning-theory foundations increased after
+2000. We found that the number of studies using
+learning-theory foundations increased over time,
+especially after the year 2000. In fact, since the 1990s,
+six factors have had a signiﬁcant impact on
+instructional-design practices (Reiser 2001): the per-
+formance technology movement, constructivism, elec-
+tronic performance support systems, rapid prototyping,
+increasing use of the Internet for distance education
+and distance learning and knowledge-management
+endeavours. These factors help explain the changing
+distribution of studies. Additionally, Becker (2007a)
+found a signiﬁcant increase in the frequency of
+computer use in education between 1998 and 2003,
+which may also have had an impact on the distribu-
+tion of studies. It is notable that games have evolved
+over time. Games produced between 1990 and 2000
+were primarily single-player PC games or multi-user
+dungeons but, with the development of the Internet,
+after 2000 online and mobile games became more
+popular.
+Distribution of learning-theory types and
+their principles
+With the development in learning theory, more studies
+have focused on constructivism and humanism than on
+behaviourism and cognitivism
+For most of the 20th century, the development of learn-
+ing theories followed historical trends reﬂecting the
+emergence of behaviourism, cognitivism, humanism
+and constructivism. According to Wikipedia (2010),
+computer games were ﬁrst developed in 1961, and more
+recent studies with learning-theory foundations focused
+on constructivism and humanism in accordance with the
+development of technology.
+In recent years, learner-centred approaches to teach-
+ing and learning have been gaining momentum in con-
+ventional classrooms and online learning environments
+(Dickey 2005; Kebritchi & Hirumi 2008). In fact, a
+number of game designers have recommended using
+instructional support including explanations of game
+procedure, hints, advice and feedback within learner-
+centred instructional approaches such as experiential
+and discovery learning strategies to facilitate game-
+based learning (Leemkuil et al. 2003). Humanism and
+constructivism both stress the importance of learner-
+centred education; therefore, studies using these
+learning-theory foundations are more numerous than
+those incorporating the other two learning theories,
+especially for experiential learning.
+Exploring the learning-theory bases of GBL 275
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+Analyses also revealed that situated learning theory
+and PBL were often used as the basis of game design, as
+opposed to experiential learning, which was used most
+often in studies with learning-theory foundations.
+Conclusions
+In terms of the issue of a learning-theory foundation in
+game-based learning, previous studies (i.e. Kiili 2005;
+Kebritchi & Hirumi 2008) provided valuable insight
+from the perspective of the importance of learning theo-
+ries, along with an exploratory examination of estab-
+lished learning theories. This study supplements that
+view by presenting new ﬁndings on the developmental
+trends of use of learning theory as a foundation opposed
+to those that fail to use in game-based learning and the
+nature of links between the learning theories referenced
+and game-based learning. The ﬁndings contribute to the
+understanding of the issue of learning-theory founda-
+tions in game-based learning as follows:
+First, previous studies neglected developmental
+trends in the use of learning theory as a foundation
+opposed to those that fail to do so in game-based learn-
+ing. However, this study not only showed three different
+developmental trends during different decades, but also
+showed that the patterns of use vs. lack of use changed
+signiﬁcantly over time with the evolution of technology;
+also, this study found that studies which failed to use a
+theoretical foundation always outnumbered those
+which used a theoretical foundation. This reﬂects a
+general failure to account for the importance of estab-
+lishing a theory. Hence, we suggest future research
+should combine different academic ﬁelds (i.e. educa-
+tion, psychology, computer science and engineering or
+management) and even include specialists from indus-
+try to collaboratively develop a game-based learning
+system or platform to increase the proportion and use of
+learning-theory foundations in game-based learning.
+Second, regarding the nature of links between the
+referenced learning theories and game-based learning,
+previous studies applied one type of learning theory to
+the design or use of game-based learning but not
+others. However, this study investigates the distribution
+of four different learning theories (i.e., behaviourism,
+cognitivism, humanism and constructivism) and ﬁnds
+that the majority of previous studies focused on con-
+structivism and humanism rather than behaviourism
+and cognitivism, reﬂecting the tendency of researchers
+to adopt the more contemporary learning theories.
+More importantly, another of the current research had
+to do with the concentration of principles of learning
+theories. The three most commonly used learning prin-
+ciples were experiential learning, situated learning
+theory and PBL, which implies that most researchers
+tend to adopt contemporary learning theories and their
+principles. However, to gain a richer understanding of
+the issue of learning theories in game-based learning,
+we still suggest that researchers should apply the types
+and principles of behaviourism or cognitivism, or com-
+binations of different types in future research.
+Acknowledgements
+The authors would like to thank the National Science
+Council of Taiwan for ﬁnancially supporting this
+research under Contract Nos. NSC 97-2511-S-151-004-
+MY3 and NSC97-2511-S-151-005-MY3. The authors
+also thank Sung-Lin Li for technical support.
+§Note: Some small corrections have been made to this
+article on 27 Dec 2011 after ﬁrst publication online on
+15 August 2011; a text reference to Leontjew A.N.
+(1978) has been corrected to Leont’ev A.N. (1978), and
+‘. . . three incorporated PBL; . . .’ has been corrected to
+‘ ...1 3 incorporated PBL; . . .’ in the text description
+below Figure 4.
+References
+Amstutz D.D. (1999) Adult learning: moving toward more
+inclusive theories and practices. New Directions for Adult
+and Continuing Education 82, 19–32.
+Ang C.S. (2006) Rules, gameplay and narratives in video
+games. Simulation & Gaming 37, 306–325.
+Ang C.S., Avni E. & Zaphiris P . (2008) Linking pedagogical
+theory of computer games to their usability. International
+Journal on E-Learning 7, 533–558. Available at: http://
+ﬁndarticles.com/p/articles/mi_hb1408/is_200807/
+ai_n32291650.
+Bandura A. (1977) Self-efﬁcacy: toward a unifying theory of
+behavior change. Psychological Review 84, 191–215.
+Becker H.J. (1983) School Uses of Microcomputers: Reports
+from a National Survey (Issue No. 1) . The Johns Hopkins
+University, Center for Social Organization of Schools,
+Baltimore, MD.
+Becker K. (2007a) Game-based learning once removed:
+teaching teachers. British Journal of Educational Technol-
+ogy 38, 478–488.
+276 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+Becker K. (2007b) Pedagogy in commercial video games.
+In Games and Simulations in Online Learning: Research
+and Development Frameworks (eds D. Gibson, C. Aldrich
+& M. Prensky), pp. 21–47. Idea Group, Inc., Hershey, PA.
+Bednar A.K., Cunningham D., Duffy R.M. & Perry J.D.
+(1995) Theory into practice: how do we think? In
+Instructional Technology: Past, Present, and Future (ed.
+G.J. Anglin), pp. 100–112. Libraries Unlimited, Inc.,
+Englewood, CO.
+Bernard R.M., Abrami P .C., Lou Y ., Borokhovski E., Wade
+A., Wozney L., Wallet P .A., Fiset M. & Huang B. (2004)
+How does distance education compare to classroom
+instruction? A meta-analysis of the empirical literature.
+Review of Educational Research74, 379–439.
+Bødker S. (1991) Activity theory as a challenge to systems
+design. In Information Systems Research: Contemporary
+Approaches and Emergent Traditions (eds H.-E. Nissen,
+H.K. Klein & R. Hirscheim), pp. 551–564. Elsevier,
+Amsterdam.
+Brown J.S., Collins A. & Duguid P . (1989) Situated cognition
+and the culture of learning. Educational Researcher 18,
+32–42.
+Bruner J. (1960) The Process of Education. Harvard Univer-
+sity Press, Cambridge, MA.
+Buch T. & Egenfeldt-Nielsen S. (2006) The learning effect of
+‘Global Conﬂicts’ Palestine. Available at: http://74.125.
+155.132/scholar?q=cache:x7qLfwyGGt4J:scholar.google.
+com/+The+learning+effect+of+Global+conﬂicts%27+
+Palestine&hl=zh-TW&as_sdt=0,5 (last accessed 1 August
+2010).
+Combs A.W. (1981) Humanistic education: too tender for a
+tough world? The Phi Delta Kappan62, 446–449.
+Conole G., Dyke M., Oliver M. & Seale J. (2004) Mapping
+pedagogy and tools for effective learning design. Comput-
+ers & Education 43, 17–33.
+Costabile M., De Angeli A., Roselli T., Lanzilotti R. & Planta-
+mura P . (2003) Evaluating the educational impact of a tutor-
+ing hypermedia for children. Information Technology in
+Childhood Education Annual 15, 289–308.
+Crawford K. (1996) V ygotskian approaches to human devel-
+opment in the information era. Educational Studies in
+Mathematics 31, 43–62.
+Dickey M.D. (2005) Engaging by design: how engagements
+strategies in popular computer and video games can inform
+instructional design. Educational Technology Research and
+Development 53, 67–83.
+Egenfeldt-Nielson S., Smith J.H. & Tosca S.P . (2008)
+Understanding Video Games: The Essential Introduction .
+Routledge, New Y ork, NY.
+Emery E.D. & Enger T.P . (1972) Computer gaming and learn-
+ing in an introductory economics course. The Journal of
+Economic Education 3, 77–85.
+Engelmann S. & Carnine D. (1982) Theory of Instruction:
+Principles and Applications . Irvington Publications, New
+Y ork, NY.
+Fox S. (1997) Situated learning theory versus traditional cog-
+nitive learning theory: why management education should
+not ignore management learning? Systems Practice 10,
+727–747.
+Frasca G. (1999) Ludology Meets Narratology: Similitude
+and Differences between (Video) Games and Narrative .
+Available at: htt p://www. ludology.org/articles/ludology.
+htm (last accessed 31 March, 2011).
+Gagne R. (1965) The Conditions of Learning. Holt, Rinehart
+and Winston, New Y ork, NY.
+Garris R., Ahlers R. & Driskell J.E. (2002) Games, motiva-
+tion, and learning: a research and practice model. Simula-
+tion & Gaming 33, 441–467.
+Giddings S. (2005) Playing with non-humans: digital games
+as techno-cultural form. Paper presented in the Meeting of
+DiGRA 2005 Conference: Changing Views-Worlds in Play,
+V ancouver, Canada.
+Grippin P . & Peters S. (1983) Learning Theory and Learning
+Outcomes: The Connection . University Press of America,
+Inc., Lanham, MD.
+Gros B. (2007) Digital games in education: the design of
+games-based learning environments. Journal of Research
+on Technology in Education40, 23–38.
+Guy T.C. (1999) Providing culturally relevant adult education:
+a challenge for the twenty-ﬁrst century. New Directions for
+Adult and Continuing Education82, 19–24.
+Hays R.T. (2005)The Effectiveness of Instructional Games: A
+Literature Review and Discussion . Naval Air Warfare
+Centre Training Systems Division, Orlando, FL.
+Hirumi A., Appelman B., Rieber L. & V an Eck R. (2010) Pre-
+paring instructional designers for game-based learning:
+part 1. TechTrends54, 27–37.
+Hong J.-C., Cheng C.-L., Hwang M.-Y ., Lee C.-K. & Chang
+H.-Y . (2009) Assessing the educational values of digital
+games. Journal of Computer Assisted Learning 25, 423–
+437.
+Huitt W. (2001) Humanism and open education. Available
+at: http://www.edpsycinteractive.org/topics/affsys/humed.
+html (last accessed 5 September 2009).
+Jarvis P ., Holford J. & Grifﬁn C. (2003) The Theory & Prac-
+tice of Learning, 2nd edition. Kogan Page, London.
+de Jong T. & van Joolingen W.R. (1998) Scientiﬁc
+discovery learning with computers simulations of
+conceptual domains. Review of Educational Research 68,
+179–202.
+Ke F. (2009) A qualitative meta-analysis of computer games
+as learning tools. In Effective Electronic Gaming in Educa-
+tion, V ol. 1 (ed R.E. Ferdig), pp. 1–32. Hershey: Informa-
+tion Science Reference.
+Exploring the learning-theory bases of GBL 277
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+Kebritchi M. & Hirumi A. (2008) Examining the pedagogical
+foundations of modern educational computer games. Com-
+puters & Education 51, 1729–1743.
+Kiili K. (2005) Game-based learning: towards an exper-
+iential gaming model. Internet and Higher Education 8,
+13–24.
+Kim J.H., Kim W.O., Min K.T., Y ang J.Y . & Nam Y .T. (2002)
+Learning by computer simulation does not lead to better test
+performance on advanced cardiac life support than text-
+book study. JEPM 14, 395–400.
+Kirriemuir J. & McFarlane A. (2004) Literature Review in
+Games and Learning. Bristol University Press, Bristol.
+Kolb D.A. (1984) Experiential Learning: Experience as the
+Source of Learning and Development . Prentice-Hall, Inc.,
+Englewood Cliffs, NJ.
+Kolb D.A. (1985) The Learning Style Inventory: Technical
+Manual. McBer, Boston, MA.
+Kuutti K. (1996) Activity theory as a potential framework for
+human-computer interaction research. In Context and Con-
+sciousness: Activity Theory and Human-Computer Interac-
+tion (ed. A.B. Nardi), pp. 17–44. MIT Press, Cambridge,
+MA.
+Laffey J.M., Espinosa L., Moore J. & Lodree A. (2003) Sup-
+porting learning and behavior of at-risk youth children:
+computers in urban education. Journal of Research on
+Technology in Education35, 423–439.
+Latour B. (1987) Science in Action. Harvard University Press,
+Cambridge, MA.
+Lave J. & Wenger E. (1990) Situated Learning: Legitimate
+Peripherals Participation . Cambridge University Press,
+Cambridge, MA.
+Learning Theories Knowledgebase (2008) Index of learning
+theories and models. Available at: http://www.learning-
+theories.com (last accessed 5 September 2009).
+Leemkuil H., de Jong T., de Hoog R. & Christoph N. (2003)
+KM Quest: a collaborative internet-based simulation game.
+Simulation & Gaming 34, 89–111.
+Leont’ev A.N. (1978) Activity, Consciousness, Personality .
+Prentice Hall, Englewood Cliffs, NJ.
+Lou Y ., Abrami P .C. & d’Apollonia S. (2001) Small group and
+individual learning with technology: a meta-analysis.
+Review of Educational Research71, 449–521.
+Lou Y ., Bernard R.M. & Abrami P .C. (2006) Media and peda-
+gogy in undergraduate distance education: a theory-based
+meta-analysis of empirical literature. Association for
+Educational Communications and Technology 54, 141–
+176.
+Martin D.S. (1979) Five simulation games in the social sci-
+ences. Simulation Gaming 10, 331–349.
+Mayer R. (2004) Should there be a three-strikes rule against
+pure discovery learning? The case for guided methods of
+instruction. American Psychologist 59, 14–19.
+McGarvey L. (1986) Microcomputer use in kindergarten and
+a home: Design of the study effects of computer use on
+school readiness. (Report No. PS-015-905) (ERIC Docu-
+ment Reproduction Service No. ED 272275).
+Merriam S.B. (2001) Andragogy and self-directed learning:
+pillars of adult learning theory. New Directions for Adult
+and Continuing Education 89, 3–13.
+Merriam S.B. & Caffarella R.S. (1999) Learning in Adult-
+hood: A Comprehensive Guide , 2nd edition. Jossey-Bass
+Publishers, San Francisco, CA.
+Moore P . & Fitz C. (1993) Gestalt theory and instructional
+design. Journal of Technical Writing and Communication
+23, 137–157.
+Moreno-Ger P ., Burgos D., Marítnez-Ortiz I., Sierra J.L. &
+Fernández-Manjón B. (2008) Educational game design for
+online education. Computers in Human Behavior24, 2530–
+2540.
+Nassaji H. & Cumming A. (2000) What’s in a ZPD? A case
+study of a young ESL student and teacher interacting
+through dialogue journals. Language Teaching Research4,
+95–121.
+Pavlov I.P . (1927) Conditioned Reﬂexes . Clarendon Press,
+London.
+Perrone C., Clark D. & Repenning A. (1996) WebQuest: sub-
+stantiating education in edutainment through interactive
+learning games. Computer Networks and ISDN Systems28,
+1307–1319.
+Piaget J. (1969) The Child’s Conception of Time . Translated
+from the French by Pomerans, A.J., Routledge & Kegan
+Paul, London.
+Pivec M. (2007) Editorial: Play and learn: potentials of game-
+based learning. British Journal of Educational Technology
+38, 387–393.
+Pivec M. & Dziabenko O. (2004) Game-based learning in uni-
+versities and lifelong learning: ‘UniGame: social skills and
+knowledge training’. Game Concept. Journal of Universal
+Computer Science 10, 14–26.
+Powell R. (2000) Case-based teaching in homogeneous
+teacher education contexts: a study of preservice teachers’
+situative cognition. Teaching and Teacher Education 16,
+389–410.
+Randel J.M., Morris B.A., Wetzel C.D. & Whitehill B.V .
+(1992) The effectiveness of games for educational pur-
+poses: a review of recent research. Simulation & Gaming
+23, 261–276.
+Reigeluth C.M. (1983) Instructional Design Theories and
+Models. Erlbaum Associates, Hillsdale, NJ.
+Reiser R.A. (2001) A history of instructional design and tech-
+nology: part II: a history of instructional design. Educa-
+tional Technology Research & Development49, 57–67.
+Resnick L.B. (1987) Learning in school and out. Educational
+Researcher 18, 13–20.
+278 W-H. Wu et al.
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+Shachar M. (2008) Meta-analysis: the preferred method of
+choice for the assessment of distance learning quality
+factors. International Review of Research in Open and Dis-
+tance Learning 9, 1–16.
+Shlechter T.M. (1991) Problems and Promises of Computer-
+Based Training. Ablex Publishing Corporation, Norwood,
+NJ.
+Skinner B.F. (1954) The science of learning and the art of
+teaching. Harvard Educational Review 24, 86–97.
+Smith M.K. (1999) ‘Learning theory’, the encyclopedia of
+informal education. Available at: http://www.infed.org/
+biblio/b-learn.htm (last accessed 25 June 2010).
+Squire K. (2002) Biohazard Education at the Speed of Fear .
+MIT/Microsoft, Comparative Media Studies Department,
+Boston, MA. Available at: http://www.educationarcade.
+org/gtt/documents/biohazard/biohazard.pdf (last accessed
+1 August 2010).
+Squire K. (2005) Game-based learning: Present and future
+state of the ﬁeld . Saratoga Springs, NY: MASIE Center
+e-Learning CONSORTIUM.
+Squire K.D., DeV ane B. & Durga S. (2008) Designing centers
+of expertises for academic learning through video games.
+Theory into Practice 47, 240–251.
+Srinivasan M., Wilkes M., Stevenson F., Nguyen T. & Slavin
+S. (2007) Comparing problem-based learning with case-
+based learning: effects of a major curricular shift at two
+institutions. Academic Medicine 82, 74–82.
+Sward K., Richardson S., Kendrick J. & Maloney C. (2008)
+Use of a web-based game to teach pediatric content to
+medical students. Academic Pediatrics 8, 354–359.
+Tam M. (2000) Constructivism, instructional design,
+and technology: implications for transforming distance
+learning. Educational Technology & Society3, 50–60.
+Thorndike E.L. (1913) Educational Psychology: The Psy-
+chology of Learning, V ol. 2. Teachers College Press, New
+Y ork, NY.
+Thurman R.A. (1993) Instructional simulation from a
+cognitive psychology viewpoint. ETR&D 41, 75–89.
+U.S. Congress, Ofﬁce of Technology Assessment (1988)
+Advanced Materials by Design. U.S. Government Printing
+Ofﬁce, Washington, DC.
+V an Eck R. (2007) Six ideas in search of a discipline. In The
+Design and Use of Simulation Computer Games in Educa-
+tion (eds B.E. Shelton & D.A. Wiley), pp. 31–60. Sense
+Publishing, Rotterdam, The Netherlands.
+V erenikina I. & Herrington J. (2009) Computer game design
+and the imaginative play of young children. Paper presented
+at the 8th International Conference on Interaction Design
+and Children, Como, Italy.
+V ogel J.J., V ogel D.S., Canon-Bowers J., Bowers C.A., Muse
+K. & Wright M. (2006) Computer gaming and interactive
+simulation for learning: a meta-analysis.Educational Com-
+puting Research 34, 229–243.
+V ygotsky L.S. (1962)Thought and Language. The MIT Press,
+Cambridge, MA.
+V ygotsky L.S. (1978) Mind in Society . Harvard University
+Press, Cambridge, MA.
+Walker A. & Leary H. (2009) A problem based learning
+meta analysis: differences across problem types, imple-
+mentation types, disciplines, and assessment levels. The
+Interdisciplinary Journal of Problem-Based Learning 3,
+12–43.
+Watson J.B. (1997) Behaviorism. Transaction Publishers,
+New Brunswick, NJ.
+Weiner B. (1974) Achievement Motivation and Attribution
+Theory. General Learning Press, Morristown, NJ.
+Wikipedia (2010) Personal computer game. Available at:
+http://en.wikipedia.org/wiki/Computer_game (last accessed
+24 August 2010).
+Wikipedia (2011) V ampire: The Masquerade. Available at:
+http://en.wikipedia.org/wiki/V ampire:_The_Masquerade
+(last accessed 2 April 2011).
+Woodward J., Carnine D. & Gersten R. (1988) Teaching
+problem solving through computer simulations. American
+Educational Research Journal 25, 72–86.
+Zibit M. & Gibson D. (2005) simSchool: the game of
+teaching. Available at: http://innovateonline.info/pdf/
+vol1_issue6/simSchool_-_The_Game_of_Teaching.pdf
+(last accessed 1 August 2010).
+Exploring the learning-theory bases of GBL 279
+© 2011 Blackwell Publishing Ltd
+ 13652729, 2012, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2011.00437.x by University Of Wisconsin - Madison, Wiley Online Library on [08/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

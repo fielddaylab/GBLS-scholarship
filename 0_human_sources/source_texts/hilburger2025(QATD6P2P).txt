@@ -1,0 +1,881 @@
+ 
+75  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+From the Trenches Column 
+ ____________________________ 
+ 
+A Critical Hit: Reimagining New Student Orientation 
+through the Lens of Dungeons & Dragons  
+ 
+Christina Hilburger  
+State University of New York at Fredonia  
+christina.hilburger@fredonia.edu 
+ 
+Mandi Shepp  
+State University of New York at Fredonia 
+amanda.shepp@fredonia.edu  
+ 
+Katelynn Telford  
+State University of New York at Fredonia 
+katelynn.telford@fredonia.edu  
+ 
+ 
+Abstract: In response to the return to in-person activities following the COVID-
+19 pandemic, institutions of higher education are exploring innovative 
+methods to re-engage students. This article focuses on the reimagining of an 
+academic library's New Student Orientation (NSO) event with elements from 
+the world of Dungeons and Dragons (D&D) to enhance student engagement, 
+foster partnerships, and expand outreach efforts. By creating an immersive 
+orientation experience inspired by D&D, this program aimed to promote 
+belonging among incoming students. This article presents insights into the 
+planning, implementation, and outcomes of this case study. By incorporating 
+student-centered activities and opportunities for active learning into their 
+programs, librarians involved in NSO programs can effectively promote library 
+resources while enhancing library visibility among incoming students. 
+ 
+ 
+Keywords: academic libraries, orientation, student engagement, gamification, 
+role-playing games, dungeons & dragons (game) 
+ 
+
+ 
+76  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Introduction 
+New student orientation (NSO) programs are crucial for helping students 
+acclimate to campus life, positively impacting retention rates and academic 
+performance (Bean & Eaton, 2001). For academic libraries, NSO participation 
+enhances visibility, student engagement, and promotion of library resources 
+(Rhoades Jr. & Hartsell, 2008). This article details an innovative Dungeons & 
+Dragons (D&D)-inspired NSO event, providing insights into its planning, 
+implementation, and outcomes. As a small liberal arts institution in Western 
+New York, The State University of New York (SUNY) at Fredonia (hereby 
+referred to as “Fredonia”) welcomed 815 new students in Fall 2023, including 
+150 transfers, creating a welcoming and supportive environment. At Fredonia’s 
+Reed Library, participation in the annual NSO activities is a longstanding 
+tradition. This commitment requires continuous evolution to meet changing 
+educational needs. 
+Amidst the challenges posed by the COVID-19 pandemic, Fredonia 
+librarians adapted their orientation program to ensure compliance with social 
+distancing measures. With the transition back to in-person engagement, new 
+challenges emerged. For students who experienced COVID-19 during their 
+formative high school years, the introduction to campus life marked a 
+significant milestone in their academic journeys. Not only were students 
+navigating the typical adjustments of their new life as college students, but 
+
+ 
+77  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+they were also readjusting to face-to-face interactions amidst a cohort facing 
+increasing social anxieties (Medina, 2021).  
+Even before the pandemic, studies identified loneliness as the strongest 
+overall predictor of mental distress in university students (McIntyre et al, 
+2018). In light of the post-pandemic transition, Fredonia librarians recognized 
+the necessity of overhauling pandemic-era NSO activities. This overhaul aimed 
+to ensure the activities were not only informative, but also engaging, fostering 
+a sense of belonging and community among incoming students while building 
+upon the budding friendships established during larger campus NSO activities.  
+Recognizing the growing interest in D&D among young adults, Reed 
+Library centered its orientation activities around this theme. The fascination 
+with D&D is fueled by cultural phenomena like Stranger Things and Baldur's Gate 
+3, driven by a desire for connection. Elements of role-playing and adventure 
+were infused into Fredonia’s NSO activities, to inject new life into one of its 
+most cherished and student-focused events of the year. The collaborative and 
+imaginative aspects of D&D aligned with Fredonia’s goals to create an 
+immersive and enjoyable introduction to its library's resources, services, and 
+spaces. Organizing students into adventuring parties and challenging them 
+with encounters and knowledge checks was intended to ignite curiosity and 
+meaningful engagement. The reimagined D&D-themed orientation received 
+
+ 
+78  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+enthusiastic feedback from students and partners, highlighting the 
+effectiveness of innovative library engagement approaches.  
+This article presents a case study on integrating D&D elements into a 
+library NSO event. Unlike conventional NSO programs focused on 
+informational sessions and library tours, Reed Library’s approach leverages 
+D&D's immersive and interactive nature to create a memorable experience for 
+new students. Grounded in Constructivist Learning Theory, which posits that 
+learners construct knowledge through active engagement and social 
+interaction (Piaget, 1954; Vygotsky, 1978), Fredonia librarians employed a 
+qualitative case study methodology. Librarians conducted participant 
+observations and informal discussions to assess the effectiveness of the D&D-
+inspired program, highlighting practical planning considerations, 
+implementation processes, outcomes, and recommendations to enhance 
+library visibility through innovative NSO activities. 
+Literature Review 
+Benefits of Academic Libraries in New Student Orientation 
+ Studies have shown that academic libraries’ involvement in NSO 
+activities can contribute to higher retention rates and improved academic 
+performance (Bean & Eaton, 2001; Soria et al., 2017). Libraries can improve 
+first impressions of their resources and services by integrating themselves into 
+new student orientation programs. Library orientations serve as crucial 
+
+ 
+79  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+outreach and marketing opportunities, allowing library staff to meaningfully 
+connect with folks visiting the library for the first time (Craft & Ballard-
+Thrower, 2011; Rhoades & Hartsell, 2008). Library participation in NSO 
+activities can also contribute to first-year students perceiving the library as a 
+more welcoming and supportive environment (Brown et al., 2004).  
+Addressing Emotional Needs and Student Engagement 
+For many incoming students, adjusting to college life comes with 
+emotional challenges, such as social anxiety and isolation, which have been 
+further intensified by the long-term impact of the COVID-19 pandemic 
+(Medina, 2021). Recognizing and addressing these emotional needs is essential 
+in creating a supportive orientation experience that fosters a sense of 
+belonging. Empathetic marketing, which emphasizes understanding and 
+responding to the emotional needs of an audience, provides a valuable strategy 
+for building meaningful connections with students (Girton et al., 2019). In the 
+context of higher education, academic libraries can apply this approach to 
+position themselves as not just academic resources, but also as welcoming, 
+supportive spaces that meet the emotional needs of students. By creating an 
+experience that resonates emotionally, libraries can extend their impact 
+beyond a single event, helping to establish a lasting association with the 
+library as a space for community and support. 
+
+ 
+80  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Role-playing games like D&D uniquely address emotional needs through 
+elements like self-expression, collaboration, and skill-building, which 
+promote a sense of belonging and personal recognition. By integrating these 
+elements into orientation, libraries can create a supportive environment that 
+both engages students and reinforces the library’s role as a meaningful part of 
+their academic and social experience. 
+Gamification in Academic Libraries 
+Combining fun with learning, known as gamification, can enhance 
+teaching efficacy (Lesser et al., 2016). Meta-analyses show that gamification 
+significantly improves student motivation, engagement, and learning 
+outcomes (Dichev & Dicheva, 2017). In higher education, gamification 
+enhances skill development and satisfaction without compromising academic 
+achievement, making it ideal for 21st-century learning (Plass et al., 2015). In 
+libraries, gamification strategies boost user engagement and promote future 
+use, particularly among undergraduates (Reed, 2020). Additionally, teamwork 
+in games fosters collaboration, which is crucial in orientation settings where 
+students need to build social connections (Boss et al., 2015; Rouse, 2017; 
+Strickland & Kaylor, 2016; Veach, 2019).  
+Bonwell and Eison (1991) delineate active learning into two components: 
+(a) "doing things," and (b) "thinking about the things they are doing" (p. 5). 
+Active learning prioritizes hands-on experiences and cognitive engagement, 
+
+ 
+81  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+challenging students to actively participate rather than passively receive 
+information (Prince, 2004). Activities requiring students to apply concepts, 
+solve problems, and collaborate with peers foster deeper understanding, 
+retention, and knowledge transfer (Freeman et al., 2014). 
+Library orientation approaches over the past couple of decades have 
+included a range of activities, including more traditional library tours and 
+workshops. However, more and more often, libraries are utilizing various 
+levels of gamification and active learning strategies to engage with new 
+students, such as scavenger hunts and activities akin to The Amazing Race 
+(Boss et al., 2015), applications of augmented reality technology, as 
+demonstrated by LaBrake & Deptula (2018), and themed events inspired by 
+popular culture phenomena of the time like Harry Potter (Broussard, 2013). 
+Additionally, some libraries have utilized escape room-style games with 
+Breakout EDU kits, which immerse students in interactive experiences 
+designed to familiarize them with essential library collections and resources 
+(Veach, 2019). 
+ By grouping students, assigning them shared objectives, and 
+encouraging collaborative problem-solving, libraries facilitate opportunities 
+for students to develop and refine their ability to seek support from their 
+peers—an essential skill for their academic and social integration into 
+university life (Lapon & Buddington, 2024). Cullinan and Genova (2023) 
+
+ 
+82  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+propose a framework to identify educational objectives and match specific 
+elements within role-playing games like D&D to support those objectives in 
+classrooms. Bowman (2010) argues that role-playing games, like D&D, entail 
+three major functions: scenario building, problem-solving, and skill training. 
+These functions align with empathetic marketing, which addresses core 
+human needs—control, self-expression, growth, recognition, belonging, and 
+care (Girton et al., 2019).  
+History of D&D & Libraries 
+Widely regarded as the first popular role-playing game (RPG), Dungeons 
+& Dragons (D&D) was first published in 1974 by Gary Gygax and David 
+Arneson. Inspired by an amalgamation of military strategy games, survival 
+games, medieval fantasy, and miniature wargames, D&D revolutionized the 
+world of gaming upon its initial release (LaLone, 2019). In a game of D&D, 
+often referred to as a campaign, players role-play as individual characters 
+grouped as an adventuring party that navigates the world and story established 
+and maintained by the Dungeon Master (DM). D&D introduced older children 
+and adults to immersive imaginative play and fantasy in a way that 
+transformed gaming. (The Strong National Museum of Play, 2016). D&D 
+successfully took elements of the fantasy genre and created an open-ended yet 
+semi-structured space for people of all ages to enjoyably explore their 
+creativity through communal play. In an RPG setting, players are not just 
+
+ 
+83  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+listening to a story told by the DM, they are collaboratively and actively 
+engaging in it through decision-making and self-exploration (Dormans, 
+2006). Due to the innate flexibility of D&D’s rules and world-building process, 
+it has also been successfully used in educational settings to creatively enhance 
+lessons in math, chemistry, writing, and computational logic–among a litany 
+of other subjects–through dynamic play and community building (Darvasi, 
+2018; El-Tayib, 2020; Price, 2005; Vos, 2012). 
+Libraries have historically recognized the value of D&D, both as a 
+recreational outlet and as a tool for fostering community engagement and 
+creativity (Kania, 2018, & Snow, 2008). As early as the 1980s, librarians such as 
+E. R. Sanders (1982) have advocated for D&D clubs and tournaments to be held 
+in libraries, allowing users to learn the game mechanics and practice with 
+others. Decades later, the game continues to be a mainstay at many libraries. In 
+a study on role-playing game holdings within libraries, Schneider and 
+Hutchison (2015) found that the majority of tabletop role-playing games held 
+by libraries were produced by TSR/Wizards of the Coast, the owners of D&D.  
+In addition to programming, libraries have also made D&D accessible 
+through kits and other resources. The game publishers have acknowledged its 
+success in academic settings and have worked with libraries to make resources 
+accessible to such groups. A recent partnership between Wizards of the Coast 
+and Washington State Libraries resulted in the donation of 75 kits to be made 
+
+ 
+84  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+available to the public (Washington Secretary of State, 2024). Any school or 
+library can access free resources, such as webinars, lesson plans, and starter 
+kits, through the publisher’s website (Wizards of the Coast, n.d.). 
+D&D continued to find success during the COVID-19 pandemic, at a time 
+when in-person events were limited. Some librarians utilized online meeting 
+platforms to carry out virtual campaigns. The result was a safe and cost-
+effective way to foster community during a time of isolation (Inklebarger, 
+2020). D&D has even been incorporated into post-pandemic higher education; 
+in a recent study, McKenzie (2023) incorporated D&D style world-building into 
+their first-year seminar geared towards students navigating higher education 
+in a digital world.  
+ Main Quest: Building a Better Library Orientation Event at Fredonia 
+D&D is traditionally a highly social role-playing game played in small 
+groups, often within a circle of friends, where clear communication and 
+collaborative actions of the group (known as the party) are key to succeeding in 
+quest objectives and/or completing overarching storylines (known as 
+campaigns). As NSO events at Fredonia are generally broken into smaller 
+groups that can often lead to friendship groups, librarians felt that the social 
+aspect of D&D would translate well to a library NSO event. The Library 
+Orientation event is scheduled in hour-long time slots as part of the broader 
+NSO weekend events on campus. The goal was to build this experience in a 
+
+ 
+85  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+one-shot manner, rather than a true D&D campaign which can take weeks or 
+even years to complete. This created the opportunity to infuse the library’s 
+NSO event with fantasy elements from D&D, using creativity and engagement 
+to align with Fredonia’s mission of fostering students who are skilled, 
+connected, creative, and responsible (Fredonia, n.d.), while also supporting the 
+institution’s learning goals (Fredonia, n.d.). 
+Planning and Event Logistics 
+ In a D&D campaign, planning is a crucial element as it sets the pace of 
+the adventure, determines which puzzles and foes will be encountered, 
+enhances world-building, and sets the tone of the player experience. Planning 
+an NSO event is similarly involved: logistics must be accounted for, engaging 
+activities must be determined, and, ideally, there should be an element of fun 
+included. These natural parallels provided an interesting avenue for shifting 
+the basic elements of an NSO event into a fantasy-fueled D&D setting, as long 
+as they provided a way to mirror the most relatable or familiar elements of 
+D&D: going on quests in a party, solving puzzles, fantasy world-building, 
+rolling dice, and fighting monsters. 
+ To ensure the event ran smoothly and participants navigated the library 
+spaces efficiently, key services and resources were identified through planning 
+meetings with librarians and library partners, such as campus tutoring, before 
+designing the quests that brought those areas to life. Key library resources 
+
+ 
+86  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+were identified by the librarians and focused on services and resources that are 
+often requested, such as bookable study rooms and the library’s printer hub, as 
+well as services and resources that students are not generally aware of, such as 
+Special Collections & Archives. Highlighting some of the unique aspects of the 
+library can encourage greater exploration by getting students into spaces they 
+might not otherwise encounter. For example, Fredonia’s Interim Music 
+Librarian crafted a captivating encounter in the Music Mezzanine, home to an 
+extensive music collection that supports the curriculum of Fredonia’s 
+renowned School of Music. If student workers are included, having them 
+participate in a practice run or two can also provide valuable insights into 
+timing and operations. 
+Once the areas to highlight were selected, the next step was to create an 
+immersive and engaging environment for the students. Utilizing online tools 
+like Inkarnate for map creation (see Figure 1) and repurposing existing 
+decorations, such as Halloween props, contributed to transforming the library 
+environment into a fantasy-themed setting conducive to immersive gameplay. 
+To further enhance engagement, raffle tickets were given upon the completion 
+of a quest. All of the folks staffing the event were encouraged to give out 
+additional tickets to extra enthusiastic students. At the end of the event, 
+students could use those raffle tickets to enter a drawing for several prizes 
+displayed on the prize table.  
+
+ 
+87  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Figure 1 
+Sages & Pages Orientation Library Map 
+ 
+On the day of an NSO event, having a well-structured communication 
+system in place can make all the difference in handling unexpected challenges, 
+optimizing team coordination, and providing a memorable experience for all 
+involved. Having a designated “floater” or point person well-acquainted with 
+all event stations and activities is crucial. This individual should be prepared to 
+assist with various tasks such as crowd control, filling in for team members 
+needing breaks, or addressing unforeseen issues as they arise. Utilizing a 
+system like Google Space as an established communication portal can enable 
+real-time updates, instant messaging, and easy access to event documents, 
+schedules, and resources. This digital workspace can ensure the team remains 
+
+
+ 
+88  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+well-informed and ready to manage unexpected situations effectively. This 
+also allows the designated floater to stay connected and adaptable.  
+Campaign Objective, Quests, Encounter Mechanics & Knowledge Checks 
+During the event, participants were grouped into adventuring parties of 
+five to 10 students. Each adventuring party was equipped with a library map 
+and a quest sheet. To complete the quest sheets, adventuring parties explored 
+the library’s spaces and services and received a gemstone sticker when each 
+quest was completed. 
+Figure 2 
+Sages & Pages Orientation Quest Sheet 
+
+ 
+89  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+ 
+The event featured two primary quest types: encounters and knowledge-
+checks. Encounters presented participants with challenging scenarios where 
+they engaged in role-playing activities against formidable opponents from the 
+D&D universe. This elevated the activity beyond a conventional library 
+scavenger hunt. The encounter process involved a formal declaration by a 
+designated staff member to initiate the encounter, followed by participants 
+rolling twenty-sided dice (d20) to determine the outcome of their actions as 
+players would in a D&D fight scenario. As adventuring parties reached stations 
+with an encounter, they were given a brief improvised dialogue from the 
+
+
+ 
+90  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+person running the encounter that described the monster the party would be 
+fighting and briefly laid out the rules for combat. While orientation volunteers 
+were prepared to fully lay out the rules of roleplay battle and descriptive 
+actions for each group of adventurers, at least one student in each group of ten 
+had experienced a role playing game in some capacity, making the encounter 
+proceed much more smoothly than anticipated as they helped guide the other 
+members of the party through the experience. Participants took turns 
+describing their actions and rolling the dice, with success or failure determined 
+by the roll results. Notably, critical failures and successes (rolls of one and 20, 
+respectively) introduced additional elements of excitement and potential 
+rewards.  
+Example Encounter Dialogue - Printing Hub: 
+Quest Giver (QG): Welcome, brave adventurers, to the Enchanted Printing 
+Presses of Reed Library! [Provides specific information about the use of printers at 
+Reed Library, including the cost of prints, releasing prints from printers in the 
+queue, collecting prints, and printing from personal devices.] In order to proceed 
+with your quests, you must help me save these Enchanted Printing Presses from this 
+devastating Paper Dragon! [Reveals Paper Dragon on a stack of destroyed discarded 
+books] How will you defeat this dragon, mighty bards, wizards, and fighters? 
+At this point, adventuring party students have self-nominated or 
+discussed who will go first, and they proceed to describe their actions and roll 
+
+ 
+91  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+the provided dice to fight the Paper Dragon. For students who needed 
+additional encouragement, QGs had the freedom to ad lib helpful or motivating 
+lines and suggestions (i.e., “The only limit is your imagination!” or “Paper 
+doesn’t really like water, does it?”) that prompted students to provide some out-
+of-the-box actions for encounter fights (i.e., “I run the dragon over with my 
+truck,” or “I throw my Frappucino at the dragon”).   
+If encounter stations were backed up, this process was streamlined using 
+a high-low rolling system where rolls of one through 10 were considered a 
+failure and rolls of 11 through 20 were considered a success, with the same 
+bonuses applied for rolls of one and 20. Encounters concluded when the 
+opponent's Hit Points (HP) were depleted or specific win conditions were met, 
+at which point participants were awarded a gemstone sticker for their quest 
+sheet to denote the successful completion of that quest. 
+“Knowledge checks” presented participants with intellectually 
+stimulating challenges such as riddles and puzzles scattered throughout the 
+library. This provided an analogous form of another D&D experience, also 
+known as knowledge checks or skill checks, where dice are rolled against 
+players’ skill points to determine whether the player has the level of 
+knowledge or skill needed to proceed successfully. These quests tested 
+participants' cognitive abilities, promoting critical thinking and problem-
+solving skills. In a knowledge check scenario, adventurers were provided with 
+
+ 
+92  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+information about an aspect of the library’s resources or services, such as Reed 
+Library’s extensive Music Collection, and then were given a puzzle or informal 
+verbal quiz that required the information provided to successfully solve it. For 
+the Music Collection knowledge check, adventuring parties were whisked away 
+to the “Barding College” and were given a set of riddles after receiving an 
+introduction to the Music Collection’s resources and associated spaces. These 
+riddles encouraged party members to explore the Music Collection area to find 
+a printed “key” containing music notes that would need to be played in the 
+correct sequence (determined by cutting the music sequence into puzzle-like 
+shapes that could be visually matched) on a floor piano mat to resolve the 
+knowledge check and move forward. By engaging in these activities, 
+participants explored library resources while fostering teamwork, creativity, 
+and intellectual curiosity. Efforts were made to maintain a balance between 
+encounters and knowledge checks listed on the quest sheets to provide equal 
+amounts of library information and creative fun. 
+Upon completing their quest sheets with gem stickers, participants 
+progressed to the final checkpoint. Here, they presented their sheets to the 
+designated “Boss Librarian,” based on The Librarian–an actual opponent from 
+The Candlekeep Mysteries D&D expansion anthology–who verified successful 
+quest completion. If quests were missed, or more “experience” was necessary 
+for adventuring parties to “level up,” adventuring parties would have the 
+
+ 
+93  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+chance to battle the Boss Librarian to complete the party’s quest sheet. 
+Successful completion of quest sheets granted access to the festival area and an 
+extra raffle ticket, marking the culmination of their adventure. 
+Building Partnerships 
+When organizing a large-scale library event such as orientation, the 
+importance of forming strategic partnerships cannot be overstated. 
+Partnerships extend beyond mere task delegation; they represent an 
+opportunity to leverage the distinctive strengths and resources present on your 
+campus and within the surrounding community. By harnessing the collective 
+capabilities of diverse partners, you have the potential to elevate an ordinary 
+event to an extraordinary one. Local businesses, student organizations, 
+academic departments, and other groups are often eager to engage in this type 
+of collaborative endeavor. 
+Collaboration with Campus-Wide New Student Orientation Committee 
+Collaboration with the larger campus-wide NSO activities has been 
+instrumental in ensuring the success and reach of the library orientation event. 
+Although the library is one of many activities during orientation, the continued 
+support and partnership of the organizers have been invaluable. One 
+significant aspect of this collaboration is that the campus-wide orientation 
+committee makes the library event a requirement for all new students. At the 
+very least, students are encouraged to stop by, and many participate. Their 
+
+ 
+94  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+support and partnership have allowed the library to reach as many students as 
+possible, contributing to the overall success of the library orientation. It is 
+highly recommended to work closely with the committee or team responsible 
+for planning the larger student orientation activities on campus. Securing a 
+prominent spot on the schedule of events can be a game-changer, enhancing 
+the library's role in welcoming and supporting new students as they begin 
+their academic journey. 
+Fredonia Video Game Orchestra 
+Video Game Orchestra (VGO) is a student-run group that performs music 
+from video game soundtracks. The VGO’s performance provided a captivating 
+soundtrack that enhanced the event's immersive experience. 
+Tutoring Services 
+The inclusion of the Tutoring Center in the library orientation event 
+marked a significant step towards integrating academic support services 
+within the library’s framework. The "Chambers of Knowledge: The Tri-Room 
+Challenge" introduced students to tutoring services through a structured 
+quest, promoting awareness and utilization of available resources. This was 
+the first time the tutoring center participated in orientation even though they 
+have been located in  the library for many years.  
+Heart of the Game 
+
+ 
+95  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Collaboration with a local board game business brought a unique 
+dimension to the library orientation event, enhancing participant engagement 
+and promoting community partnerships. The partnership included donations 
+of D&D set pieces and prizes for a raffle, showcasing their support for 
+educational initiatives and local community involvement. 
+Each of these partnerships illustrates the transformative impact of 
+collaboration in library event planning. By leveraging the strengths of diverse 
+stakeholders, from campus-wide organizers to student groups and local 
+businesses, libraries can create inclusive and engaging experiences that 
+support student success. Moving forward, fostering and expanding 
+these  partnerships will be crucial in sustaining the library's role as a hub of 
+academic and community engagement. 
+Budget and Cost Considerations 
+ Even with a limited budget, a D&D-inspired orientation event was 
+successfully brought to life through strategic purchases and resourceful use of 
+existing items. Halloween props—including skeletons, tombstones, and 
+spiderwebs—were brought in by staff and repurposed to transform the library 
+into an immersive fantasy setting. Dice for encounter rolls were borrowed from 
+a staff member who plays D&D. Intentional purchases were limited to items 
+that significantly enhanced the experience, including raffle prizes, a candy 
+buffet, and select props, while contributions from team members—such as 
+
+ 
+96  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+borrowed costume items and custom signage—added playful, affordable 
+details. The library’s 3D printer allowed for the creation of unique props and 
+prizes, while weeded books were used as decorative elements. In the printing 
+area, an origami dragon served as a “monster” for students to encounter and 
+“battle,” with an opportunity to create their own origami dragons at the 
+event’s conclusion. See Table 1 for an itemized list of key purchases. 
+Table 1 
+Itemized List of Key Purchases 
+Item Cost Purpose 
+Myths & Legends Puzzle $29.47 Featured at the puzzle table 
+Candlekeep Mysteries Book $19.95 Adventure book for library collection 
+Adult Ghost Poncho $24.00 Costume for "Ghost in the Stacks" 
+encounter 
+Floor Piano Mat $19.99 Interactive quest activity 
+Bulk Candy Bags x5  $69.87 Reception candy buffet 
+Decorative Elements $63.93 Tea lights, table cloth, “Kindly Wait” 
+poster (24x36) 
+
+ 
+97  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Prizes $140.00 Support for local businesses and 
+event prizes 
+Quest Sheets/Maps Printing 
+(400 Ct.) 
+$352.00 Reusable double-sided maps and 
+quest sheets 
+Total Approximate Cost $738.21 
+ 
+ 
+Additional support was provided by the library director, who funded 
+pizza and snacks for the faculty, staff, student workers, and volunteers 
+involved in the event. For academic librarians interested in hosting a similar 
+event, the following recommendations can help maximize impact while 
+staying within budget: 
+1. Invest in reusable materials. Design event maps, quest sheets, and 
+signage with multi-year use in mind to spread costs over time. 
+2. Add low-cost interactive elements. Simple materials, such as an 
+origami paper dragon, can create interactive “encounters” that 
+engage students. 
+3. Focus purchases on high-impact items: Limit spending to items 
+that will most enhance student engagement, such as prizes, 
+refreshments, or special props. 
+
+ 
+98  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+4. Don’t be afraid to DIY: Get creative and crafty with supplies in the 
+library and even items at home. Halloween decorations can be 
+repurposed for a short-term dungeon crawl, a fantasy-themed 
+shower curtain and prop rubber/foam “adventurer weapons” can 
+provide a unique photo booth experience for adventurers at the 
+post-quest celebration. 
+Landing a Critical Hit: Impact 
+ The Fall 2023 entering class consisted of 802 students (642 first-year 
+and 160 transfer). During the library event, 434 students attended, 
+representing 54% of the class—61% of first-year students and 25% of 
+transfers. Though a few participants may have been missed due to system 
+issues when tapping into the event with their ID cards, these numbers reflect 
+strong engagement. In the NSO Satisfaction Survey, completed by 12% of the 
+class, 14% of respondents identified the library event as the most valuable part 
+of their experience. Comparatively, the most popular choice was the academic 
+welcome meeting with their academic major/department (44%). Additionally, 
+80% of students reported feeling "more connected" or "a great deal more 
+connected" to campus, suggesting the library event played a meaningful role 
+in their integration. 
+ Student feedback for the library's NSO event was overwhelmingly 
+positive, despite being mostly informal. Students enthusiastically embraced 
+
+ 
+99  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+the event’s role-playing aspect, with one remarking that it was “actually fun,” 
+a pleasant surprise given their expectations of the library portion of NSO. 
+Students continued discussing the event, even after its conclusion. Beyond 
+informal feedback, circulation statistics for music materials reflected notable 
+increases from 2022-2023 to 2023-2024. Book loans increased by 22%, scores 
+by 9%, and audio recordings by 44% (see Figure 3). While this increase in 
+usage statistics is certainly welcome, additional data will be necessary before 
+drawing a connection to orientation outreach efforts. This data will be 
+collected in the coming years. 
+Figure 3 
+Loan Circulation Statistics of Music Materials 
+ 
+
+
+ 
+100  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+In addition to circulation, patron counts rose by 8% in 2023-2024 (see 
+Figure 4). It’s important to note that patron counts can fluctuate due to 
+inconsistent tracking, and while the 2023 incoming class was smaller than in 
+previous years (2,880 undergraduate students in Fall 2022 compared to 3,217 
+in Fall 2023), other factors, such as increased library programming and 
+outreach efforts, may have contributed to the rise. These trends, combined 
+with the positive feedback from NSO participants, suggest a lasting impact on 
+student engagement with the library and its services. 
+Figure 4 
+Patron Counts 
+ 
+ A redesigned NSO proved beneficial for more than the library itself as 
+many of the library’s orientation partners expressed a positive impact 
+resulting from the event. For example, the campus tutoring center reported 
+
+
+ 
+101  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+105 visits from 51 first-year students during the first 25 days of operation of 
+the Fall 2023 semester (see Figure 5). This is a notable increase from the Fall 
+2022 (31 visits from 18 first-year students) and Fall 2021 (36 visits from 13 
+first-year students) semesters. 
+Figure 5 
+Tutoring Center Attendance Among First-Year Students 
+ 
+ 
+ The Fredonia Video Game Orchestra (VGO) also received additional 
+exposure through their participation in NSO. Members of the VGO actively 
+recruited new members as the group performed throughout the event. By the 
+end of the night, at least 50 students expressed interest in participating in the 
+group during the upcoming academic year. 
+ 
+
+
+ 
+102  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Taking a Short Rest: Challenges and Future Improvements 
+ Running an engaging and interactive orientation event such as this can 
+be challenging with limited staff. While recruiting volunteers and student 
+workers helped to mitigate some of these challenges, it was not possible to 
+station a worker at every quest point. There was an attempt to address staffing 
+during the planning process, in which two procedures for each event were 
+prepared: one in which the quest point is “staffed,” and one in which it is 
+“unstaffed” (see Figure 6). This allowed students to explore crucial resources 
+and services whether or not a worker was present. 
+Figure 6 
+Example Quest Variants from “Carrel Seekers” Quest 
+ 
+ The overcrowding of quest points was another concern; with upwards of 
+50 students entering the library at a time, efforts were made to ensure that all 
+parties were not completing their quests in the same order. In order to achieve 
+
+
+ 
+103  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+this, variants of the same quest sheet were printed, with each listing quests in 
+a randomized order (see Figure 2). This helped to spread parties more evenly 
+throughout the library, especially if parties chose to complete quests in the 
+order presented on their given sheet. In the event that a quest point became too 
+crowded, quest leaders would encourage parties to come back later and/or 
+direct them to another quest point. 
+ This D&D NSO event is intended to be somewhat modular, maintaining 
+the ability to switch out highlighted spaces and services as the library 
+continues to evolve. The inherent flexibility and creativity of D&D world-
+building allows for change to happen in these events; with Reed Library facing 
+a future renovation, the ability to review and edit included quests, spaces, and 
+services was a vital facet of planning for the longevity of this D&D themed NSO. 
+As the library’s services and spaces are updated throughout the renovation 
+process, Reed Library’s NSO can be amended to reflect these changes and 
+highlight new features with unique quests. 
+Conclusion 
+This case study demonstrates the effectiveness of integrating D&D 
+elements into a library NSO event. By leveraging D&D's immersive and 
+interactive nature, Reed Library successfully transformed a potentially dry 
+orientation into a memorable and engaging experience for new students. This 
+approach aligns with Constructivist Learning Theory, emphasizing active 
+
+ 
+104  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+engagement and social interaction as students embark with their adventuring 
+parties on a quest for knowledge within the library. The qualitative data from 
+participant observations and informal discussions highlight the program's 
+success in enhancing library visibility and fostering positive student 
+perceptions of the library. Ultimately, this case study offers an argument for 
+the efficacy of gamification in library orientation, empowering a new 
+generation of students to navigate library resources confidently while feeling 
+more comfortable in library spaces. For any libraries that are on a quest to host 
+their own D&D-themed orientation adventure, Fredonia’s librarians have 
+made a toolkit of resources and templates available at bit.ly/45nVcsT. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+105  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+References 
+Bean, J., & Eaton, S. B. (2001). The psychology underlying successful retention 
+practices. Journal of College Student Retention: Research, Theory and Practice, 3(1), 
+73–89. https://doi.org/10.2190/6R55-4B30-28XG-L8U0 
+Bonwell, C. C., & Eison, J. A. (1991). Active learning: Creating excitement in the 
+classroom. 1991 ASHE-ERIC higher education reports. 
+https://eric.ed.gov/?id=ED336049 
+Boss, K., Angell, K., & Tewell, E. (2015). The amazing library race: Tracking student 
+engagement and learning comprehension in library orientations. Journal of 
+Information Literacy, 9(1), 4–14. https://doi.org/grn544  
+Bowman, S. L.. (2010). The functions of role-playing games: How participants create 
+community, solve problems and explore identity. McFarland & Co. 
+Broussard, M. J. S. (2013). No muggles in the library tonight! Harry Potter night at an 
+academic library. Library Trends, 61(4), 814–824. https://doi.org/f47557  
+Brown, A., Weingart, S., Johnson, J., & Dance, B. (2004). Librarians don't bite: 
+Assessing library orientation for freshmen. Reference Services Review, 32, 394-
+403. https://doi.org/dz7c78  
+Craft, S., & Ballard-Thrower, R. (2011). Marketing to students: Orientation 2.0. Law 
+Library Lights, 55, 1.  
+
+ 
+106  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Cullinan, M., & Genova, J. (2023). Gaming the systems: A component analysis 
+framework for the classroom use of RPGs. International Journal of Role-Playing. 
+https://doi.org/m6hr  
+Darvasi, P. (2018, October 18). How 'Dungeons & Dragons' primes students for 
+interdisciplinary learning, including STEM. KQED - Mindshift. 
+https://bit.ly/4btPN6 
+Dichev, C., & Dicheva, D. (2017). Gamifying education: What is known, what is 
+believed and what remains uncertain: A critical review. International Journal of 
+Educational Technology in Higher Education, 14(9) . 
+https://doi.org/10.1186/s41239-017-0042-5  
+Dormans, J. (2006). On the role of the die: A brief ludologic study of pen-and-paper 
+roleplaying games and their rules. Game Studies: The International Journal of 
+Computer Game Research, 6(1). https://bit.ly/45P15Bm  
+El-Tayib, B. (2020). Role-playing with educational intent. School Library Journal, 
+66(2), 12. https://bit.ly/4bwmArG 
+Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & 
+Wenderoth, M. P. (2014). Active learning increases student performance in 
+science, engineering, and mathematics. Proceedings of the National Academy of 
+Sciences of the United States of America, 111(23), 8410–8415. 
+https://doi.org/10.1073/pnas.1319030111  
+
+ 
+107  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Girton, C., Smeraldi, A. M., & Starkey, J. (2019). Marketing to their needs: Utilizing 
+empathetic marketing techniques in student outreach. Public Services Quarterly, 
+15(2), 151–162. https://doi.org/gmfr6f  
+Inklebarger, T. (2020). Escape for the isolated. American Libraries. 
+https://bit.ly/3zvCsxy  
+Kania, K. (2018). Master of the universe. Library Journal, 143(11), 52.  
+LaBrake, M., & Deptula, M. (2018). Reinventing new student orientation with an 
+augmented reality scavenger hunt. Marketing Libraries Journal, 2(1), 96-103. 
+https://journal.marketinglibraries.org/august2018/MLJ-v2i1-96-103.pdf 
+LaLone, N. (2019). A tale of Dungeons & Dragons and the origins of the game 
+platform. Analog Game Studies, 6(3). https://wp.me/p4jAfp-Xh 
+Lapon, E., & Buddington, L. (2024). The impact of peer mentoring in first-year 
+education students. International Journal of Mentoring and Coaching in 
+Education, 13(1), 73-87. 
+Lesser, L., Pearl, D., & Weber, J. (2016). Assessing fun items' effectiveness in 
+increasing learning of college introductory statistics students: Results of a 
+randomized experiment. Journal of Statistics Education, 24(2), 54 - 62. 
+https://doi.org/m6ht  
+McIntyre, J., Worsley, J., Corcoran, R., Woods, P., & Bentall, R. (2018). Academic and 
+non-academic predictors of student psychological distress: The role of social 
+
+ 
+108  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+identity and loneliness. Journal of Mental Health, 27, 230 - 239. 
+https://doi.org/gmxf2m  
+McKenzie, B. (2023). Dungeons and Dragons and digital writing: A case study of 
+worldbuilding. Journal of University Teaching and Learning Practice., 20(2). 
+https://doi.org/m6h3  
+Medina, E. (2021). How young people’s social anxiety has worsened in the pandemic. New 
+York Times. https://bit.ly/3L6YsBr  
+Piaget, J. (1954). The construction of reality in the child. (M. Cook, Trans.). Basic Books. 
+https://doi.org/10.1037/11168-000  
+Plass, J. L., Homer, B. D., & Kinzer, C. K. (2015). Foundations of game-based learning. 
+Educational Psychologist, 50(4), 258-283. https://doi.org/gfgxhw  
+Price, N. (2005). Dungeons & Dragons: Adventures in the library. Voice of Youth 
+Advocates, 27(6), 454–456.  
+Prince, M. (2004). Does active learning work? A review of the research. Journal of 
+Engineering Education, 93(3), 223–231. https://doi.org/10.1002/j.2168-
+9830.2004.tb00809.x  
+Reed, K. N. (2020). Applying gamification to the library orientation. Information 
+Technology and Libraries, 39(3). https://doi.org/10.6017/ital.v39i3.12209 
+Rhoades Jr., J. G., & Hartsell, A. (2008). Marketing first impressions: Academic 
+libraries creating partnerships and connections at new student orientations. 
+Library Philosophy & Practice, 1–11. https://bit.ly/4cN8rYh  
+
+ 
+109  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Rouse, W. (2017). Lessons learned while escaping from a zombie: Designing a 
+breakout EDU game. The History Teacher, 50(4), 553-564. 
+Sanders, E. (1982). Dungeons and Dragons in a public library. Indiana Libraries, 2, 93-
+98. 
+Schneider, E., & Hutchison, B. (2015). Referencing the imaginary: An analysis of 
+library collection of role-playing game materials. Reference Librarian, 56(3), 
+174–188. https://doi.org/m6hv  
+Snow, G. (2008). Dragons in the stacks: An introduction to role-playing games and 
+their value to libraries. Collection Building, 27(2), 63–70. 
+https://doi.org/bhbg4p  
+Soria, K., Fransen, J., & Nackerud, S. (2017). Beyond books: The extended academic 
+benefits of library use for first-year college students. College & Research 
+Libraries, 78, 8-22. https://doi.org/gh637m 
+State University of New York at Fredonia. (n.d.). Institutional learning goals. 
+https://bit.ly/3RSUL5W  
+State University of New York at Fredonia. (n.d.). Mission & vision statement. 
+https://www.fredonia.edu/about/mission 
+Strickland, H.P. and Kaylor, S.K. (2016). Bringing your a-game: Educational gaming 
+for student success. Nurse Education Today, 40, 101-103. 
+The Strong National Museum of Play. (2016). Dungeons & Dragons - National Toy Hall 
+of Fame. The Strong National Museum of Play. https://bit.ly/4comIe8  
+
+ 
+110  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Veach, C. C. (2019). Breaking out to break through: Re-imagining first-year 
+orientations. Reference Services Review, 47(4), 556–569. 
+https://doi.org/grnx8m  
+Vos, T. (2012). Creative tabletop gaming. School Library Journal, 58(3), 24–25.  
+Vygotsky, L. S. (1978). Mind in society: The development of higher psychological 
+processes. Harvard University Press. https://doi.org/d9tw  
+Washington Secretary of State. (2024, March 7). Wizards of the Coast donates 75 
+Dungeons & Dragons box sets to Washington State Library. 
+https://bit.ly/4cQmAEh  
+Wizards of the Coast. (n.d.). Educator resources. 
+https://dnd.wizards.com/resources/educators  
+ 
+Christina Hilburger is the Research and Information Literacy Services Librarian at 
+the State University of New York at Fredonia. She coordinates instruction services 
+and supports student learning through information literacy programming. She also 
+co-leads Open Fredonia, the university’s open education initiative. Christina earned 
+her Master of Information Studies from McGill University in 2019. Her work focuses 
+on instructional design, open educational practices, and fostering student 
+engagement in academic libraries.  
+ 
+Amanda “Mandi” M. Shepp (MLS, CA) is the Coordinator of Special Collections & 
+Archives at SUNY Fredonia’s Daniel A. Reed Library and works regularly with the 
+papers of acclaimed author Stefan Zweig and renowned saxophonist Sigurd Rascher 
+as well as numerous collections dedicated to local, regional, and university history.  
+When they're not elbow-deep in materials from a bygone era, Mandi can be found 
+playing semi-slop D&D, working on new tiki bar recipes, and enjoying life with her 
+happy-go-lucky husband, Chris, and enormous Norwegian Forest Cats, Kujira and 
+Bakemono.  
+ 
+
+ 
+111  Marketing Libraries Journal Vol. 9, Issue 1, Spring 2025 
+ 
+Katelynn Telford is the Music and Arts Librarian at the Daniel A. Reed Library of the 
+State University of New York (SUNY) at Fredonia. She provides instruction and 
+support to all visual and performing arts departments on campus and oversees the 
+circulating music and arts materials within the library. She has earned Master’s 
+degrees in Music Education (SUNY Fredonia) and Library and Information Sciences 
+(SUNY Buffalo). Katelynn’s research interests include collection development, 
+classification, and diversity, equity, and inclusion (DEI) in libraries. 
+ 
+ 
+Copyright: © 2025 Hilburger, Shepp, and Telford. This is an open access article 
+distributed under the terms of the Creative Commons Attribution-NonCommercial 
+ShareAlike License (CC BY-NC-SA), which permits unrestricted non-commercial 
+use, sharing, adapting, distribution, and reproduction in any medium, provided the 
+original author and source are credited. 
+ 
+ 
+ 
+ 

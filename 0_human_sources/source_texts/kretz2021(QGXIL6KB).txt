@@ -1,0 +1,957 @@
+College & Undergraduate Libraries
+ISSN: 1069-1316 (Print) 1545-2530 (Online) Journal homepage: www.tandfonline.com/journals/wcul20
+Study room time machine: Creating a virtual
+library escape game during COVID
+Chris Kretz, Claire Payne & Dana Reijerkerk
+To cite this article: Chris Kretz, Claire Payne & Dana Reijerkerk (2021) Study room time
+machine: Creating a virtual library escape game during COVID, College & Undergraduate
+Libraries, 28:3-4, 273-295, DOI: 10.1080/10691316.2021.1975341
+To link to this article:  https://doi.org/10.1080/10691316.2021.1975341
+Published online: 13 Sep 2021.
+Submit your article to this journal 
+Article views: 917
+View related articles 
+View Crossmark data
+Citing articles: 5 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wcul20
+
+College & UndergradU ate libraries
+2021, Vol. 28, nos. 3–4, 273–295
+Study room time machine: Creating a virtual library 
+escape game during COVID
+Chris Kretz , Claire Payne  and Dana Reijerkerk 
+stony brook University libraries, s tony brook University, s tony brook, new York, Usa
+ABSTRACT
+In Summer 2020, Stony Brook University Libraries had to envi-
+sion an online library orientation strategy for incoming students 
+due to COVID-19. As part of a virtual welcome program, librar -
+ians and staff collaborated across departmental lines to design 
+and create a virtual library escape room called “Study Room 
+Time Machine” (SRTM), a time travel narrative using Google 
+products that incorporated different library resources and 
+Special Collections and University Archival materials. This case 
+study details the development of the game, the thinking 
+behind it, and an overview of the game’s initial eight weeks. 
+Included is an assessment of the game’s use by the targeted 
+audience and lessons learned about implementing this type 
+of game within a library setting.
+Introduction
+Stony Brook University is a public research university within the State 
+University of New Y ork (SUNY) system. On Long Island, it has a total 
+undergraduate enrollment of over 18,000 students. The incoming class of 
+new students for the Fall of 2020 numbered 3,322. Stony Brook University 
+Libraries consists of ten locations spread across three campuses. The 
+Melville Library, on the main campus in Stony Brook, New Y ork, serves 
+as the main hub for undergraduate library use.
+In the past, the Libraries experimented with a variety of orientation 
+activities for incoming students, including tours and scavenger hunts. Most 
+recently, orientation has consisted primarily of librarian-led presentations 
+delivered during opening weekend as part of the activities coordinated by 
+the Office of Student Orientation & Family Programs.
+In January 2020, Stony Brook University Libraries began planning a 
+more interactive, engaging, in-person program to welcome new students 
+to the Libraries. Envisioned as a series of activities within the library 
+building, the event was to take place on one night during the first week 
+https://doi.org/10.1080/10691316.2021.1975341
+© 2021 the a uthor(s). Published with license by taylor & Francis group, ll C
+CONTACT  dana r eijerkerk  dana.reijerkerk@stonybrook.edu  s tony brook University, s tony brook, n Y 
+11794, Usa
+KEYWORDS
+Breakout games;  
+COVID-19;  
+library escape rooms;  
+orientation
+
+274 C. KRETZ ET AL.
+of fall classes. The COVID-19 outbreak, the move to all-online classes, 
+and the uncertain nature of events over the next several months put 
+those plans on hold. When it became clear over the summer that the 
+pandemic would make the Fall 2020 semester at Stony Brook University 
+nearly all-virtual, the plan had to change. What had been conceived as 
+a series of games and challenges at different service points spread 
+throughout the building was radically redesigned. Retaining the core 
+concept of a fun, engaging introduction to the Libraries—while also 
+recognizing the realities of the situation—the result was a totally online 
+experience, a series of virtual escape rooms built around a cohesive 
+fictional narrative called the Study Room Time Machine (SRTM). Taking 
+advantage of the digital canvas provided by the Libraries’ virtual spaces, 
+librarians and staff incorporated multiple facets of the Libraries’ resources 
+and history into the game design.
+The digital format also caused a reevaluation of the program’s goals. 
+While interested in helping new students become familiar with the Libraries’ 
+resources and services via SRTM, the librarians were equally interested in 
+building positive associations at a time when many students would not 
+have an opportunity to engage casually with library spaces. During the 
+stressful COVID-19 pandemic, it was felt that the campus would benefit 
+from a library game that—while using University history as a framing 
+device and library resources as gameplay tools—was also an opportunity 
+to decompress.
+This case study will detail the development of the game along with 
+the thinking behind it, while also providing an overview of the game’s 
+initial rollout. Included is an assessment of the game’s use by the targeted 
+audience as well as lessons learned about the implementation of this 
+type of game within a library setting and its reception by the campus 
+community.
+Literature review
+Escape rooms in academic libraries
+As escape rooms (also called breakout rooms or breakout games) have 
+surged in popularity recreationally in the last few years, many academic 
+libraries and librarians have adopted the format for purposes of library 
+instruction, orientation, and entertainment. In 2018, the place of the escape 
+room game in libraries became formally enshrined with the publication 
+of an ALA Editions handbook for creating escape rooms (Kroski 2018). 
+This was followed in 2020 by an issue of Library Technology Reports  
+focused on creating free digital breakout games (Kroski 2020).
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 275
+The literature clarifies that there has been successful implementation of 
+escape rooms in academic libraries as a tool for teaching information 
+literacy in the classroom (Pun 2017 ; Koelling and Russo 2020 ; Pinard 
+2020). Students seem engaged and willing to participate in this gamifica-
+tion of instruction: at Fresno State, Pun collected feedback informally for 
+a physical escape game designed to explore media literacy as well as 
+introduce library resources and tools, and students reported that they 
+enjoyed the game process. Koelling and Russo similarly note that while 
+many student participants in their game were guarded at the start of the 
+session, tensions and barriers broke down over the course of the game.
+Escape room games have also been deployed as a tool for library ori-
+entation (Veach 2019; Wise et al. 2018; Davis 2019). Though it is evident 
+from the existing case studies that game development—as well as game 
+sessions run repeatedly throughout an orientation period—can demand a 
+lot of time and energy from library staff, authors report negotiating this 
+challenge to create games that serve as positive educational and social 
+experiences for student participants. Davis (2019) details the iterative 
+development of an escape game based specifically around the collections 
+and academic interests of students at the John Jay College of Criminal 
+Justice. While a good deal of work has gone into the production of this 
+game over time, because of a partnership with academic services, it now 
+requires little librarian time to run. Veach (2019) also comments on the 
+labor-intensive nature of game design, but a collaborative team from the 
+library, archives, and museum at Norwich University was able to use the 
+commercial Breakout EDU product to facilitate the game process.
+These orientation escape room-style games can have even unintended 
+positive consequences. Wise et al. (2018) noted that game development 
+was a highly fulfilling experience for library staff involved in development, 
+who worked with a diverse group of colleagues and got the chance to 
+think creatively at work. Additionally, though crafted for a first-year audi -
+ence, their escape game was popular among older students as well.
+Finally, a few libraries have successfully experimented with using escape 
+rooms as a tool for engagement outside of a formal instruction or orien-
+tation context (Mac Gregor 2018; Sundsbø 2019). Mac Gregor (2018) 
+details a game developed in partnership with several other campus units 
+at Penn State Wilkes-Barre. This breakout experience, while originating 
+in the library, promoted general student success through introduction to 
+campus services in addition to library resources. Although few students 
+completed the game in its first year, those students who did participate 
+enjoyed the experience. Sundsbø’s (2019) open access-themed escape expe-
+rience at the University of Essex served as an effective opener for librarians 
+to demonstrate the relevance of open access concepts to participants.
+
+276 C. KRETZ ET AL.
+Other games as library engagement tools
+While escape rooms in the academic library are a relatively recent inno-
+vation, there is a longer history of games being used in library instruction 
+and orientation. This librarian use of gamification is evidence-based; as 
+Veach (2019) details, there are many documented benefits to game-based 
+learning, from its familiarity to digital natives, use of entertainment as a 
+motivating factor, and its ability to increase retention of the lesson. 
+Accordingly, a substantial number of case studies and analyses have been 
+published reflecting the breadth of didactic orientation games that have 
+been created in academic libraries. Games used as part of (or as the 
+entirety of) an orientation vary widely in format, including the escape 
+room-style games discussed in the previous section (Wise et al. 2018; 
+Davis 2019; Veach 2019 ), other in-person puzzle activities (Jallas and 
+Moore 2019; Gu and Chan 2019; Vrbancic and Byerley 2018; Giles 2015; 
+Miller and Cooper 2014; Rosenstein 2013; Smith and Baker 2011), fully 
+online games (Nourse Reed and Miller 2020; Eystad and Stekel 2020; 
+Fusich et al. 2011; Smith and Baker 2011; Kearns, Kirsch, and Cononie 
+2017), and tabletop or card games (Giles et al. 2019).
+Besides these instructional orientation games—in which participation 
+can often be compulsory or highly recommended—several academic librar -
+ies have created games that were offered recreationally or in an outreach 
+and engagement context where participation is fully opt-in. While the 
+literature about these games is less extensive, studies exist documenting 
+the creation of games in several different formats. These opt-in games are 
+not always particularly labor- or time-intensive for their librarian creators. 
+Libraries have been able to modify content designed for instructional 
+purposes for outreach contexts (Martin and Martin 2015). Libraries have 
+also effectively operationalized existing gamer infrastructure. Spencer 
+(2015), for example, discusses deployment of a geocache inside a new 
+library building. This deployment was effective at promoting the space to 
+the many geocachers who successfully located the cache and required only 
+creation of the geocache container and some light maintenance.
+At the other end of the spectrum, some libraries invested significant 
+resources into developing their recreational games, as with Mac Gregor 
+(2018) and Sundsbø’s (2019) breakout games discussed above. Y ap and 
+Peñaflor (2020), for example, detailed the implementation of complex, 
+multi-stage Amazing Race style challenges. Battles, Glenn, and Shedd (2011) 
+created extensive digital infrastructure as they developed a fully online 
+alternate reality game. The resources devoted to game development do 
+not always align with outsized participation: Battles, Glenn, and Shedd 
+estimated they had 50 committed participants during the six-week run of 
+their game.
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 277
+Library programming during COVID-19
+Due to the emergent nature of the COVID-19 pandemic, there has been 
+little scholarly literature yet published about programming, outreach, and 
+student engagement specific to the new virtual environment. Reflections 
+on programming shifts published in 2020 have primarily been high-level 
+overviews focused on ideas deployed at several public libraries; they have 
+also appeared most often in library trade publications or newsletters 
+(Freudenberger 2020; Grassel 2020). Academic journals have primarily 
+published on public library strategies in this “roundup” format as well 
+(Askew et al. 2020; Connery et al. 2020).
+Two articles recently published at Digital Library Perspectives  consider 
+pandemic virtual programming in a more in-depth manner relevant to 
+the endeavor detailed in this study. Cleave and Geijsman (2020) explore 
+the history and use of a LibraryCraft Minecraft server across Western 
+Australia, a born-digital program which exploded in both support and 
+popularity during the spring of 2020. The authors clearly articulated the 
+financial, human, and physical infrastructure needed to support the virtual 
+program, and they also provided data-driven reflections on the benefits 
+of the program for their community. While this program was targeted at 
+children and teens, it serves as a useful case study for other libraries 
+considering offering ongoing (e.g., non-event-based) online 
+programming.
+In the same journal, Fritz et al. (2020) explicitly stated that they aim 
+to use the details of their event—a datathon—as a tool for considering 
+broader implications of transitioning in-person events to virtual events. 
+The authors highlighted the importance of assessing whether an event is 
+even appropriate for the virtual format, as well as shifting the format of 
+a newly-virtual event to reflect challenges and affordances of online pro-
+grams—recognizing, throughout, that the “human” element of in-person 
+events is most difficult to recreate in any online format. The paper con-
+cluded with emphasis on the role of flexibility and empathy in the planning 
+process.
+Game design
+The Libraries’ escape room game, Study Room Time Machine (SRTM), 
+was designed to provide an engaging and creative experience for the target 
+audience—new students—to move through asynchronously at their own 
+pace. It was also meant to present an internally consistent environment 
+following a specific narrative. The use of time travel as the “hook” allowed 
+for the inclusion of several tropes and themes from popular culture with 
+which most users would be familiar. The time travel narrative also allowed 
+
+278 C. KRETZ ET AL.
+the library designers to seamlessly introduce historic aspects of the 
+University and to add elements that could both explain and complicate 
+aspects of the game. Finally, the game included several set characters to 
+guide the player and to give a sense of a wider world within the game, 
+with events happening outside of the experience of the player.
+The narrative
+The basic game scenario started with a time machine installed in a study 
+room by the Libraries in the year 2121. Described as a library resource 
+to be used by students to travel to the past to do research, there was 
+understandably a research guide created by librarians in the future to 
+explain the machine’s use. This guide, as shown in Figure 1, became visible 
+to library users in 2020 due to a glitch in the system, thus enabling pres-
+ent-day students to click on the “Reserve the Time Machine” link. Clicking 
+on the link sent users into the game and into the past as inadvertent time 
+travelers.
+The research guide and subsequent in-game messaging explained the 
+rules of play: players jump to a past era, explore, and then return through 
+a password-protected time portal. Each use of a portal is a time jump; 
+players were instructed to return to their present time (ostensibly 2121) 
+in three jumps. Players are warned that jumping more than three times 
+will damage the time stream, perhaps irrevocably. For unknown reasons, 
+students found themselves unable to return directly to 2020; the time 
+portals malfunctioned and instead of returning them home, moved them 
+to different time periods.
+The player’s primary guide through the game, and the past, was “BARRI!, ” 
+the library’s artificial intelligence/search interface from 2121. Presented as 
+a simple blue smiley face emoji, the helpful BARRI! provided information 
+about each era and clues to the time portal passwords on each level. 
+BARRI!, who reports to the Head of Temporal Research, was an ally to 
+the player and worked to bring them back to 2020 without attracting 
+attention. They also served to convey increasing tension. As the number 
+of time jumps increased during the game, BARRI!’s appearance grew more 
+frantic and their communications more worried.
+In the game, all players moved through the same sequence of years, 
+with each level focused on the university history of that time period. The 
+sequence was:
+• A practice run to the 1990s
+• The 1950s
+• The 1960s
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 279
+• The 1970s
+• The 1850s
+• 2020
+As some clues required players to know the year in which a particular 
+level takes place, it was felt necessary to provide them with a simple 
+mechanism by which the year could be determined. To that end, each 
+level was assigned a VP Index made up of the name of an American vice 
+president and a number, such as Nixon + 3. As explained on the research 
+Figure 1. t he research guide for srt M.
+
+280 C. KRETZ ET AL.
+guide, players could add the number to the year in which that vice pres-
+ident was elected to determine the year of the level they were playing. In 
+this case, Nixon +3 translates into 1952 + 3 or 1955.
+The overall narrative, delivered through a combination of BARRI!’s 
+communications, the research guide, and occasional messages from an 
+anonymous, fellow time-lost student, built to a final crisis and challenge 
+to avert permanent damage to the time stream. Users who successfully 
+completed all levels of the game received a video message from the Head 
+of Temporal Research to congratulate, and gently admonish, them on 
+surviving their unauthorized use of the time machine.
+Game infrastructure
+Following several existing models of virtual escape rooms (Peters Township 
+Public Library 2020; The Skeptical Educator 2020), the core of the game 
+was built around an infrastructure of interconnected Google slides, doc-
+uments, and forms. Initially, all Google elements were set to be accessible 
+only to members of Stony Brook University via use of their institutional 
+email addresses. This was later changed and game play opened to the 
+general public.
+The basis of each level of the game was a Google slide with a single 
+background image or photo depicting the time period of that level. Archival 
+photos of university locations were supplied by the Libraries’ Special 
+Collections and Archives. The slide representing the 1850s, before the 
+university existed, consisted of a digitized 19th century map of the Stony 
+Brook area, retrieved from the New Y ork Public Library’s public domain 
+materials. To provide a seamless transition into each new level, the links 
+to the Google slides were modified using a hack described by the Skeptical 
+Educator (2020). The links essentially forced the slide into preview mode, 
+presenting players with a single, large graphic image as the game space.
+Prominent on each slide was BARRI!’s blue smiley face emoji, a face that 
+changed expression throughout the game. This emoji also linked to a Google 
+document that provided information and instructions from BARRI!. Using 
+the information in this document, players then had to discover several hid-
+den, embedded links nested inside invisible shapes on the slide. These links 
+led to a number of online resources that helped the user solve the puzzle 
+at the end of each level. Most players discovered the links by hovering over 
+them, necessitating a close examination of all areas of the slide. Figure 2  
+shows all these elements laid out on the slide for Level 2, with the borders 
+of shapes made visible and the background transparency adjusted for clarity.
+The goal of each level was to find a Google form and successfully 
+answer the question on it. The form was designed as a quiz with a single, 
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 281
+required short answer question. By setting a response validation for the 
+answer, the game designers controlled the specific word, number, or phrase 
+that players needed to enter. The custom error text field displayed hints 
+to the player if they entered the wrong answer. The other key setting on 
+each form was the use of a confirmation message. After submitting the 
+correct password, players received a confirmation message that included 
+the link to the next slide, thus continuing the game. Although the message 
+from BARRI! invariably promised the player that the portal would return 
+them safely to 2020, the link continually sent them to a different 
+time period.
+For example, Level 1 featured a 1950s yearbook photo of the University’s 
+first library on the original campus, which was housed in a turn-of-the-
+last-century mansion. The key to the puzzle was included in BARRI!’s 
+message: “no, I don’t know what year you’re in. or when this mansion 
+was built. does it make a difference? you can figure it out. ”
+When interpreted correctly, players would realize that they must find 
+the difference—subtract—between the year that the mansion was built and 
+the year that the University was founded. The latter could be determined 
+using the VP Index (Nixon +5) or the link to a timeline of the University’s 
+development on the Archives and Special Collections website. The former 
+could be found in a linked Y ouTube video about the restoration of the 
+historic mansion.
+Each level thus involved a careful reading of all documents and an 
+understanding of the importance of the linked resources, which included 
+the occasional red herring. When players solved the game’s final form 
+and consequently saved the timeline, they received a link to an optional 
+feedback form that captured a variety of qualitative and quantitative 
+feedback from players, including their year of study and their thoughts 
+on the game. The responses to the Google forms at the end of each 
+Figure 2. slide for l evel two showing the location of links to: (1) a You tube video on Coe 
+Hall, (2) a University timeline, (3) the g oogle doc with notes from barri!, and (4) the g oogle 
+form for entering the answer to the puzzle.
+
+282 C. KRETZ ET AL.
+individual level provided some basic assessment data on the number of 
+people who successfully completed each form and at what time.
+Integrating library resources
+Although the game was not designed to provide a literal orientation to 
+the Libraries’ resources and services or to meet specific learning objectives, 
+it did incorporate the Libraries’ resources as integral parts of the game. 
+In this way, SRTM allowed players to explore the Libraries’ digital resources, 
+gaining experience in their use outside of an instructional or assign-
+ment-based context. The game included:
+• The Libraries’ Online Catalog: At least two levels involved books from 
+the collection, including a puzzle to unscramble the title of an e-book 
+and locate it through the Libraries’ SEARCH interface.
+• Research Guides: The Time Machine Research Guide provided the 
+initial introduction to the game, yet it was laid out in the same style 
+as existing guides to academic topics used by students every day.
+• Video Tutorials: The Libraries has several video tutorials explaining 
+the use of available resources. The tutorial on searching the library 
+catalog was used in one level to help players find the book they 
+needed to solve the puzzle.
+• Archives and Special Collections: Two levels linked to resources and 
+information from specific Archives and Special Collections web pages. 
+These pages provided basic background on the formation of the 
+University and highlights from its history, including a list of famous 
+concerts from the 1960s. They also provided information on types 
+of materials and information provided in the University Archives.
+• Chat Reference: The Time Machine Research Guide included an 
+embedded chat widget for the specialized “Time Machine” depart-
+ment to answer questions during gameplay. This was a customized 
+widget within the Libraries’ existing LibChat system; several librarians 
+involved in the game monitored this channel.
+• Library Events: One level required players to locate a specific event by 
+date from the events calendar. In the process, players were exposed 
+to a list of past events illustrating the scope and extent of library 
+workshops and extracurricular offerings.
+Marketing
+Due to COVID-19 and the fact that the new semester was primarily 
+online, the game developers relied primarily on online promotion 
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 283
+targeted at incoming students. Marketing for the SRTM game began 
+two weeks before its release date of Thursday, August 27, 2020. A ban-
+ner image on the main page of the Libraries’ website included infor -
+mation and a link to the Time Machine Research Guide. Information 
+also appeared in the Libraries’ events calendar, using the start date of 
+the game as the official date of the event. Details were also shared 
+through normal University communication channels, including cam-
+pus-wide newsletters and SB Engaged, a University platform and app 
+designed to inform students of events on campus. All messaging high-
+lighted the library swag items that would be offered to those who 
+completed the game.
+The game developers created a special 57-second video teaser trailer 
+which was released on the Libraries’ Instagram and Twitter accounts. 
+Additional signage was also created and posted in the Libraries’ physical 
+spaces as it was anticipated that a few students would be on campus using 
+the Libraries’ spaces in the fall.
+As part of University-wide activities for new students at the start of 
+the semester, the Libraries hosted four online library orientations a week 
+before game launch. These hour-long presentations, delivered over Zoom, 
+provided a traditional overview of the Libraries’ resources, introducing 
+students to the Libraries’ website, electronic resources, and reference ser -
+vices. At each session, SRTM was announced as an upcoming activity for 
+new students.
+The game was also listed as an approved “Expand” event on the activity 
+calendars for first-year students. In their first semester, new students are 
+required to attend and reflect upon several campus events drawn from 
+three different categories (Plan, Expand, and Connect). As an “Expand” 
+event—meant to expand students’ perspectives—SRTM was listed on event 
+calendars as active through December 7th, 2020.
+Consistent imaging was used across all visual materials. A swirling 
+vortex of stars and energy, suggestive of a time portal, was used to rep-
+resent the event. This image also appeared throughout the game in the 
+headers of the various Google forms.
+Assessment
+The “Reserve the Study Room Time Machine” link to the game became active 
+on the research guide on Thursday, August 27 at 7:00pm Eastern time and 
+was initially available only to members of the Stony Brook University com-
+munity. The game later became accessible to the public October 1st.
+Assessment of the impact of SRTM relied upon several metrics, including 
+number of views to the Research Guide and marketing videos, questions 
+
+284 C. KRETZ ET AL.
+sent through the chat widget, and most importantly, completion of the 
+Google forms at the end of each level. As shown in Table 1, the SRTM 
+Research Guide received 490 views (or hits) during the eight weeks tracked. 
+In the first week of release (Week 1), the Guide had 284 hits with August 
+31st showing the highest number of views (110 views)—the highest of 
+any day in the five-week period. Views sharply declined in Week 2; the 
+Guide received 43 hits. After Week 2 Guide views steadily declined, there 
+were three days between Weeks 2 and 4 with a small increase of views.
+Completions of each level were tracked for eight weeks (Tables 2 and 
+3). Completions were measured by a successful (correct) passcode entry 
+on the Google form at the end of each level. The successful completion 
+of each level’s Google form was understood to represent one player who 
+had completed that level. Twenty seven users started the game; only ten 
+users completed it during the weeks under study (Table 2). A total of 94 
+levels of gameplay were completed (not including the feedback form). Of 
+those 27 players who completed the test/introductory portal, only 21 
+moved on to and completed Portal 1. There was a substantial decrease in 
+completion rates on Portal 2. Ten players completed the full game.
+Week 1 showed the highest number of completion statistics (79 level 
+completions) across all eight weeks (Table 3). Players did not complete 
+any game levels in Weeks 3 and 6.
+Players who completed the game had the option to submit a feedback 
+form. Eight players filled out this final form. No one submitted feedback 
+via the form after Week 1 (Table 4). Demographic information collected 
+Table 1. t otal number of srt M libguide views per week.
+Week number of views
+Week 1 ( august 27–s eptember 3) 284
+Week 2 (s eptember 4–s eptember 10) 43
+Week 3 (s eptember 11–s eptember 17) 23
+Week 4 (s eptember 18–24) 31
+Week 5 (s eptember 25– october 1) 11
+Week 6 ( october 2–8) 10
+Week 7 ( october 9– october 15) 35
+Week 8 ( october 16– october 22) 28
+Total 490
+Table 2. t otal number of completed game levels over the first eight weeks.
+level total number of form completions
+test Portal 27
+Portal 1 21
+Portal 2 8*
+Portal 3 16
+Portal 4 12
+Portal 5 10
+Feedback Form 8
+srtM was broken into six different levels. a t the end of Portal 5, users could optionally complete a feedback 
+form, which opened in a new tab. * d uring the first weekend, Portal 1 linked directly to Portal 3.
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 285
+showed most players were seniors or graduate students with an equal 
+number living ‘on campus (even if for one class)’ and ‘not on campus’ for 
+the Fall 2020 term.
+Discussion
+Game design challenges
+Game design was challenging both from a curation and a planning stand-
+point. In terms of curation, the designers strove to find specific images and 
+time periods that represented key historical eras and events in the University’s 
+history. These choices influenced the creation of puzzles for each level that 
+could be answered using commonly-used library resources. While the primary 
+objective of SRTM was not to teach players how to use the library, the design 
+hurdle was to create engaging challenges that made sense within the context 
+of the game and that would be solved using standard library resources.
+The 1960s, for example, were notable for the popularity and variety of 
+musical concerts offered at the University. The puzzles from that level 
+were reverse engineered from the list of performers featured on the 
+Archives and Special Collections webpage. After the performer was chosen, 
+a puzzle was designed that asked users to determine who played on a 
+specific date and then, based on clues, answer a question that required 
+them to decipher a lyric from one of that performer’s songs.
+Table 3. Completion statistics broken down by game level and reported weeks.
+Week
+test  
+portal Portal 1 Portal 2 Portal 3 Portal 4 Portal 5
+Feedback 
+form
+Week 1 ( august 27–
+september 3)
+18 16 4 13 11 9 8
+Week 2 (s eptember 
+4–september 10)
+2 1 1 1 1 1 0
+Week 3 (s eptember 11–17) no one played the game.
+Week 4 (s eptember 18–24) 1 0 0 0 0 0 0
+Week 5 (s eptember 
+25–october 1)
+1 0 0 0 0 0 0
+Week 6 ( october 2–8) no one played the game.
+Week 7 ( october 9–  
+october 15)
+2 1 1 1 0 0 0
+Week 8 ( october 16–  
+october 22)
+3 3 2 1 0 0 0
+Portal completion statistics were tracked for eight weeks between a ugust 27th and o ctober 22nd.
+Table 4. d emographics of feedback responses during Week 1.
+academic standing number of responses not on campus
+on campus (even if only 
+for one class)
+First year 1 0 1
+Junior 2 2 0
+senior 2 1 1
+graduate student 2 1 1
+Post-doc 1 0 1
+
+286 C. KRETZ ET AL.
+The level for the 1970s, however, focused on faculty member Dr. Paul 
+Lauterbur and his work on the invention of the MRI machine. Starting 
+with this as the main theme, librarians found a relevant e-book about his 
+life in the Libraries’ collection; the level’s final question could be answered 
+by consulting this book. In the end, the overall design philosophy was 
+often not, how can one teach students to use this resource? Rather, the 
+librarians looked for what was interesting about each time period and 
+thought, what Libraries resources connect to this interesting event or 
+person and what type of puzzle could be created around that?
+The game was meant to provide challenging puzzles in the tradition of 
+escape rooms. The most substantial difficulty in design was translating 
+the physical experience of an escape room into an online environment in 
+which players would have only their intrinsic motivation to keep them 
+persisting through gameplay. The game designers did not want to make 
+the activities too difficult and risk frustrating or losing players. Conversely, 
+they did not want the game activities to be too simple, thereby leaving 
+little to challenge players. This concern was addressed in several ways.
+A graduated approach was taken to the degree of difficulty in the game, 
+an initial “practice level” being added after feedback from test users 
+revealed that navigating the first level was confusing. The practice level 
+involved a very simple puzzle to solve, with the hope that this would ease 
+users into the game while giving them a chance to learn how the game 
+functioned. Designers also aimed for a variety of challenges: from anagrams 
+and word scrambles to math problems and fill-in-the-blank questions 
+based on specific library resources.
+There were some logistical difficulties in integrating different librarians 
+and staff into the planning process while all were working from home, 
+given that library teams were accustomed to working 100% face-to-face; 
+as Fritz et al. (2020) attests, planning virtually is simpler with a team that 
+is accustomed to working remotely. Using a variety of methods, however, 
+the designers were able to connect in smaller groups as needed and to 
+test the game in the environment for which it was intended. Discussions 
+were held mostly through a shared Google document, where librarians 
+and staff suggested puzzles and other elements of game play.
+To the benefit of the project, the librarian game designers came from 
+different organizational departments within the Libraries, allowing partic-
+ipation from many who, during a pre-COVID-19 semester, may not have 
+been available to attend meetings simultaneously or be free from other 
+duties. For example, the Building Manager, a science fiction fan, gave 
+advice on the overall narrative aspects of the game. The Health Sciences 
+Library Coordinator recorded a tutorial video and the Undergraduate 
+Success Librarian voiced the part of the Head of Temporal Research. Other 
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 287
+librarians and staff enlisted their cats to appear at various points through-
+out the game.
+This diversity in contributors helped diversify the kinds and formats of 
+resources selected as embedded links. For example, some of the Research & 
+User Engagement Department helped design the video tutorial on searching 
+the library catalog, which was instrumental to successfully solving Portal 3. 
+Other colleagues in Library IT helped create the game-specific chat widget in 
+the existing LibChat system. Student workers, available remotely, were able to 
+sample early versions of the game, providing valuable feedback.
+Technical issues
+Most librarians and staff involved in creating SRTM were already familiar 
+with the institutional Google configuration; therefore, assembling the game 
+itself was not particularly challenging, albeit time consuming. The game 
+relied upon a complex series of settings and links within the various 
+documents that had to be mapped out and tested. The forms, designed 
+as quizzes, involved careful coordination of the required fields, verified 
+answers, and confirmation messages to ensure that players would receive 
+the correct links that would move them further into the game. To avoid 
+confusion and frustration for players when entering answers, an “all low-
+ercase” approach to the Google forms was adopted. No capital letters were 
+included in correct answers. To help reinforce this, prompts were offered 
+through the form’s “customer error text. ” If a user typed an answer in the 
+wrong case, they would see a reply along the lines of “please enter all 
+lowercase. We are trying to save on temporal data fees this month. ”
+Despite careful testing, some of the initial links did not perform as 
+intended. For example, on the first weekend the game was live, Portal 1 
+linked directly to Portal 3. This could account for why only eight users 
+completed Portal 2 compared to 16 completions on Portal 3. Since players 
+had to advance through the levels in order, arguably 16 users should have 
+completed Portal 2. This linking issue could be attributed to a clerical 
+error in the design phase. Future additions or spin-offs to the game could 
+mitigate this by incorporating additional review time of all game elements. 
+A longer period of testing would have also helped identify and address 
+other issues, such as the difficulty some encountered in finding the embed-
+ded links within each level.
+Game play and student responses
+Overall, the Libraries’ game planners were satisfied with the outcomes of 
+SRTM considering the planning challenges outlined above. As was the 
+
+288 C. KRETZ ET AL.
+case for some other libraries that have produced games outside of the 
+classroom context, relatively few university community members partici-
+pated in this first iteration of the game (Mac Gregor 2018). Despite the 
+initial low response rate and completion statistics, the fact that the Research 
+Guide received 490 views during the eight weeks that were tracked is a 
+positive sign. It implies that students were responding to the adopted 
+promotion methods. The large discrepancy between the number of viewers 
+of the Guide and the number of people who played the game is in line 
+with the difference between website viewers and game players that Battles, 
+Glenn, and Shedd (2011) found with their alternate reality game.
+A major goal of the game was to provide a fun, engaging experience 
+for new students that built positive associations with the library. Librarians 
+measured this goal’s success via the feedback form provided after com-
+pleting Portal 5. While only eight users filled this out, their responses 
+were overwhelmingly positive. Answers included: “well designed and 
+thought out”; “it was incredibly fun and I’ d love to do more of these”’ 
+and “please make more. ” Anecdotal feedback indicated that students were 
+playing in groups, something that designers had not anticipated. Additional 
+unsolicited feedback was received from a faculty member in the history 
+department. Embracing the spirit of the game, she relayed her approval 
+and told the Libraries how useful the Time Machine would be for her 
+research.
+Based on the information received in the feedback form, there were some 
+signs that the target audience of first-year users might not have been reached 
+in the game’s initial run, at least in terms of those players who finished the 
+game. The use of the institutional Google configuration did not allow for 
+restricting game access to just first-years; anyone with a Stony Brook email 
+account could play the game if they found the SRTM access link. The class 
+year or status of players of the game’s first four levels could not be identi-
+fied. Upperclassman and post-undergraduate students did make up most of 
+the feedback-providing players after Portal 5. This could indicate that users 
+engaged with the game more as a form of therapy or de-stressing rather 
+than as an introduction activity to learn how to use/find library resources.
+Interestingly, no users played the game during Weeks 3 and Weeks 6 (see 
+Table 3). It is unclear why this is. In general, this data might be explained 
+by the ongoing stresses of living during a global pandemic, student course 
+workloads, or the wind down of game promotion. From the perspective of 
+the 2020 incoming class, forced to experience their first semester at college 
+as an online event, playing a virtual game from the library might not have 
+taken priority over all the other things that they had to navigate. It probably 
+did not help that Week 3 also coincided with the anniversary of the terrorist 
+attacks on September 11, 2001; as one epicenter of the U.S. terrorist attacks, 
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 289
+New Y ork, and therefore the campus community are more likely to have 
+known and/or experienced the traumatic events. The psychological stresses 
+of two traumatic events (September 11th and the COVID-19 pandemic) 
+could have contributed to the lack of game play.
+In terms of course workload, Week 3 marked the third week of the Fall 
+term; campus-wide, students had settled into the term and focused more 
+on their course schedules as they became normalized to college life. The 
+lack of gameplay in Week 6 (October 2–8) may be explained by its posi-
+tion near the middle of the Fall term and therefore, nearness to midterm 
+exams in most courses. Finally, promotion efforts progressively dwindled 
+during the term in part because of the remote learning environment.
+Plays of SRTM steadily decreased after the initial four weeks. As Table 
+2 demonstrates, each successive level received fewer completions the further 
+one went into game play and as time went on. It is unclear why there is 
+a small increase in level completions in Week 3. Even though there were 
+fewer people playing the game, the ones that did played it through to the 
+end. In Week 1, 50 percent of players persisted through the entire game, 
+18 completing the first level and nine the final. For the remaining seven 
+weeks of the study, only 11 percent persisted, nine passing the first level, 
+one the final. The decrease in player persistence could be accounted for 
+by lack of interest, boredom, or increases in student workload. It is also 
+possible that the level of difficulty discouraged play by all but the most 
+motivated users. No users viewed the SRTM Guide on September 6th 
+(Week 2); this may be accounted for by the Labor Day holiday weekend, 
+which was also a holiday for students. Not surprisingly, interest in the 
+game was highest during its initial release, which coincided with the start 
+of the Fall 2020 term (August 24th).
+It should be noted that, although beyond the scope of this case study, 
+play did increase toward the end of the Fall semester. In fact, dramatically 
+so. A total of 164 completions of Google forms across all game levels 
+were recorded in the first week of December, as opposed to the 94 com-
+pletions over the first eight weeks of the game. As noted previously, SRTM 
+was listed as one of the campus-wide events that satisfied the Expand 
+category. As events on campus are usually time-specific events, students 
+often reach the end of the semester with few remaining options for events 
+to attend. SRTM stood out on the schedule as a virtual activity, available 
+24/7 until December 7th.
+It appears that SRTM may have hit its target audience after all, just not 
+during the timeframe initially anticipated. Feedback left by one player who 
+completed the game on December 5th read: “I was originally doing it just 
+for the Freshmen 101 Expand/Connect/Plan event but then I got sucked 
+into the story and wished it was longer! Very well done whoever made this!”
+
+290 C. KRETZ ET AL.
+Promotion
+Views to the SRTM Reference Guide steadily decreased over the eight 
+weeks; the uptick in views in Weeks 7 and 8 could indicate the wider 
+promotion employed when the game opened to the public after October 
+1st. First, an announcement about SRTM with the game link appeared in 
+the newsletter of the professional library association SUNYLA, sent to 
+members across the state with current trends and events in the field 
+(DeVito 2020). The continued gameplay evidenced in Tables 2 and 3  could 
+be attributed to this promotion; either SUNYLA members themselves or 
+users referred to by them could have been playing the game. Second, 
+SRTM appeared as a quick link/story under “Upcoming Events” in the 
+September 1st edition of a Stony Brook University publication emailed to 
+students, faculty, staff, alumnus, and subscribed community members. 
+Subscribers could have clicked the game link here, too. The small increase 
+in Guide views (Table 1) could be attributed to these two promotional 
+efforts as they targeted users outside of the Stony Brook campus community.
+Implications/lessons learned
+This case study about developing a library virtual escape room game 
+during the COVID-19 pandemic demonstrates the value of virtual outreach 
+programming in academic research libraries and its viability as a supple-
+mentary orientation activity. During this study, in all, 30% of people who 
+started the game made it through to the end. The feedback forms did not 
+ask participants to rank the difficulty of each level, so it is hard to say 
+if the goal of balancing the degree of difficulty with the level of the chal-
+lenge was achieved.
+Feedback from the students who did complete the game was uniformly 
+positive, praising the game for its fun and challenging nature. Many players 
+requested or hoped that subsequent games would be offered. This quali-
+tative feedback provides evidence that the designers met the stated goals 
+of building positive associations with the library and providing students 
+an opportunity to decompress during a stressful time. A number of game 
+winners ventured into the library during the pandemic to pick up library 
+swag, further demonstrating a connection to the library.
+In looking at the students who completed the game, the librarians were 
+surprised to see a wide range of years of study, from first-year to post-
+doc. Although designed as a game for new students, perhaps this type of 
+library escape room game appeals more to older students. The late surge 
+in game play also indicates that the University’s particular requirement 
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 291
+for new-student attendance at specific types of events provides a definite 
+first-year audience for late-in-the-semester opportunities. This has impli-
+cations for future iterations of the game. In terms of scheduling, the 
+Libraries should not restrict the game to the start of the semester.
+In terms of assessment of student learning, more specific surveys would 
+have to be developed to determine to what extent players retained knowl-
+edge of the different library resources they encountered. As SRTM ran 
+concurrent with a more typical library orientation, the game was able to 
+focus more on outreach and engagement which, by the evidence listed, 
+was shown to be high. This supports the findings of others for the use 
+of gaming as an instructional tool due to its appeal to a generation used 
+to online interaction (Prensky 2001) and its use of entertainment to keep 
+users engaged (Smale 2011).
+Future iterations of this type of game could also be promoted as a 
+group or team activity. Playing in teams could benefit students, providing 
+internal support and motivation and encouraging participation. Further, 
+group play might encourage first-years, the original target audience. 
+Students can combine and share their knowledge in the same way one 
+might in trivia, a common social activity that many first-years would 
+already have experience and knowledge of as a game format. Group play 
+would work particularly well if the game was to be run as a live virtual 
+event. While some students were engaged by the game in its initial self-
+paced form, a live version with groups playing together at the same time 
+may attract more participants.
+Future iterations of this escape room may also incorporate different 
+levels of difficulty from the outset. Maybe the puzzles were too challenging, 
+based on persistence through the levels during the first eight weeks. In 
+future versions, the overall design, format, and storyline could remain the 
+same, but users could choose from a simpler or more “challenging” ver -
+sion, with accordingly more obvious or complicated degrees of puzzles to 
+solve. Besides adding difficulty levels, the puzzles in the “easy level” (the 
+original game) might be adjusted to be more intuitive and to further 
+differentiate its gameplay from the challenging gameplay.
+To facilitate more feedback, the Libraries will experiment with changing 
+the location of the feedback form—either placing it earlier in the game 
+or soliciting feedback consistently throughout the levels. This could help 
+further perfect game play. One user commented that they struggled to 
+locate the various clues embedded in the slides because the text boxes in 
+which the links were embedded were too varied in size and shape. In the 
+next iteration, library designers will strive for a more uniform slide tem-
+plate with standard or at least more robust text box shapes/sizes.
+
+292 C. KRETZ ET AL.
+Conclusion
+As a result of the challenges that COVID-19 presented to the University 
+and University Libraries, SRTM was designed to provide first-year students 
+with a modified Fall 2020 experience in lieu of an in-person library wel-
+come event. And while library programming involving escape rooms and 
+gameplay, whether virtual or in-person, is not new, the COVID-19 pan-
+demic introduced new stressors. Everything had to be done virtually and 
+STRM was thus a new approach dictated by the new landscape in which 
+the librarians found themselves operating. They were challenged to plan, 
+test, and promote the virtual game while working virtually, and launch it 
+to an equally virtual audience.
+This experience revealed the value in academic research libraries invest -
+ing more resources into designing interactive gameplay experiences. 
+Librarians and staff found it a rewarding experience and they learned the 
+skill sets these games require: creativity, adaptability, and collaboration 
+across all departments. This research suggests design logistics for other 
+academic research libraries that are interested in creating their own virtual 
+library escape rooms. Most importantly, students who participated in the 
+game found it engaging and challenging. Their feedback indicates that 
+there is an audience for games and orientations that leverage library 
+resources in more creative, less overtly instructional ways. The library 
+designers hope to capitalize on the lessons learned from implementing 
+SRTM in Fall 2020 and apply them to future iterations of the game.
+Acknowledgments
+The authors are grateful for the contributions of all the Stony Brook University staff and 
+librarians who worked to bring the Study Room Time Machine game to life.
+Notes on contributors
+Chris Kretz is the Head of Academic Engagement at Stony Brook University. His profes-
+sional interests include academic libraries and media, the use of technology in instruction, 
+and oral history. He earned his MLS from CUNY Queens College and his MALS from 
+Stony Brook University.
+Claire Payne is the Web Services and Data Librarian at Stony Brook University. Her 
+interests include outreach, UX design, digital accessibility, and visual culture. She holds 
+an MS in Information Science and an MA in Art History, both from the University of 
+North Carolina at Chapel Hill.
+Dana Reijerkerk is the Knowledge Management and Digital Assets Librarian at Stony 
+Brook University. Her professional interests focus on digital preservation, issues with 
+GLAM open access, and decolonizing Indigenous representation in authority work. She 
+earned her B.A. from the University of North Carolina at Pembroke and her MIS from 
+the University of Michigan. She has worked in museums, special collections, archives, 
+tribal institutions, and academic libraries.
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 293
+ORCID
+Chris Kretz  http://orcid.org/0000-0001-8828-3364
+Claire Payne  http://orcid.org/0000-0003-2332-4318
+Dana Reijerkerk  http://orcid.org/0000-0002-4516-6923
+References
+Askew, Bettina, Alicia Brown, Maranda Christy, Ali Gomez, Marquita Gooch, Josette 
+Kubicki, Aspasia Luster, et al. 2020. “Georgia Libraries Respond to COVID-19 Pandemic. ” 
+The Georgia Library Quarterly 57 (3):1–6. https://digitalcommons.kennesaw.edu/glq/
+vol57/iss3/10/.
+Battles, Jason, Valerie Glenn, and Lindley Shedd. 2011. “Rethinking the Library Game: 
+Creating an Alternate Reality with Social Media. ” Journal of Web Librarianship  5 (2):114–
+31. doi: 10.1080/19322909.2011.569922.
+Cleave, Jayne, and John Geijsman. 2020. “LibraryCraft—How the COVID-19 Pandemic 
+Led to the Growth of the W A Libraries Public Minecraft Server. ” Digital Library 
+Perspectives 36 (4):377–88. doi: 10.1108/DLP-05-2020-0027.
+Connery, Dianne, Meaghan O’Connor, Elizabeth Pierre-Louis, Jason Kuscma, Melania 
+Butnariu, and Claudia Serbanuta. 2020. “Idea Lab: Outreach in the Time of a Pandemic. ” 
+Journal of Library Outreach and Engagement  1 (1):130–4. doi: 10.21900/j.jloe.v1i1.755.
+Davis, Robin Camille. 2019. “Introducing First-Y ear and Transfer Students to a College 
+Library with a Historical Mystery from the Special Collections. ” College & Undergraduate 
+Libraries 26 (4):278–300. doi: 10.1080/10691316.2019.1695034.
+DeVito, Jennifer. 2020. “SBU Libraries Debut First Online Game. ” SUNYLA Newsletter 50 
+(3):17–8. http://www.sunyla.org/sunyla_docs/newsletters/2020oct.pdf .
+Eystad, Nykol, and Susan Stekel. 2020. “Opening Virtual Doors: Developing a Virtual 
+Library Open House. ” Online Searcher  44 (2):18–21.
+Freudenberger, Erica. 2020. “Programming through the Pandemic. ” Library Journal  145 
+(5):14–6.
+Fritz, Samantha, Ian Milligan, Nick Ruest, and Jimmy Lin. 2020. “Building Community 
+at Distance: A Datathon during COVID-19. ” Digital Library Perspectives  36 (4):415–28. 
+doi: 10.1108/DLP-04-2020-0024.
+Fusich, Monica, Amanda Dinscore, Kimberley Smith, and Vang Vang. 2011. “Hml-Iq: 
+Fresno State’s Online Library Orientation Game. ” College & Research Libraries News 72 
+(11):626–30. doi: 10.5860/crln.72.11.8667.
+Giles, Kelly. 2015. “No Budget, No Experience, No Problem: Creating a Library Orientation 
+Game for Freshman Engineering Majors. ” The Journal of Academic Librarianship 41 
+(2):170–7. doi: 10.1016/j.acalib.2014.12.005.
+Giles, Kelly, Kristen Shuyler, Andrew Evans, and Jon Reed. 2019. “Creating a Library 
+Orientation Card Game to Reach New Transfer Students. ” Public Services Quarterly  15 
+(1):1–12. doi: 10.1080/15228959.2018.1488643.
+Grassel, Allison. 2020. “Programming in Time of Pandemic: The Y ear Libraries Went 
+Touchless. ” Children and Libraries  18 (3):3–4. doi: 10.5860/cal.18.3.3.
+Gu, Jennifer, and Christopher Chan. 2019. “Every Step Counts: Adapting Qualtrics to 
+Encourage Student Engagement in Library Orientations. ” In IATUL Annual Conference 
+Proceedings, 128–39. Crawley, Australia: IATUL Board. https://docs.lib.purdue.edu/iat-
+ul/2019/value/5.
+Jallas, Mallory, and Kevin Moore. 2019. “Ensemble Cast: Reinventing First-Y ear Library 
+Orientation to Feature All Departments. ” Library Connect  (blog). June 12. https://li-
+
+294 C. KRETZ ET AL.
+braryconnect.elsevier.com/articles/ensemble-cast-reinventing-first-year-library-orienta-
+tion-feature-all-departments
+Kearns, Andrew, Breanne A. Kirsch, and Virginia Cononie. 2017. “ Agoge: An Information 
+Literacy Game for Transfer Students. ” Reference Services Review  45 (2):314–31. doi: 
+10.1108/RSR-09-2016-0054.
+Koelling, Glenn, and Alyssa Russo. 2020. “The Mystery Room: Discovering the Flexibility 
+of an Information Literacy-Based Educational Escape Room. ” Public Services Quarterly  
+16 (1):1–11. doi: 10.1080/15228959.2019.1666779.
+Kroski, Ellyssa. 2018. Escape Rooms and Other Immersive Experiences in the Library. 
+Chicago: American Library Association.
+Kroski, Ellyssa. 2020. “How to Create Free Digital Breakouts for Libraries. ” Library 
+Technology Reports  56 (3):1–31.
+Mac Gregor, Megan. 2018. “Campus Clue: Habituating Students to the Information Search 
+Process via Gaming. ” Pennsylvania Libraries: Research & Practice 6 (2):86–92. doi: 
+10.5195/PALRAP .2018.172.
+Martin, Lisa, and Will Martin. 2015. “Modifying an Information Literacy Game for 
+Outreach Events. ” Reference Services Review  43 (4):643–55. doi: 10.1108/RSR-02-2015-
+0009.
+Miller, Willie, and Mindy Cooper. 2014. “Library WOW! Fun Outreach and Orientation 
+in an Academic Library. ” Indiana Libraries , 33 (2):58–60.
+Reed, Karen, and A. Miller. 2020. “ Applying Gamification to the Library Orientation: A 
+Study of Interactive User Experience and Engagement Preferences. ” Information 
+Technology and Libraries  39 (3):1–26. doi: 10.6017/ital.v39i3.12209.
+Peters Township Public Library. 2020. Create A Virtual Escape Room with Google Forms 
+Tutorial. https://www.youtube.com/watch?v=xLzbPGF4TzY
+Pinard, Mylène. 2020. “Un Jeu D’ évasion Pour Développer Les Compétences 
+Informationnelles. ” Documentation et Bibliothèques  66 (3):29–37. doi: 10.7202/1071199ar .
+Prensky, Marc. 2001. “Digital Natives, Digital Immigrants Part 1. ” On the Horizon 9 
+(5):1–6. doi: 10.1108/10748120110424816.
+Pun, Raymond. 2017. “Hacking the Research Library: Wikipedia, Trump, and Information 
+Literacy in the Escape Room at Fresno State. ” The Library Quarterly  87 (4):330–6. doi: 
+10.1086/693489.
+Rosenstein, Jennifer. 2013. “Ghost Hunters in the Library: Using an Interactive Mystery 
+Game for Freshman Library Orientation. ” College & Research Libraries News 74 (7):350–
+3. doi: 10.5860/crln.74.7.8975.
+Smale, Maura A. 2011. “Learning through Quests and Contests: Games in Information 
+Literacy Instruction. ” Journal of Library Innovation  2 (2):36–55.
+Smith, Anna-Lise, and Lesli Baker. 2011. “Getting a Clue: Creating Student Detectives 
+and Dragon Slayers in Y our Library. ” Reference Services Review 39 (4):628–42. doi: 
+10.1108/00907321111186659.
+Spencer, Andrew. 2015. “Hide-and-Seek in Macquarie University Library: Geocaching as 
+an Educational and Outreach Tool. ” The Australian Library Journal  64 (1):35–9. doi: 
+10.1080/00049670.2014.985179.
+Sundsbø, Katrine. 2019. “Open Access Escape Room: The Key to OA Engagement?” 
+Insights: The UKSG Journal 32 (8):1–7.
+The Skeptical Educator. 2020. “Google Slides Bitmoji Escape Room Tutorial. ” https://www.
+youtube.com/watch?v=jjKkmRdQ8ac&t=8s
+Veach, Claire Calderwood. 2019. “Breaking out to Break through: Re-Imagining First-Y ear 
+Orientations. ” Reference Services Review  47 (4):556–69. doi: 10.1108/RSR-06-2019-0039.
+
+COLLEGE  & UnDERGRADUATE  LIBRARIES 295
+Vrbancic, Emilie K., and Suzanne L. Byerley. 2018. “High-Touch, Low-Tech: Investigating 
+the Value of an in-Person Library Orientation Game. ” College & Undergraduate Libraries  
+25 (1):39–51. doi: 10.1080/10691316.2017.1318429.
+Wise, Hannah, Julie Lowe, Adam Hill, Laura Barnett, and Charlotte Barton. 2018 . “Escape 
+the Welcome Cliché: Designing Educational Escape Rooms to Enhance Students’ 
+Learning Experience. ” Journal of Information Literacy 12 (1):86–96. doi: 10.11645/12.1.2394.
+Y ap, Joseph, and Janice Peñaflor. 2020. “The Amazing Library Race: Developing Students’ 
+Media and Information Literacy Skills through Games. ” Journal of Information Literacy  
+14 (1):66–82. doi: 10.11645/14.1.2708.

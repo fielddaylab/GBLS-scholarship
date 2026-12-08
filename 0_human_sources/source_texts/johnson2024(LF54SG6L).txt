@@ -1,0 +1,153 @@
+Cataloging Tabletop Role Playing 
+Games
+Leveling Up Their Description & Discovery
+Mackenzie Johnson, University of Saskatchewan
+Diane Robson, University of North Texas
+OLAC Coffee Talk, November 20th, 2024
+
+Who We Are
+Mackenzie Johnson (he/him)
+Cataloguing Librarian, 
+University of Saskatchewan
+Cataloguing Alignment: Neutral Good
+Diane Robson (she/her)
+Games and Education Librarian
+University of North Texas
+Cataloging Alignment: Chaotic Neutral
+
+
+Outline
+● A Primer on TTRPGs
+● “Aren’t They Just Books?”
+● Stepping Into the Dungeon
+● UNT Games Library as Example
+
+A Primer on 
+TTRPGs:
+A game in which:
+● Players take on the roles of imaginary characters
+● Engage in adventures
+● Typically:
+○ In a particular fantasy setting
+○ Overseen by a referee
+(OED, 2023)
+
+
+A Dicey Situation 
+(Smith, 2024)
+● Assessed:
+○ LCSH
+○ LCGFT
+○ AAT
+○ Genre Forms for Tabletop Games (GTTG)
+○ Wikidata
+● No controlled vocabulary is a perfect ﬁt for all 
+TTRPGs
+○ Deﬁnitions provide insuﬃcient scope
+○ Structures often conﬂate with other types of 
+games
+○ Ambiguity between descriptions of subject and 
+form
+
+“Aren’t They Just Books?”
+
+
+No. Deﬁnitely not just books.
+
+
+Stepping Into the Dungeon
+
+
+The aim is 
+collocation
+● Grouping by system
+○ Third Party Supplements
+○ System-Agnostic
+● Shelving
+○ Books, boxes, etc.
+● Accommodating collection growth
+
+
+Call numbering
+● LCC and Dewey both experience similar issues 
+to the structure in LCSH
+● LCC replicates LCSH’s subheadings
+● Dewey conﬂates under “Adventure games”
+● Spine label noting the system?
+● To cutter by author or cutter by system?
+● Local call numbers?
+
+
+UNT Games Library as Example
+LCGFT Headings
+655 7  Role-playing games.|2lcgft
+655 7  Handbooks and manuals.|2lcgft
+System (RPGGeek.com)
+655 7  D&D 5E game system.|2local
+655 7  Fate core system.|2local
+655 7  2d20 system.|2local
+LC Call number (variation)
+LC call number cuttered on theme and title
+Fallout: the roleplaying game. Setter’s guide.
+GV1469.62.F34 S48 2023
+
+
+Accessories!
+● Dice
+● Cards
+● Maps
+● Miniatures
+● GM Screen
+● Sheets & Forms
+● Storage
+
+
+Accessories
+
+
+Beyond “Typically”
+● Solo games
+○ Thousand Year Old Vampire
+● GMless
+○ Belonging Outside Belonging system
+● Neither book nor box
+○ CBR+PNK Augmented
+
+
+Some Takeaways
+● Systems are most akin to genre/form
+● RPGGeek is suﬃcient starting resource
+○ Note: designed for enthusiasts
+○ Lacks detail compared to BoardGameGeek
+● This is the beginning of the conversation
+○ The deeper intricacies can be developed in time
+
+Look to the 
+International 
+Cataloguing 
+Principles!
+● “Convenience of the user” ﬁrst above all
+● “Interoperability” second when the remaining 
+principles conﬂict
+● The rest are depending on your needs!
+(IFLA Cataloguing Section et al., 2016) 
+
+Q&A!
+
+
+Contact us:
+Mackenzie:
+mackenzie.johnson@usask.ca
+Diane:
+diane.robson@unt.edu
+
+
+References
+IFLA Cataloguing Section, IFLA Meetings of Experts on an International Cataloguing Code, Galeﬃ, A., Bertolini, M. V., 
+Bothmann, R. L., Escolano Rodríguez, E., & McGarry, D. (2017). Statement of International Cataloguing 
+Principles (ICP) (2016 edition with minor revisions). International Federation of Library Associations and 
+Institutions. https://repository.iﬂa.org/handle/20.500.14598/80
+Oxford University Press. (2023). Role playing game, n. In Oxford English Dictionary. 
+https://doi.org/10.1093/OED/8235096956
+Smith, T. S. (2024). A dicey situation: A study of how controlled vocabularies describe tabletop roleplaying games. 
+Cataloging & Classiﬁcation Quarterly, 62(2), 99-123. https://doi.org/10.1080/01639374.2024.2308117

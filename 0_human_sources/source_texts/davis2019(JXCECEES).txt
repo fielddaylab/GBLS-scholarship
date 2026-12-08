@@ -1,0 +1,894 @@
+College & Undergraduate Libraries
+ISSN: 1069-1316 (Print) 1545-2530 (Online) Journal homepage: www.tandfonline.com/journals/wcul20
+Introducing ﬁrst-year and transfer students to a
+college library with a historical mystery from the
+special collections
+Robin Camille Davis
+To cite this article: Robin Camille Davis (2019) Introducing ﬁrst-year and transfer students to a
+college library with a historical mystery from the special collections , College & Undergraduate
+Libraries, 26:4, 278-300, DOI: 10.1080/10691316.2019.1695034
+To link to this article:  https://doi.org/10.1080/10691316.2019.1695034
+Published online: 27 Nov 2019.
+Submit your article to this journal 
+Article views: 1004
+View related articles 
+View Crossmark data
+Citing articles: 2 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wcul20
+
+Introducing first-year and transfer students to
+a college library with a historical mystery
+from the special collections
+Robin Camille Davis
+NC State University, Raleigh, North Carolina, USA
+ABSTRACT
+When first-year and transfer undergraduate students arrive
+at John Jay College of Criminal Justice, an urban four-year
+commuter college, they may feel anxious about using the
+library. To welcome students and showcase the library as
+a relevant part of their college experience, librarians created
+“Escape the Library! ”, a murder mystery game based on a real
+1921 crime. Students compete in teams to find clues and
+solve the mystery, drawing on primary sources housed in the
+special collections. The major objectives for the activity are to
+introduce students to the library building, foster a welcoming
+and fun atmosphere, and acquaint students with basic
+research skills. In partnership with another campus program,
+and with small grants supporting campus engagement, the
+library has offered this activity to over 600 students without
+an additional budget and without overburdening staff. This
+article describes the coordination, design, and narrative of this
+successful activity, including iterative changes made based on
+student feedback. A post-activity survey indicated that these
+changes resulted in improvements: 88% of students surveyed
+called the activity “fun” or “very fun, ” and 92% stated that
+they gained a research skill or learned about a library resource.
+ARTICLE HISTORY
+Received 31 July 2019
+Revised 31 October 2019
+Accepted 15 November 2019
+KEYWORDS
+Escape room; first-year
+students; game-based
+learning; information
+literacy; library instruction;
+transfer students
+First-year and transfer students file into the library classroom. The librarian
+begins a typical instruction session, but two slides into the presentation,
+a ghost appears on the screen with some eerie text …
+My name is George Corcoran …
+I was killed May 1, 1921 …
+Please solve my murder …
+You can ’t leave the library until you find my killer …
+So begins “Escape the Library! ”, a murder mystery game based on a real
+1921 crime. Students compete in teams to find all the clues to solve the
+CONTACT Robin Camille Davis rcdavis6@ncsu.edu; 2 Broughton Drive, User Experience Dept, Campus
+Box 7111, Raleigh, NC 27695-7111
+Color versions of one or more of the figures in the article can be found online at www.tandfonline.com/wcul.
+/C223 2019 The Author(s). Published with license by Taylor & Francis Group, LLC
+COLLEGE & UNDERGRADUATE LIBRARIES
+2019, VOL. 26, NO. 4, 278 –300
+https://doi.org/10.1080/10691316.2019.1695034
+
+mystery, drawing on primary sources that include a criminal trial transcript
+housed in our Special Collections. Each clue requires finding a piece of infor-
+mation, like a New York Times article written the day after the crime and
+the call number of a book. Game participants have to work together and
+mobilize to find all the parts of the trial transcript, which are hidden
+throughout the library in important-to-know locations, such as the group
+study rooms. Finally, each team has to format a book citation correctly and
+find a message hidden within the citation. The first team to finish wins free
+lunch in the college cafeteria. By the end of the game, all participants have
+seen most areas of the library, found a book in the catalog and on the shelf,
+and located an article in a database. Students enjoy the game, with enthusias-
+tic written feedback including: “I really enjoyed this. I ’d love to do it again.
+It was also really educational ” and “I had really fun time, while learning!!! ”
+The game wasn ’t always as successful or fun. This article describes how
+we coordinated and revised the game with lessons learned following each
+iteration. Since we introduced the game in 2013, over 600 students have
+completed the game. Feedback from participating students has shown that
+the game we have iteratively designed now meets our objectives: introduce
+students to the library building, foster a welcoming and fun atmosphere,
+and acquaint students with basic research tasks.
+Background
+The “Escape the Library! ” activity was first created in 2013 and has been
+offered and revised each year since. It was inspired by a Spring 2013 meet-
+ing with the director of Student Academic Success Programs (SASP) at our
+institution, John Jay College of Criminal Justice (part of the City University
+of New York), a public four-year commuter college in an urban area. Each
+year, for the first two months of the fall semester, and to a lesser extent
+during the spring semester, SASP plans and promotes First-Year
+Experience (FYE) activities as a way to welcome first-years to campus,
+introduce them to student services, and build community within the
+cohort. The SASP director had contacted us about creating a “digital treas-
+ure hunt ” as an FYE activity. Both SASP and the library felt that students
+would greatly benefit from an introduction to the library ’s on-campus and
+online presence. Basic research skills, such as finding a book through the
+library’s website, would be useful for students to acquire early, while they
+were still locating required course readings. Later, transfer students were
+also targeted for this activity, as they would be encountering the library for
+the first time as well. While we felt it was important to guide first-year and
+transfer students through these basic research skills, we also considered it
+valuable just to get them in the door of the physical library so they could
+COLLEGE & UNDERGRADUATE LIBRARIES 279
+
+see its study spaces and other on-site offerings. In addition, new students
+can find the academic library an intimidating and confusing place, and we
+wanted to make the activity as welcoming as possible. We designed the
+game around these multiple needs, changing the design with each succes-
+sive year to meet these needs better. The benefits of our “Escape the
+Library!” game for first-year and transfer students include the following:
+/C15 Providing an introduction to the library ’s physical spaces
+/C15 Providing an introduction to the library ’s website
+/C15 Reducing anxiety about how the library works
+/C15 Creating a space to meet other new students
+/C15 Positioning the library as a place where enjoyable activities can happen
+/C15 Introducing students to services they don ’t yet know about, such as
+textbooks on reserve
+/C15 Guiding students through basic research skills, such as finding a book
+in the catalog
+Literature review
+Introducing college students to the library for the first time often happens
+during an orientation period, if not during an instruction session.
+Librarians at the University of Waterloo note how a simple but upbeat
+orientation program can introduce first-year students to the library while
+reducing library anxiety (Collins and Dodsworth 2011). Library anxiety, a
+phrase coined by Mellon ( 1986), refers to students ’ fears of conducting
+research in an academic library alongside their assumption that their class-
+mates and instructors already expect them to know how to undertake such
+a task. To lessen library anxiety and encourage a “positive first impression ”
+of the library, Collins and Dodsworth created an informal program uncon-
+nected to assignments, focusing instead on welcoming students and convey-
+ing concise information. They elicited testimonials from other students that
+illustrated how the library fits into their studies. While they did not meas-
+ure the orientation program ’s impact, the authors took a well-researched
+and creative approach to welcoming new students.
+In keeping with the high energy and entertaining nature of other college
+orientation activities, some libraries use games to welcome students into
+their space. Mystery narratives figure particularly heavily in these game-
+based library introductions. Not only are students generally already familiar
+with the genre, making the game ’s instructions easier to comprehend, but
+the act of solving a mystery using clues nicely mirrors answering a research
+question using a variety of information sources. Giles ( 2015) produced a
+mystery-themed game at James Madison University as a way to promote
+280 R. C. DAVIS
+
+library study space and introduce information literacy concepts. Students
+went on a scavenger hunt through the library to find sequential clues,
+some of which pointed to online materials. Giles specifically noted that
+scavenger hunts can be “problematic” for libraries, as they can be disruptive
+and ineffective teaching activities, but that a nontraditional scavenger hunt
+designed as an “alternate reality ” role-playing game could be a more engag-
+ing, effective activity. The resulting game, based on a fictional book theft,
+was designed with no budget, and uninvolved library staff did not find the
+game overly disruptive, both upsides to the game ’s overall success. A post-
+game survey indicated that most students found the game both fun and
+educational.
+At Haverford College, librarians promoted their special collections with
+an interactive exhibit designed for student engagement with primary sour-
+ces (Snyder and Rajchel 2016). The exhibit ’s subject, a real unsolved 1699
+murder, was explored through multimedia supplements, including a com-
+puter game that allowed users to interact with people connected to the
+murder and the original trial transcript. Several classes had assignments
+that specifically related to the exhibition, which the authors note as a suc-
+cessful outcome. The authors also noted that the materials-heavy exhibition
+took many staff hours to curate and construct.
+At Niagara University, Kasbohm, Schoen, and Dubaj ( 2006) revamped
+their First Year Experience orientation tour as a murder mystery because
+the “active nature of a mystery ” allowed the incorporation of information
+literacy skills. Students followed clues throughout the library to solve fic-
+tional murder. The authors noted that rewards (candy and prizes) served as
+sufficiently effective motivators for students, and that other library staff did
+find the game disruptive until the coordinators improved their communica-
+tion with their colleagues. The authors ’ objective was to introduce students
+to the library through a fun game that met learning objectives without
+overwhelming students with research tasks, since they would have a formal
+library introductory session later. To assess the tour ’s effectiveness, the
+authors first had students fill out a brief post-tour survey. Of surveyed stu-
+dents, 82.5% had totally positive feedback regarding how much they
+enjoyed the program. Another student survey given the following year indi-
+cated that the program was also meeting learning objectives.
+Blas ( 2016) incorporated a fictional murder mystery as a semester-long
+active learning module that students could complete for extra credit within
+an online library instruction course at Washburn University. Like Collins
+and Dodsworth ( 2011) also pointed out, presenting library information in a
+low-pressure, creative context that is unconnected to assignments can be
+particularly engaging to students who might otherwise shy away. In Blas ’
+implementation, students examined the provided evidence and used their
+COLLEGE & UNDERGRADUATE LIBRARIES 281
+
+information literacy skills to identify misinformation and bias, discussing
+their findings in the course ’s online forum. The game ’s materials included
+illustrations and voice acting produced in collaboration with other depart-
+ments on campus. Based on the observation, Blas noted that the 54 stu-
+dents who opted to participate found the activity a fun and refreshing
+change from their usual course materials.
+At Long Island University, Boss, Angell, and Tewell ( 2015) created the
+“Amazing Library Race, ” in which teams of first-year students completed a
+sequence of tasks such as “Locate a book in the stacks using the call num-
+ber and draw a picture of book cover based on its title. ” The authors
+assessed the effectiveness of the game with two rubrics, one with which
+librarians observed the participants during the game and one with which
+librarians graded the teams ’ answer sheets. The authors found that a prob-
+lem-based learning game was successful as an engaging introductory activ-
+ity, particularly to spark interactions between students and librarians.
+Wise et al. ( 2018) used game-based learning techniques to create an
+escape room for use in first-year library orientations at the University of
+Surrey. Escape rooms typically require a group of people to consent to
+being shut in a room until they can solve a series of interconnected puzzles
+within an allotted time period. The narrative of their game revolved around
+the kidnaping of their mascot, tapping into the history of the university
+and thereby encouraging a “sense of belonging ” among the students. The
+puzzles were connected to several user services and required searching the
+catalog. Wise et al. surmised that students who took part in a “unique
+experience” were more likely to remember what they learned. They also
+noted that library staff themselves found the escape room event to be
+enjoyable to plan and facilitate, and qualitative feedback from participants
+suggested that students responded well to a “playful learning ” approach.
+Haynes and Tully ( 2019) at North Carolina State University also built off
+of the popularity of escape rooms and created an immersive game to pro-
+mote library services. With a room dedicated for use as an escape room,
+they designed puzzles that introduce students to a variety of resources,
+incorporating a virtual reality headset and other devices from the library ’s
+technology lending program. The creators noted that the “physical, prob-
+lem-solving game ” may be an emerging form of library programing that
+appeals to both novice and expert library users.
+The literature indicates that game-based learning is effective for intro-
+ducing students to library services and skills, and that mystery narratives
+have long been considered particularly suited for use in libraries. Recently,
+the escape room format has emerged as another puzzle-based approach to
+learning. The literature suggests that libraries which organize these activ-
+ities should consider how the events will affect study spaces and how to
+282 R. C. DAVIS
+
+communicate with library staff to avoid conflicts. In this article, we contrib-
+ute to the discussion of game-based learning in libraries by describing the
+development of a successful mystery-themed escape room, including how it
+was implemented without disrupting student or staff work. In addition, we
+share how building a strong cross-campus partnership with an academic
+support office was critical to coordinating the game and encouraging
+peer learning.
+Development
+Objectives
+At John Jay College of Criminal Justice, we aimed to design an informal
+but enjoyable game that introduced students to the library. The game
+changed format over time, but our three major objectives remained the
+same with each iteration of the game.
+Our primary objective for “Escape the Library! ” (hereafter ETL) was to
+provide a simple introduction to the library: where is it, and what ’s inside?
+We believed that merely entering the library and its study spaces would
+already benefit students by showing them a part of campus that was likely
+to be new to them. This would especially benefit commuter students who
+might have no other quiet study space freely available to them. In fact,
+Student Academic Success Programs (SASP) had included the library in a
+previous campus-wide scavenger hunt for this reason. To show students
+the library ’s physical space, we eventually incorporated the following areas
+into the scavenger hunt portion of the event:
+/C15 Classroom lab (where the event begins and ends)
+/C15 Reserve textbooks counter
+/C15 Scanners area
+/C15 High-tech group study rooms
+/C15 Silent study zone
+For our secondary objective, we wanted students to enjoy themselves in
+this event, particularly since they may have felt intimidated entering the
+library for the first time. To reduce their “library anxiety, ” we focused on
+cultivating a sense of warmth, as recommended by Mellon ( 1986), as well
+as the fun and excitement of the orientation period. A welcoming first
+impression may increase the likelihood that students will return to the
+library. Moreover, we wanted to provide outlets for different learning styles,
+from reading maps to taking creative photographs, so that all participants
+might have a chance to shine in their group. To that end, we included vari-
+ous tasks designed to engage students:
+COLLEGE & UNDERGRADUATE LIBRARIES 283
+
+/C15 Sign up for the game in teams and encourage every member can par-
+ticipate, so that the game becomes a social experience
+/C15 Get a complementary New York Times Academic Pass account, pro-
+vided to students by City University of New York Libraries
+/C15 Incorporate social media with an event hashtag
+/C15 Use a map to find the site of the crime
+/C15 Take a “group selfie” with a bobble-head model of the school ’s namesake
+/C15 Pose for a group photograph with all teams at the end of each day ’s
+game, with whimsical props
+Our tertiary objective was to incorporate basic research tasks in
+the activity:
+/C15 Find a book ’s call number by searching for its title in the catalog
+/C15 Find the book on the shelf by call number
+/C15 Locate a 1921 New York Times article on nytimes.com with their free
+Academic Pass account
+/C14 Use filters to find an article about a person by name in a given
+time period
+/C15 Read through a primary source (trial transcript page)
+/C15 Format a book citation in APA style, given its component parts
+/C15 Locate an article in a library database, either Academic Search Complete
+(EBSCO) or Primo (Ex Libris’ web-scale discovery service)
+/C14 Use keywords and filters to narrow search
+/C15 Locate a certain footnote in a peer-reviewed article and extract a book
+title from the citation
+Each iteration of this activity incorporated at least five of the tertiary
+objectives. While we considered them important, these basic research tasks
+were third on our list of objectives because most students encounter library
+instruction in English 101 or another course. For this reason also, we
+dropped the last two research skills listed, as more pressing needs, such as
+finding textbooks, were more important to emphasize early in the semester
+for first-year students.
+Game narrative
+Incoming students often identify strongly with specialized fields of study at
+John Jay College of Criminal Justice. The library boasts the foremost crim-
+inal justice collection in the world. As we began to shape the game ’s story,
+we wanted to incorporate some of these unique crime-related materials,
+which lent themselves naturally to a murder mystery.
+284 R. C. DAVIS
+
+We considered it important that the game ’s narrative should be engaging
+and interesting, so we looked for a story that we ourselves found to be so.
+A librarian colleague suggested focusing the mystery on a criminal trial
+transcript that had been central to a serendipitous meeting between family
+researchers. One family had requested to look at a 1922 trial transcript
+related to an ancestor ’s murder; another family, the descendants of the con-
+victed murderer, had coincidentally requested to look at the same tran-
+script. They met in the library ’s Special Collections in 2010 and aided each
+other in researching the tragic event that had marked both families ’ histor-
+ies (Bladek and Belcher 2010). The trial transcript is part of the library ’s
+Criminal Trial Transcripts of New York County Collection (1883 –1927),
+comprised of 3,200 trial transcripts from Manhattan ’s Court of General
+Sessions of the Peace. The library created an index for this collection and
+has digitized hundreds of these trial transcripts (Belcher and Sexton 2008).
+The murder itself is the subject of several other historical sources, including
+New York Times and Brooklyn Daily Eagle articles. Although librarians and
+genealogists may be predisposed to finding this sort of research enjoyable,
+we expected that students, too, would find real historical materials to be
+more engaging than fictitious sources. Using materials unique to John Jay
+College of Criminal Justice would also emphasize the special focus of the
+college and encourage a sense of belonging, a valuable outcome as noted
+by Wise et al. ( 2018). Building a shared sense of community was also one
+of SASP ’s objectives during the First-Year Engagement period.
+Information literacy
+While this event was too short to engage fully with ACRL ’s “Framework
+for Information Literacy for Higher Education, ” it did incorporate many of
+the knowledge practices in the “Searching as Strategic Exploration ” frame
+(Association of College & Research Libraries 2015). This frame describes
+information searching as “nonlinear and iterative, requiring … the mental
+flexibility to pursue alternate avenues as new understanding develops. ” One
+of the dispositions within this frame is “persist[ence] in the face of search
+challenges,” which students encountered at times in ETL. While finding a
+book by title in the catalog was fairly straightforward for them, the task of
+finding a specific article on the New York Times website was challenging
+for most students. They were given only the murder victim ’s name, George
+Corcoran (a somewhat common name), and the date of publication.
+Students encountered difficulties and often tried adding keywords such as
+“article” and “murder” in an attempt to refine their search results. If stu-
+dents did not seem close to finding the article after a fair number of
+searches, the coordinating librarian would point out that the New York
+COLLEGE & UNDERGRADUATE LIBRARIES 285
+
+Times’ system offered a date range filter for search results. This small
+research task introduced students to information system features beyond the
+search box and required them to capitalize on known article metadata.
+Persistence in the search task was expected and rewarded, and students prac-
+ticed adding filters in addition to keywords in order to refine their searches.
+The “Authority is Constructed and Contextual ” frame details how
+authoritative sources may differ and even clash between communities. It
+notes that learners should begin to understand how authoritative entities
+“actively connect with one another and sources develop over time. ”
+Students are exposed to several authoritative sources, including the 1921
+New York Times article and a page from the 1922 trial transcript that fea-
+tured statements made on the witness stand by the man accused and even-
+tually convicted of the crime. At the end of the activity, as student groups
+returned to the classroom, the coordinating librarian emphasized that the
+murder in question was a real historical event and that students have been
+exposed to these two different historical sources related to the crime. With
+a small slide deck, the librarian noted that the trial transcript belongs to a
+historically significant collection housed in the Special Collections, and that
+the library digitized several hundred of these transcripts. As verbatim
+records of trials, they are considered an authoritative source for some
+researchers of crime history. The librarian also discussed the New York
+Times article and how the journalistic standards of its day are markedly dif-
+ferent from the present. For instance, the news article described the alleged
+crime in lurid detail with emotional weight and judgmental language that
+would be considered unprofessional today. The 1921 article also published
+the victim ’s home address, a fact that particularly surprised students of
+criminal justice. Students are therefore encouraged to consider how the
+information practices of an authoritative source change over time and how
+these sources may be regarded “authoritative” in different ways for different
+audiences.
+Iterative game design process
+Effective game design was crucial to meeting our secondary goal, which
+was for students to enjoy themselves while feeling challenged. In game
+design, finding the right difficulty level is paramount to the game ’s success:
+the player needs to be “onboarded” (walked through the game ’s mechanics)
+and encounter success early so they don ’t feel frustrated. But as the game
+continues, the player expects to feel continually challenged, so successes
+should be harder to earn (Zichermann and Cunningham 2011). We stuck
+to this idea as we designed the game, with the easiest clue appearing first
+and the hardest last. We also wanted to encourage real teamwork, so we
+286 R. C. DAVIS
+
+designed the clues to be cumulative —that is, the second clue could not be
+solved before the first clue, and so on. For instance, students had to find
+an article in a database before they could find the book cited in a particular
+footnote in the article. This way, teams could not split the work between
+members but would have to work together on each clue.
+When we first ran this event in 2013, it was called the “Murder Mystery
+Challenge” and was an entirely online activity. The game ’s centerpiece was
+a multi-page web form ( Figure 1 ), in which each page contained a different
+clue and answer field. The web form was originally designed to be usable
+for both an on-campus activity and for online-only students who lived out-
+side the metropolitan area. However, in practice, the web form was not
+conducive to team-based or active learning in person. Each team could
+Figure 1. Screenshot of the first iteration of the game (2013), which relied on a web form. The first
+clue gives three steps and a hint to the question, “What’s the title of the article about the crime?”
+COLLEGE & UNDERGRADUATE LIBRARIES 287
+
+only submit their answers through one computer, so typically only one
+team member would be in control as others looked on. The only active
+part of the activity was finding a book by call number in the stacks.
+Often, this was when the student groups would become the loudest and
+most competitive —only to return to the classroom lab and have to share
+a computer again. To assess the activity, we administered a post-game
+survey to this first group of 75 first-year students. Feedback was middling.
+In response to “W h a tc a nw ed ot oi m p r o v et h eM u r d e rM y s t e r y
+Challenge?, ” one typical comment read: “Have the students actually go
+around the school looking for clues not just have everything online. It is
+difficult for the whole group to enjoy it when one person has a computer
+and is sitting there looking up stuff. ” We therefore dropped the idea of
+an activity that must also be useful for online-only students, since it was
+clearly ineffective. Moreover, we had not launched the game online, and
+we found that distance learning students could benefit from other orienta-
+tion activities. We therefore focused on the murder mystery game as an
+in-person event and incorporated more “analog” (paper- and place-based)
+clues. In this way, the activity could be more enjoyable for students, meet-
+ing our second objective. The mechanics of winning were also reex-
+amined. The first version of the game was a race: the team that solved the
+final clue first won that day ’s game. This made it easy to determine the
+winner, but we worried about the insinuation that good research is
+research that is done quickly.
+The second version of the game in 2014 was a digital/analog hybrid: stu-
+dents would gather at the library, split into teams, and work together on one
+paper packet that required each student to use a computer. In lieu of the
+web form, the paper packet contained clues with blanks that the students
+filled in as they progressed in the game ( Figure 2). Each student on the team
+would try to find the answer to each clue, e.g., using multiple computers to
+try different combinations of keywords and filters to find the New York
+Times article about the crime in question. Anecdotal feedback from these
+iterations of the game was more positive. The paper packet was a much bet-
+ter fit for an in-person group activity: it can be passed around and trans-
+ported, unlike the lab ’s computer screens. Again, however, the only active
+portion involved finding a book in the stacks. This still proved to be the
+most exciting part of the game, as the activity remained mostly sedentary.
+The winning criteria were also altered in this second version of the
+game. Rather than rewarding fast research, we wanted to reward accurate,
+comprehensive research. Each question in the clue packet was worth a
+number of points, with harder questions worth more points. Leaving out
+the place of publication from the APA-style book citation, for example,
+would lose the team 5 out of the 25 possible points for that clue. The
+288 R. C. DAVIS
+
+coordinating librarian graded all teams ’ packets and ranked teams by points
+earned. Since the game sessions were spread out over two weeks to allow
+all interested students to participate during Community Hour, there was a
+two-week wait before teams got the announcement about who won the
+game. The three top-scoring teams earned prizes ranging from lunch in the
+faculty dining room to college-branded goods. This approach rewarded
+accurate research, but cost the coordinating librarian a great deal of time.
+In addition, some students ’ excitement about the activity waned after a
+week or two waiting to hear about the winners; some students did not even
+pick up the prizes they had won.
+The third and latest version of the game is a half digital, half analog
+scavenger hunt, updated in 2017 (See Appendix for the questions and clues
+that were provided to students in this version of the game). Originally, we
+expected that college students would find a scavenger hunt to be patroniz-
+ingly childish, but in fact, students had let us know in their feedback that
+they had expected a “murder mystery ”–themed library event to include a
+scavenger hunt element. In the two previous iterations, the one active por-
+tion—finding a book in the stacks —had been the most energized part of
+the game, so we decided to pursue the scavenger hunt idea by requiring
+participants to find portions of the trial transcript in important areas of the
+library, such as the textbook reserve desk ( Figure 3 ). Each transcript
+Figure 2. Paper packet from the game ’s second iteration (2017). It contains the clue worksheet,
+a library floor plan, “How do I find a call number? ” bookmark, and information about a free
+New York Times subscription offered through the Library.
+COLLEGE & UNDERGRADUATE LIBRARIES 289
+
+portion contained a clue for where the next one was located. In addition, to
+build more drama into the activity, we rebranded it as “Escape the Library! ”,
+capitalizing on the current popularity of “escape room” games. The narrative
+of the game remained the same except for the addition of the victim ’s ghost,
+which, in the revised narrative, had trapped students in the library until they
+could solve his murder. (This was communicated in a tongue-in-cheek man-
+ner to students with the use of emoji to emphasize the silliness of the prem-
+ise.) In other escape room games, teams win only if they can beat the clock;
+similarly, the winning team in the ETL game was the first to solve the final
+clue. While this did not necessarily reward accurate research, it did away
+with the time-consuming grading on the part of the coordinating librarian,
+was a better incentive for students, and allowed for daily winners rather than
+requiring students to wait to hear about overall winners.
+How the mystery is finally solved? The last portion of the trial transcript
+instructs the team to put parts of a book citation in the correct APA format.
+Once this is done, they must find the secret message hidden inside the citation to
+answer the question,“Where was the killer hiding?” Disregarding the publication
+date, the first letter of each word in the citation spells out “Pier Two, Brooklyn.”
+According to the trial transcript, this was the actual place where the perpetrator
+hid after the murder. Since the hidden message had to be spelled out with parts
+of a book citation, we invented a book. This had the additional benefit of requir-
+ing students to format the citation manually rather than relying on a generator
+that could spit out a citation based on book title alone.
+Figure 3. Clue from scavenger hunt portion of the game, containing part of a trial transcript
+from the Special Collections. The clue, “At the library desk where books are on reserve, the
+next part of this clue you just might observe, ” should lead participants to the Reserve Desk,
+where the next part of the trial transcript awaits them.
+290 R. C. DAVIS
+
+Collaborating with peer mentors
+Our library has a relatively small number of faculty and staff members, and
+there was no extra budget for this activity. We strategically shared the over-
+head work of coordinating the game with student employees hired by
+Student Academic Success Programs (SASP), our partners in putting on
+this event. SASP ’s Peer Success Coaches (hereafter Peers) support first-year
+and transfer students both in and out of the classroom. The Peers ’ assist-
+ance in scheduling groups was a contributing factor of the event ’s success.
+Each semester that we have coordinated the game, between 40 and 150 stu-
+dents signed up. Since our 36-seat classroom lab is the only location in the
+library where a large group of students can meet without disturbing other
+patrons, we spread the event out across multiple days during Community
+Hour (1:30 pm –3:00 pm), when no classes are scheduled, so all interested
+students could find a day to participate. Teams of students signed up by
+choosing a date. At first, the sign-up process required a fair amount of
+time and labor on the part of the library: the coordinating librarian col-
+lected students ’ names and email addresses through a web form, scheduled
+each group according to their availability, and sent reminders about where
+and when to show up to the library for the event. Later, we depended
+more on Peers ’ personal relationships with their students, and the sign-up
+process became much more streamlined as Peers handled scheduling and
+sending reminders.
+Peer mentoring is particularly important at John Jay College of Criminal
+Justice, where 42% of students are the first in their families to attend col-
+lege (John Jay College of Criminal Justice n.d.). Peer Success Coaches help
+students to understand what is expected of them at college and how to bal-
+ance school, work, and personal obligations. Peers also serve as teaching
+assistants in First-Year Seminars and Transfer Seminars, where they get to
+know the students very well. We specifically marketed “Escape the
+Library!” to these classes. The Peers were therefore integral to promoting
+the event, as they encouraged their classes of first-years and transfers to
+sign up and were in touch with students to remind them to attend, thereby
+reducing attrition.
+In their roles as mentors, Peers regularly offer helpful advice to students,
+and their involvement in “Escape the Library! ” was no exception. Before
+the activity ’s start date, the coordinating librarian trained the Peers by hav-
+ing them play the game themselves, ask questions, and provide feedback.
+After training, the Peers were equipped to provide gentle guidance when
+teams got stuck on a clue or weren ’t sure what to do next. Most participat-
+ing first-year students were in an academic library for the first time in their
+lives; the Peers were an encouraging presence in what might have otherwise
+been an intimidating place. The coordinating librarian also encouraged the
+COLLEGE & UNDERGRADUATE LIBRARIES 291
+
+Peers to talk with their groups about their personal experiences of the
+library, e.g., their favorite study spot or how they take advantage of specific
+library services. As Collins and Dodsworth ( 2011) point out, testimonials
+from more experienced students can illustrate to first-years how the library
+fits into their time in college.
+The Peers ’ support was crucial in avoiding overburdening our faculty
+and staff while ETL took place, even beyond managing its scheduling.
+Like many public institutions, our library is understaffed, and faculty and
+staff are already stretched thin due to the non-replacement of retiring
+librarians. Occasionally at John Jay College of Criminal Justice, well-
+meaning faculty members in other departments will organize scavenger
+hunt-style assignments, which often turn out to be burdensome and dis-
+ruptive. Sometimes these assignments require students to ask a reference
+librarian a specific question or, worse, any question at all, resulting in
+confusion on the part of the student who isn ’t sure what to ask, a longer
+wait time for other students who have approached the reference desk
+with pressing questions, and frustration on the part of the librarians who
+were not consulted by the instructor. Since such time-consuming scaven-
+ger hunts are an occasional occurrence on our campus, librarians here
+were wary of this activity, particularly as it was scheduled for
+Community Hour, the busiest period in the library. “Escape the Library! ”
+was therefore designed to be mostly self-guided: after the introduction to
+the game, teams received a packet containing instructions, a floor map,
+and hints. The vast majority of students found clues throughout the
+library without needing to encounter other staff. The librarian leading
+the game session and the Peer would “float” through the classroom and
+stacks, checking in periodically with each group to offer hints and guid-
+ance as needed. We specifically let teams know that they should return to
+the classroom to ask the librarian running the activity or the Peer about
+any clue that was confusing. We added that while the reference desk
+librarian was normally the person who could help answer research ques-
+tions, participants should restrain themselves from asking them ETL
+questions so the librarian could aid other students. The reference desk
+librarian and reserve desk staff were alerted that they should expect
+groups of students to be roaming throughout the library. Some teams did
+ask the reference desk for directional help, which they kindly provided,
+but overall, library faculty and staff reported that they did not feel an
+additional burden to attend to these groups. In addition, library faculty
+a n ds t a f fn o t e dt h a tt h e yw e r ep l e a s e dt os e eh a p p yg r o u p so fs t u d e n t s
+exploring the library for a voluntary activity. With the Peers ’ help, and
+with careful game design, the resulting activity did not disrupt regular
+library activity or our colleagues.
+292 R. C. DAVIS
+
+Assessment
+What did students take away from the activity? Did the iterative improve-
+ments we made to the game over the years make a difference in their
+experience? Did we meet our objectives? We asked participants to fill out
+an optional post-game survey to answer these questions in Fall 2013
+and Fall 2017. The survey questions did not change, nor did the overall
+narrative of the game, but the game design had changed substantially.
+Survey questions:
+1. How fun was “Murder Mystery Challenge ”/”Escape the Library! ”?( C i r c l e
+a number on the scale) [Scale runs from 1, No fun, to 5, Very fun]
+2. What are 2 new things you learned about? (For example, things you
+can do or use in the library) [Open-ended question]
+3. What could we do to improve “Murder Mystery Challenge ”/”Escape
+the Library! ”? [Open-ended question]
+4. Any other comments? [Open-ended question]
+To assess our first and third objectives, we analyzed the responses to
+question #2, “What are two new things you learned about?, ” by tallying
+whether each student ’s responses matched up to a location or research
+skill that we had specifically designed the game to include ( Figure 4 ).
+(It should be noted that these surveys portray students ’ self-assessment
+only.) In 2013, 100% of surveyed students mentioned at least one
+information-finding skill that fell within our objectives. In that year ’s
+version of the game, nearly all activities took place on computers in one
+location, the library ’s classroom. In 2017, the scavenger hunt portion
+was added, meaning four more locations were included in the game.
+That year, about two-thirds of students mentioned learning at least one
+skill, and two-thirds mentioned learning about at least one library space.
+Figure 4. Student participant responses. n ¼ 23 (2013), 64 (2017).
+COLLEGE & UNDERGRADUATE LIBRARIES 293
+
+In total, after playing the game in 2017, 92% of surveyed
+students who participated in this game version reported learning an
+information-finding skill and/or about a library location. Those who
+did not mention either a skill or a space typically responded with an
+answer such as “teamwork is important. ” In looking at these survey
+results, it is clear that the addition of the location-based scavenger
+hunt portion greatly impacted how students experienced the game.
+About half the game was dedicated to the scavenger hunt portion,
+and it was as memorable or significant to students as the research-
+heavy portion.
+Our secondary objective was that students enjoy themselves during the
+activity. We averaged students ’ responses to question #1 ( “How fun was
+[the event]? ”) to ascertain how well we achieved this goal. In 2013, students
+had middling responses. In 2017, after many changes in the game ’s
+mechanics, students responded with much higher marks ( Figure 5 ). We
+also looked at written feedback for specific suggestions and comments
+regarding this objective. Answers in the 2017 survey under questions #3
+(“What could we do to improve … ?”) and #4 ( “Any other comments? ”)
+reflected students ’ enjoyment of the game:
+/C15 “I really enjoyed this. I ’d love to do it again. It was also really
+educational.”
+/C15 “It was cool using the NYT website to see old newspapers. ”
+/C15 “It was very fun and exciting. I like how we had to use library/citation
+skills.”
+/C15 “It was greatly executed and very exciting!! ”
+/C15 “Make it longer! ”
+/C15 “LET’S GO AGAIN. ”
+Figure 5. Student participant responses. n ¼ 23 (2013), 66 (2017).
+294 R. C. DAVIS
+
+Conclusion
+We consider “Escape the Library! ” to be a successful event that engages stu-
+dents in a learning activity and introduces them to the library. Since this
+game was first offered in 2013, over 600 first-year and transfer students have
+participated. Most students did so entirely voluntarily and did not receive
+class credit for attending; some students earned extra credit for a class; and
+some participated in order to fulfill a co-curricular supplemental instruction
+requirement as part of a summer program before their first semester. In add-
+ition, since we have written about the game in several blog posts and posted
+a Creative Commons-licensed editable version of the game online, at least
+one other campus, Lander University, has adapted and implemented the
+game (as mentioned to me in an email from April Akins in 2017).
+One of our goals within the library was to coordinate this event without
+overburdening our library faculty and staff. Through planning and in collab-
+oration with Student Academic Success Programs (SASP), this has been pos-
+sible each time we have run this event. At most, three librarians have been
+involved: one librarian prepared the materials over the course of several days
+and moderated the activity for about 9 hours total each semester, and one or
+two other librarians moderated the activity for about 3 hours total each
+semester. In addition, two of these librarians planned the event with SASP
+before the beginning the semester over the course of several meetings. It was
+possible for the library to produce this event without requiring extra staffing
+through the positive collaboration with SASP Peer Success Coaches, who
+shared the work of scheduling, promoting, and providing in-game guidance.
+Promoting the event from within the library required low-cost printing
+materials and somewhat time-consuming social media posts and emails. The
+library did not have to allocate extra funding for the event itself, as prizes
+were either provided by SASP or through a $250 grant awarded to the
+library from the Faculty-Student Engagement fund on our campus, and
+game materials were created with existing supplies.
+The improvements we incorporated into the game since 2013 —including
+moving from an all-digital to a hybrid digital-analog design and incorporat-
+ing a scavenger hunt —have positively impacted students ’ experience of the
+game. In both 2013 and 2017, the majority of surveyed participants
+reported learning at least one research skill that we had listed in our objec-
+tives. In 2017, the majority of participants also mentioned learning about
+one or several locations within the library that we had listed in our objec-
+tives. Through a rewarding, years-long partnership with SASP and the Peer
+Success Coaches, the library has been able to coordinate this activity at
+least once a year without an additional budget or overburdening library
+staff. Overall, the game has been successful in achieving our objectives of
+COLLEGE & UNDERGRADUATE LIBRARIES 295
+
+welcoming students to library spaces, creating an engaging student experi-
+ence, and introducing basic research skills.
+Acknowledgments
+Dr. Marta Bladek was a crucial partner within the library, coordinating the collaboration
+with SASP and brainstorming game design. Nancy Yang, Wynne Ferdinand, and Dr.
+Rachelle Germana from SASP exemplified true cross-campus partnership and collaboration
+in the coordination of this activity. The SASP Peer Success Coaches 2013 –18 were critical
+to this activity ’s success, easing first-year and transfer students ’ library anxiety as well as
+testing the game and offering feedback. Dr. Larry Sullivan, the chief librarian, supported
+and encouraged the activity. Maureen Richards and Joy Dunkley aided in moderating sev-
+eral instances of this event with enthusiasm, and Dr. Ellen Belcher provided helpful context
+for Special Collections items. This student outreach activity benefited from multiple
+Faculty-Student Engagement Funding awards from the John Jay College of Criminal
+Justice’s Division of Enrollment Management & Student Affairs and the Student Activities
+Association. Two anonymous reviewers provided constructive feedback on earlier versions
+of this manuscript.
+Disclosure statement
+No potential conflict of interest was reported by the author.
+Notes on contributor
+Robin Davis was previously the Emerging Technologies & Online Learning Librarian at
+John Jay College of Criminal Justice, City University of New York, where the activities
+described in this article took place.
+ORCID
+Robin Camille Davis http://orcid.org/0000-0002-0548-0803
+References
+Association of College & Research Libraries. 2015. “Framework for Information Literacy
+for Higher Education. ” http://www.ala.org/acrl/standards/ilframework.
+Belcher, Ellen, and Ellen Sexton. 2008. “Digitizing Criminals: Web Delivery of a Century
+on the Cheap. ” OCLC Systems & Services: International Digital Library Perspectives 24
+(2):116–32. doi: 10.1108/10650750810875467.
+Bladek, Marta, and Ellen Belcher. 2010. “An Uncanny Encounter at the Lloyd Sealy
+Library: Family Historians Meet While Doing Research in the Special Collections. ”
+Classified Information: The Lloyd Sealy Library Newsletter Spring 2010 (1).
+Blas, Elise A. 2016. “Using a Murder Mystery to Teach Evaluation Skills: A Case Study. ”
+Internet Reference Services Quarterly 21 (3-4):93 –100. doi: 10.1080/10875301.2016.
+1169468.
+296 R. C. DAVIS
+
+Boss, Katherine, Katelyn Angell, and Eamon Tewell. 2015. “The Amazing Library Race:
+Tracking Student Engagement and Learning Comprehension in Library Orientations. ”
+Journal of Information Literacy 9 (1):4 –14. doi: 10.11645/9.1.1885.
+Collins, Nancy, and Eva Dodsworth. 2011. “Reaching First-Year Students during
+Orientation Week. ” Partnership: The Canadian Journal of Library and Information
+Practice and Research 6 (2):1 –8. doi: 10.21083/partnership.v6i2.1473.
+Giles, Kelly. 2015. “No Budget, No Experience, No Problem: Creating a Library Orientation
+Game for Freshman Engineering Majors. ” The Journal of Academic Librarianship 41 (2):
+170–7. doi: 10.1016/j.acalib.2014.12.005.
+Haynes, Justin, and David Tully. 2019. “The Escape Room: Supporting Student Success
+Through a Game-Based Immersive Experience. ” Presented at the LibTech Conference,
+Saint Paul, MN, 1 March 2019. https://2019libtechconference.sched.com/event/JAYo/the-
+escape-room-supporting-student-success-through-a-game-based-immersive-experience.
+John Jay College of Criminal Justice. n.d. “Facts & Resources. ” Accessed March 9, 2018.
+http://www.jjay.cuny.edu/diversity-facts-resources.
+Kasbohm, Kristine E., David Schoen, and Michelle Dubaj. 2006. “Launching the Library
+Mystery Tour: A Library Component for the ‘First-Year Experience. ” College &
+Undergraduate Libraries 13 (2):35 –46. doi: 10.1300/J106v13n02_03.
+Mellon, Constance A. 1986. “Library Anxiety: A Grounded Theory and Its Development. ”
+College & Research Libraries 47 (2):160 –5. doi: 10.5860/crl_47_02_160.
+Snyder, Theresa R., and Jen Rajchel. 2016. “The Thing Was Done in the Library:
+Animating an Early Eighteenth-Century Murder Mystery. ” College & Undergraduate
+Libraries 23 (2):193 –203. doi: 10.1080/10691316.2014.971998.
+Wise, Hannah, Julie Lowe, Adam Hill, Laura Barnett, and Charlotte Barton. 2018. “Escape the
+Welcome Clich/C19e.” Journal of Information Literacy12 (1):86–96. doi: 10.11645/12.1.2394.
+Zichermann, Gabe, and Christopher Cunningham. 2011. Gamification by Design .S e b a s t o p o l ,
+CA: O’Reilly Media.
+Appendix
+“Escape the Library! ” Clue Packet, 2017 Version
+MEMORANDUM:
+You’ll be using all of the materials in this folder.
+Read every clue carefully!
+Bring me justice —
+Find where my killer, William Grubb, was hiding —
+My name is George Corcoran and I was killed on May 1, 1921
+Clue #1: Read up on the case
+First, you ’ll need to find the New York Times article about the crime to get up to speed.
+We’re looking for an article about George Corcoran.
+You’ll need to find the article about the crime published the day after it happened.
+Start at nytimes.com.
+Hints:
+/C15 Using “quotes ” for full phrases (like names) is a trick that works in most
+search engines.
+/C15 Sort by date or a date range to find an article written around the time of the crime.
+COLLEGE & UNDERGRADUATE LIBRARIES 297
+
+/C15 You will need a New York Times Academic Pass digital subscription, free for all [insti-
+tution name] students! Sign up at [url]. Without an Academic Pass, you won ’t be able
+to see the whole article.
+What was Corcoran ’s address? You ’ll need it for the next clue.
+Answer: 319 West 17th Street
+Clue #2a: Find a location
+In the present day, that address is now near a playground in Manhattan …
+Figure out which playground this may be. Use Google Maps.
+Who is the playground named for?
+Answer: Dr. Gertrude B. Kelly
+Clue #2b: Find a journal article
+Now you need to find more information about the person in the previous clue.
+On the Library homepage, use OneSearch to find an article.
+Look for an article published in The Freeman about this person.
+Once you find it, skim the first few paragraphs.
+Look for a quote and fill in the blank:
+In the opinion of Benjamin Tucker, editor …“ [This person], … by her articles
+in______, has placed herself at a single bound among the finest writers of this or
+any other country. ”
+Answer: Liberty
+Clue #2c:
+Go to … [url]/word from previous clue
+Clue #3: Find a book
+[Text of clue at [url]/liberty]
+The next clue is tucked into the pages of a book somewhere on the Library shelves …
+Take your folder with you, and use your map!
+This is the book you ’re looking for:
+Smyth, F., Ludwig, M.E., & Hardy, D. (1978). The Detectives: Crime and Detection in
+Fact and Fiction . Philadelphia: Lippincott.
+Your group only needs one clue paper. Once you ’ve found it, take one clue out of the
+book and move on. No running, and no tearing up books, please!
+/C15 BIG HINT #1: How do you find where the book is located? You have the instructions
+for finding a book ’s location & call number in your folder!
+/C15 BIG HINT #2: Then use your map!!
+Answer: Book is located at HV 6025 .S56
+Clue #3, continued: Scavenger hunt in the library
+[Each scavenger-hunt clue is a piece of the 1922 trial transcript, on which a rhyming
+couplet is written.]
+Clue 3a, located in the back of The Detectives: Crime and Detection in Fact and Fiction
+This document is from the (real) transcript of the trial of William Grubbs, Corcoran ’s
+killer, conducted on Jan. 11, 1922. The full document is in the Special Collections here at
+298 R. C. DAVIS
+
+John Jay College of Criminal Justice. Below is a portion of Grubbs ’ cross-examination.
+Someone has left a paper trail … [Transcript snippet, followed by a rhyming couplet:]
+At the library desk where books are on reserve,
+The next part of this clue you just might observe.
+Clue 3b, located at the Reserve Desk
+[Transcript snippet, followed by a rhyming couplet:]
+Around the next clue, everything ’s quiet.
+Avoid any talking! Think you can spy it?
+Clue 3c, located in the Silent Study Area
+[Transcript snippet, followed by a rhyming couplet:]
+The next clue you ’ll find is under a banner
+Not “Printers” or “Copiers”—look out for “Scanners!”
+Clue 3d, located at the scanners (upstairs)
+[Transcript snippet, followed by a rhyming couplet:]
+The final clue lies where you ’d study with a friend.
+Once you retrieve it, this game nears its end.
+Clue 3e, located at the Group Study Rooms (upstairs)
+[This part of the transcript features a lawyer asking, “Where did you go after that? ” and
+Grubb replying, “Yes. To the Brooklyn Bridge and took a Brooklyn Bridge car to Brooklyn. ”]
+Read this clue. Then go to [url]
+Clue #4: Track down the suspect
+[On the Google web form shortlinked from [url]]
+What did Grubb do after the murder? (Choose one)
+Boarded a boat going up the Hudson
+Hid in the subway tunnel under the East River
+Camped out in Central Park
+Went to his aunt ’s house in Connecticut
+Answer: Took a car over the Brooklyn Bridge
+Took a taxi to Harlem
+Went to a bar in Lower Manhattan
+Sneaked onto the Ferris wheel at Coney Island
+Broke into a warehouse in Queens
+Stayed with a friend in the Bronx
+Took the ferry to Staten Island
+Swam to New Jersey
+[After correct answer is chosen:]
+You’re almost out! But first, you ’ve got to find out for Corcoran ’s ghost where exactly his killer
+went to hide after the murder.
+Put the following information about a book into proper APA citation format:
+Publisher location Owasso, OK
+Book title Expelling Revenants: Tackling Wraiths Or Banishing Rogues
+Publisher Lillith, York, & Needham
+Publish date 1991
+Book’s author Irene Perez
+/C3/C3/C3
+COLLEGE & UNDERGRADUATE LIBRARIES 299
+
+Now find the hidden message in the citation. Disregard “1991.”
+Where EXACTLY was Grubb hiding?
+Once you figure it out, tell the librarian (the one who introduced you to the library).
+Answer: Perez, I. (1991.) Expelling Revenants: Tackling Wraiths Or Banishing Rogues.
+Owasso, OK: Lillith, York, & Needham.
+The first letter of each word spells out “Pier Two, Brooklyn. ”
+300 R. C. DAVIS

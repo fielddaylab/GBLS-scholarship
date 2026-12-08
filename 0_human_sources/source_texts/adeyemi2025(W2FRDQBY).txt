@@ -1,0 +1,796 @@
+Research Article
+Business Information Review
+2025, Vol. 0(0) 1 –8
+© The Author(s) 2025
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/02663821251328821
+journals.sagepub.com/home/bir
+Ethical issues in the adoption and use of
+gamiﬁed library services: A narrative review
+and future research directions
+Ismail Olatunji Adeyemi 
+Kwara State University, Nigeria
+Abstract
+There has been a continuous increase and interest in the discussion regarding gami ﬁcation in libraries and information
+centers. This necessitates the importance of discussing the ethical issues that concerns the adoption and use of gami ﬁed
+library services. This study adopts the narrative review approach to provide a discursive review of evidence of past
+literature, which were consulted both in libraries and the Internet. The study ﬁndings showed that ethical issues relating to
+the adoption of gami ﬁed library services include safety of data to be stored in the cloud, data integrity, prevention of
+manipulation and exploitation of librarians, avoidance of psychological discomfort, and so on. The study showed that ethical
+issues regarding the use of gami ﬁed library services include game overloading, cheating the game system, advantage for
+technology-savvy users, librarians’ autonomy and privacy, and so on. Future research directions in ethical issues in gami ﬁed
+library services were discussed.
+Keywords
+Adoption of gamiﬁed library services, ethics in gamiﬁcation, ethics in gamiﬁed library services, gamiﬁcation, gamiﬁed library
+services, use of gami ﬁed library services
+Introduction
+Generally, libraries explore and adopt new advancement
+and development to enhance their service delivery. Infor-
+mation and Communication Technologies (ICTs) are the
+most radical and generally acceptable of this development.
+Meanwhile, the relatively emerging idea of adopting games
+in the provision of library service delivery is continuously
+permeating libraries and information centers. Game is an
+element under the human-computer interaction, which is
+under the computer technology. While the idea of adopting
+games in libraries is more prevalent in developed countries,
+there is a growing interest and adoption in library envi-
+ronment in developing countries. This idea is known as
+gamiﬁcation, which has been adopted by different profes-
+sionals and continuously discussed among different
+scholars/ﬁelds. Hence, the adoption of gami ﬁcation in the
+non-game environment of library has been conceptually
+coined as “gamiﬁed library services ”.
+Essentially, gamiﬁed library service is an integration of
+game elements into the provision of library services. With
+the prevailing adoption and use of games in the non-game
+environment of libraries, discussion surrounding the ethical
+issues as to that is becoming increasingly important.
+Meanwhile, there are different categories of libraries, which
+include public, academic, special, private, school, and na-
+tional. This categorization concerns the ownership type of
+libraries. The aim of this article is, however, to discuss the
+ethical issues concerning the adoption and use of gami ﬁed
+library services, highlighting the peculiar issues that may be
+distinct to a particular type of library. Understanding these
+ethical issues will guide librarians and libraries on how to
+use games to provide effective library service delivery. It is
+important to state that gami ﬁed library service is an element
+of the broader subject of “gamiﬁcation”.
+Gamiﬁcation can be described as the adoption and use of
+game elements in a non-game environment ( Adeyemi et al.,
+2021). This means that gami ﬁcation will not exist except
+Corresponding author:
+Ismail Olatunji Adeyemi, Department of Library and Information
+Science, Kwara State University, Malete, Nigeria.
+Email: ismail.adeyemi@kwasu.edu.ng
+
+when game designs or elements are adopted in an envi-
+ronment other than the area of human-computer interaction.
+Meanwhile, libraries are examples of such non-game en-
+vironments. Huotari and Hamari (2017) described gami ﬁ-
+cation as the technique of adding affordances for game-like
+experiences to a service to support users ’ overall value
+creation. The crux of this de ﬁnition is that adopting game in
+non-game environments should be geared towards pro-
+viding a gameful experience and creating valuable expe-
+rience for the users. This means that the aim of gami ﬁed
+library services should be to provide “gameful” atmosphere
+that will provide signi ﬁcance on the value that was had in
+mind in the development of the game. Felker and
+Phetteplace (2014) highlighted the factors to consider for
+successful adoption of gamiﬁcation in library: clearly stated
+objectives; patience and iteration; involvement of others;
+identiﬁcation of motivation; and marketing.
+The adoption of gami ﬁcation in the non-game envi-
+ronment of library is growing. Adeyemi et al. (2021)
+showed that there is a poor perception of gami ﬁcation in
+libraries in developing countries like Nigeria, but indicated
+that there is some form of readiness among librarians to
+adopt gami ﬁcation in their library services. Meanwhile,
+Kim (2015) concluded that there is a continuous adoption of
+gamiﬁcation in developed countries. Leenaraj et al. (2023)
+established that the preference of library users for gami ﬁed
+experiences can improve intrinsic motivation and knowl-
+edge retention, which can help in the orientation of users for
+library services. This was also supported by Reed and Miller
+(2020), which showed that gami ﬁed experience was pre-
+ferred by library users. These evidences accentuate the
+inevitability of the adoption and use of gami ﬁcation, and
+underpinned the signi ﬁcance of gami ﬁcation for improved
+library services. In order to prepare for this, it is necessary to
+have a theoretical discussion about the ethical concerns
+surrounding adoption and usage of gami ﬁcation for library
+services before it becomes widely accepted, especially in
+developing country.
+Generally, ethics is an overarching issue when it con-
+cerns the adoption and usage of a particular phenomenon.
+This is because; librarians and libraries will be fair or unfair;
+right or wrong; good or bad; and principled or unprincipled
+in their adoption and use of gami ﬁcation in library services.
+Logically, it is expected that they choose the positive va-
+lence of the ethical stands. Hence, this underscores the
+importance of shedding light on ethical issues in gami ﬁed
+library services. This would set a tone for a discursive
+analysis in the literature regarding ethics in gami ﬁed library
+services. According to V elasquez et al. (2010) , the foun-
+dation of ethics is a set of well-founded moral principles that
+outline what is proper behaviour for people. These prin-
+ciples are typically expressed in terms of rights, duties,
+beneﬁts to society, justice, or particular virtues. Adeyemi
+et al. (2024) showed that ethics and policies in libraries are
+usually in-house, which provide library staff, users, atten-
+dants, and visitors guidance on the “dos and don ’ts” of the
+library. This indicates that ethical issues in the use of ga-
+miﬁcation in libraries are not limited to librarians.
+The use of gami ﬁed library services may have good or
+bad consequences, which accentuates the relevance of
+discursively understanding ethics in gami ﬁed library ser-
+vices. The ethical issues relating to gamiﬁed library services
+have never been discussed in the literature, while that of
+gamiﬁcation is rarely explored. Gami ﬁcation ethics can be
+situated intellectually as a sub ﬁeld of applied ethics, which
+aims to apply theories, normative standards, concepts, and
+methods developed within ethics to, for instance, questions
+regarding particular technology ( Sheetal et al., 2023 ). A
+relatively new but widely discussed ﬁeld of ethics in “ga-
+miﬁcation ethics ” that attempts to examine the ethical di-
+lemmas that gami ﬁcation presents ( Hyrynsalmi et al.,
+2017a). Marczewski (2017) noted that while de ﬁning
+damage is somewhat arbitrary, the goal of the gami ﬁcation
+designer is to create systems that help rather than harm
+others. This implies that there is no universally agreed-upon
+deﬁnition of what constitute damage when it comes to
+gamiﬁcation. This could refer to negative consequences
+resulting from gami ﬁed systems, such as de-motivation,
+disengagement, or adverse effects on users ’ well-being.
+Based on the foregoing, this article seeks to provide an
+understanding on the ethical issues to be considered for the
+adoption and use of gami ﬁed library services for effective
+service delivery. The focuses on the different categories of
+library. To start with, effort is made to provide a deﬁnition of
+“gamiﬁed library services ”. Going through the literature, it
+can be seen that – before now – there is no discursive
+analysis to provide a de ﬁnition for the concept of gami ﬁed
+library services. Meanwhile, this concept is permeating the
+ﬁeld of Library and Information Science. There is discus-
+sion on the ethical concerns regarding the adoption of
+gamiﬁed library services, which would guide libraries and
+librarians not to run afoul of principles of proper behaviour.
+Similarly, there is an analysis of the ethical use of gami ﬁed
+library services. Furthermore, there is a discussion about the
+training needs of librarians to ensure the ethical use of
+gamiﬁed library services. Lastly, conclusion was drawn
+based on the analysed literature and recommendations were
+provided. The future directions of research were
+recommended.
+Methodology
+This review is a narrative type of review, which assesses the
+ethical issues regarding gami ﬁed library services. This
+means that the author ’s subjective analysis of ethical issues
+evident in the literature regarding gami ﬁed library services.
+While this may be a limitation, the author tried as much as
+possible to be objective in their analysis of the previous
+2 Business Information Review 0(0)
+
+ﬁndings in the literature. Plethora of literature was sought
+from different databases like Scopus, Web of Science,
+Google Scholar, IEEE Explore for engineering and tech-
+nology, and JSTOR. These scholarly databases were con-
+sidered as they were considered appropriate, and also
+popular among scholars publishing on gami ﬁcation and
+gamiﬁcation in libraries. Appropriate search terms were
+used to search for relevant literature. Some of the search
+terms used include: “gamiﬁcation”, “gamiﬁcation in li-
+braries”, “gamiﬁed libraries ”, “gamiﬁed library services ”,
+“ethics of gami ﬁcation”, “ethics of games ”,a n d “ethics of
+gamiﬁed library services ”. Also, literature was limited to
+those published in 2014 or after. This is to ensure that
+evidence reviewed and analysed are recent.
+Towards a de ﬁnition of gami ﬁed library services
+The concept of “gamiﬁed library services ” is a conglom-
+erate of “gamiﬁcation” and “library and information ser-
+vices”. Hence, this study attempts to provide a de ﬁnition of
+the concept of gamiﬁed library services. Before that, there is
+a need to unpack the two concepts, which would lead to the
+latent de ﬁnition of gami ﬁed library services. To start with,
+gamiﬁcation can be described as the practice of providing a
+service with affordances enabling gameful experiences in
+order to promote users ’ total value creation ( Huotari and
+Hamari, 2017). Deterding et al. (2011) deﬁned gamiﬁcation
+as “the use of game design elements in non-game contexts ”
+(p. 10). This indicates that gami ﬁcation is essentially about
+the application of games in environment other than human-
+computer interaction (HCI). Landers et al. (2018) charac-
+terized gamiﬁcation as a phrase or corporate tactic created to
+promote a phenomenon, rather than being a genuine and
+singular phenomenon pertinent to a developing ﬁeld of
+game science.
+Groh (2012) viewed gami ﬁcation from the perspectives
+of pro ﬁciency, connectedness, and independence. This
+implies that gami ﬁcation can enhance or measure indi-
+vidual’s skill level or expertise in a particular domain, which
+highlights the importance of pro ﬁciency in gami ﬁed library
+services. Also, the description of Goh explains that gamiﬁed
+library services can foster connections between librarians
+and library users, either through social interactions within
+the gami ﬁed system or through collaboration and compe-
+tition. Lastly, the perspective provides insight on how ga-
+miﬁcation empowers individuals to take ownership of their
+learning or engagement experiences. Groh’s (2012) deﬁ-
+nition indicates that there should be some level of game
+literacy to make maximum use of the interactive game
+elements to enhance library service provision.
+According to Sanchez et al. (2020) , gami ﬁcation is the
+process of “making or fabricating a game, ” that is incor-
+porating game mechanics and elements – like badges,
+points, incentives, and leaderboards – into non-gaming
+contexts to transform them into activities that resemble
+games. This implies that gami ﬁcation is the procedure of
+infusing non-game contexts with game mechanics and el-
+ements to create experiences similar to playing games, with
+the goal of enhancing engagement and participation. Faiella
+and Ricciardi (2015) referred to gami ﬁcation as an or-
+thogonal concept, which demonstrates the widespread use
+of computer and video games in daily life and the need to
+spark and sustain students ’ interests in learning with the
+intention of involving users and motivating them to follow
+rules, have fun, and accomplish more ambitious goals.
+Llagostera (2012) deﬁned gami ﬁcation as the use of
+games to imbue positive values associated with games into
+non-gaming contexts, whether they are used as models for
+simulating entire activities or as an applied subset of design
+elements. Then, these gami ﬁed values would encourage
+behavioural and perception changes about the non-gami ﬁed
+activity. This suggests that gami ﬁcation involves maxi-
+mizing aspects of games to introduce positive attributes into
+activities or situations that are not inherently game-related.
+It indicates that this can ultimately lead to changes in users ’
+perceptions and behaviour. Blohm and Leimeister (2013)
+described gami ﬁcation as an act of “enriching products,
+services, and information systems with game design ele-
+ments to positively in ﬂuence motivation, productivity, and
+behaviour of users ” (p. 275). This implies that the incor-
+poration of elements typically found in games such as
+points, badges, levels, challenges, and rewards, into prod-
+ucts, services or information systems that are not inherently
+game-related.
+Meanwhile, library services can generally be referred to
+as the arrays of services provided by librarians towards the
+ultimate aim of satisfying the information need of users.
+There are different kinds of services provided in libraries,
+whether academic, public, school, private, national, or
+special. Ismayilov et al. (2019) showed that there are wide-
+ranging library services, which include online services,
+information literacy service, physical resources ’ provision,
+training services, and copying/scanning/printing services.
+The revolutionary impact of the Information and Com-
+munication Technologies (ICTs) has brought about the
+adoption of electronic model of information services. For
+instance, Web-scale discovery systems are being adopted by
+contemporary libraries, allowing for the use of single central
+index and search interface that covers subscription col-
+lections, open access resources, and local library services
+(Adeyemi and Omopupa, 2020 ). Similarly, there is also the
+prevalence of other electronic information services like
+provision of e-newspapers, e-journal, e-magazines,
+e-databases, and so on.
+Meanwhile, aside the different types of services provided
+by libraries, the core of librarians’ services to library users is
+the effective handling of information. This concerns the
+collection, storage, organization, and dissemination of
+Adeyemi 3
+
+information. These are the arrays that cover the different
+library services, which include reference services, infor-
+mation literacy services, selective dissemination of infor-
+mation, current awareness services, and so on. Since the
+attempt is to de ﬁne “gamiﬁed library services ”, the effort is
+aimed at explaining how game elements can be used in
+information handling by librarians. Moreover, library ser-
+vices provided are wide-ranging and cannot all be effec-
+tively captured in the de ﬁnition if they are all to be
+considered. Drawing on the above premises, gami ﬁed li-
+brary services can be de ﬁned as:
+“Gamiﬁed library services can be described as the use of game
+elements to collect, store, organize, and disseminate infor-
+mation with the aim of providing entertaining and engaging
+library environment for users. ”
+Ethical issues in the adoption of gami ﬁed
+library services
+To the author ’s best knowledge, having consulted the lit-
+erature and libraries, it can be seen that there are no the-
+oretical discussion relating to the ethical issues in the
+adoption of gami ﬁed library services. However, there has
+been discourse on the ethical issues relating to gami ﬁcation
+in other areas or disciplines. Sheetal et al. (2023) explored
+the ethical issues regarding the gami ﬁcation of marketing
+activities, and showed that there is much unethical be-
+haviour in gami ﬁed marketing, as evidenced by the bad
+perception of ethics in gamiﬁcation. Charlebois et al. (2016)
+argued that while cloud technology is hailed as a vital tool
+for progressing a particular ﬁeld or area, some scholars are
+still hesitant to adopt it. Although pre-con ﬁgured platform
+resources have been produced to make the technology easier
+for people to use, concerns about security and cost persist.
+This indicates that issues related to the protection of data
+stored in the cloud continue to be a signi ﬁcant barrier to the
+adoption of gami ﬁcation by individuals and organizations.
+Kim and Werbach (2016) postulated a framework that
+advises practitioners and game designers to exercise caution
+when implementing gami ﬁcation practices because it may:
+(1) take unfair advantage of workers (e.g., exploitation); (2)
+violate the autonomy of any involved parties (e.g., ma-
+nipulation); (3) injure workers and other involved parties
+(either intentionally or unintentionally); or (4) have a det-
+rimental effect on the moral character of involved parties.
+Fitz-Walter et al. (2016) noted that ethical issue may arise
+when persuasion is considered in the game design, which
+may lead to manipulative or exploitative experience for
+users. Kim (2018) however analysed the ethical issue re-
+garding using gami ﬁcation for labour, and established that
+gamiﬁcation in work place does not lead to any form of
+exploitation of workers. Marczewski (2017) concluded that
+many people view gami ﬁcation as manipulative since it has
+a tendency for behavioural change or modi ﬁcation, which
+makes ethics issues crucial. Al-Msallam et al. (2023)
+highlighted that ethical concerns regarding gami ﬁcation
+include psychological discomfort, exploitation, manipula-
+tion, and clashes with cultural norms.
+Arora and Razavian (2021) highlighted the ethical issues
+to be considered in the adoption of gami ﬁed health appli-
+cations, which include privacy-related issues, cognitive
+manipulation, dependence and addiction, psychological
+harm, hermeneutics problems, biosociality, neoliberal ob-
+jection, and amorality. Nystr¨om (2021) , in a review of
+literature, showed that there are several themes that ema-
+nated from the literature on the considerations that should
+guide the adoption of gami ﬁcation. These factors include
+motivation, addiction, competition and collaboration, ma-
+nipulation, data integrity, surveillance and privacy, and
+ethics and exploitation. The author argued that there should
+be reward to motivate game users; addiction should be guide
+against; collaboration should be considered more over
+competition in the game design; users ’ feelings of being
+manipulated or compelled to use games should be con-
+sidered; game designer should be transparent in how col-
+lected data will be used for the game design; privacy and
+transparency should be considered; and guide against the
+exploitation of workers.
+Schulz et al. (2015) postulated that the possible ethical
+impediment to the adoption of gami ﬁed ICT tools include
+design issues, teachers ’ inclusion and teachers ’ role in the
+development of the game, and privacy and data security.
+Drawing from the literature, it has been shown that there are
+some ethical issues to consider in the adoption of gami ﬁed
+library services. Before the adoption of gami ﬁed library
+services, libraries are to consider how the innovation would
+toll on librarians and other library of ﬁcers. Moreover, other
+third parties involved in the game design and im-
+plementation should not be manipulated. Meanwhile, the
+adoption of gamiﬁed library services should not be injurious
+to all library staff and other third parties that are involved in
+the game design and implementation, whether knowingly or
+unknowingly. Furthermore, there should be no negative
+effect of the adoption of gami ﬁed library services on the
+moral character of the librarians and other library ofﬁcers. In
+the design of gami ﬁed library services, libraries should
+consider the issue of cost, security or privacy, addiction,
+cognitive manipulation, and so on.
+Ethical use of gamiﬁcation for effective library service
+The discourse under this section presents the ethical use of
+gamiﬁed library services among librarians and other parties
+involved. The actual usage of the gamiﬁed library services is
+important in the game design and implementation. This is
+because, at this point, there is an actualization of
+4 Business Information Review 0(0)
+
+gamiﬁcation in library services. Understanding the ethical
+use of gami ﬁed library services would enhance the fair and
+justiﬁable utilisation of such services. Zakaria et al. (2020)
+showed that there is a positive relationship between game-
+based mobile applications and ethical competencies. This
+indicates that gami ﬁed library services can provide en-
+hanced ethical standards if considered by libraries for the
+provision of services for library users. This further accen-
+tuates the nexus between gami ﬁed library services and
+ethical issues regarding such services. Thus, it underscores
+the importance of theoretical discourse in this area in order
+to entrench the practice of librarians with respect to the use
+of gami ﬁed library services.
+Oppong-Tawiah et al. (2024) recognized the signiﬁcance
+of gamiﬁcation in a work system. It was however noted that
+addressing ethical concerns associated with gami ﬁed work
+systems is important to ensure the ef ﬁcient utilisation of
+gamiﬁcation in a work environment. Hyrynsalmi et al.
+(2017b) noted that the ethical issues in the use of gami ﬁ-
+cation include game overloading (playing many multiplayer
+games concurrently), cheating in the use of games, ad-
+vantage for technology-savvy users, and compromising the
+security of the underlying technology. Meanwhile, the
+authors concluded in their study that there is a need for game
+designers, developers, and funders to not disregard the
+ethical issues that may come alongside the use of gami ﬁ-
+cation. Meanwhile, in the analysis of Korn and Schmidt
+(2015), it was established that there are seven themes that
+are covered in the ethical use of gami ﬁcation in a work
+environment. These include self-concept, care, justice, se-
+curity, privacy, and self-determination.
+Spanellis (2023) developed four gami ﬁcation design
+principles as a result of an examination of the limitations of
+gamiﬁcation as an example of technology, which was
+sparked by the discussion of gami ﬁcation and criticism of
+such examples. It was established that the ethical issues to
+consider in the use of gami ﬁcation include accepting a
+fundamentally persuasive character, assuring purpose
+transparency, autonomy, and ambiguity in gami ﬁcation
+design. Gurav et al. (2019) provided a model to leverage
+gamiﬁcation to eliminate ethical problems from the data
+annotation process while streamlining and simplifying it.
+This model is a three-part game modes that provide players
+labeling tasks as part of a competitive challenge. In this
+case, gamifying the process of data annotation enhances
+accessibility and ethics while offering labeled dataset de-
+velopment and improvement ﬂexibility, scalability, and
+dependability.
+Raftopoulos (2014) established that utilising values-
+conscious game design to ensure a more human-based
+and ethical approach to gami ﬁcation design, which has
+the potential to yield more responsible and sustainable
+results. In a study by Hass et al. (2021) , it was found that
+game users do not ﬁnd gamiﬁed work experience unethical
+as long as they have the discretion to decide whether to use it
+or not. This indicates that ethical issues will be catered for as
+long as librarians are given the leeway to decide whether
+they want to use the game mode of services or not.
+Meanwhile, the reality is that it will be dif ﬁcult in library
+settings to have multilayered mode of service provision,
+especially in developing countries. This may attract more
+ﬁnancial implications and may also affect the ef ﬁcient
+provision of library services. Therefore, it may be difﬁcult to
+achieve this ethical concern. However, there can be some
+general consensus reached among librarians in the form of
+ballot in order to determine the use of gami ﬁed library
+services. In this case, simple majority will be considered in
+the adoption and use of gami ﬁed library services.
+Karpouzis (2024) postulated that manipulation of the
+system for more reward emanating from the game is a major
+factor inhibiting the ethical use of gami ﬁcation. The study
+established that gami ﬁcation should support users ’ well-
+being and moral development over commercial bene ﬁts.
+This indicates that the monetary gains should not be pri-
+oritized over librarians’ well-being and ethical development
+in the use of gami ﬁed library services. Fitzpatrick and
+Marsh (2022) established that there is a potential for ga-
+miﬁed circles of reward and punishment to legitimize
+ideological goals that infringe on fundamental human rights
+and promote unethical beahviour within organizations. This
+indicates that providing gami ﬁed library services can en-
+trench unhealthy practices and behaviours among librarians.
+For instance, in the processing of books, librarians may be
+all about the rewards and at the end of the day do a poor job
+at properly processing library materials. This can happen
+since they may want to be socially desirable as there is
+reward and punishment (or lack thereof) that comes with
+gamiﬁed library services.
+Future research directions
+This study has established the ethical issues in the adoption
+and use of gamiﬁed library services among librarians. Here,
+the discourse is about the future trends and research di-
+rections regarding this area. There has been no empirical or
+conceptual study that focused on the privacy and security
+issues that are associated with the adoption of gami ﬁed
+library services. Future studies may consider by conducting
+longitudinal studies to assess the prevalence of security or
+privacy issues of gamiﬁed library services, and the impact of
+that on librarians ’ behaviour in the use of gami ﬁed library
+services. Also, this could provide insights into how privacy
+and security issues evolve over time and how they could
+inﬂuence librarians ’ engagement of the game system. Fu-
+ture studies may provide insights on how fair to treat li-
+brarians in the adoption of gami ﬁed library services. Such
+evidence will inform policies that will guide against
+Adeyemi 5
+
+possible psychological discomfort, manipulation, and
+exploitation.
+Furthermore, there is a need to understand how cultural
+differences in ﬂuence perceptions of ethical usage of ga-
+miﬁed library service. By conducting cross-cultural ana-
+lyses, researchers can identify cultural factors in library
+environment that shape ethical attitudes and behaviours,
+informing more culturally sensitive implementation strat-
+egies. Meanwhile, future study may consider employing
+user-centered design approaches to involve library stake-
+holders, including librarians and library users, in the de-
+velopment and re ﬁnement of gami ﬁed systems. This
+collaborative process can ensure that ethical considerations
+are integrated into the design from the outset, aligning with
+users’ needs and values. Additionally, future studies may
+consider developing comprehensive ethical frameworks
+speciﬁc to gami ﬁed library services. These frameworks
+should address a wide range of ethical issues, including
+privacy, fairness, transparency, and user autonomy, pro-
+viding practical guidelines for librarians and game devel-
+opers to navigate ethical challenges effectively.
+There is a possible research direction for future re-
+searchers on the impact of gami ﬁcation on library staff,
+including librarians and support staff. This research could
+explore how gamiﬁed systems inﬂuence staff workload, job
+satisfaction, and ethical decision-making, offering insights
+into potential risks and bene ﬁts from the staff perspectives.
+Also, future studies may attempt to explore strategies for
+fostering community engagement and dialogue around
+ethical considerations in gami ﬁed library services. This
+could involve organizing workshops, focus groups, or
+online forums to facilitate discussions among stakeholders
+and promote shared understanding of ethical principles and
+best practices. By addressing these research directions,
+scholars can contribute to a deeper understanding of ethical
+issues surrounding the adoption of gamiﬁed library services,
+ultimately facilitating the development of more responsible
+and sustainable approaches to gami ﬁed library service
+provision.
+Based on this review, there are plethora of trends that
+have been observed in the area of ethical issues on the use of
+gamiﬁed library services. Meanwhile, future researchers
+should investigate show librarians perceived gami ﬁed li-
+brary services from an ethical standpoint. This could in-
+volve qualitative studies to understand users ’ attitudes,
+concerns, and behaviours regarding ethical aspects of ga-
+miﬁed library services, as well as how these perceptions
+may impact their engagement with library services. There is
+also a need to develop comprehensive guidelines for the
+ethical design and implementation of gami ﬁed library
+services. These guidelines should address issues such as
+user autonomy, privacy protection, fairness, transparency,
+and inclusivity, providing practical recommendations for
+librarians and game developers to ensure ethical usage.
+Future studies may examine the impact of gami ﬁed li-
+brary services on vulnerable populations, such as children,
+elderly users, and persons with disabilities (PWDs). The
+research could assess how gami ﬁcation affects the rights,
+well-being, and empowerment of these groups, identifying
+potential ethical concerns and mitigation strategies. Future
+researchers may explore the ethical responsibilities and
+collaborations of librarians with important stakeholders like
+psychologist, game designers, and so on to gamin diverse
+perspectives on ethical issues in gami ﬁed library services.
+Interdisciplinary perspectives can shed light on the complex
+ethical considerations inherent in gami ﬁed library services
+and facilitate holistic approaches to addressing them. The
+study can be a Delphi study since it will focus on experts ’
+perspectives regarding gami ﬁed library services.
+Researchers can conduct longitudinal studies to track the
+evolution of ethical issues in the use of gami ﬁcation in
+libraries over time. This could involve monitoring changes
+in user behaviour, technological advancements, regulatory
+frameworks, and societal norms to identify emerging ethical
+challenges and opportunities for intervention. Also, a
+comparative study can be carry out to understand the ethical
+implications of different gamiﬁcation strategies (leaderboard,
+badges, computer-based, etc) and platforms used in libraries.
+Comparative analysis could help identify best practices,
+pitfalls to avoid, and contextual factors that in ﬂuence the
+ethical use of gamiﬁcation across diverse library settings and
+users. There is also a need for future research study to explore
+the role of governance structures, policies, and regulations in
+promoting ethical practices in gamiﬁed library services. The
+study could assess the effectiveness of these existing policies,
+identify the gaps in regulation, and proffer recommendations
+for policy evaluation and implementation to safeguard ethical
+standards. Providing evidences to all these research directions
+would contribute to a deeper understanding of ethical issues
+in the use of gami ﬁed library services.
+Conclusion
+Going by the previous section in this review, the study
+established that there are several ethical concerns regarding
+the use of gami ﬁcation in library work environment. This
+motivates the question on the training needs for librarians on
+these ethical issues, which is aimed at ensuring that proper
+utilisation of gami ﬁed library services is ensured. This will
+help libraries to further improve their service provision. It
+was established in the review that there are several ethical
+concerns that should be considered among libraries and
+librarians before the adoption of gami ﬁed library services.
+These issues include addressing concerns about the safety of
+data stored in the cloud, data integrity, potential harm and
+negative consequences for all parties involved, fairness to
+librarians, prevention of exploitation of librarians or library
+users, prevention of manipulation of librarians or library
+6 Business Information Review 0(0)
+
+users, avoidance of psychological discomfort, under-
+standing the con ﬂicts of the game systems with internal
+library culture or procedures, addiction and dependence,
+psychological harm, creating an atmosphere of collabora-
+tion over competition, creating a role for librarians in game
+design, and designing ways to maintain surveillance without
+compromising librarians ’ privacy.
+This study concludes that incorporating gami ﬁed ele-
+ments into library services could enhance ethical standards
+among librarians. Some of the ethical concerns in gami ﬁed
+library services include issues of game overloading,
+cheating the game system, advantage for technology-savvy
+users, self-concept, justice, librarians ’ autonomy and pri-
+vacy, transparency on the purpose of using gami ﬁed library
+systems, librarians’ well-being in the use of gamiﬁed library
+services, mandatory use of the game system, overemphasis
+on monetary gain over the value attached to the game
+system, self-determination, and compromising technology
+security. It is important for libraries, game developer, and
+funders not to disregard these ethical issues in the adoption
+and use of gami ﬁed library services. In conclusion, while
+gamiﬁed library services hold potential bene ﬁts for en-
+hancing user engagement and ethical standards, careful
+consideration of ethical principles in design and im-
+plementation is essential to mitigate potential risks and
+promote responsible usage.
+Declaration of con ﬂicting interests
+The author(s) declared no potential con ﬂicts of interest with re-
+spect to the research, authorship, and/or publication of this article.
+Funding
+The author(s) received no ﬁnancial support for the research, au-
+thorship, and/or publication of this article.
+ORCID iD
+Ismail Olatunji Adeyemi  https://orcid.org/0000-0001-9822-
+5950
+Data availability statement
+There is no primary data associated with this review manuscript.
+References
+Adeyemi IO and Omopupa KT (2020) Moving from OPAC to
+discovery systems: Nigerian librarians ’ perceived knowledge
+and readiness. Cataloging & Classi ﬁcation Quarterly 58(2):
+149–168.
+Adeyemi IO, Esan AO and Aleem A (2021) Application of ga-
+miﬁcation to library services: awareness, perception, and
+readiness of academic librarians in Nigeria. The Electronic
+Library 39(5): 767 –781.
+Adeyemi IO, Abiona BF, Adebisi AI, et al. (2024) Assessment of
+corporate social responsibility practices in selected public
+libraries in South-West and North-Central, Nigeria. Inter-
+national Journal of Corporate Social Responsibility 9(1): 3.
+Al-Msallam S, Xi N and Hamari J (2023) Ethical considerations in
+gamiﬁed interactive marketing praxis. In: The Palgrave
+Handbook of Interactive Marketing . Cham: Springer Inter-
+national Publishing, 963 –985.
+Arora C and Razavian M (2021) Ethics of gami ﬁcation in health
+and ﬁtness-tracking. International Journal of Environmental
+Research and Public Health 18(21): 11052.
+Blohm I and Leimeister JM (2013) Gami ﬁcation: design of IT-
+based enhancing services for motivational support and be-
+havioral change. Business & Information Systems Engi-
+neering 5(4): 275 –278.
+Charlebois K, Palmour N and Knoppers BM (2016) The adoption
+of cloud computing in the ﬁeld of genomics research: the
+inﬂuence of ethical and legal issues. PLoS One 11(10):
+e0164347.
+Deterding S, Dixon D, Khaled R, et al. (2011) From game design
+elements to gamefulness: de ﬁning “gamiﬁcation”. In: Pro-
+ceedings of the 15th international academic MindTrek
+Conference: envisioning future media environments, Tam-
+pere Finland, 28 – 30 September 2011, 9 –15.
+Faiella F and Ricciardi M (2015) Gami ﬁcation and learning: a
+review of issues and research. Journal of E-Learning and
+Knowledge Society 11(3): 13 –21.
+Fitz-Walter Z, Phillips C, Raftopoulos M, et al. (2016) Designing
+gameful and ethical experiences. In: Proceedings of the
+2016 ACM conference companion publication on designing
+interactive systems, Brisbane, Australia, 4 –8 June 2016,
+77–80.
+Fitzpatrick S and Marsh T (2022) The dehumanising consequences
+of gami ﬁcation: recognising coercion and exploitation in
+gamiﬁed systems. In: Handbook of Research on Cross-
+Disciplinary Uses of Gamiﬁcation in Organizations. Hershey,
+Pennsylvania: IGI Global, 398 –417.
+Groh F (2012) Gami ﬁcation: state of the art de ﬁnition and utili-
+zation [conference proceeding]. In: Proceedings of the 4th
+Seminar on Research Trends in Media Informatics Ulm
+University.3 1 –39.
+Gurav V , Parkar M and Kharwar P (2019) Accessible and ethical data
+annotation with the application of gamiﬁcation. In:International
+Conference on Recent Developments in Science, Engineering
+and Technology. Singapore: Springer Singapore, 68–78.
+Hass D, Hass A and Joseph M (2021) A preliminary investigation
+of gami ﬁcation from the young consumer ’s perspective.
+Young Consumers 22(3): 413 –428.
+Huotari K and Hamari J (2017) A de ﬁnition for gami ﬁcation:
+anchoring gami ﬁcation in the service marketing literature.
+Electronic Markets 27(1): 21 –31.
+Hyrynsalmi S, Smed J and ´es Kimppa KK (2017a) The dark side of
+gamiﬁcation: how we should stop worrying and study also the
+negative impacts of bringing game design elements to
+Adeyemi 7
+
+everywhere. In: GamiFIN conference 2017, Pori, Finland, 9 –
+10 May 2017.
+Hyrynsalmi S, Kimppa KK and Smed J (2017b) Gamiﬁcation
+Ethics. Encyclopedia of Computer Graphics and Games .
+Cham: Springer International Publishing, 1 –6.
+Ismayilov K, Ismayilov N and Mammadova V (2019) Library
+information services in academic libraries of Azerbaijan: a
+comparative study. Library Management 40(6/7): 461 –477.
+Karpouzis K (2024) What would Plato say? Concepts and notions
+from Greek philosophy applied to gamiﬁcation mechanics for
+a meaningful and ethical gami ﬁcation. arXiv preprint arXiv:
+2403.08041.
+Kim B (2015) Gami ﬁcation in education and libraries. Library
+Technology Reports 51(2): 20 –28.
+Kim TW (2018) Gami ﬁcation of labor and the charge of ex-
+ploitation. Journal of Business Ethics 152: 27 –39.
+Kim TW and Werbach K (2016) More than just a game: ethical
+issues in gami ﬁcation. Ethics and Information Technology
+18(2): 157 –173.
+Korn O and Schmidt A (2015) Gamiﬁcation of business processes:
+Re-designing work in production and service industry.
+Procedia Manufacturing 3: 3424 –3431.
+Landers RN, Auer EM, Collmus AB, et al. (2018) Gami ﬁcation
+science, its history and future: de ﬁnitions and a research
+agenda. Simulation & Gaming 49(3): 315 –337.
+Leenaraj B, Arayaphan W, Intawong K, et al. (2023) A gami ﬁed
+mobile application for ﬁrst-year student orientation to pro-
+mote library services. Journal of Librarianship and Infor-
+mation Science 55(1): 137 –150.
+Llagostera E (2012) On gami ﬁcation and persuasion. In: Pro-
+ceedings of the SBGames . Rio de Janeiro, Brazil, 2 –4.
+Marczewski A (2017) The ethics of gami ﬁcation. XRDS: Cross-
+roads, The ACM Magazine for Students 24(1): 56 –59.
+Nystr¨om T (2021) Exploring the darkness of gami ﬁcation: you
+want it darker? In: Intelligent Computing: Proceedings of the
+2021 Computing Conference . Cham: Springer International
+Publishing, V ol. 3, 491–506.
+Oppong-Tawiah D, Minocher X, Boroomand F, et al. (2024)
+Meaningful work as an ethical approach: shaping the next
+generation of organizational gami ﬁcation. Information Sys-
+tems Frontiers 1–24.
+Phetteplace E and Felker K (2014) Gami ﬁcation in libraries: the
+state of the art. Reference and User Services Quarterly 54(2):
+19–23.
+Raftopoulos M (2014) Towards gami ﬁcation transparency: a
+conceptual framework for the development of responsible
+gamiﬁed enterprise systems. Journal of Gaming & Virtual
+Worlds 6(2): 159 –178.
+Reed K and Miller A (2020) Applying gami ﬁcation to the library
+orientation: a study of interactive user experience and en-
+gagement preferences. Information Technology and Libraries
+39(3): 1 –26.
+Sanchez E, van Oostendorp H, Fijnheer JD, et al. (2020) Gami-
+ﬁcation. In: Encyclopedia of Education and Information
+Technologies. Cham: Springer International Publishing,
+816–827.
+Schulz R, Isabwe GM and Reichert F (2015) Ethical issues of
+gamiﬁed ICT tools for higher education. In: 2015 IEEE
+Conference on e-Learning, e-Management and e-Services
+(IC3e), Melaka, Malaysia, 24 - 26 August 2015. IEEE,
+27–31.
+Sheetal, Tyagi R and Singh G (2023) Gami ﬁcation and customer
+experience in online retail: a qualitative study focusing on
+ethical perspective. Asian Journal of Business Ethics 12(1):
+49–69.
+Spanellis A (2023) Gami ﬁcation for sustainable consumption:
+ethical issues and future promises. In: Research Handbook on
+Ethical Consumption . Cheltenham, UK: Edward Elgar
+Publishing, 366 –381.
+V elasquez M, Andre C, Shanks T, et al. (2010) What is ethics?
+Issues in Ethics 1(1): 1–2. https://www.scu.edu/ethics/ethics-
+resources/ethical-decision-making/what-is-ethics/
+Zakaria NS, Saripan MI, Subarimaniam N, et al. (2020) Assessing
+Ethoshunt as a gami ﬁcation-based mobile app in ethics ed-
+ucation: pilot mixed-methods study. JMIR serious games
+8(3): e18247.
+Author biography
+Ismail Olatunji Adeyemi is a lecturer and the director of the
+Sustainable Libraries and Gami ﬁcation (SLG-Lab)
+Research Group in the Department of Library and Infor-
+mation Science at Kwara State University. Formerly, he was
+a librarian at Pinheiro LP , a library of ﬁcer/administrative
+assistant at Olusegun Obasanjo Presidential Library, and a
+school librarian at Lamp Bearer Islamic School, Ilorin,
+Kwara State, Nigeria. He holds Bachelor ’s and Master ’s
+degrees in Library and Information Science from the De-
+partment of Library and Information Science at the Uni-
+versity of Ilorin, Ilorin, Nigeria. His research interests
+include gami ﬁcation, green/sustainable libraries and moti-
+vational information systems.
+8 Business Information Review 0(0)

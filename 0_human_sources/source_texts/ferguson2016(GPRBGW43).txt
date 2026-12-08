@@ -1,0 +1,453 @@
+Serials Review
+ISSN: 0098-7913 (Print) 1879-095X (Online) Journal homepage: www.tandfonline.com/journals/usrv20
+Ready Librarian One
+Christine L. Ferguson (Contributor)
+To cite this article: Christine L. Ferguson (Contributor) (2016) Ready Librarian One, Serials
+Review, 42:1, 42-46, DOI: 10.1080/00987913.2015.1137672
+To link to this article:  https://doi.org/10.1080/00987913.2015.1137672
+Published online: 17 Mar 2016.
+Submit your article to this journal 
+Article views: 865
+View related articles 
+View Crossmark data
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=usrv20
+
+SERIALSREVIEW
+,VOL.,NO.,–
+http://dx.doi.org/./..
+THEBALANCEPOINT:CHRISTINEL.FERGUSON,COLUMNEDITOR
+Ready Librarian One
+ChristineL.Ferguson,Contributor
+DirectorofTechnicalServices,WaterﬁeldLibrary,MurrayStateUniversity,Murray,Kentucky,USA
+KEYWORDS
+academiclibraries;collection
+development;online
+gaming;videogames
+ABSTRACT
+The growth in academic programs devoted to the development of video games and the increased
+use of video gaming in education have led some academic libraries to build their own video game
+collections, as well as provide video game-related services, space, and equipment. This column out-
+linesseveralexamplesofacademiclibraryvideogamecollectionsandservices,providesinformation
+onbuildingandmaintainingvideogame-relatedcollections,andaddressesafewofthechallengesof
+providingservicesforthisrapidlyevolvingindustry.
+Introduction/background
+Video games have long held a place in library collec-
+tions,primarilyasentertainmentresources.Referencesto
+videogameacquisitionsandcirculationpoliciesbeganto
+appearintheliteratureintheearly1980s.Ina1982article
+in School Library Journal, Carol Emmens described col-
+lectionsofAtarivideogamecartridgescirculatingatfour
+publiclibraries.Thecollectionsvariedinsizeandcircula-
+tion periods, but all four libraries reported high turnover
+anddemand(Emmens,1982).Asresourcesforentertain-
+ment, video games have largely fallen within the collect-
+ing domain of public libraries until recently. In the past
+decade, though, video games have begun to play a larger
+role in academic library collections and services. The
+growth in academic programs devoted to the develop-
+mentofvideogamesandtheincreaseduseofvideogam-
+ingineducationhaveledsomeacademiclibrariestobuild
+theirownvideogamecollections,aswellasprovidevideo
+game-related services, space, and equipment. This col-
+umn outlines several examples of academic library video
+game collections and services, provides information on
+buildingandmaintainingvideogame-relatedcollections,
+andaddressesafewofthechallengesofthisrapidlyevolv-
+ingindustry.
+Video game collections and services
+Laskowski and Ward (2009) posit that “[o]ne of the first
+stepsindevelopinganacademicgamingprogramisbuild-
+ingacorecollectionofmaterialsforstudents,instructors,
+CONTACT ChristineL.Ferguson cferguson@murraystate.edu DirectorofTechnicalServices;MurrayStateUniversity,WaterﬁeldLibrary,Murray,KY.
+and researchers to use in their work.” Academic institu-
+tions of all shapes and sizes have cultivated video game
+collectionsinsupportofteachingandlearninginitiatives.
+S o m eo ft h em o r ew e l l - k n o w nc o l l e c t i o n si n c l u d et h o s e
+attheUniversityofCaliforniaatSantaCruz(UCSC),the
+University of Illinois Urbana–Champaign (UIUC), and
+theUniversityofNorthTexas(UNT).
+UIUC’s video game collection began with an initial
+purchase of 100 video games in 2006 (Laskowski &
+Ward,2009),andtodaytheUIUClibrarycatalogincludes
+recordsformorethan1,500videogamecomputerfiles.A
+key philosophy of the UIUC collection is that the video
+g a m e st h e m s e l v e sf u n c t i o na sp r i m a r ys o u r c e sf o rm a n y
+types of gaming-related research, and “one challenge for
+academic libraries in the next decade is to find a way to
+preserveaccesstogamesthatallowsforthemtobeplayed
+a n da n a l y z e di nac l o s ea p p r o x i m a t i o no ft h e i ro r i g i n a l
+c o n t e x t ”( L a s k o w s k i&W a r d ,2009). As a result of this
+philosophy, at UIUC newer, current games circulate to
+patronsforoneweek,whereasvintagegamesinthegam-
+ingarchiveareavailableonlybyrequest,circulatingtofac-
+ultyforclassroomandresearchuse(UniversityofIllinois
+atUrbana-Champaign,2015).
+Also established in 2006, the video game collection at
+UCSC started as a pilot project in support of the univer-
+sity’s new video game design program. Careful planning
+andthoughtwentintodefiningcollectiondefinitionsand
+parameters, as well as loan rules and circulation policies.
+The video game collection, housed in the UCSC Science
+and Engineering Library, now includes more than 600
+gamesand40consolesavailable forcheckout(University
+PublishedwithlicensebyTaylorandFrancis
+©ChristineL.Ferguson.
+
+SERIALSREVIEW 43
+o fCalif o rniaSa n taCruzU ni v ersi tyLib ra ry ,2015).Akey
+componenttothevideogameprogramatUCSC,inaddi-
+tionthecollectionitself,wassettingupavideogamelab,a
+designated space to support the demands of the students
+in the Computer Game Design program (Kane, Soehner,
+&Wei, 2007).
+UNT began collecting both video games and board
+games in 2009 in support of the university curriculum,
+as well as research initiatives. The UNT Media Library
+now holds almost 900 titles for a variety of gaming
+platforms. Robson and Durkee (2012)i n d i c a t et h a ti n i -
+tially UNT “focused on attaining mainstream, commer-
+cial materialsofhigh popular appeal because suchworks
+best suited the needs of [their] campus.” They go on
+t oa d d ,t h o u g h ,t h a ta sg a m es t u d i e sg r o wo nc a m p u s
+they expect to encounter demand for a broader range
+of materials. With that in mind, they “have chosen to
+begin expanding [their] collection to encompass inde-
+pendent, serious, and artistic games” (Robson & Dur-
+kee, 2012). Along with the video game collection, UNT
+sponsors regular gaming social events and has incorpo-
+rated gaming services into its maker space, The Factory
+(http://www.library.unt.edu/services/factory).
+It is important to note, though, that video game col-
+l e c t i o n sa r en o ts t r i c t l yt h ed o m a i no fl a r g e ri n s t i t u t i o n s ,
+norishavingavideogameproductionordesignprogram
+a prerequisite for an academic library to build a thriving
+gaming collection. Smaller schools have also started to
+see the benefits of incorporating video game collections
+and programming into their services. One such exam-
+ple, Williams College, a four-year liberal arts school in
+Williamstown, Massachusetts, with an enrollment of just
+2,000 students, created a small video game collection in
+2010 for recreational use by students. Funding for the
+program was awarded by the Williams College Coun-
+cil based upon a suggestion/request from two students
+(Pilachowski, 2010). At the time this column was writ-
+ten, Williams held 116 video games, circulating both the
+gamesandthecontrollerstoitspatrons.
+Libraries interested in cultivating video game services
+need not compile a collection of games and consoles to
+do so, though. Gaming-related events and programming
+h a v eg r o w ni np o p u l a r i t ya ta c a d e m i cl i b r a r i e sa saw a y
+tointeractandconnectwithpatrons.A2015articleinthe
+JournalofLibraryInnovation outlinesrecenteffortsbythe
+UniversityofMinnesota–TwinCitiesLibraries(UMN)to
+sponsor gaming events, despite the fact that the univer-
+sitydoesnothaveadedicateddepartmentforgameschol-
+arship on campus. After an initial unsuccessful attempt
+a tv i d e og a m ep r o g r a m i n gd u r i n gfi n a l sw e e k ,l i b r a r i -
+ans at UMN partnered with existing student groups to
+provide video game-related services. “Evaluating student
+preferences for gaming and considering our campus
+environment led us to conclude that we should sup-
+port gaming systems that are student driven, draw upon
+community resources, and focus on fostering small-scale
+collaborations” (Bishoff, Farrell, & Neeser,2015). Since
+adoptingthisapproach,UMNhassponsoredseveralsuc-
+cessfulevents,includingapartnershipwithaphysicsstu-
+dent group to demonstrate an Oculus Rift, an interactive
+artexhibitutilizinganXboxKinectand3Dscanningsoft-
+ware, and hosting a panel of researchers who work with
+videogames(Bishoffetal., 2015).
+Collection development challenges
+The acquisition and circulation of video games raise a
+number of challenges for library faculty and staff. Issues
+such as collection policies, space, access, discoverability,
+a n dm o r en e e dt ob ea d d r e s s e dt oc u r a t eav i d e og a m e
+collection successfully. Well-defined collection develop-
+ment policies play a key role in helping libraries deter-
+mine where and how to focus their video game acquisi-
+tions efforts. Tappeiner and Lyons (2008)p r o p o s e df o u r
+criteria for building video game collections in academic
+libraries: physical characteristics, implications for teach-
+ing and learning, subject content, and the cultural and
+historicalvalueofgames.Whatformatswillbecollected?
+How many copies of each game will be acquired? What
+i st h ei n t e n d e dp u r p o s eo ft h ec o l l e c t i o n( e . g . ,r e c r e -
+ation, classroom use, research)? Will the library pur-
+chase consoles and other equipment to support the use
+of the collection? Where will the games be housed? Will
+the items circulate, or will they be for in-library use
+only?
+A starting point for many library video game collec-
+tions is a list of core titles selected by university faculty.
+Nicholson(2013)explains:
+Ascollegesaddgameprogrammingandgamedesignpro-
+grams and degrees, academic libraries are called upon
+to provide support for those degrees. Students in these
+degreesareexpectedtohavefamiliaritywithcorecollec-
+tions of games, just as students in a literature program
+musthavefamiliaritywithabodyofcoreliterature.Aca-
+demic libraries are called upon to support the curricula
+by working with game design faculty members to iden-
+tifythecoregamesneededforcourseworkandproviding
+studentswithaccesstothesegames.
+To cite one example, UCSC launched its video collec-
+tion with the acquisition of multiple copies of 15 core
+v i d eog a m eti tl e sse l ect edb yth ef a cul t yo fth eCo m p u t e r
+GameDesignprogram(Kaneetal., 2007).
+A key consideration, though, in establishing a collec-
+tion development policy for video games is flexibility.
+Most video game collections have been built with com-
+puter science and game design programs in mind. As
+
+44 THEBALANCEPOINT
+the use of interactive gaming as both an educational tool
+and as an evaluation/assessment tool increases, collec-
+tions will have to adapt to these changing demands. As
+RobsonandDurkee( 2012)explain,
+“ W es t r i v et oe s t a b l i s ha p p r o a c h e st oc o l l e c t i o nd e v e l -
+opmentthatbothsupportprojectedfuturedemandatour
+university and respond to transformations in games and
+the technologies through which they are accessed and
+played, all in ways that sustain the growth and stability
+ofthe collectionlongterm.”
+Acquisition and cataloging of video games
+The usual library monographic vendors do not typi-
+callystockvideogames.Consequently,librariesoftenrely
+o na l t e r n a t i v ev e n d o r s ,s u c ha sA m a z o n ,f o rp u r c h a s i n g
+video games. Further complicating the purchasing land-
+scapeisthefactthat“[g]amestendtogooutofprintmuch
+sooner than other material types, making timely acqui-
+sition a priority” (Laskowski & Ward,2009). UIUC has
+found it effective to work with a local game retailer. This
+enablesthelibrarytouseaninstitutionalcreditcard,and,
+as Laskowski and Ward (2009) explain, a “local retailer
+canassistthelibrarywithcollectionbuildingbyreserving
+a n dh o l d i n gh a r dt ofi n dt i t l e sa n dt h o s ef o rw h i c ht h e r e
+isoftenalongwaitinglistduetohighdemand.”
+Providing hardware and format support for video
+games presents its own unique challenges, as the wide
+variety of consoles available on the market make it dif-
+fi c u l tt oa s s e s sw h i c hp l a t f o r m st os u p p o r t .“ U n l i k et h e
+homevideomarket,whichtypicallymovesfromonepri-
+m a r yf o r m a tt oa n o t h e ro v e rap e r i o do ft i m e ,t h e r e
+a r em u l t i p l ev i a b l eg a m ef o r m a t sa v a i l a b l ea ta n yg i v e n
+time. … Therefore, a library game collection needs to
+cross a broad spectrum of platforms in order to reach
+the most patrons” (Laskowski & Ward,2009). Conse-
+quently,anewlyreleasedvideogamemayneedtobepur-
+chasedforseveraldifferentgamingplatforms.Inaddition,
+some libraries have opted to purchase and circulate not
+onlyvideogamesbutalsotheconsolesandcontrollerson
+which to play them. The UCSC collection, for example,
+currentlyincludesequipmentsuchastheAtariFlashback,
+Nintendo 64, Nintendo DS, Wii, Playstation 2, Playsta-
+tion3,andXbox360,allofwhichareavailableforatwo-
+week check-out. Similarly, UIUC supports all media for-
+mats currently collected by purchasing appropriate gam-
+ingconsoles(Laskowski&Ward, 2009),circulatedforone
+weekatatime.
+It is not uncommon for the presence of video games
+inanacademiclibrarytobechallengedbypatrons,either
+because of the graphic nature of the content (e.g., violent
+images, sexual content, and profanity) or the perception
+that video games are inappropriate for an academic col-
+lection.Forexample,shortlyafteraddingthevideogame
+Rageto its collection, Carleton University Library (CUL)
+received requests from two faculty members to remove
+t h ei t e m .T h ec o m p l a i n tw a st h a tt h e“ g a m ee x p o s e d
+students to danger and insidious representations of mil-
+itaristic violence and aggressive masculinity” (Cross,
+Mould,&Smith, 2015).Ultimately,therequesttohavethe
+game removed was declined. However, the issue yielded
+vigorousdiscussionandpromptedCULtoreviewitschal-
+lenged materials policy. For libraries drafting collection
+development policies regarding video games, it may be
+advisable to include some wording on how to handle
+patron challenges to controversial material (Cross et al.,
+2015).
+Catalogingvideogamesandtheaccompanyingequip-
+ment generates another set of challenges for libraries.
+Laskowski and Ward (2009) found that “as relatively few
+libraries are purchasing games, a higher than usual per-
+centage of the materials needed original cataloging since
+there were no existing cataloging records to draw from.”
+Thisneedformoreoriginalcatalogingcanleadtolonger
+processing times and requires special effort on the part
+o ft h el i b r a r ya n dt h ec a t a l o g e rt od e s c r i b ea n dd i ff e r e n -
+tiate games from each other consistently. At UIUC, the
+cataloging prefix GAME was used, and new standards
+regarding format/platform specifications were required
+(Laskowski & Ward, 2009). Further complicating the
+logistics of video game cataloging is the fact that “many
+gamesarereleasedformultipleplatformssimultaneously,
+which makes it necessary for the catalogers to have sig-
+nificantexpertiseinidentifyinganddescribingthesystem
+requirements for each version vital” (Laskowski & Ward,
+2009).
+In addition to the challenges presented by system
+requirements and original cataloging, there are persis-
+tent issues with the flexibility and adaptability of the cat-
+alogingrulesthemselves.WhilebothAACR2andMARC
+21 have been updated frequently to accommodate the
+changing characteristics of computer resources, includ-
+ing video games, often the formats and resources change
+much faster than the cataloging rules are able to keep up
+(DeGroat, 2015).DeGroat( 2015)furtherexplains:
+Consistentterminology hasbeen elusive,makingit diffi-
+cult to collocate materials or provide a consistent search
+or limit strategy to find all like materials. RDA and the
+recent MARC 21 updates have provided more granular-
+ityandsomecontrolledvocabulary,butcontinuetobetter
+describe simple electronic resources and data files than
+complexmedialikegamesandotherinteractiveworks.
+PC and online gaming
+Thus far, this discussion of video games in libraries has
+focused primarily on console-based gaming, but per-
+sonal computer (PC) games and online gaming play an
+
+SERIALSREVIEW 45
+increasingly significant role in the video game indus-
+try, and many libraries seek to provide services for those
+m a t e r i a l sa sw e l l .P Cg a m e sa r ep a r t i c u l a r l yp r o b l e m -
+atic for libraries, as many are sold with a nontransferable
+license agreement. Installation typically requires that the
+game be permanently registered to a single user (Cross
+et al.,2015), making it impossible for a library to lend
+t h eg a m et om u l t i p l ep a t r o n s .T oa d d r e s st h i si s s u eo n
+their campus, CUL “has opted to make PC games avail-
+ablethroughadedicatedgaminglab:patronscannotbor-
+r o wg a m e s ,b u tca nboo kti m eo ns ta ti o n sa n dp la ya v a il -
+a b l eg a m e st h e r e ”( C r o s se ta l . ,2015). Massively Mul-
+tiplayer Online (MMO) gaming presents a similar, yet
+slightly different set of challenges, including issues with
+multiuser licensing and game duration. User accounts
+in many MMO games, such asDungeons and Dragons
+Online, are also licensed to a single person, and some
+gamesareintendedtolastoveraperiodofweeks,months,
+or even years, making it difficult for a single account to
+accommodatemultipleusers,bothlegallyandlogistically .
+Some libraries are considering services like Steam
+(http://store.steampowered.com/) as a potential solution
+totheproblemswithPCandonlinegaming.Adigitaldis-
+tribution market for online games, Steam had more than
+3,500gamesavailable asofDecember 2015.Throughthe
+Steam store, a user licenses games, and the licenses for
+t h o s eg a m e sa r et h e np e r m a n e n t l ya t t a c h e dt ot h eu s e r ’ s
+account. Steam’s Family Library Sharing program allows
+a user to share the contents of their account with other
+users,butitisn’tclearyethowlibrariescouldtakeadvan-
+tagetoSteam’scapabilitiesandservices.
+Notablyomittedfrommuchofthisdiscussionofvideo
+games in libraries are mobile games, defined here as
+gamesdesignedforplayonmobiledevicessuchassmart-
+phonesandtablets.AsCrossetal.( 2015)pointout,these
+gamesaredirectlydownloadedtoadevicefromeitherthe
+publisher or a third party vendor, and “[t]he ecosystem
+aroundmobilegamesdoesnotseemamenabletoarchiv-
+inganddistributinggamesthroughthelibrary.”
+Assessment and future directions
+As games and gaming technologies have been integrated
+into classrooms and labs, the use of video games and
+gaming programs are on the rise in academic libraries.
+Brown (2014) points out, though, that “[i]f gaming is
+goingtocontinuetogrow ,however ,implementationmust
+be accompanied with equal attention devoted to assess-
+mentandmeasurementinordertounderstandtheimpact
+games are having on library spaces.” Assessment can
+encompass a variety of factors including, but not limited
+to, the ways in which video games and related materials
+arebeingused,theinformationneedsofgamingstudents
+anduserbehavior,bestpractices,andmore.
+In his review of the literature related to video games
+and assessment, Brown (2014) identifies four broad per-
+spectives on the assessment of video games and gaming:
+program-centric,event-centric,game-centric,andplayer-
+centric. The assessment studies featured in Brown’s liter-
+aturereviewseektoansweravarietyofquestionsregard-
+i n gt h eu s eo ft h ec o l l e c t i o n s ,t h e i ri m p a c to nu s e r s ,a n d
+theinformationliteracyskillsofgamers.However,Brown
+goes on to say that the “current assessment tools are not
+capturing the learning associated with gaming in ways
+that could be more compelling to stakeholders, trustees,
+andothermembersofthepublic.”Moreworkisrequired
+to determine the ways in which library video game col-
+lections and services are actually impacting the learning
+environmentatacademicinstitutions.
+According toGame Career Guideonline, more than
+400 institutions currently offer either certificates or
+degrees in video game-related education (UBM Tech,
+2015). Up till now, though, little research has been done
+intotheinformation-seekingbehaviorofstudentsinaca-
+demic video game-related programs. A 2014 study at the
+Savannah College of Art and Design (SCAD) took a step
+toward understanding how game students seek informa-
+tion (Miller,2014). However, the study at SCAD was a
+small-scale, focus group-style study of only 11 students.
+More comprehensive, large-scale research is needed to
+better understand and generalize both the needs and
+behaviors of students in this field of study, as well as how
+librariescanbestmeetthoseneeds.
+The acquisition and circulation of video games and
+the associated equipment create a number of chal-
+lenges for libraries. There are issues related to collection
+development,acquisition,cataloging,andspacemanage-
+ment. Further complicating the video game landscape
+for libraries are PC games and online gaming, such as
+MMOs.Aslibrarycollectionsexpandtoencompassgam-
+ing related materials and library spaces adapt to accom-
+modate gaming labs and equipment, continued assess-
+mentofourspaces,ourusers,andourservicesisrequired
+todeterminethewaysthesematerialsandservicesimpact
+thelearningen vir o nmen t.
+References
+Bishoff, C., Farrell, S. L., & Neeser, A. E. (2015). Outreach,
+collaboration, collegiality: Evolving approaches to library
+videogameservices. JournalofLibraryInnovation ,6(1),92–
+109.
+Brown, R.T. (2014). A literature review of how videogames are
+assessedinlibraryandinformationscienceandbeyond. The
+Journal of Academic Librarianship,40,447–451.
+Cross,E.,Mould,D.,&Smith,R.(2015).Theproteanchallenge
+of game collections at academic libraries.New Review of
+AcademicLibrarianship,21(2),129–145.
+
+46 THEBALANCEPOINT
+DeGroat,G.(2015).AhistoryofvideogamecataloginginU.S.
+libraries.Cataloging & Classification Quarterly,53(2), 135–
+156.
+Emmens, C. A. (1982). The circulation of video games.School
+Library Journal, 29(3),45.
+Kane, D., Soehner, C., & Wei, W. (2007). Building a collection
+of video games in support of a newly created degree pro-
+gram at the University of California, Santa Cruz.Science &
+Technology Libraries,27(4),77–87.
+Laskowski, M., & Ward, D. (2009). Building next generation
+videogamecollectionsinacademiclibraries. JournalofAca-
+demicLibrarianship,35(3),267–273.
+Miller, O. (2014). Collecting library resources for video game
+design students: An information behavior study.Art Doc-
+umentation: Journal of the Art Libraries Society of North
+America,33(1),129–146.
+Nicholson, S. (2013). Playing in the past: A history of games,
+toys,andpuzzlesinNorthAmericanlibraries. LibraryQuar-
+terly, 83(4),341–361.
+Pilachowski, D. (2010, February ). Yes, video games in the
+library. Williams College Libraries News.R e t r i e v e df r o m
+http://library.williams.edu/news/294/
+Robson,D.D.,&Durkee,P.(2012).Newdirectionsforacademic
+videogamecollections:Strategiesforacquiring,supporting,
+andmanagingonlinematerials. JournalofAcademicLibrar-
+ianship,38(2),79–84.
+Tappeiner, E., & Lyons, C. (2008). Selection criteria for aca-
+demic video game collections.Collection Building, 27(3),
+121–125.
+UBM Tech. (2015). Game career guide .R e t r i e v e df r o m
+http://www.gamecareerguide.com/schools/
+University of California Santa Cruz University Library. (2015).
+Video games .R e t r i e v e df r o mhttp://library.ucsc.edu/
+collections/video-games
+University of Illinois at Urbana–Champaign—University
+Library. (2015). UIUC gaming initiative—about the col-
+lection.R e t r i e v e df r o mhttp://www.library.illinois.edu/
+gaming/about.html

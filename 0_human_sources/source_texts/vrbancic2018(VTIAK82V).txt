@@ -1,0 +1,447 @@
+College & Undergraduate Libraries
+ISSN: 1069-1316 (Print) 1545-2530 (Online) Journal homepage: www.tandfonline.com/journals/wcul20
+High-touch, low-tech: Investigating the value of
+an in-person library orientation game
+Emilie K. Vrbancic & Suzanne L. Byerley
+To cite this article: Emilie K. Vrbancic & Suzanne L. Byerley (2018) High-touch, low-tech:
+Investigating the value of an in-person library orientation game, College & Undergraduate
+Libraries, 25:1, 39-51, DOI: 10.1080/10691316.2017.1318429
+To link to this article:  https://doi.org/10.1080/10691316.2017.1318429
+Published online: 10 May 2017.
+Submit your article to this journal 
+Article views: 648
+View related articles 
+View Crossmark data
+Citing articles: 2 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wcul20
+
+COLLEGE&UNDERGRADUATELIBRARIES
+,VOL.,NO.,–
+https://doi.org/./..
+High-touch, low-tech: Investigating the value of an
+in-person library orientation game
+EmilieK.Vrbancic a andSuzanneL.Byerley b
+aUniversityofWashingtonLibraries,Universityof Washington,Seattle,Washington,USA; bKraemer
+FamilyLibrary,UniversityofColoradoColoradoSprings,ColoradoSprings,Colorado,USA
+ARTICLE HISTORY
+ReceivedAugust
+RevisedMarch
+AcceptedApril
+KEYWORDS
+Academiclibraries;ﬁrst-year
+students;information
+literacy;libraryorientation
+ABSTRACT
+Since 2011, the Kraemer Family Library at the University of Col-
+orado Colorado Springs (UCCS) has offered Scrabble Scram-
+ble, an in-person, student-centered library orientation game, to
+incoming first-year students. This article describes our journey
+of developing, assessing, and refining Scrabble Scramble, which
+focuses on introducing first-year students to the basic services
+andresourcesofanacademiclibrary.Throughanalysisofstudent
+andlibrarystafffeedbacksurveyresults,thisarticlereflectsonthe
+valueofofferingastudent-centered,impactful,andpersonalori-
+entation in an environment of rising student enrollment, steady
+staffnumbers,andatrendtomoveorientationactivitiesonline.
+Introduction
+Engagingstudentsintraditional,in-personlibraryorientationshasbeenastandard
+in library instruction. Additionally, developing student learning opportunities that
+aresimultaneouslyinformativeandfunforstudentsandrespectfuloflibrarystaff’s
+timepresentsachallengeformanyacademiclibraries.TheKraemerFamilyLibrary
+attheUniversityofColoradoColoradoSprings(UCCS)hasofferedincomingfirst-
+year students the opportunity to participate in Scrabble Scramble, an in-person
+library orientation game, since 2011. This article describes our journey of devel-
+oping, assessing, and refining a library orientation game focused on introducing
+incoming first-year students to the basic services and resources of an academic
+library. Based on student and staff feedback gathered through two online surveys,
+we reflect on the value of offering a student-centered, impactful, and personal ori-
+entation in an environment in which both student-to-staff ratios and inclinations
+toconductonlineorientationactivitiesareincreasing.
+UCCS is a regional baccalaureate university with a full-time enrollment (FTE)
+of11,299students.FormanyyearsUCCShasofferedanoptionalfirst-yearstudent
+seminar course that has had strong enrollment. In 2014 the course became a core
+CONTACT EmilieK.Vrbancic vrbancic@uw.edu UniversityofWashingtonLibraries, Box,Seattle,WA
+.
+Colorversionsofoneormoreoftheﬁguresinthearticlecanbefoundonlineat www.tandfonline.com/WCUL.
+PublishedwithlicensebyTaylor&Francis ©EmilieK.VrbancicandSuzanneL.Byerley
+
+40 E.K.VRBANCICANDS.L.BYERLEY
+requirementfortheuniversity’sgeneral educationprogramcalledtheCompassCur-
+riculum,anditwassubsequentlyrenamedtheGatewayProgramSeminar(GPS).All
+entering first-year students and transfer students who enroll at the university with
+fewer than thirty college credit hours must successfully complete the three-credit
+course. The library has always offered a variety of instructional activities that are
+adaptedtomeettheneedsofeachtopic-basedseminarsection.Asmallpercentage
+of seminars typically have asked for in-class instruction sessions that are tailored
+to a research assignment, but most instructional activities take place during Start-
+UpDays(SUDs).SUDsareanintensetwo-dayorientationforGPSstudentsduring
+which they learn about campus technologies, resources, and services and begin to
+discover what it takes to succeed in college. Library participation during SUDs has
+included everything from tours, fifteen-minute introductions to the library (con-
+ducted in a classroom), library website treasure hunts, and self-guided scavenger
+hunts. The downside to this smorgasbord approach is the difficulty in linking each
+activity to a set of common learning outcomes that can be assessed at a program-
+maticlevel.
+ThelibrarysupportsacademicprogramsatUCCSbyoffering arobustinforma-
+tion literacy program that is predicated upon a progression of information literacy
+skills,dispositions,andcriticalthinkingabilitiesthatideallytakerootintheGateway
+ProgramSeminar.Overtimeitbecameincreasinglyclearthatthelibraryneededto
+d e v e l o po n ee v e n td u r i n gS U D st h a tw o u l db eb a s e do nas e to fa s s e s s a b l el e a r n -
+ingoutcomes.In2011thelibraryintroducedScrabbleScramble,asingularstudent-
+centeredactivitythatwouldwelcomefirst-yearstudentsandraisetheirawarenessof
+library services and resources. Scrabble Scramble has since become a foundational
+partofthelibrary’sinformationliteracyprogram.
+Literature review
+Areviewoftheliteraturesuggeststhatthereisnoone-size-fitsallapproachtolibrary
+orientation. Library orientations take many forms, including guided tours; self-
+directed learning activities such as scavenger hunts, treasure hunts, mystery tours;
+and online games and tutorials (Oling and Mach2002), and they are driven by a
+variety of pedagogical strategies. Game-based learning is an increasingly popular
+pedagogy that serves as a foundation for a variety of library instruction and ori-
+entation activities in academic libraries (Smale2011). Games offer students a way
+to solve problems either alone or in a group, promote active learning, or encourage
+discoveryinarelaxedandfunenvironment(Smale 2011).Manyvariationsofgame-
+based learning in library instruction fall into the digital realm; however nondigital
+gamessuchastreasurehunts,quizgames,boardgames,andcardgamesareallstill
+viable means of getting students actively involved in library instruction. For exam-
+ple, librarians at Queensborough Community College developed a treasure hunt
+to replace a traditional library tour embedded in a required college introduction
+course(MarcusandBeck 2003).Thegame-basedapproachnotonlyincreasedstu-
+dents’scoresonashorttestadministeredaftertheorientation,butitalsobolstered
+
+COLLEGE&UNDERGRADUATELIBRARIES 41
+studentparticipationandmotivationinanactivitynotdirectlytiedtoanassignment
+or grade (Marcus and Beck2003).
+Othervitalconsiderationsincreatingandsustaininglibraryorientationsarestaff
+timeandinvolvement.Tothatend,manylibrarieshaveadoptedorientationmodels
+that require less staff involvement, such as self-directed tours or online tutorials.
+Smith and Baker (2011) describe the need to introduce an increasing number of
+students to the library, without increases to the library staff size. They created two
+self-guidedtours:GetaClue,anin-persontourwiththegoalofintroducingstudents
+to the library building, and LibraryCraft, an online tutorial introducing students
+t ot h el i b r a r yw e b s i t e .B o t ht o u r sw e r ed e e m e de ff e c t i v ei ne n g a g i n gs t u d e n t si na
+meaningfullearningexperiencewiththeaddedgoalofhaving“minimalimpacton
+a small and busy staff … ” (639). Similarly, Sciammarella and Fernandez (2007)
+reported that the move to a “back to basics” self-guided tour involved little contact
+withlibrarystaffandprovidedforafoundationalandfunlibraryexperience.
+It is understandable that a self-directed orientation would appeal to busy and
+often overworked library staff. However, the creators of Scrabble Scramble were
+adamant that contact with staff during the game remain intact in order to pro-
+vide students a way to discover a friendly and welcoming environment at the
+library. Academic librarians recognize that the transition from high school to uni-
+versity is often accompanied by anxiety about using the library and doing college-
+level research (Head2013). According to the Project Information Literacy 2013
+study, students identified librarians as a resource for help in completing college-
+level research and writing (Head2013). Bostick’s Library Anxiety Scale identi-
+fies five dimensions of library anxiety includingbarriers with staff, affective bar-
+riers, comfort with the library, knowledge of the library,a n dmechanical barriers
+(Onwuegbuzie,Jaio,and Bostick 2004). In a study comparing library anxietylevels
+instudentsparticipatinginlibrarian-ledandcomputer-basedbibliographicinstruc-
+tion, Van Scoyoc (2003) found that students who participated in librarian-led bib-
+liographicinstructionshowedsignificantlylessoveralllibraryanxietycomparedto
+studentswhoparticipatedincomputer-basedtutorialsorwhodidnotparticipatein
+anybibliographicinstruction.Specifically,itwasconcludedthat“studentswhopar-
+ticipatedinlibrarian-ledbibliographicins tructionreportedsignificantlyfewerbar-
+rierswithlibraryanxietycomparedtothosestudentswhocompletedthecomputer-
+based tutorial” (Van Scoyoc2003, 337). These findings suggest that contact with
+librarystaffisanessentialpartofintroducingstudentstothelibraryandthatitcre-
+a tesafo unda tio no nwhichstuden tsfeelco mfo rtabletoseekhel pinthefu tur e.
+Game development
+ScrabbleScrambleusestheincentiveofgaming,candy,andprizestomotivatestu-
+dentstoactivelyengageintheirintroductiontobasiclibraryservicesandresources.
+Smallgroupsofthreetofivestudentsvisitsevenstationsthroughoutthelibrary.At
+eachstation,librarystaffinformstudentsaboutaspecificlibraryserviceorresource,
+ask them a question on their game card to assess their understanding/knowledge
+
+42 E.K.VRBANCICANDS.L.BYERLEY
+acquisition, and give them a Scrabble tile to play a word on one of three Scrabble
+boards.ThesignaturefeatureofScrabbleScrambleisthatitis“hi-touch,low-tech.”
+As students play the game, they meet the library staff. The “high-touch” feature is
+effectiveinachievingthegoalsandoutcomesofthegame.
+ThemaingoalsofScrabbleScrambleareto:
+r createawelcominglibraryenvironmentthatwillreducestudents’anxietywhen
+they are confronted with their first research-basedassignment;
+r exposestudentstothevastarrayofresourcesthelibrarymaintains;
+r raise awareness of the library as a spacefor individual and collaborative study
+anddiscovery.
+W henstuden tsco m pletethegametheywillbeableto:
+r recognizethatthelibraryisstudentcenteredandcustomerserviceoriented;
+r identifymajorservicepointsinthelibrary;
+r seekresearchassistancebothwithinandfromoutsidethelibrary;
+r locateandaccessthelibrarycataloganddatabasesthroughthelibrarywebsite,
+and
+r identifyquietstudyareas,collaborativeworkspaces,andgroupstudyrooms.
+PreparingforScrabbleScramblerequiresagreatdealofplanningandcoordina-
+tion on the part of library faculty and staff as well as GPS faculty. Popularity of the
+gameandincreasingfreshmanenrollmentattheuniversityhaveobligedthelibrary
+toaddmore gametimes eachyear.In2011, only sixsessions wereoffered.In 2015,
+sixteensessionswerescheduled.GPSsectionshaveenrollmentcapsofthirty,forty-
+five, and sixty students. For sections with sixty students, the game takes approxi-
+matelyforty-fiveminutestocomplete.Ifschedulingpermits,twosectionswiththirty
+studentsarepairedtogether.
+FromastaffperspectiveScrabbleScramblehasseveralchallenges.Firstandfore-
+most, the game is very labor intensive, and most employees must allocate two full
+work days to it. At the end of spring semester, the GPS coordinator sends a “save
+thedate”e-mailtoalllibraryemployeestoholdtheThursdayandFridaybeforefall
+semester begins to participate in the game. The library remains open as usual dur-
+ing SUDs, and student assistants are largely responsible for conducting daily tasks
+at the Circulation, Research Assistance, and Computer Assistance Desks. Second,
+facilitatingScrabbleScrambleandinteractingwithover500studentsintwodaysis
+intense. There is little time to relax between each game session, aside from lunch,
+a n da tth een do feac hda yth es ta ffi sexh a usted.Freshmanenrollmenthastrended
+upwardforthepastfouryears,taxingtheresourcesthatlibraryfacultyandstaffhave
+to make the in-person game possible. The library has attempted to provide for the
+g r o w i n gn u m b e ro fe n t e r i n gs t u d e n t sb yo p e n i n gag r e a t e rn u m b e ro ft i m e s l o t st o
+seminars.Thelibraryreceivedtwonewlibrarianpositionsin2014,but,despitethese
+changes and additions, it is not possible to offer enough timeslots to accommodate
+theever-increasingnumberofGPSseminarsofferedeachfallterm.
+GPSfacultyarerequiredtoreserveagametimefortheirseminaraftertheScrab-
+ble Scramble schedule is advertised at the GPS faculty retreat in May. Faculty, or
+theirJuniorTeachingAssistants(JTAs),areresponsibleforgettingtheirstudentsto
+the library ten minutes prior to the start of the game and escorting them out of the
+
+COLLEGE&UNDERGRADUATELIBRARIES 43
+Figure. StudentsattheScrabbleScrambleStartStationwheretheyreceiveinstructionstoplaythe
+game.
+libraryuponitscompletion.Uponarrivalstudentsareaskedtodivideintogroupsof
+threetofiveandlineupbehindsevenstartingplates(see Figure1).Alibrarianini-
+tiates the game with the first seven groups, giving each a game card and a map that
+indicatesthelocationofeachstation.Eachmapdelineatesadifferentroutethrough
+the stations, and all groups are required to follow their route in order to prevent
+bottlenecks at the stations. After the librarian releases the first seven groups, the
+remaininggroupsstepuptothestartingplates;theprocessisrepeatedtwoorthree
+timesdependingonthesizeoftheseminargroup.
+Thesevenstationsincludethelibrary’sservicepoints(CirculationDesk,Research
+Assistance,andComputerAssistanceDesk)andfourotherstationswherestudents
+learnaboutthelibrarycatalog,articledatabases,groupandindividualstudyspaces,
+and library policies. Librarians intentionally position the stations on both levels of
+thelibrarytoexposestudentstothelayoutofthebuilding.
+Two facilitators are present at each station to move groups through the stations
+asquicklyaspossible.Eachfacilitatorusesascripttoexplaintheserviceorresource
+tothestudentsandthenposesaquestionorataskthateachgroupmustansweror
+completeinordertoreceiveaScrabblelettertileandproceedtothenextstation(see
+Figure2).Oncestudentsvisiteachofthesevenstationsandreceivealettertile,they
+mo veo ntotheScrabblesta tio n.
+LibrariansandstudentworkersfacilitatetheScrabblestation,whichisdecorated
+with balloons to create a festive atmosphere. Several bowls of candy and healthy
+snacks are placed around the area for the students to enjoy. Each student group is
+directedtoaScrabblegameboardwheretheyhavefiveminutestocreateandplacea
+wordusingtheseventilestheyhavecollected.Thefacilitatorscountupthenumber
+
+44 E.K.VRBANCICANDS.L.BYERLEY
+Figure .Students at the Reference Desk Station where they learn several ways to obtain research
+assistanceatthelibrary.
+of points in each word, and the group with the highest scoring word is the winner
+of the game (seeFigure 3). Each student in the winning group receives a few small
+prizesthatincludegiftswiththelibrarylogosuchasbags,highlighters,flashdrives,
+andscreencleaners.
+Figure. AstudentgroupplayingawordattheScrabbleStation.
+
+COLLEGE&UNDERGRADUATELIBRARIES 45
+Methodology
+ForthefirstthreeyearsofScrabbleScramble,studentswereinvitedtofilloutapaper
+feedbackformcontainingthreequestionsjustafterplayingthegame.Theresponse
+wasoverwhelminglypositiveeachyear.Almost100percentofthestudentsenjoyed
+thegameandrecommendedthatweofferittonewfirst-yearstudentsthefollowing
+year.Inordertobetterassessthestudentexperience,librariansdevelopedanonline
+feedback surveythrough Survey Monkey in 2014 to gather more detailed feedback
+fromstudents.TheGPSLibraryCoordinatorsentthesurveylinktoGPSinstructors
+who then encouraged their students to complete it. Students completed the survey
+betweenoneandthreeweeksafterplayingthegame.
+In January of 2015, the GPS Library Coordinator sought the opinions of library
+employeeswhohadparticipatedinScrabbleScrambletolearnifthegamewasworth
+the investment of time taken away from their regular duties. A survey was devel-
+opedinSurveyMonkey,andalinktothesurveywassentthroughe-mail.Answers
+werekeptanonymous,andparticipantswerenotaskedtoidentifywhethertheywere
+libraryfacultyorstaff.Thirteenoutoftwentyeligiblestaffmembersresponded.Two
+r e s p o n d e n t sr e p o r t e dh a v i n gf a c i l i t a t e dt h eg a m eo n c eo rt w i c e ;n i n et h r e et of o u r
+times,andtwodidnotanswerthequestion.Respondentswereinvitedtocomment
+onthebenefitsandchallengesofthegamebothforthestudentsandthemselves.The
+results were highly informative and have led to some major changes in the organi-
+zation of the game.
+Results
+Studentfeedback
+Ofthe503studentswhoparticipatedinScrabbleScramblethatyear,146completed
+the online survey. Of the 146 respondents, 88.36 percent enjoyed playing Scrabble
+Scramble,and94.52percentrecommendedthatthegamebeofferedtofirst-yearstu-
+den tsthefollo wingyear .Astrongma jorityofstuden tsagreedtha tScrabbleScram-
+bletaughtthemhowtoobtainresearchassistance,utilizecirculationservices,access
+thelibrarycatalogandarticledatabases,andaccesselectronicservicesandmaterials
+remotely (seeFigure4).
+Most students agreed that they found the library staff to be welcoming and
+friendly and that they would feel comfortable asking for assistance with their
+researchneedsandcouldlocateservicepointsinthelibrary(see Figure5).
+Thestudentfeedbacksurveyalsoincludedtwoopen-endedquestionsthatinvited
+students to describe their initial impressions of the library. During our analysis of
+the responses, some primary themes emerged: Students seemed impressed by the
+library staff, the size of the library, and the number of available resources housed
+withinit.Onestudentstated,“MyinitialimpressionofLibrarywasthatithasawide
+varietyofresourcestouse!ThestaffwasveryfriendlyandIfeltverywelcomedand
+comfortable.”Anotherstudentcommented,“Itwashuge.Butitappearedtohavean
+
+46 E.K.VRBANCICANDS.L.BYERLEY
+Figure .“During ScrabbleScrambleIlearnedhowto … ˮ:AnswersbasedonaLikert scalefrom
+(strongly disagree)to( strongly agree).
+enormous amount of resources and help for anything you could possibly need.
+Everyone who worked there seemed friendly and ready to help.” The comments
+aboutthephysicalsizeofthelibraryandthequantityofresourcessupportsProject
+InformationLiteracy’sfindingsthatcollegeanduniversitylibrariesoftenhaveupto
+n i n et i m e sa sm a n yp r i n tr e s o u r c e sa n dn i n e t e e nt i m e sa sm a n yo n l i n ed a t a b a s e s
+than high school libraries and media centers (Head2013). The comments also
+underscore our students’ positive impression of Scrabble Scramble, which was
+Figure .“After participating in Scrabble Scramble, I …ˮ: Answers based on a Likert scale from 
+(strongly disagree)to( strongly agree).
+
+COLLEGE&UNDERGRADUATELIBRARIES 47
+Figure. StaﬀopinionsaboutthevalueofScrabbleScrambleforstudentsandthemselves.Answers
+basedonaLikertscalefrom( strongly disagree)to( strongly agree).
+designed to create awareness about the wealth of resources and services available
+andtoreduceanxietyaboutusingthem.
+Stafffeedback
+Elevenstaffagreedthattheyenjoyedinteractingwithenteringstudentsandfeltsat-
+isfied that their participation eased student anxiety about the library. All thirteen
+respondents believed that most students receive a positive first impression of the
+library and gain an awareness of the library as place. Most agreed that students
+were receiving only “need to know” information about services and resources dur-
+ingScrabbleScramble(see Figure6).
+Staff were asked to respond to two statements:T h eg a m et a k e st o om u c ht i m e
+away from my work activitiesandThe game is a pleasant and fun diversion from my
+workactivities.Notsurprisingly,staffwhoagreedthatthegametooktoomuchtime
+away from work activities (seeFigure 7), disagreed that the game was a fun and
+pleasant diversion from their usual activities (seeFigure 8). Conversely, staff who
+disagreedthatthegametooktoomuchtimeawayforworkactivities(see Figure7),
+believed that the game was a fun and pleasant diversion from their usual activities
+(seeFigure8).
+Staff were encouraged to comment on their responses to the statements in
+Figures 7and8, and the responses revealed some very mixed feelings. Some com-
+m e n t sr e fl e c t e ds t a ffb u r n o u t ,a sd e m o n s t r a t e db ys t a t e m e n t ss u c ha s“ Ig e tt i r e d
+afteralongdayofScrabbleScramble”;“it’smorestressfulthanpleasantandfun”;“it
+startsoutfunandendsupbeingexhausting.”However,thesecommentswerecoun-
+t e r e db yo t h e r ss u c ha s“i t ’ sag oodt i r e d ” ;“ Id obe l i ev ei t ’ sag r e a tw a yt oi n t r od u c e
+students to the library”; and “the value is worth it.” Perhaps most informative was
+theopinionthat“wefocusonkeepingfreshmenmotivatedthroughtheactivity,but
+itwouldn’thurttodothesameforlibraryemployees.”
+
+48 E.K.VRBANCICANDS.L.BYERLEY
+Figure. “ScrabbleScrambletakestoomuchtimeawayfrommyworkactivities.”Answersbasedon
+aLikertscalefrom( strongly disagree)to( strongly agree).
+In another open-comments question, staff were invited to share their thoughts
+about why Scrabble Scramble is unique or special. One respondent thought the
+game was “more active and interactive than most library introduction sessions”;
+another said that “it … reduce[s] any fears they [students] may have about using
+the Library,” and a third thought that “interaction with students is more per-
+sonal.” Perhaps the answer that best summed up the uniqueness of the game
+was “the introduction to the library for our incoming students … gives them a
+great first impression of the library, and … it helps familiarize them with the
+Figure. “ScrabbleScrambleisapleasantandfundiversionfrommyusualactivities.”Answersbased
+onaLikertscalefrom( strongly disagree)to( strongly agree).
+
+COLLEGE&UNDERGRADUATELIBRARIES 49
+library staff so that hopefully they will be more comfortable approaching us with
+questions.”
+Finallystaffwereaskediftheythoughtthereturnoninvestmentforstudentswas
+greater than the time lost in daily work productivity. Eleven respondents said yes,
+onepersonwasnotsure,andonlyonepersonsaidno.
+When asked how Scrabble Scramble could be improved, four staff members
+t h o u g h tt h eg a m ew a sw e l lo r g a n i z e da l r e a d y .O t h e r sm a d eaf e wr e c o m m e n d a -
+tions including rotating station assignments, reducing bottlenecks at each station,
+rethinking the stations to make sure they are all necessary, and ensuring that sec-
+tionleadersknowwheretomeettheirstudentsattheendofthegame.Perhapsmost
+importantwerethecommentsdirectedatincreasingstaffmorale.Tworespondents
+reportedthat“weneedsafeguardstopreventstafffatigue—morepizza,moretreats
+for staff might help” and “providing lunch and snacks for the staff as a way to show
+appreciationforalltheeffortputintothegame.”
+Discussion
+Oneofthemostpressingissuessurroundin gScrabbleScrambleisthesustainability
+oftheevent,bothintermsofstafftimeandenergyandinincreasingstudentenroll-
+ment.Afterreportingthestudentandstaffsurveyresultsatastaffmeeting,adiscus-
+sionensuedaboutdiscontinuingtheeventandfocusingourattentiononother,more
+scalable activities. In the end, however, the overwhelmingly positive student feed-
+backrevealedthevalueofhavingaface-to-face,interactiveorientationforincoming
+first-year students. With all the feedback in mind, we made several changes to the
+gameoverthecourseoftwosemesters.
+The GPS Coordinator increased the number of sessions offered during two full
+days of play but also reduced the number of stations from seven to six so the game
+could be completed in less time. To combat staff burnout and exhaustion, several
+staff members were scheduled as backup facilitators who would work at a station
+during four events each day, thereby allowing everyone some extra time to attend
+toregularworkduties.Libraryadministrationalsoagreedtofundlunchandsnacks
+on bothdaysin ordertobooststaff moraleandenergy.
+Staff feedback revealed a need for better communication in the planning stages
+of the game. The GPS Library Coordinator met individually with all station facil-
+itators to hear any concerns or suggestions for improvements. In many instances,
+changes to the script were needed due to changes in services, resources, or library
+spaces.Forexample,aftercompletingalargeweedingprojectoftheboundperiod-
+icals,thespacewasconvertedintoastudent-centeredcollaborativestudyarea.This
+area,whichquicklybecameapopularspacewithstudents,hadyettobeincludedin
+any of the stations’ scripts. A review of the script for the locations station revealed
+thataportionoftheinformationwaseitheroutofdateorwascoveredatadifferent
+station. The coordinator worked with the station facilitators to update the infor-
+mation and provide more focus on study spaces, including the collaborative area,
+study rooms, and the quiet study zone. The revised script also highlighted a new
+
+50 E.K.VRBANCICANDS.L.BYERLEY
+onlinereservationsystemforthegroupstudyrooms.Thecoordinatormetwithall
+facilitators to discussstrategiesfor improving studentengagementandfor mitigat-
+ingstudentconfusionwithrespecttonavigatingthebuilding.Overall,theincreased
+communicationresultedinsmoother,moreenjoyablegamefacilitation.
+Scalability has always been an issue for this event, resulting from increased stu-
+dent enrollment over the last five years. After making changes to allow more ses-
+sionsduringthetwoSUDs,approximately40percentofincomingfirst-yearstudents
+played Scrabble Scramble in fall 2015. While this is an impressive feat, considering
+thehumblestartofthegamefiveyearsago,itisimperativethatallfirst-yearstudents
+areawareoftheavailablelibraryservicesandresources.Becauseofthelimitedtime
+f r a m ei nw h i c ht h eg a m ec a nb ep l a y e d ,i ti si m p o s s i b l et oo ff e ri tt oa l lG P Ss e c -
+tions. Additionally, as information literacy is an outcome for the GPS program, we
+must offer other instructional opportunities so that all GPS sections can integrate
+informationliteracyintotheircurriculum.
+To scale instruction and meet the needs of the program, the GPS Library Coor-
+dinator created an online tutorial mirroring the goals and outcomes of Scrabble
+Scramble.ThetutorialwasbuiltusingGuideontheSidesoftware,afree,opensource
+program developed by the University of Arizona Libraries. The tutorial allows stu-
+dentstointeractwiththelibrary’swebsite,catalog,andonlinedatabasesinrealtime
+while being guided through different tasks. The online tutorial lacks the signature
+“high-touch,low-tech”componentofthegame,butitisanessentialtoolforreach-
+ing the majority of our GPS students. The tutorial was also implemented due to an
+institutional push to offer fully online undergraduate degree programs. However
+marriedthelibrarystaffistoofferingaface-to-faceorientation,wemustrecognize
+thedownsidestoofferingsuchanexclusiveeventasthecornerstoneofourinstruc-
+tional program for GPS. As we move forward, we will continue to offer Scrabble
+Scramble, but we will, at the same time, be developing and marketing a variety of
+instructionalopportunitiestoallGPSsectionsinanefforttointegrateinformation
+literacyintoeachone.
+Conclusion
+Thejourneyoffindingtheperfectinstructionalactivityforourincomingfirst-year
+studentshasendedintherealizationthatourinstructionalactivitiesneedtodiver-
+sifyasourstudentpopulationgrows.ScrabbleScrambleisaunique,engaging,and
+active game that allows us to connect with our students on a more personal level
+at the very start of their college careers.Even though questions still linger about
+the value of staff time and game scalability, comments from the staff survey clearly
+demonstrate that library staff recognize the unique value of Scrabble Scramble and
+areunwillingtodiscontinueofferingsuchanimpactfulactivity.Acknowledgingthat
+ScrabbleScramblewillonlyreachaportionofincomingstudentsbutalsorecogniz-
+ingthatthepersonalconnectionsmadethroughthegamemayleadtomoremean-
+ingfulinteractionslateroninstudents’careersisanimportantoutcomeoftheeval-
+uationofand changestoScrabbleScramble.
+
+COLLEGE&UNDERGRADUATELIBRARIES 51
+References
+Head, Alison J. 2013. “Learning the Ropes: How Freshmen Conduct Course
+Research Once They Enter College.” Project Information Literacy Research Report
+http://projectinfolit.org/images/pdfs/pil_2013_freshmenstudy_fullreport.pdf.
+Marcus,Sandra,andSheilaBeck.2003.“ALibraryAdventure:ComparingaTreasureHuntwith
+aTraditionalFreshmanOrientationTour.” College and Research Libraries64(1):23–44.
+Oling, Lori, and Michelle Mach. 2002. “Tour Trends in Academic ARL Libraries.”College &
+Research Libraries63(1):13–23.
+Onwuegbuzie, Anthony J., Qun G. Jiao, and Sharon L. Bostick. 2004.Library Anxiety: Theory,
+Research,andApplications .Lanham,MD:ScarecrowPress.
+Sciammarella, Susan, and Maria Isabel Fernandes. 2007. “Getting Back to Basics: A Student
+LibraryOrientationTour.” Community&JuniorCollegeLibraries 14(2):89–101.
+Smale,MauraA.2011.“LearningthroughQuestionsandContests:GamesinInformationLiter-
+acyInstruction.” Library Innovation2(2):36–55.
+Smith, Anna-Lise, and Lesli Baker. 2011. “Getting a Clue: Creating Student Detectives and
+DragonSlayersinYourLibrary.” ReferenceServicesReview 39(4):628–42.
+Van Scoyoc, Anna M. 2003. “Reducing Library Anxiety in First-year Students: The Impact of
+Computer-Assisted Instruction and Bibliographic Instruction.”Reference & User Services
+Quarterly42(4):329–41.

@@ -1,0 +1,347 @@
+Games in ICT Policy Education: Engaging 
+Students and Promoting Critical Thinking 
+Meghan L. Dowell 
+School of Information Science, University of Kentucky, Lexington, Kentucky, United States 
+This article explores the use of games to enhance student engagement and understanding in 
+a course on information and communication technology (ICT) policy. ICT policies can often 
+seem abstract to undergraduate students. In response, games oﬀer an integrated way to ap- 
+proach technical and physical complexities alongside social and political dynamics. The course 
+incorporated two games: Moderator Mayhem , a single-player online game simulating content 
+moderation, and CIA: Collect It All , a tabletop card game about information warfare. While 
+acknowledging the limitations of games, such as their potential for oversimpliﬁcation, I argue 
+that they can signiﬁcantly enhance student engagement, promote critical thinking, and foster a 
+more comprehensive understanding of complex policy-related issues. Games present promising 
+resources for teaching how and why policy rules and regulations shape actors’ behaviors and 
+strategic interactions. 
+Keywords: digital literacy, games, information policy, students 
+During the first semester teaching a 200-level course on information and commu- 
+nication technology (ICT) policy, I noticed that students had a difficult time connecting 
+the laws and policies surrounding ICTs to their everyday lives and hands-on technology 
+use. Such policies can seem abstract to undergraduate students, who have not had much 
+direct exposure to them. This challenge led me to explore alternative teaching methods, 
+particularly games, which bridge the gap between abstract policy and students’ real-world 
+experiences. 
+Much of the literature around using games to teach policy is beyond the field of library 
+and information science (LIS). However, the use of games in LIS is not new and has in fact 
+become incredibly popular. Elkins and Hollister’s (2020) survey of LIS educators about the 
+integration of games and gaming into their curricula found that over 58% of LIS educators 
+had incorporated gaming content in the classroom. Policy games and simulations originated 
+outside the classroom, often developed in think tanks during policy drafting and evaluation. 
+However, transferring them into educational settings is “useful in helping students learn 
+how and why policy rules shape actors’ behaviors” ( Baldwin & Ahn, 2024 , p. 2). Research 
+indicates that student motivation and interest levels increase over time with hands-on 
+activities ( Malik & Zhu, 2023 ). 
+In this article, I will discuss the benefits and challenges of educating through games 
+in university-level ICT courses. I also illustrate a method for implementing this teaching 
+strategy through a case study that employed two games that reflect major concerns in ICT 
+policy: content moderation and information warfare. I demonstrate that implementing edu- 
+cational games alongside reflective assessments is an effective means of teaching students 
+©AssociationforLibraryandInformationScienceEducation,2026  
+Journal of Education for Library and Information Science 2026 
+Vol. 67, No. 4 DOI: 10.3138/jelis-2025-0028 
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+GamesinICTPolicyEducation 383
+KEY POINTS: 
+r Games can make abstract concepts tangible 
+for students. Information and communi- 
+cation technology (ICT) policies often feel 
+disconnected from students’ everyday lives. 
+Games are a tool to bridge that gap, help- 
+ing students experience the pressures and 
+trade-oﬀs that real policymakers and practi- 
+tioners face rather than only reading about 
+them. 
+r Reﬂection is essential to turning gameplay 
+into genuine learning. Simply playing games 
+is not enough. Structured written reﬂec- 
+tions paired with each game are what push 
+students to connect in-game decisions to 
+broader concepts. 
+the nuances of ICT policies. While 
+recognizing that games may sometimes 
+oversimplify complex issues, I contend 
+that they offer valuable opportunities to 
+increase student engagement, stimulate 
+critical thinking, and deepen understanding 
+of intricate policy matters. Games serve as 
+effective tools for illustrating how policy 
+rules and regulations influence the behavior 
+and strategic decisions of various actors. 
+Literature review 
+The application of games in education is not 
+new, and research has shown that the inte- 
+gration of games increases student engage- 
+ment and motivation in learning ( Othman & 
+Ching, 2024 ). Moreover, in complex topics 
+such as math and engineering, games reinforce theoretical knowledge through practi- 
+cal application, increasing student satisfaction and motivation ( Fuster-Guilló et al., 2019 ; 
+Lantarón et al., 2021 ). Building on these benefits, the application of games in policy edu- 
+cation extends these advantages by addressing not only cognitive engagement but also the 
+multifaceted nature of policymaking. 
+A key strength of using games in policy education lies in their capacity to integrate tech- 
+nical and physical complexities with social and political dynamics. This approach reflects 
+the fact that effective policymaking requires not only understanding the technical aspects 
+of a problem but also navigating the diverse interests and relationships of various actors 
+( Baldwin & Ahn, 2024 ; Mayer, 2009 ). 
+Several game genres and their potential implementations have been explored in pre- 
+vious literature. Simulation games can solidify students’ understanding of basic concepts 
+and provide a foundation for further exploration of how a given policy has worked in 
+practice. Strategic games can promote general learning about complex systems. Board 
+games connected with curriculum content areas can help students develop pro-social and 
+critical-thinking skills and build community ( Mayer, 2009 ). 
+Games encourage the development of useful skills such as digital literacy, problem 
+solving, communication, and critical thinking ( Elkins & Hollister, 2020 ). Reading, analyz- 
+ing, writing, or enacting policies requires understanding complex, nuanced systems. Games 
+simulating these scenarios require students to process a problem or crisis at hand and then 
+react appropriately within policy boundaries. 
+Games have emerged as valuable tools in policy education, offering a departure 
+from traditional lecture-based methods by actively engaging students and promoting 
+deeper understanding. These games can simulate real-world problems and help students 
+grasp core concepts ( Baldwin & Ahn, 2024 ; Elkins & Hollister, 2020 ) and apply suitable 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+384 Dowell
+solutions. Games are especially useful for teaching because they improve students’ cognitive 
+development and help them learn abstract concepts ( Zheng et al., 2024 ). 
+Another potential game for teaching students about platform policy is Trust and Safety 
+Tycoon ( Masnick et al., 2023b ). This is a single player online game in which the player is 
+a new employee who is at first responsible for content moderation but then tasked with 
+creating and running a trust and safety team. The player needs to make decisions that 
+maintain the CEO’s confidence and trust while growing the user base, ad revenue, and team 
+morale. 
+Games could similarly be used for teaching other ICT subjects, such as digital literacies. 
+Bad News ( GUSMASON, 2018 ), for example, allows the player to take on the role of a fake- 
+news distributor. The game illustrates the many ways in which people can be manipulated 
+online while consuming news from the internet. Similarly, Reality Check ( MediaSmarts, 
+2018 ) walks players through how to fact-check information found on common social- 
+media sites, showing them how to use reverse image search and other fact-checking 
+techniques. 
+However, the use of games in policy education is not without limitations. There is an en- 
+during potential for the oversimplification of complex policy issues ( Baldwin & Ahn, 2024 ). 
+Games, by nature, often require a reduction of real-world complexities into manageable, 
+engaging experiences. This simplification can pose a risk if essential nuances and details are 
+lost, leading to an incomplete or even distorted understanding of the reality. 
+Another constraint lies in the difficulties associated with assessing learning outcomes. 
+While anecdotal evidence and participant feedback can highlight the perceived benefits 
+of gaming, systematically measuring the depth and extent of knowledge gained remains 
+a challenge ( Bloomquist, 2015 ; Haug et al., 2011 ). Traditional assessment methods may 
+not adequately capture the multifaceted learning that occurs during play, which includes 
+strategic thinking, collaboration, and adaptation to changing circumstances. Moreover, the 
+effectiveness of policy games relies heavily on the skills and expertise of participants, control 
+teams, and scenario design. A well-designed game with realistic scenarios can create a 
+valuable learning experience, but a poorly executed game may reinforce misconceptions 
+or fail to engage students meaningfully. Despite these limitations, the literature generally 
+supports the integration of games into policy-related education, recognizing their potential 
+for fostering a more comprehensive understanding of complex issues ( Bloomquist, 2015 ; 
+Haug et al., 2011 ; Mayer, 2009 ). 
+Assessment can take several forms. Researchers have suggested the use of pre- and 
+post-game surveys to capture changes in understanding of a policy and observational 
+notetaking during students’ play to track real-time patterns ( Haug et al., 2011 ). Others 
+have recommended assigning structured reflections that encourage students to connect 
+their experiences with theoretical concepts to enhance their understanding of policies and 
+their applications ( Bloomquist, 2015 ). Overall, researchers have found that playing games 
+increases students’ understanding of policies and other complex topics. Allowing students 
+to experience and experiment with these concepts in a social, reflective environment further 
+connects lecture content to game content ( Zheng et al., 2024 ). 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+GamesinICTPolicyEducation 385
+Materials and methods 
+Two games were adapted for use in the lower-level undergraduate ICT course on policy. 
+The course tends to attract enrollment from students majoring in ICT, engineering, and 
+computer science, with a maximum of 30 students per term. The single-player online game 
+was played in the first half of the semester (week 5) during a unit on free speech. The strategic 
+game was played toward the end of the semester (week 14) after students had completed 
+several stakeholder analyses, allowing them to better articulate impact and identify those in 
+power. 
+To help students understand the regulations that dictate their movements on the in- 
+ternet, I introduced two games to my curriculum: Moderator Mayhem ( Masnick et al., 
+2023a ) and CIA: Collect It All , both created by Mike Masnick. These games were chosen 
+partly because of the expertise of their creator. Masnick has been reporting on legal issues 
+surrounding ICTs since 1997, when he founded TechDirt. He continues to be an active 
+participant in the evolution of platforms through work on the BlueSky board. Both of these 
+facts alleviated concerns about the possibilities of oversimplification and poor game design. 
+Moderator Mayhem 
+Moderator Mayhem is a web-based game that simulates the decision-making processes that 
+content-moderation workers encounter while balancing policy and personal expression 
+online. The game is playable on desktop or mobile browsers. In this game, the player takes 
+the role of a moderator for a large corporation, facing a deluge of content and having to 
+make rapid decisions about what to permit. The moderator’s “manager” evaluates these 
+choices, and a timer adds to the pressure to meet a daily quota (see Figure 1 ). The stressful 
+nature of the game imitates the real-world stakes around content moderation, and the game 
+encourages players to think about the subjectivity inherent in moderation decisions and the 
+effects of harmful content on those exposed to it. 
+To score well in Moderator Mayhem , speed and accuracy are required, just as with real- 
+life content moderation ( Ruckenstein & Turunen, 2020 ). The game allows players to revisit 
+policies and have options for seeking more context, but that takes time and lowers the final 
+score. At the end of each round, the player sees the number of decisions made and their 
+polic y accurac y score (see Figure 2 ). 
+Moderator Mayhem : Integration and assessment 
+Because this is an online game, integration is possible for both in-person and asynchronous 
+online courses. When teaching the course in person, I reserve 30 minutes of a 75-minute 
+class to play the game and the remainder for discussion around content moderation. The 
+online asynchronous students were instructed to complete at least two rounds and then write 
+a 100-word reflection on what they learned while playing. In their reflections on Moderator 
+Mayhem , many students noted the frequent disconnects between a policy and the context 
+of a social media post they were asked to moderate. For example, one “post” in the game 
+refers to “cutting offpeople’s arms,”but this is in the context of discussing a video game, not 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+386 Dowell
+Figure 1: Screen captures of a moderation prompt (left) and feedback (right) in Moderator Mayhem 
+real violence. However, students admitted that they often marked it as inappropriate content 
+because to be quick, they did not read the context. 
+CIA: Collect It All 
+CIA: Collect It All ( Diagetic Games & Masnick, 2018 ) is a tabletop card game exploring 
+various forms of information and cyber warfare. It imitates Collection Deck, a real game 
+used by the United States Central Intelligence Agency (CIA) for training recruits based on 
+Masnick’s Freedom of Information Act (FOIA) request for the situations and strategies used. 
+CIA: Collect It All is played in small groups of three to five with the goal of collecting ten 
+points’ worth of crisis cards. To begin the game, each player draws a combination of seven 
+“Technique”and “Reality Check”cards. On each turn, the player must choose a “Crisis”card 
+to resolve with the “Technique”cards in their hand (see Figure 3 ). The “Technique”cards 
+must correspond to the difficulty range and intelligence requirement (indicated by icons) of 
+the “Crisis.”Other players can then play “Reality Check”cards to counter the “Technique”
+cards. In addition to exploring the themes of information warfare, the game also allows for 
+class discussions about FOIA and how requests for information are not limited to journalists 
+and historical researchers. 
+CIA: Integration and assessment 
+One 75-minute class period was reserved to play CIA . Prior to the class meeting, students 
+were provided a PowerPoint presentation with the revised rules to read and be able to 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+GamesinICTPolicyEducation 387
+Figure 2: Screen captures of a round summary (left) and a negative result (right) in Moderator 
+Mayhem 
+reference during the game. A printed set of rules was also provided. To record their reflec- 
+tions while playing the game, or directly after, students were provided with a sheet of paper 
+to record ten scenarios in the game. They needed to name the “Crisis” addressed and the 
+“Technique” card they used and apply a concern surrounding ICT policy to the situation. 
+For example, to address the Russian election interference crisis, a student could use the 
+“Vibrometry”(a measureofvibration)  “Technique”cardandrelate  thescenarioto  theICT 
+issue of a server farm’s location. The reflection papers were turned in before leaving class 
+Figure 3: Example of “Crisis,”“Technique,”and  “Reality Check”cards from CIA: Collect It All 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+388 Dowell
+and were graded as in-class participation. I noticed that the extent of a student’s exposure 
+to various technologies had an impact on how well they were able to brainstorm real-life 
+examples. 
+Results and discussion 
+Based on their reflections, the undergraduate students tended to understand content mod- 
+eration to be the removal of content that is overtly violent or hateful. In reality, however, 
+content moderation is much more nuanced and often requires extensive context to make 
+a final decision. Moderator Mayhem introduced students to such scenarios while also sim- 
+ulating the pressure that moderators face at work, prompting students to reconsider the 
+complexities of policy implementation. 
+For most people, information and cyber warfare are abstract concepts that do not im- 
+pact their daily lives. However, average citizens are regularly affected by these tactics, often 
+without their knowledge ( White, 2018 ). CIA: Collect It All allows students to engage with 
+real global crises and identify which information warfare strategies might be best suited to 
+resolve it. Social learning can occur when participants engage in strategic problem solving as 
+a group during game simulations. In their reflections, students described the realization that 
+ICTs are not always digital and how trustworthy information sources cause problems in the 
+mission. They then applied this to their lives to see how social-media platforms facilitate the 
+spread of misinformation. Such games are also particularly useful for helping students learn 
+how and why policy rules and regulations shape actors’ behaviors and strategic interactions. 
+For example, in CIA: Collect It All , other players actively work against the players attempting 
+to solve the “Crisis.”The former must work together to understand not only the “Crisis”but 
+also the information warfare “Technique”used by the player and then obstruct or attack as 
+necessary. 
+Game implementation significantly enhances student engagement, moving beyond 
+traditional lecture-based methods to actively involve students. The games promoted critical- 
+thinking skills and helped students develop a comprehensive and deeper understanding 
+of intricate policy matters, especially CIA: Collect It All , which removes screens and other 
+digital tools. While the integration of games offers significant educational advantages, it is 
+equally important to discuss how learning outcomes are assessed to ensure their effective- 
+ness and to measure the depth and extent of knowledge gained. I have employed the use of 
+structured reflections as assessment in the past, but pre- and post-surveys and observational 
+notetaking provide even deeper opportunities for systemic analysis of student engagement 
+and learning. 
+Conclusions 
+This paper has explored the significant potential of integrating games into information 
+and communication technology (ICT) policy education to address the challenge of making 
+abstract policies relatable to undergraduate students. By offering an integrated approach to 
+technical and physical complexities alongside social and political dynamics, games bridge 
+the gap between theoretical knowledge and real-world experiences. The implementation 
+of games like Moderator Mayhem and CIA: Collect It All serves as a compelling case study, 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+GamesinICTPolicyEducation 389
+demonstrating their effectiveness in teaching the nuances of ICT policies. Future research 
+will delve deeper into systematically analyzing student reflection to capture the learning that 
+occurs during game play. While acknowledging limitations such as the potential for over- 
+simplification of complex policy issues and difficulties in systematically assessing learning 
+outcomes, the literature generally supports the integration of games. The article suggests 
+that effective assessment methods, including structured reflections, pre- and post-game sur- 
+veys, and observational notetaking, can help capture the multifaceted learning that occurs 
+during play. In conclusion, games present promising resources for teaching how and why 
+policy rules and regulations shape actors’ behaviors and strategic interactions. Despite the 
+inherent need to simplify real-world complexities, their capacity to actively engage students, 
+stimulate critical thinking, and deepen understanding positions them as valuable tools for 
+modern ICT policy education. 
+Meghan L. Dowell is an assistant professor at the University of Kentucky’s School of Information 
+Science, where she researches ICT policy and ethics. Email: meghan.dowell@uky.edu 
+References 
+Baldwin , E. , & Ahn , M. ( 2024 ). Using strategic games to illustrate environmental policy concepts for un- 
+dergraduates. Journal of Political Science Education , 21 (3), 534–553. https://doi.org/10.1080/15512169.2024. 
+2394500 
+Bloomquist , C. ( 2015 ). Reflecting on reflection as a critical component in service learning. Journal of Education for 
+Library and Information Science , 56 (2), 169–172. https://doi.org/10.3138/jelis.56.2.169 
+Diegetic Games & Masnick , M. ( 2018 ). CIA: Collect it all [Card game]. Diegetic Games Inc. https://diegeticgames. 
+com/cia-collect-it-all/ 
+Elkins , A. J. , & Hollister , J. M. ( 2020 ). Power up: Games and gaming in library and information science curricula 
+in the United States. Journal of Education for Library and Information Science , 61 (2), 229–252. https://doi.org/ 
+10.3138/jelis.2019-0038.r1 
+Fuster-Guilló, A. , Pertegal-Felices , M. L. , Jimeno-Morenilla , A. , Azorín-López , J. , Rico-Soliveres , M. L. , & 
+Restrepo-Calle , F. ( 2019 ).Evaluating impact on motivation and academic performance of a game-based learning 
+experience using Kahoot. Frontiers in Psychology , 10 , 2843. https://doi.org/10.3389/fpsyg.2019.02843 
+GUSMASON . ( 2018 ). Bad news [Video game]. https://www.getbadnews.com/en 
+Haug , C. , Huitema , D. , & Wenzler , I. ( 2011 ). Learning through games? Evaluating the learning effect of a policy 
+exercise on European climate policy. Technolo g ical Forecasting and Social Change , 78 (6), 968–981. https://doi. 
+org/10.1016/j.techfore.2010.12.001 
+Lantarón , S. , López , M. , Merchán , S. , & Rodrigo , J. ( 2021 ). Improving the teaching of real valued functions using 
+serious games: Binary who is who? Mathematics , 9 (11), 1239. https://doi.org/10.3390/math9111239 
+Malik , K. M. , & Zhu , M. ( 2023 ). Do project-based learning, hands-on activities, and flipped teaching enhance 
+student’s learning of introductory theoretical computing classes? Education and Information Technolo g ies , 28 (3), 
+3581–3604. https://doi.org/10.1007/s10639- 022- 11350- 8 
+Masnick , M. , Lubin , R. , & Beadon , L. ( 2023a ). Moderator mayhem [Video game]. Copia Gaming and Leveraged 
+Games, Inc. https://moderatormayhem.engine.is 
+Masnick , M. , Lubin , R. , & Beadon , L. ( 2023b ). Trust and safety tycoon [Video game]. Copia Gaming and Leveraged 
+Games, Inc. https://trustandsafety.fun 
+Mayer , I. S. ( 2009 ). The gaming of policy and the politics of gaming: A review. Simulation & Gaming , 40 (6), 825–
+862. https://doi.org/10.1177/1046878109346456 
+Media Smarts . ( 2018 ). Reality check: The game [Video game]. https://mediasmarts.ca/digital-media-literacy/ 
+educational-games/reality-check-game 
+Othman , M. K. , & Ching , S. K. ( 2024 ). Gamifying science education: How board games enhances engagement, 
+motivate and develop social interaction, and learning. Education and Information Technolo g ies , 29 (18), 24525–
+24561. https://doi.org/10.1007/s10639- 024- 12818- 5 
+Ruckenstein , M. , & Turunen , L. L. M. ( 2020 ). Re-humanizing the platform: Content moderators and the logic of 
+care. New Media & Society , 22 (6), 1026–1042. https://doi.org/10.1177/1461444819875990 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 
+
+390 Dowell
+White , S. P. ( 2018 ). Information warfare in the digital age: A study of #SyriaHoax. Technolo g y Science , 13 . https:// 
+techscience.org/a/2018111302/ 
+Zheng , S. , Fischer , V. , Luckner , N. , & Purgathofer , P. ( 2024 ). Learning from designing a board game for policy 
+thinking in computer science. Proceedings of the 18th European Conference on Games Based Learning . 
+https://www.proquest.com/docview/3160615936? pq-origsite=gscholar&fromopenview=true&sourcetype= 
+Conference%20Papers%20&%20Proceedings 
+Journal of Education for Library and Information Science 2026
+Vol. 67,No. 4DOI:10.3138/jelis-2025-0028
+ https://utppublishing.com/doi/pdf/10.3138/jelis-2025-0028 - Tuesday, December 08, 2026 12:43:10 PM - UNIVERSITY OF WISCONSIN MADISON IP Address:128.104.46.206 

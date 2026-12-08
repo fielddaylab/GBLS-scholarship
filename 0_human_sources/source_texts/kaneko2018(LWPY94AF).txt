@@ -1,0 +1,1049 @@
+Contents lists available at ScienceDirect
+The Journal of Academic Librarianship
+journal homepage: www.elsevier.com/locate/jacalib
+Does Physical Activity Enhance Learning Performance?: Learning
+Eﬀectiveness of Game-based Experiential Learning for University Library
+Instruction☆
+Kosuke Kaneko a,⁎, Yuriko Saito b, Yukari Nohara b, Eriko Kudo b, Masanori Yamada c
+a Cybersecurity Center, Kyushu University, Fukuoka, Japan
+b Kyushu University Library, Kyushu University, Fukuoka, Japan
+c Faculty of Arts and Science, Kyushu University, Fukuoka, Japan
+ARTICLE INFO
+Keywords:
+Experiential learning
+Game-based learning
+Mobile learning
+University library instruction
+ABSTRACT
+This paper reports research results of the proposed experiential learning using a game-based educational ma-
+terial. The educational material was an application running on a mobile device and was supported for learners to
+study university library instruction. During the experiential learning, the learners answered several quizzes
+provided from the educational material. The quizzes were including experiential contents such as actually to ﬁnd
+an academic journal or to reserve a learning room. In order to evaluate learning eﬀ ectiveness of the experiential
+learning, this research made a comparative experiment. The experimental group used the educational material
+and the control group used another educational material of e-learning (non-experiential) but the contents was
+almost same as the contents of the experiential learning. The comparative experiment took several evaluation
+elements such as pre-/post-test scores, delayed-test scores and learning motivation scores based on IMMS of
+ARCS model. The experimental results revealed that experiential learning was superior for the several elements
+of these metrics. This research, furthermore, analyzed learner's operation data to the educational material and
+learner's behavior data during the learning in the experimental group. The analyzing results showed three types
+of the learning behaviors and indicated that an instructor needs to adopt suitable instructional design to each
+type to bring superior learning eﬀ ectiveness.
+Introduction
+Recently, attention around the world has been paid to game-based
+learning environments as e ﬀective learning environments. The e ﬀects
+of game-based learning environments on learning have been in-
+vestigated by many researchers in such respects as the enhancement of
+learners' learning motivation ( Jong, Lai, Hsia, Lin, & Lu, 2013 ) and
+improvement of learning engagement ( Connolly, Stans ﬁeld, & Hainey,
+2011). However, game-based learning design should be considered in
+order to con ﬁrm the possible e ﬀects of game-based learning ( Clark,
+Tanner-Smith, & Killingsworth, 2016; Tang et al., 2017 ). One useful
+referential design framework is instructional design, which is used to
+build an educational model including several processes of planning,
+practicing, and evaluation for building an e ﬀective learning situation.
+The ADDIE model (Analysis, Design, Development, Implementation and
+Evaluation) is a famous model to practice these processes. Instructional
+design is one of the important factors in educational settings. Alaswad
+and Nadolny (2015) suggested that game-design processes integrate
+game design and instructional design. They also proposed an integrated
+design process based on ICT use from the viewpoint of the relationships
+between game factors and learning goals, and between game features
+and evaluation points.
+The target education ﬁeld in this research is university library in-
+struction, which we selected because the instruction needs experience
+to master the details, e.g., a procedure how to look for the book or
+journal one wants or to reserve a group study room. Therefore, the
+https://doi.org/10.1016/j.acalib.2018.06.002
+Received 13 December 2017; Received in revised form 14 May 2018; Accepted 14 June 2018
+☆ This paper aims to investigate the e ﬀects of a game-based educational material using smartphone on experiential learning. In order to evaluate learning
+eﬀectiveness of the experiential learning, this research had a comparative experiment. The experimental group used the educational material and the control group
+used another educational material of e-learning. The experimental results revealed that experiential learning was superior for the several elements. We analyzed
+learner's operation data focusing on experimental group. The results showed three types of the learning behaviors and indicated that an instructor needs to adopt
+suitable instructional design to each type to bring superior learning eﬀ ectiveness.
+⁎ Corresponding author at: Kyushu University, Cybersecurity Center, 744 Motooka, Nishiku, Fukuoka 819-0395, Japan.
+E-mail address: kosukekaneko@kyudai.jp (K. Kaneko).
+The Journal of Academic Librarianship 44 (2018) 569–581
+Available online 10 July 2018
+0099-1333/ © 2018 Published by Elsevier Inc.
+T
+
+instruction is suitable for examining the learning e ﬀectiveness of game-
+based experiential learning. Fig. 1 shows the overview of the proposed
+educational material and the experiential learning. The educational
+material was an application running on a mobile device and was sup-
+ported for learners to study university library instruction. During the
+experiential learning, the learners answered several quizzes provided
+by the educational material. The quizzes were including experiential
+contents such as actually to ﬁnd an academic journal or to reserve a
+learning room. Learners need to do physical activities to learn the
+contents. For the purpose of a comparative examination, this study had
+two types of groups, one an experiential learning group that used the
+proposed game-based educational material and the other a non-ex-
+periential learning group that used e-learning-based educational ma-
+terials. In this research, learning e ﬀectiveness was measured from the
+viewpoints of subjective evaluation data and objective evaluation data.
+Subjective evaluation data include two types of scores: test scores ex-
+amining the degree of understanding and questionnaire scores ex-
+amining learning motivation. Objective evaluation data means log data
+of how a learner operated the game-based educational material. In-
+vestigating the log data of a learner who obtained a high score on these
+tests can give information to teachers and researchers that is helpful for
+designing a superior instructional model. These Data-Driven Design
+approaches will become more important in education in the future. This
+paper explains what kind of learning e ﬀectiveness arises from the game-
+based experiential learning by comparing the subjective/objective
+evaluation data of the two groups, and also discusses superior instruc-
+tional design based on the comparative results.
+Research purposes
+The purposes of this research are to clarify the following three re-
+search questions (RQ). RQ1: “Does a game-based learning method with
+physical activity yield higher learning performance for acquiring de-
+clarative knowledge about library instruction than a common e-
+learning method? ”; RQ2: “Is a learner who experiences a game-based
+learning method with physical activity more e ﬀectively able to bring
+out the acquired knowledge to actual physical tasks than the one who
+experiences a common e-learning method? ”; RQ3: “What kind of pro-
+cess does a learner who experienced a game-based learning method
+with physical activity undergo during the learning? ”
+Literature review
+Game-based learning contains two types of instruction style; one is
+instruction using Serious Games ( Susi, Johannesson, & Backlund, 2007 )
+and the other is instruction adopting a method called Gami ﬁcation
+(Huotari & Hamari, 2012 ). These two styles are similar in that they both
+use “games” for instruction; however, the concepts of the two are
+completely di ﬀerent. Serious Games have the concept that a learner
+plays a game and learns about a certain subject through playing it. On
+the other hand, Gamiﬁ cation has the concept that a learner studies a
+certain subject in a learning environment that adopts game-like ele-
+ments such as competition or collaboration. Both styles have the
+common concept of “learning something with enjoyment. ” The pro-
+posed educational material in this research is a learning system
+adopting Gamiﬁ cation rather than Serious Game.
+These days, mobile technologies have promoted the spread of the
+physical moving approach using location data, and thus have helped to
+shape new educational activities ( Melero, Hernández-Leo, Sun, Santos,
+& Blat, 2015 ). Location-based games with physical movement can o ﬀer
+authentic
+inquiries in which learners can become immersed ( Squire &
+Jan, 2007; Tang et al., 2017 ). Information technologies such as mobile
+phones bring in new features of serious games and promote e ﬀective
+learning behaviors with physical movement. When a teacher tries to
+practice such experiential learning, the processes of designing an in-
+structional model become important. Appropriately designed, the pro-
+cesses of planning, practice, and evaluation give more e ﬀective results
+in educational settings.
+Plass, Homer, and Kinzer (2015) organized four elements of game-
+based learning from the viewpoint of perceived e ﬀects of game-based
+learning: a ﬀective (e.g., presentation), motivation (e.g., self-e ﬃcacy),
+cognition (e.g., sca ﬀolding, motion), and social/cultural elements (e.g.,
+relevance, participative learning culture). Jabbar and Felicia (2015)
+suggested that supporting learning engagement in terms of emotion and
+cognition promotes knowledge acquisition, practicing and processing,
+knowledge application and re ﬂection, and knowledge anticipation. Ke,
+Xie, and Xie (2016) indicated that the learning engagement in game-
+based learning is a continuous learning process from emotional en-
+gagement to game-action engagement, and cognitive learning plays
+important roles in the enhancement of learning. Psychological and
+cognitive learning viewpoints were essential design elements for game-
+based learning; however, it is not adequate to discuss the element of
+physical activity in game-based learning as game-based learning design.
+It seems desirable to collect the research ﬁndings on game-based
+learning, including physical activity, for this research ﬁeld. One study
+indicated the health e ﬀects of the physical-movement game “Pokemon
+Go” compared to a control group ( Althoﬀ, White, & Horvitz, 2016), but
+the e ﬀects on learning were not discussed. This study aims to develop
+the physical moving game-based learning environment in a library
+education setting and evaluate its e ﬀects, based on the instructional
+design.
+In the research ﬁeld of game-based library education in a university
+environment, Hori et al. (2014) developed and evaluated a document
+retrieval game. Leach and Sugarman (2005) introduced a jeopardy-
+Fig. 1. Overview of the proposed educational material and experiential learning.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+570
+
+styled game to use during one-time library instruction sessions, devel-
+oped by Georgia State University. Branston (2006) discussed how video
+games are a learning tool of library instruction, especially for young
+generations. Donald (2008) suggested the use of alternate reality
+gaming, which transforms real world scenarios into a gaming platform,
+in order to familiarize students with library services. Gallegos, Allgood,
+and Grondin (2007) also initiated a game development project designed
+to familiarize students with library services. Gregory and Broussard
+(2011) suggested using game-based learning materials and highlighted
+the usefulness of integrating game design into library orientations.
+Marcus and Beck evaluated learning performance by comparing tradi-
+tional and game-based approaches to library orientations ( Marcus &
+Beck, 2003 ). Additionally, O'Hanlon, Diaz, and Roecker (2007) pro-
+posed using multimedia such as games and video in library orienta-
+tions. Hsu, Cheng, and Huang (2009) examined learning performance
+in library instruction by developing a game-based learning system for
+PDAs. The adventure-styled game included actual scenery from the li-
+brary and prompted users to solve riddles related to library instruction.
+Although Hsu et al.'s concept resembles the present study, they did not
+base their design on the ARCS model ( Keller, 2009 ). Smale (2011)
+conducted a survey examining the adoption of game-based learning in a
+library education context, which highlighted the limitations of tradi-
+tional one- or two-session lectures, such as limited time, di ﬃculty in
+attracting learner interest, and a tendency to ignore the role of moti-
+vation in attracting learner interest.
+We also referred to Fujimoto and Yamada's (2013) study of game-
+based learning in informal settings while developing the study's
+learning environment. This research extends our previous work
+(Kaneko, Saito, Nohara, Kudo, & Yamada 2015), not only by analyzing
+the subjective data but also by analyzing the objective evaluation data.
+Instructional design
+Instructional design is one of the signi ﬁcant factors for better
+learning e ﬀectiveness. We prepared an instructional design using our
+proposed game-based educational materials for university library in-
+struction. In particular, the material design was closely focused on the
+viewpoint of learning motivation based on the ARCS model. The fol-
+lowing subsections describe how the material was designed.
+ARCS model for library instruction
+Learning motivation in ﬂuences learning attitudes so that a learner
+actively learns by him/herself. Because the attitude of active learning
+leads to superior learning e ﬀectiveness, the process of designing a
+method to facilitate learning motivation is a signi ﬁcant part of the
+building process of instructional design. Since the process is closely
+related to the subject of the learning ﬁeld, we ﬁrst explain the back-
+ground of university library instruction. A study examining the learning
+attitude of university students toward library instruction ( Hyodo, 2011)
+discovered three factors that contributed to students' avoidance of such
+instruction: the notion that libraries are solely for reading books, not a
+place for study; the perception that there is no reason to visit them; and
+the belief that libraries themselves serve no purpose. In light of the
+aforementioned ﬁndings and the observations of several librarians, a
+persona model, as shown in Table 1, was designed to pro ﬁle the typical
+learner of the proposed educational material. Based on concepts in
+ARCS and the persona models, a formula was then devised for learning
+materials with the aim of motivating learners to take part in library
+instruction.
+The ARCS model is a motivational design model consisting of four
+components
+intended to evoke and sustain motivation throughout the
+learning process: Attention, Relevance, Con ﬁdence, and Satisfaction.
+Attention involves factors that users may consider attractive (e.g., role-
+playing or hands-on experiences); Relevance concerns factors that a
+user may want (e.g., immediate or future usefulness); Con ﬁdence
+entails factors that should increase one's likelihood to succeed (e.g.,
+self-growth); Satisfaction involves feedback factors that will likely se-
+cure success (e.g., rewards or bene ﬁts). The contents of the formula
+categorized according to each ARCS component are shown in Table 2.
+A game-based experiential learning environment
+Based on the formula, a game-based educational environment was
+developed entitled “Library Adventures: Unveil the Hidden Mysteries! ”
+(LA). The game was delivered in the form of a mobile application, thus
+allowing students to play LA during their free time. The proposed in-
+struction design using the educational material takes an informal
+learning style ( Paradise & Rogo ﬀ, 2009). As shown in the left screen-
+shot provided in Fig. 1, LA includes 12 quizzes related to library ser-
+vices; students can obtain various items after successfully completing a
+quiz. These quizzes contain questions related to library services and
+require learners to physically explore for a clue for the answer or use its
+services to solve the question. The center image in Fig. 1 shows a quiz in
+which learners are prompted to search for information with a dic-
+tionary. During the process, learners must learn to use the library's
+Bibliotheca search engine to locate a speci ﬁc document containing in-
+formation needed to solve the quiz. Following the search, learners may
+go to the book's location in order to retrieve it. Other quizzes in the
+game are puzzle-styled and include crossword activities or games that
+require learners to locate QR codes found within the library. In the
+latter tasks, a game character navigates the student through the
+building while providing clues that will enable him or her to locate a
+given code, as shown in the right image in Fig. 2. Upon ﬁnding the
+appropriate QR code, the learner scans it to successfully complete the
+quiz.
+By completing each quiz, learners can obtain the basic skills re-
+quired to use the library's services, which are outlined in Table 3. This
+proposed educational material consists of a client-server-styled
+Table 1
+A persona model of the typical learner of the proposed educational material.
+Persona term Contents
+Target First-year university student
+Background Believes it is su ﬃcient to search for information on-line in order
+to complete an assignment
+Rarely uses the university library and generally does not consider
+visiting it
+Possesses a smartphone
+Situation Preoccupied with studies, club activities, and a part-time job
+Plays games or uses social networking services during their free
+time
+Table 2
+Contents of ARCS included in the proposed educational material.
+ARCS elements Contents
+Attention A game-based design that is attractive to students
+Cute characters that resonate with students
+A ﬁeldwork-style educational design that concentrates on
+student learning
+Relevance Useful content that assists students in tackling their academic
+tasks
+Conﬁdence Varying di ﬃculty levels that enable students to play both easy
+and di ﬃcult games
+Several hints to assist students in reaching the correct answer
+Practical experience that leads students to actually using a
+technique in a library context
+Satisfaction Students feel a sense of accomplishment when a task is
+completed
+Students experience slight di ﬃculty in completing the game in
+order to inspire learning
+Students gain knowledge of the library's services and come to
+appreciate its usefulness, even without borrowing a book
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+571
+
+application. The client application runs on iOS and Android OS and
+works in conjunction with the server application to collect learners' log
+data, which is then stored in a relational database. The details of system
+conﬁguration of the proposed educational material are explained our
+previous works ( Kaneko et al., 2015 ).
+Experiment
+Procedure
+Fig. 3 provides an overview of the experimental procedure. Thirty-
+six (11 male, 25 female) ﬁrst-year students participated in this study.
+Students were randomly divided into two groups, the experimental and
+control groups. Each group consisted of eighteen students. The ex-
+periment consisted of two phases, the main experiment and post-ex-
+periment phases. The students in both groups were required to answer a
+pre-test about declarative knowledge of library usage, such as the
+meanings of the class numbers of books and magazines and how to ﬁnd
+a newspaper article on a speci ﬁc date before the main experiment. After
+the pre-test, the students were engaged in the task. The students in the
+experimental group played the library game and those in the control
+group took the library's online course. The learning items implemented
+in the game and e-learning were the same. The students in both groups
+were allotted up to 3 h to complete the activity and were required to
+ﬁnish the task. After the main experiment, they were required to take
+the post-test and a questionnaire about the learning content design.
+Table 4 itemizes the contents of the pre- and post-tests.
+We used the Instructional Materials Motivation Survey (IMMS)
+(Keller, 2009 ), which measures the validity of the learning material
+construction based on the ARCS model. The IMMS consists of 36
+questions about the ARCS design. We eliminated two questions ( “There
+are explanations or examples of how people use the knowledge in this
+material” (Relevance), “The wording of feedback after the exercises, or
+of other comments in this material, helped me feel rewarded for my
+eﬀort” (Satisfaction)) that were not applicable to this research, and the
+remaining 34 questions were used for the post evaluation, after ex-
+pressions and words were changed in order to apply IMMS to this study.
+The students were required to rate all items on a 5-point Likert scale (1:
+don't agree at all – 5: agree very much). Table 5 displays the items of the
+modiﬁed IMMS for this study.
+One month later, the post-experiment was conducted. The partici-
+pants took two types of tests, one a behavioral test for 20 min and the
+other a declarative knowledge test. All tests were made by the profes-
+sional librarians who were engaged in the library usage course for ﬁrst-
+year students. All declarative knowledge tests contain the same 20
+questions. Each student took four tasks in the behavioral test. Librarians
+asked the students to accomplish the four tasks about library usage
+within 20 min, and the students were allowed to give up on a task if
+they wished. After 20 min, the librarian asked the students to stop their
+tasks. The tasks are listed in Table 6 .
+Results
+Thirty-six ﬁrst-year students participated this experiment, but four
+students did not answer several items. Therefore, the data collected
+from thirty-two students (experimental group: 15, control group: 17)
+were analyzed. IMMS data were collected for the investigation of the
+learning material construction. Each ARCS element score was calcu-
+lated by summing up the items about each element as displayed in
+Table 5. The Wilcoxon sign-rank test was used for the comparative
+evaluation of the game and e-learning. Table 7 presents the results,
+which show that Attention, Relevance, and Satisfaction scores of the
+game were signi ﬁcantly higher than those of e-learning, but that there
+was no signi ﬁcant di ﬀerence between the game and e-learning in
+Conﬁdence scores.
+Fig. 2. Screenshots of the proposed educational material running on a smartphone.
+Table 3
+Contents provided by the proposed educational material.
+Contents Details
+Basic information Library's hours of operation
+Facilities inside the library
+Where books are located
+The arrangement of shelves
+Library services How to borrow a book
+Procedure for reserving group study rooms
+Using the automated archival system to locate a book
+Search techniques Ways to search for a book
+Methods to locate a journal article
+How to locate a newspaper article
+How to ﬁnd a referenced book
+Others Spending fun time with staﬀ members in the library
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+572
+
+The declarative knowledge test
+This declarative knowledge test aimed to clarify the answer of RQ1
+(Does a game-based learning method with physical activity yield higher
+learning performance for acquiring declarative knowledge about library
+instruction than a common e-learning method?). Thirty-six students
+took the declarative knowledge tests at three times (pre, post, and de-
+layed (one month later)). A two-way repeated ANOVA was conducted
+for these results, which are presented in Table 8 and indicate a sig-
+niﬁcant di ﬀerence between tests ( F(2, 102) = 88.02, p < 0.001,
+η2 = 0.633), but no signi ﬁcant di ﬀerences between groups or interac-
+tion e ﬀects. Post-hoc analysis (Bonferroni) was used to investigate the
+signiﬁcant di ﬀerences between tests. These results are displayed in
+Table 9. The results of post-hoc analysis revealed signi ﬁcant diﬀerences
+between all phases. The test scores after the main experiment were
+highest, and the scores had signi ﬁcantly declined one month later.
+However, the delayed test signi ﬁcantly outperformed the pre-test
+scores. The results clari ﬁed the answer of RQ1: there is no signi ﬁcant
+diﬀerence in the learning performance of acquiring declarative
+knowledge about library instruction between the two learning methods.
+The behavioral test
+This behavioral test aimed to clarify the answer of RQ2 (Is a learner
+who experienced a game-based learning method with physical activity
+more e ﬀectively able to bring out the acquired knowledge to actual
+physical tasks than the one who experienced a common e-learning
+method?). Two types of analytics were conducted using the data from
+the behavioral test, a chi-square test using the numbers of students who
+accomplished/did not accomplish the tasks and a Wilcoxon sign-rank
+test using the time to accomplish the tasks after omitting the data for
+the students who did not ﬁnish a task. Table 10 shows the results of the
+chi-square test of the number of students who accomplished/did not
+accomplish the tasks, compared to the game with e-learning.
+The results show that there are signi ﬁcant di ﬀerences between the
+experimental and control groups in Tasks 2 and 3. In Tasks 2 and 3, the
+number of students in the game group who accomplished the tasks was
+signiﬁcantly greater than the number who did so in the e-learning
+group. We conducted a Wilcoxon sign-rank test for the accomplishment
+time in seconds, comparing the game group with the e-learning group.
+Table 11 shows the descriptive data and the results of the analysis.
+Signiﬁcant di ﬀerences between the game and e-learning groups
+were found in Tasks 3 and 4. In Task 3, the students in the experimental
+group accomplished the tasks signi ﬁcantly faster than those in the
+control group did; however, in Task 4 the results were reversed: the
+students in the control group performed faster than those in the ex-
+perimental group did. Interestingly enough, the standard deviation of
+the experimental group on Task 4 was smaller than that of the control
+group. The results clari ﬁed the answer of RQ2: there is a signi ﬁcant
+diﬀerence in the learning performance of acquiring behavioral activity
+Fig. 3. Overview of experiment procedure.
+Table 4
+Questions from the pre-test and post-test.
+No. Question
+1 For how long can one borrow a journal from the library?
+2 How is a book in the automatic archival system accessed?
+3 What is the name of the library staﬀ 's mascot?
+4 Which of these choices does not re ﬂect the role of a library sta ﬀ member?
+5 Which of these choices correctly describes the library's collection?
+6 Which of these choices does not correctly re ﬂect a feature of the library's
+collection?
+7 What do you call the brochure gathering back-number of newspapers?
+8 Which method is optimal for locating a newspaper article containing a
+speciﬁc theme during a given decade?
+9 How many books and journals can a ﬁrst-year student borrow
+simultaneously?
+10 Which of these choices correctly depicts the Vol. 3 No. 2 representation?
+11 Where are monthly cooking magazines located in the library?
+12 Which of these choices is best for locating a reference book in corner 2F of
+the library?
+13 Where would a general book be found in corner 2F of the library?
+14 Which of these choices does not correctly describe the use of a group study
+room?
+15 Where are the Blue Back series of books located in the library?
+16 At what time does the library close?
+17 Which of these choices correctly describes something that can be done in
+the library's computer lab?
+18 How are biographies classi ﬁed according to the Nippon Decimal
+Classiﬁcation?
+19 How are titles involving language classi ﬁed according to the Nippon
+Decimal Classi ﬁcation?
+20 Which of these choices incorrectly describes the process a ﬁrst-year student
+must follow in order to renew a borrowed item?
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+573
+
+on actual physical tasks between the two learning methods.
+Behavior data analysis
+Analyzing learning data is an important process in obtaining feed-
+back on the results derived from the data for the educational setting. In
+particular, objective data, such as log data containing learners' opera-
+tions with educational material, has become a useful resource for
+learning analytics. By comparing the subjective data of the test scores or
+the questionnaire scores with the objective log data, we can better
+evaluate the proposed educational material. The comparative results
+can lead a superior instructional design for experiential learning by
+Table 5
+Modiﬁed IMMS items ( Keller, 2009 ) for this research.
+No. ARCS Items
+1 C When I ﬁrst looked at this material, I had the impression that it would be easy for me
+2 A There was something interesting at the beginning of the material that got my attention
+3 C This material was more di ﬃcult to understand than I would like for it to be a
+4 C After reading the introductory information, I felt con ﬁdent that I knew what I was supposed to learn from this material
+5 S Completing the exercises in this lesson gave me a satisfying feeling of accomplishment
+6 R It is clear to me how the content of this material is related to things I already know
+7 C Many of the pages had so much information that it was hard to pick out and remember the important points a
+8 A These materials are eye-catching
+9 R There were stories, pictures, or examples that showed me how this material could be important to some people
+10 R Completing this lesson successfully was important to me
+11 A The quality of the writing helped to hold my attention
+12 A This material is so abstract that it was hard to keep my attention on it a
+13 C As I worked on this material, I was con ﬁdent that I could learn the content
+14 S I enjoyed this material so much that I would like to know more about this topic
+15 A The pages of this material look dry and unappealing a
+16 R The content of this material is relevant to my interests
+17 A The way the information is arranged on the pages helped keep my attention
+18 C The exercises in this material were so di ﬃculta
+19 A This material has things that stimulated my curiosity
+20 S I really enjoyed studying this material
+21 A The amount of repetition in this material caused me to get bored sometimes a
+22 R The content and style of writing in this material convey the impression that its content is worth knowing
+23 A I learned some things that were surprising or unexpected
+24 C After working on this material for a while, I was con ﬁdent that I would be able to pass a test on it
+25 R This material was not relevant to my needs because I already knew most of it a
+26 A The variety of reading passages, exercises, illustrations, etc., helped keep my attention on the lesson
+27 A The style writing is boring a
+28 R I could relate the content of this material to things I have seen, done, or thought about in my own life
+29 A There are so many words on each page that it is irritating a
+30 S It felt good to successfully complete this lesson
+31 R The content of this material will be useful to me
+32 C I could not really understand quite a bit of the material a
+33 C The good organization of the content helped me be con ﬁdent that I would learn this material
+34 S It was a pleasure to work on such a well-designed material
+a Reversed items.
+Table 6
+Tasks for the behavioral test.
+No. Tasks
+1 Please borrow the following book (librarian tells the book name)
+2 Please borrow the following journal (librarian tells the journal name)
+3 What is the article content on the ﬁrst page of XXX newspaper on MM/DD/
+YYYY? (librarian tells the date)
+4 Please make a reservation of a group study room for 2 h on a speci ﬁc day
+between Jan 6 and 10.
+Table 7
+Results of the IMMS scores of each group.
+ARCS Mean (SD) Median Z
+Game E-learning Game E-learning
+Attention
+(min 12 –max 60)
+50.73
+(6.80)
+44.18
+(5.28)
+53.00 44.00 3.13 ⁎⁎
+Relevance
+(min 9 –max 45)
+37.13
+(4.76)
+34.82
+(4.07)
+38.00 35.00 2.14 ⁎
+Conﬁdence
+(min 8 –max 40)
+31.27
+(3.81)
+29.59
+(2.90)
+32.00 29.00 1.40
+Satisfaction
+(min 5 –max 25)
+22.80
+(2.54)
+22.80
+(3.20)
+24.00 18.00 3.86 ⁎⁎⁎
+⁎⁎⁎ p < 0.001.
+⁎⁎ p < 0.01.
+⁎ p < 0.05.
+Table 8
+Results of ANOVA for the declarative knowledge tests.
+Group Average test score (SD) F p
+Pre-test Post-test Delayed-test
+Game 10.72
+(2.16)
+16.38
+(2.45)
+15.67
+(2.47)
+F(2,102) = 88.02 p < 0.001
+E-learning 10.78
+(1.96)
+17.83
+(1.29)
+15,50
+(2.18)
+Table 9
+Results of post-hoc analysis of the tests (Bonferroni).
+Test Diﬀerence t p
+Post–pre 6.36 12.71 p < 0.001
+Delayed–pre 4.83 9.66 p < 0.001
+Delayed–post −1.53 −3.05 p < 0.01
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+574
+
+discovering an activity pattern of learners who obtain high scores on
+the tests. By investigating the di ﬃculty level from the log data, the
+results tell us that the quizzes in the proposed educational material are
+appropriate for the learners. Moreover, this behavior data analysis
+aimed to clarify the answer of RQ3 (What kind of process does a learner
+who experienced a game-based learning method with physical activity
+undergo during the learning?). In this section, we explain the method of
+learning analytics used in this research. Unfortunately, data for three
+students could not be collected because of various machine troubles.
+This section explains the analysis of the data collected by the applica-
+tion for the remaining 15 students.
+Data construction method
+Usually, a developer team designs their application with con-
+sideration of the user's viewpoint, such as how a user handles or op-
+erates the application. Although this is the most important point in
+thinking about UX/UI design, a design that allows a logging system to
+easily collect users' log data is also important.
+The architecture of the proposed game-based educational material,
+referred to as “Library Adventure ” (LA), was designed. LA had 12
+quizzes and each quiz had four pages. Fig. 4 shows the transition rule
+from page to page. The ﬁrst page shows a question and has an input
+form for the learner to answer the question. The second page is to ex-
+press a failure reaction to a learner and also to show a hint to solve the
+quiz. This page is provided only when a learner inputted an incorrect
+answer on the ﬁrst page. The third page is to express a successful re-
+action and is shown only when a learner inputted a correct answer on
+the ﬁrst page. The last, fourth page is to explain the question and an-
+swer. The fourth page is de ﬁnitely shown after the third page. This
+paper deﬁ nes a unit of the four pages as a “stage” and the identi ﬁer of
+each stage is assigned a number from 0 to 11. Here is an example of the
+transition: ﬁrst, a learner selects a stage on the stage selection page and
+comes to the ﬁrst page in the stage. The learner answers the quiz by
+inputting an answer into the form on the ﬁrst page and moves to a
+failure page or a success page in the next stage according to the in-
+putted answer. In the case of failure, the learner can select either of two
+options: to try the same quiz again or to return to the stage selection
+page. In the case of success, the learner moves to the success page and
+then moves to the explanation page, and lastly returns to the stage
+selection page. Because the learner cannot re-try a quiz he/she has al-
+ready solved, he/she is forcibly moved to the fourth page when retrying
+the quiz after completing this stage. The regular transition rule allows
+us to easily analyze the log data.
+To obtain the transition route, each page is assigned a “Scene ID. ”
+The ﬁrst page is assigned a multiple of 4 as a Scene ID. The second page
+has a Scene ID of 4 ∗ n+1 ( n is an integer), and the third and fourth
+pages are assigned a Scene ID of 4 ∗ n + 2 and 4 ∗ n + 3, respectively.
+For example, Stage 2 has four pages assigned Scene IDs of 8, 9, 10, and
+11, respectively. LA has other pages besides a quiz page, such as the
+title page and sign-in page. These pages are assigned a number above
+100 as a Scene ID so that we can easily distinguish and analyze the log
+data for each page. For example, the stage selection page explained
+above is assigned a Scene ID of 102. The ID is useful for comprehending
+the route history of a learner.
+To obtain the activity data showing how a learner behaved on a
+page, Activity ID is also de ﬁned according to a learner's activity. The ID
+consists of the following seven IDs: ENTER, PAUSE, RESUME, END,
+SAVE, CONTINUE, and ANSWER. ENTER is dumped in log data
+whenever
+a learner enters a page from another page. PAUSE is dumped
+when a learner pauses the application; it means that a learner walks
+around in the library while pausing the educational material or trying
+to solve a quiz. RESUME means that a learner returns to the educational
+material after the pause situation. END indicates that a learner com-
+pletely quits the educational material. SAVE is dumped when a learner
+is saving his/her game data. After the save scene, a learner can select
+two options, to quit or continue the educational material. CONTNUE is
+dumped only when a learner selects the continue route. Lastly,
+ANSWER is dumped whenever a learner inputs an answer regardless of
+whether the answer is correct or not. An answered text which a learner
+actually inputted is also dumped in the log data. Also, each piece of
+dumped data has date-time information so that we can calculate the
+elapsed time of each action by subtracting the date-times between the
+current and next action. The total amount of elapsed time in a stage
+before a learner completes the stage becomes the elapse time.
+Based on the transition rule, LA collects action-based log data
+practiced by a learner on each page. The data can be distinguished from
+two viewpoints: one is learner-related data and the other is quiz-related
+data. The learner-related data contained three types of data; transition
+route how a learner moved from page to page, activity data of how a
+learner behaved on a page and failure counts for a learner inputting an
+incorrect answer in each stage. These data are helpful when we in-
+vestigate the relationship between a test score and an activity pattern of
+each learner. On the other hand, the quiz-based data contained also
+three types of data; elapsed time which a learner took to complete a
+stage, total failure counted of all learner inputted an incorrect answer in
+a stage and inputted answer data in a stage. These data are useful to
+check whether a quiz has an appropriate di ﬃculty level.
+Data visualization
+One important point of a data visualization tool is that an analyst
+can comprehend the meanings of the visualized data in a glance. We
+needed to comprehend the activity pattern of each learner at a certain
+stage to investigate the in ﬂuence and relationship between an activity
+pattern and learning e ﬀectiveness. For the data analysis, we developed
+a data visualization tool for “Library Adventure (LA) ” called LA Data
+Visualizer (LADV). The LADV adopts graph-based visualization named
+“Wisteria Graph ” (Kaneko, 2018). Fig. 5 shows an example of data vi-
+sualization using LADV. The horizontal and vertical spaces indicate the
+time sequence. LADV expresses an activity pattern as a directed graph.
+Each node represents an action a learner performed in a page. An arrow
+connecting two nodes means a transition route from action to action.
+Table 10
+Results of chi-square test.
+Group Accomplished Did not accomplish χ2
+Task 1 E-learning 16 2 2.11
+Game 18 0
+Task 2 E-learning 6 12 4.00⁎
+Game 12 6
+Task 3 E-learning 11 7 8.69⁎⁎
+Game 18 0
+Task 4 E-learning 17 1 1.03
+Game 18 0
+df =1 .
+⁎⁎ p < 0.01.
+⁎ p < 0.05.
+Table 11
+The descriptive data and the results of a Wilcoxon sign-rank test for the ac-
+complishment time (seconds) of four tasks in the behavioral test.
+Group N Average time (SD) Median Z p
+Task 1 E-learning 16 448.06 (140.09) 453.50
+425.00
+0.656 n.s.
+Game 18 441.33 (194.57)
+Task 2 E-learning 6 693.67 (202.46) 718.50
+611.50
+0.749 n.s.
+Game 12 642.17 (168.28)
+Task 3 E-learning 11 366.00 (194.99) 317.00
+186.00
+2.832 p < 0.01
+Game 18 206.28 (68.94)
+Task 4 E-learning 17 356.94 (158.61) 295.00
+416.00
+−1.667 p < 0.1
+Game 18 431.00 (135.48)
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+575
+
+The number aligned in the center of a node is the Scene ID where the
+learner took the action. Each action is assigned a di ﬀerent color at a
+node so that an analyst can easily comprehend what kind of action a
+learner took on a page. Action IDs of ENTER, RESUME, CONTINUE,
+PAUSE, SAVE, END, and ANSWER are assigned the colors of red, pink,
+orange, blue, green, gray, and yellow, respectively. The node size in-
+dicates the elapsed time expressed in seconds for an action. The node
+size is arranged in the two cases of an elapse time over 60 s or under
+10 s; times > 60 s are arranged by scaling down the node size to a node
+size of 60 s. Also, the case of a time < 10 s is expressed as scaling up to
+a node size of 10 s. The reason for arranging the node size in this way is
+simply to make the data visualization clearer. If an analyst wants to
+know the actual elapsed time at a node, then LADV shows the actual
+elapsed time by clicking the node. In the case of an ANSWER action, the
+node shows the answer text the learner input beside the Scene ID of the
+page.
+Data analysis
+LA has a simple regular transition rule from page to page, as ex-
+plained above. One important point of the rule is that a learner must
+stay on the stage selection page before trying a quiz, and after the
+learner completes the quiz, he/she must return to the stage selection
+page. LADV places the nodes of the stage selection page horizontally
+and aligns the nodes of a stage vertically. The nodes continue to be
+placed vertically as a learner takes actions in a stage. After completing
+or giving up on the stage, the next node is added. If a learner straggled
+in a stage, then the vertical line of nodes extends to the bottom of the
+Fig. 4. Transition rule of a page to a page.
+Fig. 5. Action-based log data visualization.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+576
+
+Fig. 6. Data visualization of activity patterns by LADV.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+577
+
+screen. An instance of struggling is expressed as a sequence of vertical
+nodes whose colors alternate between blue and pink. This pattern in-
+dicates that the learner repeated the action of PAUSE and RESUME and
+rechecked a question on the quiz several times while walking around
+the library. A node sequence with a zigzag path along the horizontal
+means the learner hesitated over which quizzes to try. LADV shows
+several patterns of nodes sequence according to the learner's activity. In
+this study, their action patterns are roughly divided into the three types
+shown in Fig. 6. One pattern has long vertically aligned nodes shown as
+Type 1 in Fig. 6 . This pattern indicates that the learner took time on a
+certain stage and did not give up easily or easily move to another stage.
+Type 2 is the graph pattern with zigzagging horizontally aligned nodes
+indicating that, in contrast to Type 1, the learner did not take time on a
+certain stage and was unable to decide which stages to tackle. The third
+type is Type 3 which has characteristics between those of Type 1 and
+Type 2. This pattern indicates that the learner did not concentrate on a
+certain page so much; if the learner felt that stage was hard, then he/
+she gave up quickly and tried another stage that seemed easy. This
+classiﬁcation of patterns is helpful in investigating a relationship be-
+tween an activity pattern and learning e ﬀectiveness.
+Other learner-related data consist of the failure counts of each
+learner. This count tells how many times a learner inputted an incorrect
+answer. This index represents an activity pattern of boldness or cau-
+tiousness. Because some learners didn't mind inputting an incorrect
+answer, they tried to input any answer they came up with. On the other
+hand, some learners were very careful not to input an incorrect answer.
+Therefore, they tended to take more time at a certain stage and never
+inputted any answer until they were con ﬁdent that the answer must be
+correct. Fig. 7 shows the failure count of each learner. By analyzing
+these learner-related data, we ﬁnd that there were several learners with
+similar behaviors. LEARNERS 3 and 5 had similar behavior patterns:
+They were in Type 1 and very cautious. LEARNERS 11, 12 and 14 also
+had similar pattern: Type 2 and moderately cautious. LEARNERS 0 and
+6 are Type 3 and bold.
+LA has three types of quiz: normal-quiz-style, crossword-style and
+QR-code-style. This classi ﬁcation is helpful in investigating which kind
+of quiz style is e ﬀective for experiential learning. One of the factors
+indicating the di ﬃculty level of each quiz is the elapsed time a learner
+took to complete a stage. Fig. 8 shows the average times of each stage as
+a stacked column. The color bars in the stacked columns express the
+elapsed time each learner took. The graph must be viewed the through
+total amount of elapsed time at each stage rather than the elapsed time
+at each stage because the total amount of elapsed time indicates the
+diﬃculty level of the stage. Thus, Stage 0 seems to be the most di ﬃcult
+because the total amount of elapsed time at this stage is the highest. The
+reason why the total amount of elapsed time in Stage 5 is the lower than
+other stages is that the stage is QR-code-style, and the learner scanned
+the QR code embedded in the answer word if he/she won a game of
+paper-rock-scissors with a library sta ﬀ member. Stage 0 seems to have
+been the most di ﬃcult quiz for learners. The di ﬃculty level is also
+measured by the action count that each learner took at a certain stage.
+A learner struggling to solve a quiz tended to take certain actions, such
+as PAUSE or RESUME.
+Fig. 9 describes the total number of actions. Surprisingly, the shape
+of the bar graph of Fig. 9 is almost same as that in Fig. 8. This result
+indicates that the di ﬃculty level in each stage is credible from view-
+point of the two types of data, namely, the total time each learner took
+and the total number of actions each learner took. Another index im-
+plying the di ﬃculty level is the failure counts, which count the number
+of times each learner inputted incorrect answers at a given stage.
+The order of completed stages also represents the di ﬃculty level, as
+shown in Fig. 10. Each learner is aligned vertically, while the stage IDs
+from the ﬁrst completed stage to the last completed stage for each
+learner are aligned horizontally. Since Stages 11 and 5 are additional
+stages appearing after the learner completed all the other stages, all
+learners completed these stages later. This table shows that Stages 3 and
+7 were completed early by almost all learners. In contrast, Stages 0, 1,
+and 4 tend to be avoided and completed later. This tendency indicates
+that Stage 3 and 7 seem easy for learners and Stages 0, 1 and 4 seem
+diﬃcult for learners.
+These results of behavior data analysis clari ﬁed the answer of RQ3
+(What kind of process does a learner who experienced a game-based
+learning method with physical activity undergo during the learning?).
+Discussion
+This comparative experiment on experiential learning using game-
+based educational material and non-experiential learning using e-
+learning-based educational material found a signi ﬁcant di ﬀerence in
+learning motivation between the two cases in Attention, Relevance and
+Satisfaction in the ARCS model. The physical movement game devel-
+oped in this study can enhance learning awareness and learning per-
+formances based on the ARCS model. Jabbar and Felicia (2015) in-
+dicated that the enhancement of learning engagement in game-based
+learning can promote practicing and processing that lead to deep in-
+quiry learning behaviors for the acquisition of important knowledge
+and skills. This study seems to support the ﬁndings of their study.
+Learners using the game developed in this study not only acquired
+knowledge about library services, but also took appropriate behaviors
+in the delay test.
+Fig. 7. Total number of incorrect answers each learner inputted.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+578
+
+However, there is no signi ﬁcant di ﬀerence in Con ﬁdence in the
+ARCS model. This is thought to be due to the di ﬃculty level of quizzes
+in the game-based educational material. Almost all learners felt that the
+learning contents in the instructions were di ﬃcult for them to under-
+stand. Therefore, they seemed to mark negative scores to the questions
+about Con ﬁdence in IMMS. On the delayed behavioral test, the
+Fig. 8. Elapsed time each learner took to complete each stage.
+Fig. 9. Total number of actions each learner took at each stage.
+Fig. 10. Order of completed stages for each learner.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+579
+
+experimental group had higher scores on Tasks 1, 2 and 3 than the
+control group, but had lower scores than the control group on Task 4.
+The reason seems to be that Task 4 does not present much di ﬀerence
+between experiential and non-experiential learning because the task,
+reserving a group study room, just involves simple work on a desktop
+using a web browser; this task was not particularly experiential, unlike
+the other experiential tasks.
+We must now discuss the relationship between the subjective eva-
+luation data and objective evaluation data because several learners did
+not take appropriate behaviors. Through such a discussion, successful
+and failure patterns in this game-based learning environment should be
+found. Table 12 shows the subjective data of each learner in the ex-
+perimental group. The results of the two delayed tests, namely the
+declarative knowledge test and behavioral test, are indices representing
+knowledge retention. LEARNER 7 had the worst score on the declara-
+tive knowledge test. By analyzing his objective data, we found that his
+behavior pattern was similar to Type 1 in LADV. Therefore, LEARNER 7
+persistently tried a certain stage for a long time and made several
+mistakes at each stage. LEARNER 7 struggled with the informal-styled
+instruction and was greatly frustrated. Therefore, his IMMS score was
+the worst. LEARNER 7 needed helpful support in instruction. On the
+other hand, LEARNER 10 was a good model learner. LEARNER 10 had
+the best scores on both types of delayed test. LEARNER 10's behavior
+pattern is similar to Type 3. LEARNER 10 did not persist so much in
+trying certain stages and sometimes gave up on a stage if he felt the quiz
+was di ﬃcult for him and selected another stage whose quiz seemed
+easy. Also, LEARNER's failure count was not so high: LEARNER 10 was
+moderately cautious. Other learners who also displayed Type 3 beha-
+vior pattern are LEARNERS 0 and 6. Their behavior patterns were si-
+milar to LEARNER 10's except that they were less cautious. They tried
+inputting the answers they came up with and frequently made mistakes
+on quizzes, in which case they gave up the stage and moved to another.
+They also had better scores on the two types of delayed test. Type-3
+learners seem very ﬂexible learners who considered the di ﬃculty level
+of a quiz and their knowledge level and then ﬂexibly judged what they
+should do in the experiment. This type does not need redundant sup-
+ports even in the informal-styled learning environment. LEARNERS 11,
+12 and 14 are another type. They followed a behavior pattern similar to
+Type 2 and were moderately cautious. They took their time on the
+behavioral test but obtained better scores on the declarative knowledge
+test. Type 2 tended to be indecisive but they also judged as well as the
+Type 3 group what they should do considering their knowledge level.
+Either experiential learning or informal learning leads to superior
+learning e ﬀectiveness for some learners. However, other learners are
+not suited to these learning environments, especially those who need
+supports for what they should learn. These research results also show
+the necessity for an educational environment that is very adaptive to
+each learner.
+Conclusion and future work
+This paper introduced an experiential learning program using pro-
+posed game-based educational material for library instruction. The re-
+search results showed that there was a signi ﬁcant di ﬀerence from the
+viewpoint of learning motivation in the ARCS model, especially in
+Attention, Relevance, and Satisfaction, between the experiential and
+non-experiential learning methods. Data analytics using subjective data
+and objective data are very useful for discussing the instructional design
+and thinking about feedback to improve instruction. These research
+results show that learners who judge their situation and are able to
+ﬂexibly select what they should do had higher scores on the delayed
+test. In the future, we must think about methods to provide learners
+feedback derived from their learning data and apply an adaptive
+learning environment.
+Conﬂict of interest
+No con ﬂicts of interest in this research.
+Acknowledgement
+This research is supported by MEXT/JSPS KAKENHI No.
+JP15K12415 and JP16H03080, and by Foundation for the Fusion of
+Science and Technology (FOST).
+References
+Alaswad, Z., & Nadolny, L. (2015). Designing for game-based learning: The e ﬀective in-
+tegration of technology to support learning. Journal of Educational Technology
+Systems, 43 (4), 389 –402. https://doi.org/10.1177/0047239515588164.
+Althoﬀ, T., White, R. W., & Horvitz, E. (2016). In ﬂuence of Pokemon Go on physical
+activity: Study and implications. Journal of Medical Internet Research, 18 (12), e315.
+https://doi.org/10.2196/jmir.6759.
+Branston, C. (2006). From game studies to bibliographic gaming: Libraries tap into the
+video game culture. Bulletin of the American Society for Information Science and
+Technology, 32 (4), 24 –26.
+Clark, D. B., Tanner-Smith, E. E., & Killingsworth, S. S. (2016). Digital games, design, and
+learning: A systematic review and meta-analysis. Review of Educational Research,
+86(1), 79 –122. https://doi.org/10.3102/0034654315582065.
+Connolly, M. T., Stans ﬁeld, M., & Hainey, T. (2011). An alternate reality game for lan-
+guage learning: ARGuing for multilingual motivation. Computers & Education, 57 ,
+1389–1415. https://doi.org/10.1016/j.compedu.2011.01.009.
+Donald, J. (2008). The “blood on the stacks ” ARG: Immersive marketing meets library
+new student orientation. In A. Harris, & S. E. Rice (Eds.). Gaming in Academic
+Libraries: Collections, Marketing, and Information Literacy. Chicago: Association of
+College and Research Libraries.
+Fujimoto, T., & Yamada, M. (2013). Review of educational games research for informal
+learning: Research frameworks and evaluation methods. Japan Society for Educational
+Technology, 37 (2), 343 –351.
+Gallegos, B., Allgood, T., & Grondin, K. (2007). Quarantined: The Fletcher Library Game
+Project. Library Orientation Exchange (LOEX) of the West Annual Conference. San Diego,
+California.
+Gregory, A. S., & Broussard, M. J. S. (2011). Unraveling the “mystery” of the library: A
+“big games ” approach to library orientation. Contributed Paper Presented at the
+Association of College and Research Libraries' Conference, Philadelphia, PA .
+Hori, A., Kinoshita, K., Kobayashi, E., Murao, M., Watanabe, T., Kanematsu, Y., ... Uda, N.
+(2014). Evaluation of bibliographic search game for library exploration study. Japan
+Society of Information and Knowledge, 24 (2), 189 –196.
+Hsu, S. H., Cheng, S. C., & Huang, Y. M. (2009). The experience of adopting game-based
+learning in library instruction. The Proceedings of the 4th International Conference on E-
+learning and Games: Learning by Playing. Game-based Education System Design and
+Development (pp. 571 –576). .
+Huotari,
+K., & Hamari, J. (2012). De ﬁning gamiﬁcation: A service marketing perspective.
+Proceeding of the 16th International Academic MindTrek Conference, Tampere, Finland
+(pp. 17 –22). .
+Hyodo, K. (2011). Library seminar worked with classes of the ﬁrst year experience pro-
+gram inquiry survey for improvement in quality. Kyushu Journal of Higher Education,
+16, 167 –185.
+Jabbar, A. I. A., & Felicia, P. (2015). Gameplay engagement and learning in game-based
+learning: A systematic review. Review of Educational Research, 85 (4), 740 –779.
+https://doi.org/10.3102/00346543155577210.
+Jong, B. S., Lai, C. H., Hsia, Y. T., Lin, T. W., & Lu, C. Y. (2013). Using game-based
+cooperative learning to improve learning motivation: A study of online game use in
+Table 12
+Learners' subjective data in the experimental group.
+Learner no. Pre-test Post-test IMMS Declarative
+knowledge test
+Behavioral test
+LEARNER 0 14 18 138 17 1369
+LEARNER 1 14 18 131 16 1548
+LEARNER 2 13 19 146 16 –
+LEARNER 3 9 18 133 18 –
+LEARNER 4 10 10 118 12 1536
+LEARNER 5 9 16 126 17 2006
+LEARNER 6 11 17 131 18 1515
+LEARNER 7 7 13 99 7 1907
+LEARNER 8 11 15 117 16 1517
+LEARNER 9 8 18 134 14 –
+LEARNER 10 13 19 125 18 1263
+LEARNER 11 10 17 146 17 2539
+LEARNER 12 10 16 135 16 1779
+LEARNER 13 13 18 111 17 –
+LEARNER 14 10 17 120 16 2013
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+580
+
+an operating systems course. IEEE Transactions on Education, 56 (2), 183–190. https://
+doi.org/10.1109/TE/2012.2207959.
+Kaneko, K. (2018). An approach for designing e ﬀective instruction of security education
+by analyzing dumped command log. The Proceedings of 12th Annual International
+Technology, Education and Development Conference (INTED 2018) (pp. 7464 –7469).
+(ISBN: 978-84-697-9480-7) .
+Kaneko, K., Saito, Y., Nohara, Y., Kudo, E., & Yamada, M. (2015). A game-based learning
+e: Using the ARCS model at a university library. The proceedings of IIAI 4th
+International Congress on Advanced Applied Informatics, IEEE (pp. 403 –408). .
+Ke, F., Xie, K., & Xie, Y. (2016). Game-based learning engagement: A theory- and data-
+driven exploration. British Journal of Educational Technology, 47 (6), 1183 –1201.
+https://doi.org/10.1011/bjet.12314.
+Keller, J. M. (2009). Motivational Design for Learning and Performance: The ARCS Model
+Approach. Springer Science and Business Media .
+Leach, J. G., & Sugarman, S. T. (2005). Play to win! Using games in library instruction to
+enhance student learning. Research Strategies, 20 (3), 191 –203.
+Marcus, S., & Beck, S. (2003). A library adventure: Comparing a treasure hunt with a
+traditional freshman orientation tour. College and Research Libraries, 64 ,2 3 –44.
+Melero, J., Hernández-Leo, D., Sun, J., Santos, P., & Blat, J. (2015). How was the activity?
+A visualization support for a case of location-based learning design. British Journal of
+Educational Technology, 46 (2), 317 –329. https://doi.org/10.1111/bjet.12238.
+O'Hanlon, N., Diaz, K., & Roecker, F. (2007). A game-based multimedia approach to li-
+brary orientation. Library Orientation Exchange (LOEX) of the West Annual Conference.
+San Diego, California .
+Paradise, R., & Rogoﬀ , B. (2009). Side by side: Learning by observing and pitching in.
+Journal of the Society for Psychological Anthropology, 37 (1), 102 –138.
+Plass, J. L., Homer, B. D., & Kinzer, C. K. (2015). Foundations of game-based learning.
+Educational Psychologist, 50 (4), 258 –283. https://doi.org/10.1080/00461520.2015.
+1122533.
+Smale, M. (2011). Learning through quests and contests: Games in information literacy
+instruction. Journal of Library Innovation, 2 (2), 36 –55.
+Squire, K. D., & Jan, M. (2007). Mad city mystery: Developing scienti ﬁc argumentation
+skills with a place-based augmented reality game on handheld computers. Journal of
+Science Education and Technology, 16 (1), 5–29. https://doi.org/10.1007/s10956-006-
+9037-z.
+Susi,
+T., Johannesson, M., & Backlund, P. (2007). Serious Games: An Overview. School of
+Humanities and Informatics, University of Skövde, Sweden, Technical Report HS-IKI-TR-
+07-001.
+Tang, F., Wang, B., Kaneko, K., Goda, Y., Okada, Y., & Yamada, M. (2017). Design and
+assessment of a location-based game to support English Vocabulary learning in uni-
+versity. In P. Resta, & S. Smith (Eds.). Proceedings of the Society for Information
+Technology & Teacher Education International Conference (pp. 468 –474). Austin, TX:
+Association for the Advancement of Computing in Education (AACE) .
+Kosuke Kaneko is an associate professor of Cybersecurity Center in Kyushu University,
+Japan. He received his Ph.D. (Computer Science) from Kyushu University in 2014. He
+researches about cybersecurity and is engaged to foster cybersecurity engineers. His
+current research interests include cybersecurity, network/communication, robotics and
+learning analytics.
+Yuriko Saito is a librarian of Kyushu University Library.
+Yukari Nohara is a librarian of Kyushu University Library. She is engaged in the learning
+support direction in Kyushu University Library.
+Eriko Kudo is a librarian of Kyushu University Library. She is engaged in the learning
+support for international students.
+Masanori Yamada is an associate professor in Faculty of Arts and Science, and Learning
+Analytics Center. He received Ph.D from Tokyo Institute of Technology in 2008. He is
+currently engaged in research and development of computer-mediated communication
+for project-based learning, and learning support system based on learning analytics.
+K. Kaneko et al. The Journal of Academic Librarianship 44 (2018) 569–581
+581

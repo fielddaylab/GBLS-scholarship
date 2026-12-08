@@ -1,0 +1,1023 @@
+College Tea Ching
+2023, Vol. 71, no . 4, 260–272
+It’s a Winning Condition! Examining the Impact of Meaningful 
+Gamification with Preservice Teachers
+Tara Kingsley a and Melissa M. Grabner-Hagen b
+aindiana University Kokomo; bPurdue University
+ABSTRACT
+Meaningful gamification is the use of game elements and play to build engagement and 
+help learners find personal connections in real-world settings. This study examined the 
+impact of meaningful gamification design on preservice teachers’ perceptions, performance, 
+and motivation levels within a gamified lesson planning unit. Participants were enrolled in 
+a language arts teacher preparation course at a regional campus over five semesters. Results 
+show meaningful gamification incorporating mastery learning and leveled curriculum created 
+a learning condition where preservice teachers surpassed expectations and felt intrinsically 
+motivated. Challenges to gamification included waiting on feedback and learning within a 
+new format.
+Introduction
+“Gamification brings learning to an entirely new level. 
+It allows for different thinking and learning at your 
+own pace. ”
+The above comment is a preservice teacher’s expe -
+rience following a gamified unit where I, the primary 
+researcher, turned to gamification to improve under -
+standing of curriculum and increase motivation to 
+learn. While learning, students in this study completed 
+quests, or activities, earned experience points [XP], 
+and leveled up through the ranks to win the game. 
+This “play to learn’’ philosophy supported my students 
+with understanding lesson plan design, which has 
+been shown to be difficult for preservice teachers to 
+learn and master (Süral 2019; Kilicoglu 2019). The 
+finalized lesson developed through gamification was 
+then taught in clinical practice as part of this course.
+The term gamification describes the use of game 
+elements in non-game settings, such as the classroom 
+(Deterding 2012). The curriculum is created into a 
+game to motivate students, making it useful for teach -
+ing difficult topics. The gamified curriculum is 
+designed to be interactive. Clear goals, challenges, and 
+feedback are used to drive action and propel learners 
+through content. Gamified environments are ideal for 
+mastery learning, permitting students to repeatedly  
+practice to meet learning outcomes (Kingsley and 
+Grabner-Hagen 2015). In a well-designed game, the 
+player can spend up to 80% of their time failing; yet, 
+it’s the act of failing that motivates the player to keep 
+going and try again (McGonigal 2011). Gamification 
+offers the opportunity to persist in challenging topics. 
+With each failure comes an opportunity to learn 
+(Gee 2013).
+The college classroom often represents a high-stakes, 
+competitive environment with few opportunities for 
+failure (Bledsoe and Baskin 2014). Gamification offers 
+a way to reframe failure as essential to learning. This 
+too supports motivation and engagement (Lee and 
+Hammer 2011). Gamification allows the student to 
+select quests to earn XP . Quests are either approved 
+for points or returned with feedback for additional 
+practice or revision. Students are therefore in control 
+of their learning in a goal-directed environment 
+(Dichev et  al. 2015). For example, the instructor can 
+use badges, achievements, and rewards to help increase 
+competence and document progression toward mas -
+tery (Deterding et al. 2011; Kingsley and Grabner-Hagen 
+2015). Past research has shown that university stu -
+dents persist in a gamified setting by continuing to 
+complete gamified activities, surpassing expectations 
+even after reaching the targeted learning goal (Haskell 
+2013; Ibanez, Di-Serio, and Delgado-Kloos 2014).
+© 2021 Taylor & Francis group, ll C
+CONTACT Tara Kingsley  tkingsle@iu.edu   School of e ducation, i ndiana University Kokomo, Main Building, Rm. 172, 2300 S. Washington St., 
+Kokomo, in 46904-9003, USa.
+https://doi.org/10.1080/87567555.2021.2019665
+KEYWORDS
+gamification;  
+meaningful gamification;  
+game-based learning;  
+mastery learning;  
+preservice teacher preparation
+
+ColleGe Tea CHinG 261
+In this article, we first introduce meaningful gam -
+ification and explore a motivation framework to 
+explain how gamification motivates the learner. 
+Second, we share our design of the gamified unit. 
+Third, descriptive statistics show student performance 
+in this setting. Last, results from a motivation survey 
+of students are shared to explore student perceptions 
+and the impact of gamification design. Implications 
+for and limitations of gamification for learning are 
+discussed.
+Theoretical framework
+Meaningful gamification (Nicholson 2012) is the use 
+of play and game elements to help users find mean -
+ing in real-world contexts. We chose meaningful 
+gamification because, according to research, it helps 
+students find personal relevance in tasks and nur -
+tures internalized motivation. The goal of meaningful 
+gamification is long-term change. The students 
+needed to understand how to design effective lesson 
+plans both in the preparation program and in their 
+future careers.
+Meaningful gamification includes six elements in 
+the acronym RECIPE to intrinsically motivate students 
+(Nicholson 2015). Elements include reflection, expo -
+sition, choice, information, play, and engagement (see 
+Figure 1 ). Each of the elements needs to be included 
+in the design to achieve meaningful gamification. In 
+this design, external rewards should be used sparingly 
+and be replaced with meaningful elements such as a 
+narrative, choice, playful content, and reflection. 
+Nicholson argues for the use of play over keeping 
+score and using rewards.
+Meaningful gamification design relies on Self 
+Determination Theory (SDT; Ryan and Deci 2000; 
+Deci and Ryan 2010), the motivational theory used 
+in my design of the unit. SDT is well-established and 
+often the theoretical foundation for gamification 
+research (for an overview see: Alsawaier 2018; Seaborn 
+and Fels 2015). We applied SDT theory to this design 
+with the goal of motivating students through 
+self-directed means.
+SDT focuses on basic psychological needs which, 
+when supported in educational settings, allow the 
+students to become self-directed and involved in 
+their own learning. Students in classrooms that sup -
+port psychological needs have been shown to expe -
+rience more intrinsic motivation, are actively engaged, 
+and experience meaningful learning (Niemiec and 
+Ryan 2009 ; Ryan and Deci 2000 ; Reeve 2009 ). 
+Motivation is attributed to one’s interests where 
+activities are completed for their own sake or enjoy -
+ment (Ryan and Deci 2020). We wanted to create a 
+context that empowered the students to determine 
+their own learning, learning outcomes, and feel con -
+fident about their mastery of knowledge. In the SDT 
+model, motivation exists on a continuum with amo -
+tivation on one side, external motivation in the mid -
+dle and intrinsic motivation at the opposite end (see 
+Figure 2 ). Amotivation is feeling passive or without 
+motivation in a situation. Intrinsic, or internal, moti -
+vation means that an individual is motivated by 
+interest and enjoyment. This is opposed to extrinsic, 
+or external, motivation in which the individual is 
+motivated by sources outside of one’s self, like 
+rewards or punishment. As one moves from left to 
+right, self-determination increases, and motivation 
+shifts through external, introjected, identified, and 
+intrinsic.
+Does meaningful gamification work?
+While research on the application and effectiveness 
+of meaningful gamification in higher education is 
+limited, it is useful in understanding how gamification 
+works with students. Meaningful gamification elements 
+can improve perceptions on learning and learning 
+outcomes (Stansbury and Earnest 2017), improve stu -
+dent motivation (Ling 2018), and increase participa -
+tion and understanding of course content (Y ang et  al. 
+2015). Recent work by Tsay et  al. ( 2020) shows gam -
+ification elements in combination with sound peda -
+gogical factors achieved a meaningful gamification 
+design. In a multiyear study, learners participating in 
+a computer-based gamified learning system perceived 
+meaningfulness in their learning beyond the novelty 
+of the design.
+I chose to use meaningful gamification to support 
+my preservice teachers with lesson plan design, a 
+concept shown to be both difficult and cumbersome 
+for students (Süral 2019; Nilsson 2009; Deocampo 
+2020; Sahin-Taskin 2017). Specifically, studies show 
+Figure 1.  e lements for supporting meaningful gamification.
+adapted from n icholson ( 2015, 4).
+
+262 T. KinGSleY anD M. M. GRaBneR-HaGen
+students struggle with writing objectives (Strangis, 
+Pringle, and Knopf 2006 ) and aligning learning 
+objectives with activities and assessments (Jones, 
+Jones, and Vermette 2011). To tackle this difficulty, 
+I designed a four-week, asynchronous gamification 
+unit as a playful space concluding with students 
+teaching in real world classroom settings. This is in 
+line with research on effective teacher preparation 
+programs which show benefit to students applying 
+coursework in clinical practice (Darling-Hammond 
+2010; Boyd et  al. 2009). The goal was for the per -
+sonal engagement with the lesson planning unit to 
+serve as a context for long-term change, thus creating 
+meaningful gamification.
+Description of gamification design
+The asynchronous gamified unit was developed and 
+implemented within a gamified learning management 
+system (LMS). Below we present and align key aspects 
+of the gamification design to the RECIPE for mean -
+ingful gamification. RECIPE elements are noted in 
+italics when introduced.
+Completing the gamified unit as a class provided 
+a sense of social connection, relatedness, and engage-
+ment through forum discussions and peer review 
+quests. In terms of the element of choice, students 
+were provided with autonomy to select quests and 
+personalize the design of the developed lesson plan. 
+Figure 3  displays the curriculum map for this unit, 
+which consisted of 23 quests, also known as lessons 
+or activities. Like in a video game, students began 
+this unit with 0 XP and accumulated points to prog -
+ress or level up. To fulfill game requirements, or meet 
+the “winning condition, ” students needed to meet the 
+XP requirements for each level of the game. For exam -
+ple, the curriculum map illustrates 245 XP out of 365 
+possible XP was needed to progress from Level 1 to 
+Level 2. To complete the unit, students needed to 
+earn a total of 1,075 XP out of 1,455 XP possible; 
+thus, having more quests than required allowed stu -
+dents to pick and choose their learning to meet XP 
+targets.
+When a quest met the aligned objectives, students 
+earned all quest points, rather than a percentage of 
+points possible. Quests that did not meet learning 
+objectives received 0 XP and were returned to stu -
+dents with feedback for resubmission. Therefore, the 
+student’s grade never went down, but rather failed to 
+go up if learning targets were not met. A progress 
+bar displayed in the LMS visualized each student’s 
+progress in the game and made learning visible to 
+students. The LMS automatically unlocked new quests 
+when prerequisites were met, such as meeting the XP 
+required to level up.
+The curriculum map additionally included select 
+high-stakes quests, meaning the content of the quest 
+was deemed essential to meeting the unit’s learning 
+goals. These quests were therefore assigned higher XP 
+values, which forced student selection to meet XP 
+requirements. For example, in the quest “Beat the 
+Boss, ” students finalized the lesson plan for review. 
+The 200 XP value of this high-stakes quest made 
+completion necessary to progress in the game.
+Leveled curriculum
+Information was provided to the learner in multiple 
+ways and was relevant to the task of designing a 
+lesson to teach in clinical practice. Each level of the 
+curriculum served as foundational to the next (Gee 
+2003; Brunvand and Hill 2019) and allowed students 
+to self-regulate their learning (Abrams and Walsh 
+2014). Individual lessons were designed as quests to 
+teach and scaffold the multiple components of lesson 
+planning and to progressively build to the creation of 
+a final lesson plan. I developed quest activities based 
+on areas I previously observed as difficult for preser -
+vice teachers. For example, in alignment with Jones, 
+Jones, and Vermette ( 2011), I felt students struggled 
+with writing lesson objectives. To scaffold this skill, 
+two quests first taught students how to write lesson 
+objectives. In a subsequent quest, students then 
+drafted objectives unique to their lesson plans. The 
+engaging, leveled design became incrementally more 
+challenging to build learner confidence. A Level 2 
+Figure 2.  l evels of motivation in SDT. a dapted from Ryan and Deci ( 2000, 72).
+
+ColleGe Tea CHinG 263
+quest for objective writing, Pac-Man Practice,  can be 
+viewed in Figure 4 .
+Game narrative
+The use of narrative in gamification allows the players 
+to become part of the story, thereby increasing student 
+engagement (Kapp 2012). Narratives provide a mean -
+ingful context and a sense of purpose in the game 
+(McGonigal 2011). A hero’s journey to save the fic -
+tional school served as the exposition, or narrative, 
+and is presented in Box 1  below.
+In this unit, students progressed from a novice to 
+apprentice to master, before earning the title, “Grand 
+Master Teacher Candidate. ” Students reported their 
+new knowledge to Game-Master Kingsley  (note the 
+alignment with my surname). With each level 
+unlocked, a bit more of the narrative was revealed to 
+move the plot forward. The narrative emphasizes play 
+by adding a sense of fun to the gamification unit.
+Feedback and mastery learning
+The use of direct feedback is one of the greatest 
+benefits of gamified learning (Dicheva et  al. 2015; 
+Hamari 2017). The gamified unit included feedback 
+mechanisms composed of badges, achievements, and 
+awards to document mastery and recognize student 
+achievement (Deterding et  al. 2011). These incentives 
+served as a visual reinforcement to increase student 
+motivation and engagement (Hamari 2017). Awards, 
+such as “Y ou got grit! ” recognized work ethic and 
+Figure 3.  Curriculum map for lesson planning gamification unit.
+
+264 T. KinGSleY anD M. M. GRaBneR-HaGen
+Figure 4.  example quest from gamification unit.
+Box 1 . Narrative for gamification unit
+The aBC a cademy is being threatened by detached, monotone teachers! These “monotonous-ers” are trying to overtake the school and create 
+robotic children under the evil powers of Principal Pessimistic! But the trusting teachers of aBC a cademy want to be free from monotonous-ers 
+and be free to teach children to engage and think with texts! The trusting teachers are depending on you, an apprentice in training, to arm 
+yourself with a mighty lesson plan to keep the monotonous-ers at bay. a nd so your training begins. . .
+persistence. Additional XP was attached to awards 
+and achievements in this unit (see Figure 5 ).
+Mastery learning in gamification uses repeated practice 
+to learn topics. Quest information in this unit provided 
+relevance and kept students informed of the “how” and 
+“why” rather than “how many points is this worth?” 
+(Nicholson 2015, 8). The goal was to build confidence 
+through mastery of content. If student work failed to 
+
+ColleGe Tea CHinG 265
+meet the quest objective, it was returned for revision. 
+Similar to players in a game, it was not uncommon for 
+students to submit multiple attempts at a quest before 
+meeting expectations. Creating a low-risk space for 
+repeated practice can increase motivation through con -
+fidence building (Keller 1987).
+To support mastery, students submitted their les -
+son plan draft in multiple quests as they progres -
+sively developed sections of the lesson plan (i.e., first 
+identify standards, then write objectives, next design 
+assessments). Each section of the lesson plan was 
+assigned a badge to document mastery (i.e., 
+Conquered Objectives  and Assessment Ace) . Given that 
+preservice teachers have difficulty learning how to 
+align student tasks with learning targets, scaffolding 
+with mastery learning was important. This created 
+a recursive feedback cycle that supported the element 
+of reflection  as students made connections to deepen 
+their learning.
+Aim
+The primary purpose of this study was to explore the 
+impact of meaningful gamification on preservice 
+teacher performance and motivation. As such, we aim 
+to answer the following research questions:
+RQ1: How do students perform in a gamified lesson 
+planning unit?
+RQ2: What motivation levels do preservice teachers 
+report in the gamified setting?
+RQ3: What are preservice teachers’ perceptions of 
+learning through gamification?
+Materials & methods
+Participants & setting
+This study took place at a small, Midwestern regional 
+campus over five academic semesters. Participants 
+Figure 5.  Rewards in the gamification unit.
+
+266 T. KinGSleY anD M. M. GRaBneR-HaGen
+were 75 preservice teachers (65 females, 7 males). 
+Each semester the course titled Introduction to 
+Elementary Language Arts  was taught by me as the 
+instructor-researcher. The course format was hybrid 
+with 50% face-to-face classroom time and 50% time 
+with asynchronous online instruction. Students par -
+ticipated in the four-week online unit asynchronously 
+within the LMS and were not expected to complete 
+other course assignments during this time. The unit 
+focused on teaching lesson plan writing. The primary 
+goal of the online unit was to create a lesson plan to 
+be taught in the corresponding elementary clinical 
+field placement.
+Measurements
+Student performance data
+Data was collected within the LMS on student per -
+formance in the following categories: the number of 
+quests completed per student, number of gaming ele -
+ments earned, total XP , and total reward XP for stu -
+dent performance within the gamified curriculum. 
+Totals were calculated for each student by category 
+and averaged for a total use.
+Student motivation
+An online, anonymous survey was completed at the 
+end of the unit to assess students’ levels of motivation. 
+The Self-Regulation Questionnaire-Academic (SRQ-A; 
+Ryan and Connell 1989) was modified for the gamifi -
+cation content and consisted of 16, Likert-scale ques -
+tions used to assess external ( Because I’ll get in trouble 
+if I don’t), introjected (Because I want the other students 
+to think I’m smart ), identified ( Because it’s important 
+to me to do my class work ), and intrinsic motivation 
+(Because it’s fun ). Means and standard deviations were 
+calculated for each motivation category.
+Student perceptions
+First, we included seven Likert-scale survey questions 
+related to student perceptions (i.e., “Gamification 
+made it easier for me to learn at my own pace”). 
+Second, within the LMS, students were offered the 
+opportunity to rank quests on a star classification. 
+This allowed the students to share their impression 
+of each quest on a scale of one (low) to five (high). 
+Last, two open-ended questions were asked of stu -
+dents to determine what students liked best and 
+found most challenging in this context. We utilized 
+a frequency count to identify themes from student 
+responses.
+Results
+Research question 1: Student performance
+Ninety-six percent of students (n = 72) successfully 
+completed the unit, or met the “winning condition, ” 
+described as earning 1,075 points or a grade of an 
+“ A. ” The remaining 4% (n = 3) were close to this 
+goal—falling short of requirements by not completing 
+quest revisions by the end date. On average, students 
+earned 1,293 quest points, 218 points over the min -
+imum requirement for the unit. This shows students 
+continued to quest, even after meeting the basic 
+threshold. Students on average completed 21 out of 
+23 possible quests and earned an additional 68 reward 
+points. Figure 6  shows student total quest experience 
+points, relative to the winning condition (red line).
+Research question 2: Student motivation in 
+gamified setting
+Students (n = 75) answered survey questions on the 
+SRQ-A about their levels of motivation on a Likert 
+scale (1 = not at all true,  2 = not very true , 3 = somewhat 
+true, and 4 = very true ). Student motivation level totals 
+were: external ( M = 3.24, SD = 0.65), introjected 
+(M = 3.07, SD = .75), identified ( M = 3.76, SD = .42), 
+intrinsic ( M = 3.76, SD = .70). Figure 7  is a represen -
+tation of reported motivation levels. Students recorded 
+feeling the four types of motivation between s omewhat 
+true and very true . Identified and intrinsic, which are 
+internal, were reported the highest.
+Research question 3: Perceptions
+The average student quest rating on the star classifi -
+cation scale was 4.57 (one = low; five = high).
+On the gamification perception survey, students 
+reported that they look forward to the gamification 
+Figure 6. Student quest performance relative to meeting game 
+requirements.
+
+ColleGe Tea CHinG 267
+Figure 8.  Student perceptions of gamification.
+unit with 82% marking almost always, often, or some -
+times. This demonstrates a favorable learning condi -
+tion for most students. Students stated that gamification 
+almost always or often improved the quality of assign -
+ments (86%), made the coursework more fun and 
+interesting (92%), and easier to learn at their own 
+pace (81%). Students almost always or often liked 
+earning badges (85%) and felt badges almost always, 
+often, or sometimes made them work harder (83%). 
+Figure 8  presents findings related to student survey 
+responses.
+Open-ended questions were used to gain a broader 
+understanding of students’ perspectives. Students were 
+asked to describe what they liked best about learning 
+through gamification. In a frequency count for 
+responses (N  = 75), the five most common benefits 
+for gamification were pace (n = 22), fun (n = 17), feed-
+back (n = 17), chunking content into manageable steps  
+(n = 16), and mastery learning  (n = 11). Representative 
+comments for this frequency count are included in 
+Table 1 .
+Students were additionally asked about the chal -
+lenges of gamification and game-based learning 
+(n = 75). Frequency count results show that the hardest 
+part of learning through gamification was the recur -
+sive feedback cycle. Students found it hard to wait on 
+instructor feedback for quest approval (n = 27). Students 
+also reported learning within a new format  (n = 16), 
+procrastination  (n = 13), feeling overwhelmed  (n = 8), 
+and time (n = 7) as barriers to this method for learn -
+ing. Representative comments for this frequency count 
+are included in Table 2 .
+Discussion
+The authors designed a study assessing the impact of 
+gamification on student performance and motivation 
+with lesson planning. Results show meaningful gam -
+ification using the RECIPE design elements created a 
+condition where preservice teachers surpassed learning 
+expectations and felt intrinsically motivated. However, 
+students shared challenges to gamification including 
+waiting on instructor approval and learning within a 
+new format. Our findings have implications for 
+instruction as well as motivation.
+The effectiveness of this gamification design on 
+student performance was shown by data demonstrat -
+ing student persistence, where students went 
+above-and-beyond the requirements in this setting. 
+Similar to Haskell ( 2013) and Ibanez, Di-Serio, and 
+Delgado-Kloos ( 2014), students in this study contin -
+ued to play the game, even after meeting the require -
+ments. One student shared insight into this experience 
+when stating, “I forgot that I was completing an 
+assignment, because in my mind I was only playing 
+Figure 7.  Mean averages for reported motivation levels in the 
+gamified setting.
+
+268 T. KinGSleY anD M. M. GRaBneR-HaGen
+a game” (survey response). Furthermore, the average 
+quest rating of 4.57/5.0 showed students responded 
+favorably to the quest activities in this design.
+In this study, students reported feeling all types 
+of motivation—extrinsic, introjected, identified, and 
+intrinsic. Noteworthy are the high means for identi -
+fied and intrinsic motivation (3.76/4.0), meaning that 
+students were feeling high levels of internal motiva -
+tion in the gamified setting at nearly the “almost 
+always” level. A problem frequently discussed in gam -
+ification research relates to using extrinsic motivators 
+that most often appeal to external motivation in 
+educational settings (Seaborn and Fels 2015; van Roy 
+and Zaman 2017). For example, forcing learners to 
+use game features such as badge systems may dimin -
+ish intrinsic motivation levels (Hanus and Fox 2015) 
+and lead to disengagement (Deterding et  al. 2011; 
+Hamari, Koivisto, and Sarsa 2014 ). Based on our 
+findings, we argue the game elements in this gamified 
+unit served as effective extrinsic motivators (Mekler 
+et  al. 2017) and leveraged initial interest for extrinsic 
+reasons (Rodríguez-Aflecht et  al. 2018). However, as 
+the learning continued, it may be that the non-game 
+activity, the teaching of the lesson plan, created an 
+authentic, long-term goal to move students deeper 
+toward intrinsic motivation. As Nicholson shares, “If 
+the goal is to change someone in the long term, then 
+the gamification system needs to be seen as a layer 
+that can be removed so that the participant can be 
+left in the authentic real-world setting” ( 2015, 14). 
+By focusing on the underlying, long-term goal, we 
+used the gamification system to create a meaningful 
+experience that intrinsically motivated students in 
+this study. Instructors wishing to engage in gamifi -
+cation should consider how students might perceive 
+meaningfulness in the learning experience beyond 
+game features.
+The results point to gamification design support -
+ing student psychological needs. Mastery learning 
+through a recursive feedback cycle scaffolded stu -
+dents’ understanding of content in an environment 
+without judgment. To illustrate, one student shared, 
+“I like that we were able to make mistakes and get 
+it back to fix the mistakes. This helped me better 
+understand the materials without making me feel 
+like I was less than” (survey response). This com -
+ment is important because it demonstrates students 
+were given freedom to fail, which can motivate stu -
+dents and increase persistence (Lee and Hammer 
+2011). As the results of this case study suggest, pre -
+service teachers felt autonomous and empowered 
+with choice in this learning format. With choice in 
+learning comes greater levels of internal motivation 
+(Deci, Koestner, and Ryan 2001), as our study shows. 
+Additionally, as lesson planning is a difficult concept 
+to teach (Jones, Jones, and Vermette 2011), chunking 
+Table 1.  What do you [students] like best about learning through gamification and game-based learning?
+identified Theme Representative student comments on survey
+Pace i liked that i could work at my own pace in my own environment, and that i would only be allowed to progress forward 
+when i demonstrated my understanding of a topic or objective.
+The ability to see my progress and work at my own pace.
+Fun it’s fun and gives you something to look forward to!
+i liked that i learned the same information through gamification that i would have through traditional assignments, but in a 
+fun way without all the stress and pressure.
+Feedback i liked the feedback that we got so that we could revise if necessary and not just get a bad grade if we did not understand.
+i liked that you comment back and i work to improve.
+Chunking content 
+into manageable 
+steps
+it made all of the assignments feel a lot less overwhelming. i really like how it broke down creating our lesson plan into 
+little parts. a t the end i was really surprised that i basically had my lesson plan finished! a fter a few tweaks i was done! 
+My favorite thing was that you only had to take the lesson plan piece by piece instead of all at once.
+Mastery learning i like that it is step by step, and each step is reviewed and approved before we can move on. This keeps us from building on 
+mistakes.
+i liked the opportunity to redo, fix, and master the subject.
+Table 2.  What’s the hardest part of learning through gamification?
+identified Theme Representative student comments on survey
+Waiting on 
+Feedback
+The hardest part for me was understanding that some tasks won’t be unlocked until the professor approves my previous quest.
+The hardest part was being ready to move on in the quests but waiting for the oK to do so.
+new format Just adjusting to how different it is compared to normal methods. 
+Re orientating yourself to a new method of learning when you have become so accustomed to traditional methods.
+Procrastination Staying on top of the work. i t is easy to fall behind.
+Just remembering to find time to do it while also keeping up with other classes work.
+Feeling 
+overwhelmed
+it is a little intimidating unless you actually start it and see that it is something you can complete and isn’t as hard as you 
+think.  
+i think that it feels a little overwhelming at first but then it gets easier as you get into it.
+Time The due dates were too soon. There was too much to do in such little time. 
+Trying to get every quest done in a short amount of time.
+
+ColleGe Tea CHinG 269
+content into a leveled curriculum may have been 
+favorable for teaching lesson plan design. Bjork and 
+Bjork ( 2011) refer to this as creating “desirable dif -
+ficulties” or spaced practice with manageable, but 
+challenging tasks to build stronger, long-term learn -
+ing (58). This is illustrated in the student survey 
+response, “It was more fun. I also feel like I KNOW 
+the information, vs. just ‘getting’ to pass class. ” Based 
+on our findings, mastery learning and choice within 
+a leveled curriculum is recommended for instructors 
+interested in gamification.
+According to the data, as in other studies, preser -
+vice teachers in this setting had positive perceptions 
+and shared enjoyment of participating in gamification 
+(Pektas and Kepceoglu 2019; Gómez-Carrasco et  al. 
+2019; Huang and Hew 2018; Alabbasi 2018). In the 
+open-ended comment analysis, feedback was listed as 
+both a benefit and challenge, meaning students liked 
+instructor feedback but found the wait for feedback 
+and quest approval troublesome (e.g., “It was hard 
+that some quests needed to be unlocked. I like doing 
+everything all at once. ”).
+Throughout the study I was committed to pro -
+viding feedback and scoring quests in the LMS twice 
+per day, seven days a week. In line with other work 
+with preservice teachers (Fernandez-Rio et  al. 2020) 
+and undergraduates (De Schutter and Vanden Abeele 
+2014), I felt overwhelmed at times with the excessive 
+workload. Based on my experience, instructors inter -
+ested in gamification design should include ways to 
+streamline the scoring process wherever possible. 
+This includes automatic feedback or approval for 
+low-stakes quests and the use of self and peer 
+review to engage learners with assessment criteria. 
+Additionally, for those considering using gamifica -
+tion, reducing quest prerequisites for unlocking 
+content could better support students with timing 
+and pacing. Assessing and reflecting on potential 
+pitfalls, such as those outlined above, can help 
+instructors develop a clearer understanding of gam -
+ification practices (Moore-Russo, Wiss, and 
+Grabowski 2018).
+Limitations & considerations
+The limitations of this study and considerations for 
+future research are addressed as follows. First, the 
+narrow focus on lesson plan design may have limita -
+tions for scalability to other student populations and 
+courses. The pedagogical design of a lesson planning 
+unit remains generally consistent from term to term, 
+making the upfront costs of creating the gamified 
+design worthwhile. For courses with fluctuating 
+assignments and learning goals, this may be disad -
+vantageous. Furthermore, one consideration is that 
+successful gamification requires instructor comfort 
+and familiarity with game-design principles. 
+Professional training or informal practice with game 
+play may be needed to increase comfort levels 
+(Moore-Russo, Wiss, and Grabowski 2018).
+To address the limitation of scalability, instructors 
+and researchers can reflect on the alignment between 
+common gaming dynamics and existing pedagogical 
+practices. For example, Stott and Neustaedter ( 2013) 
+analysis of gamification in education reveals four 
+shared dynamics, all of which can be applied to tra -
+ditional learning environments without the 
+time-intensive investment of a gamified design. These 
+include freedom to fail, rapid feedback, progression, 
+and storytelling. For instance, students could be per -
+mitted to revise and resubmit select assignments, be 
+given points back from test corrections, or drop their 
+lowest assignment at the end of the term ( freedom to 
+fail). Instructors could furthermore establish and com -
+mit to a timely grading schedule and utilize automated 
+grading, along with self- and peer review, for low-stakes 
+assessments (rapid feedback). Next, students could track 
+points earned in a points-based grading system, and 
+instructors could lock assignments in the LMS until 
+stated pre-requisites are met ( progression). Last, the 
+use of simulations or scenario-based activities could 
+scaffold and facilitate the learning of complex skills 
+(storytelling). These practices can help place common 
+game dynamics within instructor reach, regardless of 
+familiarity and comfort levels with game design. 
+RECIPE elements can then be gradually added to 
+deepen learner engagement and perceived 
+meaningfulness.
+Second, as other research shows, consideration 
+must be given to a potential novelty effect (Clark 1983; 
+Hamari, Koivisto, and Sarsa 2014) where a change in 
+user behavior and motivation occurs initially due to 
+the newness of the intervention and then dissipates 
+over time. Our high levels of motivation in this 
+short-term unit align with Bai, Hew, and Huang 
+(2020) who found a greater effect size for student 
+motivation in shorter gamified interventions. We 
+anticipate our use of game elements in tandem with 
+meaningful gamification would likely result in sus -
+tained student engagement to overcome the novelty 
+effect if the approach was used over a longer period 
+of time. As Tsay et  al. ( 2020) found in their multiyear 
+study, gamified systems designed with meaningful 
+gamification elements enhanced intrinsic motivation 
+over time. Not pretesting or assessing motivation 
+
+270 T. KinGSleY anD M. M. GRaBneR-HaGen
+longitudinally is a limitation to this study, therefore 
+we are only able to speculate as to whether students 
+would maintain high levels of intrinsic motivation.
+The last limitation is the concept of play. Play in 
+meaningful gamification is centered on the player 
+opting-in to the gamified context (Nicholson 2015). 
+Play is characterized as voluntary rather than oblig -
+atory (Brown and Vaughan 2009); however, opting-in 
+to play is difficult for most classroom settings. 
+Research on educational gamification focuses primar -
+ily on playing to earn points, which translates into 
+course grades (Kulpa 2017; Sheldon 2020). To mitigate 
+the effect of forced engagement, Nicholson ( 2015) 
+suggests increasing the use of exploration and choice 
+(2015). The design in this setting aimed for emphasis 
+on increased choice to create a playful experience to 
+overcome this possible limitation. Future research 
+should explore how forced play versus opting-in to 
+gamification impacts learners’ perception of play.
+Conclusion
+In sum, the current work adds to the growing body 
+of research examining the effectiveness of meaningful 
+gamification on students’ motivation and learning in 
+the college classroom. We intend for this study to 
+support future work on meaningful gamification to 
+build self-determination and trigger deeper engage -
+ment for learning. Instructors wishing to use this 
+innovative teaching method should view gamification 
+as an opportunity to support mastery learning in a 
+playful context. Intentional and meaningful gamifica -
+tion design can prepare learners for real-world set -
+tings, even with tasks known to be difficult. Adding 
+this layer of fun to an engaging curriculum can nur -
+ture intrinsic motivation and increase persistence, thus 
+creating a “winning condition” for college learners.
+References
+Abrams, S. S., and S. Walsh. 2014. “Gamified Vocabulary: 
+Online Resources and Enriched Language Learning. ” 
+Journal of Adolescent & Adult Literacy  58 (1):49–58.  
+doi: 10.1002/jaal.315 .
+Alabbasi, Daniah. 2018. “Exploring Teachers’ Perspectives 
+towards Using Gamification Techniques in Online 
+Learning. ” Turkish Online Journal of Educational 
+Technology - TOJET  17 (2):34–45.
+Alsawaier, Raed S. 2018. “The Effect of Gamification on 
+Motivation and Engagement. ” The International Journal 
+of Information and Learning Technology  35 (1):56–79. doi: 
+10.1108/IJILT-02-2017-0009 .
+Bai, Shurui, Khe Foon Hew, and Biyun Huang. 2020. “Does 
+Gamification Improve Student Learning Outcome? 
+Evidence from a Meta-Analysis and Synthesis of 
+Qualitative Data in Educational Contexts. ” Educational 
+Research Review  30:100322. doi: 10.1016/j.
+edurev.2020.100322 .
+Bjork, Elizabeth, and Robert Bjork. 2011. “Making Things 
+Hard on Y ourself, But in a Good Way: Creating Desirable 
+Difficulties to Enhance Learning. ” In Psychology and the 
+Real World: Essays Illustrating Fundamental Contributions 
+to Society  edited by M. A. Gernsbacher, R. W . Pew, L. 
+M. Hough, and J. R. Pomerantz, 56–64. New Y ork, NY: 
+Worth Publishers.
+Bledsoe, T. Scott, and Janice J. Baskin. 2014. “Recognizing 
+Student Fear: The Elephant in the Classroom. ” College 
+Teaching 62 (1):32–41. doi: 10.1080/87567555.2013.831022.
+Boyd, Donald J., Pamela L. Grossman, Hamilton Lankford, 
+Susanna Loeb, and James Wyckoff. 2009 . “Teacher 
+Preparation and Student Achievement. ” Educational 
+Evaluation and Policy Analysis  31 (4):416–40. doi: 
+10.3102/0162373709353129 .
+Boyd, Donald J., Pamela L. Grossman, Hamilton Lankford, 
+Susanna Loeb, and James Wyckoff. 2009. “Teacher 
+Preparation and Student Achievement. ” Educational 
+Evaluation and Policy Analysis  31 (4):416–40. doi: 
+10.3102/0162373709353129 .
+Bjork, Elizabeth, and Robert Bjork. 2011. “Making Things 
+Hard on Y ourself, But in a Good Way: Creating Desirable 
+Difficulties to Enhance Learning. ” In Psychology and the 
+Real World: Essays Illustrating Fundamental Contributions 
+to Society . edited by M. A. Gernsbacher, R. W . Pew, L. 
+M. Hough, and J. R. Pomerantz, 56–64.  New Y ork, NY: 
+Worth Publishers.
+Brunvand, Stein, and David Hill. 2019. “Gamifying Y our 
+Teaching: Guidelines for Integrating Gameful Learning 
+in the Classroom. ” College Teaching  67 (1):58–69. doi: 
+10.1080/87567555.2018.1518893 .
+Clark, Richard. 1983. “Reconsidering Research on Learning 
+from Media. ” Review of Educational Research  53 (4):445–
+59. doi: 10.3102/00346543053004445 .
+Darling-Hammond, Linda. 2010. “Teacher Education and 
+the American Future. ” Journal of Teacher Education  61 
+(1–2):35–47. doi: 10.1177/0022487109348024 .
+De Schutter, Bob, and Vero Vanden Abeele. 2014. 
+“Gradequest - Evaluating the Impact of Using Game 
+Design Techniques in an Undergraduate Course. ” In 
+FDG.
+Deci, Edward L., Richard Koestner, and Richard M. Ryan. 
+2001. “Extrinsic Rewards and Intrinsic Motivation in 
+Education: Reconsidered Once Again. ” Review of Educational 
+Research 71 (1):1–27. doi: 10.3102/00346543071001001.
+Deci, Edward L., and Richard M. Ryan. 2010 . 
+Self-Determination. New Y ork, NY: John Wiley & Sons, 
+Inc.
+Deocampo, Marilyn Fernandez. 2020. “Issues and Challenges 
+of English Language Teacher-Trainees’ Teaching Practicum 
+Performance: Looking Back and Going Forward. ” LEARN 
+Journal: Language Education and Acquisition Research 
+Network 13 (2):486–503.
+Deterding, S. 2012. “Gamification: Designing for Motivation. ” 
+Interactions 19 (4):14–7. doi: 10.1145/2212877.2212883 .
+Deterding, S., D. Dixon, R. Khaled, and L. Nacke. 2011. 
+“From Game Design Elements to Gamefulness: Defining 
+"Gamification. ” In Proceedings of the 15th International 
+Academic MindTrek Conference: Envisioning Future Media 
+
+ColleGe Tea CHinG 271
+Environments , Tampere, Finland. doi:  
+10.1145/2181037.2181040 .
+Dichev, C., D. Dicheva, G. Angelova, and G. Agre. 2015. 
+“From Gamification to Gameful Design and Gameful 
+Experience in Learning. ” Cybernetics and Information 
+Technologies 14 (4):80–100. doi: 10.1515/cait-2014-0007 .
+Dicheva, D., C. Dichev, G. Agre, and G. Angelova. 2015. 
+“Gamification in Education: A Systematic Mapping Study. ” 
+Journal of Educational Technology & Society  18 (3):75–88.
+Fernandez-Rio, Javier, Esteban de las Heras, Tristan 
+González, Vanessa Trillo, and Jorge Palomares. 2020. 
+“Gamification and Physical Education. Viability and 
+Preliminary Views from Students and Teachers. ” Physical 
+Education and Sport Pedagogy  25 (5):509–24. doi: 
+10.1080/17408989.2020.1743253 .
+Gee, J. P . 2003. What Video Games Have to Teach Us about 
+Learning and Literacy . 2nd ed. New Y ork: Palgrave 
+Macmillan. doi: 10.1145/950566.950595 .
+Gee, J. P . 2013. “Games for Learning. ” Educational Horizons  
+91 (4):16–20. doi: 10.1177/0013175X1309100406 .
+Gómez-Carrasco, Cosme-Jesús, José Monteagudo-Fernández, 
+Juan-Ramón Moreno-Vera, and Marta Sainz-Gómez. 
+2019. “Effects of a Gamification and Flipped-Classroom 
+Program for Teachers in Training on Motivation and 
+Learning Perception. ” Education Sciences  9 (4):299. doi: 
+10.3390/educsci9040299 .
+Hamari, Juho. 2017. “Do Badges Increase User Activity? A 
+Field Experiment on the Effects of Gamification. ” 
+Computers in Human Behavior  71:469–78. doi: 10.1016/j.
+chb.2015.03.036 .
+Hamari, Juho, Jonna Koivisto, and Harri Sarsa. 2014. “Does 
+Gamification Work? A Literature Review of Empirical Studies 
+on Gamification. ” In Proceedings of the Annual Hawaii 
+International Conference on System Sciences, Hawaii.
+Hanus, Michael D., and Jesse Fox. 2015. “ Assessing the Effects 
+of Gamification in the Classroom: A Longitudinal Study 
+on Intrinsic Motivation, Social Comparison, Satisfaction, 
+Effort, and Academic Performance. ” Computers & Education 
+80:152–61. doi: 10.1016/j.compedu.2014.08.019.
+Haskell, Chris. 2013. Understanding Quest-Based Learning 
+[White Paper] . Boise, ID: Boise State University.
+Huang, Biyun, and Khe Foon Hew. 2018. “Implementing a 
+Theory-Driven Gamification Model in Higher Education 
+Flipped Courses: Effects on out-of-Class Activity 
+Completion and Quality of Artifacts. ” Computers & 
+Education 125:254–72. doi: 10.1016/j.compedu.2018.06.018.
+Ibanez, M. B., A. Di-Serio, and C. Delgado-Kloos. 2014. 
+“Gamification for Engaging Computer Science Students 
+in Learning Activities: A Case Study. ” IEEE Transactions 
+on Learning Technologies  7 (3):291–301. doi: 10.1109/
+TLT.2014.2329293.
+Jones, Karrie A., Jennifer Jones, and Paul J. Vermette. 2011. 
+“Six Common Lesson Planning Pitfalls: Recommendations 
+for Novice Educators. ” Education 131 (4):845–64.
+Kapp, K. M. 2012 . The Gamification of Learning and 
+Instruction: Game-Based Methods and Strategies for 
+Training and Education . San Francisco, CA: Pfeiffer.
+Keller, J. M. 1987. “Development and Use of the ARCS 
+Model of Instructional Design. ” Journal of Instructional 
+Development 10 (3):2–10. doi: 10.1007/BF02905780 .
+Kilicoglu, E. 2019. “Planning Skills of the Prospective 
+Elementary School Teachers in Mathematics Course. ” 
+International Journal of Education in Mathematics, Science 
+and Technology  7 (4):349–66.
+Kingsley, T. L., and M. M. Grabner-Hagen. 2015 . 
+“Gamification: Questing to Integrate Content Knowledge, 
+Literacy, and 21st Century Learning. ” Journal of Adolescent 
+& Adult Literacy  59 (1):51–61. doi: 10.1002/jaal.426 .
+Kulpa, Anastasia. 2017. “ Applied Gamification: Reframing 
+Evaluation in Post-Secondary Classrooms. ” College 
+Teaching  65 (2):58–68. doi: 10.1080/  
+87567555.2016.1232693 .
+Lee, J. J., and J. Hammer. 2011. “Gamification in Education: 
+What, How, Why Bother?” Academic Exchange Quarterly  
+15 (2):1–5.
+Ling, Lynette Tan Yuen. 2018. “Meaningful Gamification 
+and Students’ Motivation: A Strategy for Scaffolding 
+Reading Material. ” Online Learning  22 (2):141–55.
+McGonigal, Jane. 2011. Reality is Broken: Why Games Make 
+us Better and How They Can Change the World . New 
+Y ork: Penguin Books.
+Mekler, Elisa D., Florian Brühlmann, Alexandre N. Tuch, 
+and Klaus Opwis. 2017. “Towards Understanding the 
+Effects of Individual Gamification Elements on Intrinsic 
+Motivation and Performance. ” Computers in Human 
+Behavior 71:525–34. doi: 10.1016/j.chb.2015.08.048 .
+Moore-Russo, Deborah, Andrew Wiss, and Jeremiah Grabowski. 
+2018. “Integration of Gamification into Course Design: A 
+Noble Endeavor with Potential Pitfalls. ” College Teaching 66 
+(1):3–5. doi: 10.1080/87567555.2017.1295016.
+Nicholson, Scott. 2015 . “ A RECIPE for Meaningful 
+Gamification. ” In Gamification in Education and 
+Business , edited by T. Reiners and L. Wood, 1–20. 
+Cham: Springer.
+Nicholson, S. 2012. “ A User-Centered Theoretical Framework 
+for Meaningful Gamification. ” In Games+Learning + Society 
+8.0, Madison, WI.
+Niemiec, C. P ., and R. M. Ryan. 2009 . “ Autonomy, 
+Competence, and Relatedness in the Classroom: Applying 
+Self-Determination Theory to Educational Practice. ” 
+Theory and Research in Education  7 (2):133–44. doi: 
+10.1177/1477878509104318 .
+Nilsson, Pernilla. 2009. “From Lesson Plan to New 
+Comprehension: Exploring Student Teachers’ Pedagogical 
+Reasoning in Learning about Teaching. ” European Journal 
+of Teacher Education  32 (3):239–58. doi: 
+10.1080/02619760802553048.
+Pektas, Murat, and Ibrahim Kepceoglu. 2019. “What Do 
+Prospective Teachers Think about Educational 
+Gamification?” Science Education International  30 (1):65–
+74. doi: 10.33828/sei.v30.i1.8 .
+Reeve, J. 2009 . “Why Teachers Adopt a Controlling 
+Motivating Style toward Students and How They Can 
+Become More Autonomy Supportive. ” Educational 
+Psychologist  44 (3):159–75. doi:  
+10.1080/00461520903028990 .
+Rodríguez-Aflecht, Gabriela, T. Jaakkola, Nonmanut 
+Pongsakdi, Minna Hannula-Sormunen, Boglarka 
+Brezovszky, and Erno Lehtinen. 2018. “The Development 
+of Situational Interest during a Digital Mathematics 
+Game. ” Journal of Computer Assisted Learning  34 (3):259–
+68. doi: 10.1111/jcal.12239 .
+Ryan, Richard, and James Connell. 1989. “Perceived Locus 
+of Causality and Internalization: Examining Reasons for 
+
+272 T. KinGSleY anD M. M. GRaBneR-HaGen
+Acting in Two Domains. ” Journal of Personality and Social 
+Psychology 57 (5):749–61. doi: 10.1037/0022-3514.57.5.749.
+Ryan, R. M., and E. L. Deci. 2000. “Self-Determination 
+Theory and the Facilitation of Intrinsic Motivation, Social 
+Development, and Well-Being. ” American Psychologist  55 
+(1):68–78. doi: 10.1037/0003-066X.55.1.68 .
+Ryan, R., and E. Deci. 2020 . “Intrinsic and Extrinsic 
+Motivation from a Self-Determination Theory Perspective: 
+Definitions, Theory, Practices, and Future Directions. ” 
+Contemporary Educational Psychology  61:101860. doi: 
+10.1016/j.cedpsych.2020.101860 .
+Sahin-Taskin, Cigdem. 2017. “Exploring Pre-Service Teachers’ 
+Perceptions of Lesson Planning in Primary Education. ” 
+Journal of Education and Practice  8 (12):57–63.
+Seaborn, Katie, and Deborah I. Fels. 2015. “Gamification 
+in Theory and Action: A Survey. ” International Journal 
+of Human-Computer Studies  74:14–31. doi: 10.1016/j.
+ijhcs.2014.09.006 .
+Sheldon, L. 2020. The Multiplayer Classroom: Designing 
+Coursework as a Game. 2nd ed. Boca Raton, FL: CRC Press.
+Stansbury, Jessica A., and David R. Earnest. 2017 . 
+“Meaningful Gamification in an Industrial/Organizational 
+Psychology Course. ” Teaching of Psychology  44 (1):38–45. 
+doi: 10.1177/0098628316677645 .
+Stott, A., and Carman Neustaedter. 2013 . Analysis of 
+Gamification in Education .
+Strangis, Diane E., Rose M. Pringle, and Herman T. Knopf. 
+2006. “Road Map or Roadblock? Science Lesson Planning 
+and Preservice Teachers. ” Action in Teacher Education  28 
+(1):73–84. doi: 10.1080/01626620.2006.10463568 .
+Süral, Serhat. 2019. “ An Examination of Pre-Service Teachers’ 
+Competencies in Lesson Planning. ” Journal of Education 
+and Training Studies 7 (3):1–13. doi: 10.11114/jets.v7i3.3902.
+Tsay, Crystal Han-Huei, Alexander K. Kofinas, Smita K. 
+Trivedi, and Y ang Y ang. 2020. “Overcoming the Novelty 
+Effect in Online Gamified Learning Systems: An Empirical 
+Evaluation of Student Engagement and Performance. ” 
+Journal of Computer Assisted Learning  36 (2):128–46. doi: 
+10.1111/jcal.12385 .
+van Roy, Rob, and Bieke Zaman. 2017. “Why Gamification 
+Fails in Education and How to Make It Successful: 
+Introducing Nine Gamification Heuristics Based on 
+Self-Determination Theory. ” In Serious Games and 
+Edutainment Applications , Vol. II, edited by Minhua Ma 
+and Andreas Oikonomou, 485–509. Cham: Springer.
+Y ang, Chen, Burton Terry, Vorvoreanu Mihaela, and M. 
+Whittinghill David. 2015. “Cogent: A Case Study of 
+Meaningful Gamification in Education with Virtual Currency. ” 
+International Journal of Emerging Technologies in Learning 
+(iJET) 10 (1):39–45. doi: 10.3991/ijet.v10i1.4247.
+
+Copyright
+of
+College
+Teaching
+is
+the
+property
+of
+Taylor
+&
+Francis
+Ltd
+and
+its
+content
+may
+not
+be
+copied
+or
+emailed
+to
+multiple
+sites
+or
+posted
+to
+a
+listserv
+without
+the
+copyright
+holder's
+express
+written
+permission.
+However,
+users
+may
+print,
+download,
+or
+email
+articles
+for
+individual
+use.

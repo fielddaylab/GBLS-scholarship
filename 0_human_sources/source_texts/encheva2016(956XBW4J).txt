@@ -1,0 +1,372 @@
+Journal of Library Administration
+ISSN: 0193-0826 (Print) 1540-3564 (Online) Journal homepage: www.tandfonline.com/journals/wjla20
+Teaching Information Literacy Courses in The
+Context of Library and Information Science
+Education in Bulgaria: Challenges and Innovative
+Approaches
+Marina Encheva
+To cite this article: Marina Encheva (2016) Teaching Information Literacy Courses in
+The Context of Library and Information Science Education in Bulgaria: Challenges
+and Innovative Approaches, Journal of Library Administration, 56:5, 595-602, DOI:
+10.1080/01930826.2016.1186968
+To link to this article:  https://doi.org/10.1080/01930826.2016.1186968
+Published online: 08 Jul 2016.
+Submit your article to this journal 
+Article views: 568
+View related articles 
+View Crossmark data
+Citing articles: 1 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wjla20
+
+Journal of Library Administration , 56:595–602, 2016
+Published with license by Taylor & Francis
+ISSN: 0193-0826 print / 1540-3564 online
+DOI: 10.1080/01930826.2016.1186968
+Global Perspectives
+JIM AGEE, Column Editor
+University Librarian, American University of Phnom Penh, Phonm Penh, Cambodia
+Column Editor’s Note. As the Column Title indicates, this column
+brings Global Perspectives to the Journal of Library Administration .
+Library administrators in different types of libraries share case stud-
+ies, research, reports, or articles from a wide variety of geographic
+locations outside of North America. Prospective authors are invited
+to discuss possible future contributions with the column editor at:
+Jim.Agee@yahoo.com.
+TEACHING INFORMATION LITERACY COURSES IN THE CONTEXT
+OF LIBRARY AND INFORMATION SCIENCE EDUCATION IN
+BULGARIA: CHALLENGES AND INNOVATIVE APPROACHES
+MARINA ENCHEVA
+State University of Library Studies and Information Technologies, Soﬁa, Bulgaria
+ABSTRACT. The article examines the application of innovative ap-
+proaches in the information literacy training of library and infor-
+mation science students in Bulgaria. The change of the educational
+paradigm in the ﬁeld is presented based on recent developments in
+one of the oldest Bulgarian institutions that prepares librarians and
+information specialists—the State University of Library Studies and
+Information Technologies. The active learning strategies suitable
+for information literacy skills development courses are studied by
+the use of three methods: “learning by doing,” “interaction in the
+learning group,” “learning by trial and error” within the practical
+training of students. The prospects for transforming information
+literacy instruction through the elaboration of digital educational
+© Marina Encheva
+Address correspondence to Marina Encheva, State University of Library Studies and
+Information Technologies, 119 Tsarigradsko shosse Blvd., 1784 Soﬁa, Bulgaria. E-mail:
+m.encheva@unibit.bg
+595
+
+596 M. Encheva
+games and a game-based learning model in the frame of the inter-
+national project tiLIT are also outlined.
+KEYWORDS library and information science, Bulgaria, informa-
+tion literacy training, active learning, learning by doing, learning
+by trial and error, digital educational games
+Information technologies—widely penetrated in all spheres of life
+today—have a major impact on professional librarians. The market niche for
+the library profession becomes more broad and diversiﬁed with additional
+job opportunities in the ﬁeld of information brokering, electronic publishing,
+creating and maintaining of databases, network administration, and more that
+continue to emerge and appear in contemporary librarianship. Along with
+“the complication of the curricula in library studies in Bulgaria under the
+inﬂuence of the information sciences, management and modern technolo-
+gies, new information professions emerge requiring specialized training in
+the frames of the university education” (Encheva, 2013).
+In recent years there have been an increasing number of Bulgarian
+universities that offer training in library and information sciences (LIS) and
+related ﬁelds, such as book publishing, information technologies, archival
+science, and museum studies. This study examines the current trends in
+the preparation of library and information professionals in an educational
+institution in Bulgaria that has a long tradition of student training for the
+library and information profession, the State University of Library Studies
+and Information Technologies (SULSIT).
+After the transformation of the College of Library Studies (successor of
+the State Library Institute, created in 1950) into a Specialized Higher Educa-
+tional Institution of Library Studies and Information Technologies in 2004,
+apart from training in traditional specialties like library studies and bibli-
+ography, and printed communications, it began to carry out full-time and
+extramural study in new specialties like information technologies, informa-
+tion brokering, information security, and other disciplines. Six years later the
+institution underwent another important change; it was transformed into a
+university.
+SULSIT offers academic programs that allow the student to acquire the
+necessary educational qualiﬁcation and the “Master” degree in a full-time
+and an extramural form of study. Also, from the academic year 2014/2015
+the programs were available through an e-learning platform with a duration
+of three or four semesters in the following areas: library: information and
+cultural management; electronic content: innovations and policies; media
+information and advertising; management of documents and archives; man-
+agement and information in strategic communications; and in museum and
+art management. A relevant conclusion is that SULSIT demonstrates openness
+
+Global Perspectives 597
+toward change in the development of the information ﬁelds. The university
+increased the number of the specialties offered and provided opportunity
+for specialization for Bachelor degree graduates with a variety of culturally
+and technologically important Master’s programs. Thus higher education for
+an increasingly broad range of information professions is provided in line
+with current and emerging international trends. The new look of SULSIT is
+an “illustration of the important role of the library profession and of the edu-
+cational institutions, preparing librarians for the development of the modern
+information professions” (Savova, 2012) as well as for the afﬁrmation of their
+positions in society.
+In recent years there is an increasing interest in SULSIT towards the
+application of new methods for student preparation, methods that are de-
+signed to make learners active participants in the educational process. In
+the active learning environment the emphasis is less on the transmission of
+information and more on the development of the students’ skills; sharing
+their own points of view and assessments on the topics and issues studied
+in the class. In 2015 the Library Studies department implemented a project
+entitled “Studying of innovative practices in the LIS education at SULSIT:
+elaboration of an environment for practical training of students based on the
+‘learning by doing’ approach.” In the frame of the project students took part
+in two American Library Association (ALA) webinars that were dedicated
+to e-books and digital reading, and on integrated library management sys-
+tems. The webinar is a learning activity in which the students play a central
+role through discussion and interaction with each other while the tutor is
+more or less passive. The experimentation with this new method as a form
+of learning activity for SULSIT showed that student motivation was raised
+when compared with their attitudes toward the traditional forms of edu-
+cation. This in turn reﬂects positively on their interest toward the learning
+material.
+The possibilities for application of innovative strategies for LIS student
+training in the scope of information literacy related disciplines were also
+studied during the project through the implementation of the methods “learn-
+ing by doing,” “learning by trial and error” and “interaction in the learning
+group.” In the Bachelor’s program in Library Studies a wide number of dis-
+ciplines to develop abilities in information literacy are being learned: classi-
+ﬁcation systems, cataloging of documents, information retrieval, information
+analysis, and information brokering. The courses combine “studying of the
+traditions and the latest technologies in the ﬁeld of library and information
+activities regarding the organization and access to information, the strategies
+of information retrieval, the creation of databases, etc.” (Dimchev, 2013).
+The practical activities of the students are held in the LibLab (laboratory
+for library experiments) which was established in 2013 at SULSIT. A Book
+History Specialized Lab is also planned to be set up in the frame of the
+Library Studies Department to experimentally check popular citations and
+
+598 M. Encheva
+judgments widely used in the scientiﬁc literature without prior veriﬁcation
+of their authenticity (Zagorov, 2014).
+According to the ALA deﬁnition which has considerable inﬂuence, par-
+ticularly in the library and information context, information literacy is “the
+ability to know when there is a need for information, to be able to identify,
+locate, evaluate, and effectively use that information for the issue or prob-
+lem at hand” (American Library Association, 1989). Most views of information
+literacy have been based on this, giving typically a six-stage process:
+1. Recognizing a need for information,
+2. Identifying what information is needed,
+3. Finding the information,
+4. Evaluating the information,
+5. Organizing the information,
+6. Using the information effectively.
+When deﬁning the possible innovative approaches for information liter-
+acy training of the LIS students in SULSIT, emphasis is put on the two steps
+of “ﬁnding the information” and “using the information” phases from the six
+stage process, as these are the two stages that always require additional steps
+to meet the emerging information needs.
+The ﬁrst method that was examined is the “learning by doing” approach
+that furthers the application of learning strategies through active actions
+in the teaching of disciplines related to the dealing with information. It
+is closely connected with training, aiming at improvement of the way the
+things are done (Kivinen & Ristela, 2002). “Learning by doing” encourages
+the students to do things for themselves both individually and in a group.
+This training can be independently directed by the students, but it is often
+led by a tutor as well. The second method to which much attention is paid
+is “learning by trial and error” as it is a variety of the “learning by doing”
+approach and is a dominant strategy in the learning because it is deeply
+aimed at reﬁning the ways to ﬁnd information and to develop the processes
+of management and use of that information. “Learning by trial and error”
+method can be characterized in two ways: on one hand, trying by chance
+different processes, keywords, information instruments and sources, and on
+the other hand more planned and profound experimentation that includes
+evaluation of the results and actions and further modiﬁcation of the attempts.
+The study also examines the meaning of the interaction between students
+in the process of acquiring new skills that are intimately connected with
+information literacy. An emphasis is put on the collaborative character of the
+training in information literacy as well as on the concept that “knowledge
+and skills are being distributed among different people and no one possesses
+all necessary information” (Candy, 2000).
+
+Global Perspectives 599
+In the “ﬁnding the information” phase the LIS students’ approach is with
+the intention to learn how to ﬁnd the most appropriate and relevant infor-
+mation in the most effective and efﬁcient way. This intention is in response
+to the need of particular information or to a speciﬁc task. When ﬁnding
+information through the approach “learning by doing” the students in SUL-
+SIT are actively engaged in working with different information sources and
+tools. Thus in the course of training they acquire numerous important and
+relevant skills that include work with computers and a variety of computer
+programs, library catalogs, library databases, and the Internet. Application
+of the “learning by trial and error” method in this phase involves student
+experimentation with various information sources, tools, and keywords that
+develop each individual’s skills for effective use of a wide variety of dif-
+ferent library database architectures and search strategies. This method is
+suitable in cases when students need to learn how to use certain keyword
+searches in a database, and when necessary after evaluating the results of
+the search to formulate new queries using different terms to ﬁne tune the
+search and produce more highly focused search results. In the process of
+ﬁnding information the LIS students are supported mainly by the tutor but
+also by their colleagues, the library staff, and external experts. Interaction
+with these others is expressed in monitoring how they use the computer or
+the library database and how they will subsequently build their own strategy
+for information retrieval. This strategy must be demonstrated and optimized
+after receiving corrective feedback from the more experienced participants
+in the training.
+When the LIS students in SULSIT reach the “use of information” stage
+in the information literacy training program, there is a particular focus on
+the process of using key information to develop an effective and efﬁcient
+method that closely correlates to the speciﬁc task that they have been given.
+The process involves, for example, working with traditional and electronic
+ﬁle systems such as the bibliographic software EndNote, which are aimed at
+managing and organizing information, and takes the student through some
+major steps to solve the information problem, construct techniques to work
+with different materials and tools toward the design and construction of
+components for products and artifacts. Once created, the generic processes
+can be used repeatedly. In mastering the process of using the information
+through the “learning by doing” approach, as in the phase “ﬁnding the
+information,” students are actively engaged in work with different systems,
+materials, and tools. The study of the process through the “learning by trial
+and error” method is expressed in a depth analysis of the errors made and
+in reﬁnement of the functional process of information use. When studying
+the process of using the information, the LIS students interact actively in
+LibLab with their counterparts in pairs or in groups and distribute among
+each other the emerging tasks. The activities include exchanging ideas and
+sharing knowledge and experience.
+
+600 M. Encheva
+To learn how to use the information to create a product the students in
+SULSIT perform tasks that involve the use of information for the purposes
+of a particular course. Here acquisition of how to create a product through
+the “learning by doing” approach is also activity-oriented. However, students
+cannot know with certainty whether the product works well before they get
+feedback from the tutor at a later stage. The method of “learning by trial
+and error” in the “using the information to create a product” phase should
+be more aware and critical and should not be based on random decisions.
+The creation of the product is obliged to pass through the stages of design,
+construction, and testing. When using the information to create a product
+on a particular subject, the LIS students interact mainly with people they
+know from their practical training in libraries or information centers that was
+carried out during their study. Product creation based on text or artifacts
+causes students to develop a critical approach to information as well as skills
+that are used to synthesize and present it within the learning group.
+The use of innovative approaches in the information literacy training of
+the students in SULSIT provides them with a variety of opportunities to learn
+from the experience, and to practice and experiment with various techniques
+in order to locate and use information. The application of these approaches
+should be subject to the opinion of the LIS students studying information
+literacy. This will encourage them to expand their repertoire of learning
+strategies and to improve their academic achievements.
+Since information literacy skills are obligatory for everyone nowadays,
+teaching methods should be reconsidered; methods that put the emphasis on
+participatory learning activities and more speciﬁcally on the implementation
+of the so-called serious games in learning. Moreover, recent research (see
+eLene4work - http://elene4work.eu/project-outputs/comparative-analysis/)
+underlines that the soft digital skills which are often required in the la-
+bor market must be signiﬁcantly improved during university study in every
+ﬁeld. This is applicable to an even greater extent in the LIS ﬁeld.
+In the beginning of 2016 the Library Studies Department at SULSIT ini-
+tiated a three-year project: “Transforming Information Literacy Instruction in
+the University Environment through the Serious Games Approach (tiLIT)” to
+be funded by the Erasmus plus program of the European Commission. Part-
+ners of the Bulgarian university are the Library/Learning Center at the Uni-
+versity of G ¨avle (HiG), Sweden; the Digital Learning and Collaboration Area,
+Fondazione Politecnico di Milano (FPM), Italy; and the Department of Infor-
+mation Engineering at the University of Parma (UNIPR), Italy as a coordinator
+of the International Master’s Degree in Digital Library Learning. The project
+aims to elaborate a proper strategy for the teaching of information literacy
+in a university environment through the application of games in the training
+so that the focus is moved from the teacher to the students and the training
+material (learner-centered approach). As a result of the project, digital games
+with multilingual interface (English, Bulgarian, Italian, and Swedish) will be
+
+Global Perspectives 601
+elaborated for the information literacy training of students in Bachelor’s and
+Master’s programs. This games-based learning model and the games will be
+integrated into an open source digital technical platform. Through blended
+learning methods, digital games will develop different skills according to the
+core competencies related to the information literacy standards applicable in
+the higher education area.
+TiLIT is an innovative project because the games used in the university
+environment will provoke active student involvement in research, experi-
+mentation, competition, and cooperation. The project will promote informa-
+tion literacy training through a focus on visualization and encouragement
+of student creativity. The serious games are directly aimed at the changing
+competencies necessary for the information era which the new generation of
+students must have: critical thinking, problem solving, collaboration, informa-
+tion skills, effective communication, self-regulation, etc. (National Research
+Council, 2009).
+The tasks and responsibilities related to development of intellectual out-
+puts in the frames of the project will be distributed between the partners ac-
+cording to their expertise. SULSIT and HiG will make an analysis of the need
+for transformation of information literacy training in university environments
+by conducting a sociological survey, validating the digital competences of
+learners, and testing students with different kinds of tests. SULSIT, HiG and
+UNIPR will also explore the existing frameworks, models, and standards for
+information literacy in a worldwide and in a European context in order to
+create a competency tree chart that comprises the various dimensions that
+represent the core competencies related to information literacy. HiG, FPM,
+and SULSIT will elaborate a strategy for teaching information literacy to be
+applicable to a game-based learning model, consisting of two main parts.
+The ﬁrst part of the model is related to single or peer learners who work
+asynchronously through the competencies tree with modules that contain the
+learning objects. The second part is related to learners who work in cooper-
+ation (synchronously) with serious games through the Web-conference tool
+or game-based learning in webinars. HiG, SULSIT, and FPM will develop a
+technical assignment (game design form) to describe the games that have to
+be created as a result of the project. UNIPR will create the serious games that
+match the learning needs, identiﬁed information literacy standards, and dig-
+ital competency level of the students. FPM, UNIPR, and SULSIT will analyze
+and select an open source digital technical platform. The online platform will
+be re-designed and customized according to the objectives of the project.
+SULSIT and HiG will prepare a methodology on which the evaluation of the
+project results will be based. Collection, processing, and analysis of the data
+will be done by all project partners.
+In order to carry out the tasks assigned, the LIS students must be in-
+formation literate, i.e., be well orientated in the library, be acquainted with
+the organization of information resources, know how to conduct research,
+
+602 M. Encheva
+apply techniques for online search, be able to evaluate the quality and the au-
+thenticity of the information resources, apply the standards for bibliographic
+citation, and so forth. It is obvious that the issues related to information
+literacy impose the necessity of strategy for teaching based on the principle
+“learning by doing” whereby students are at the center of the learning ac-
+tivities. The universities in Europe apply a variety of approaches to teaching
+information literacy but there is not enough practice related to the imple-
+mentation of serious games for this purpose. It is therefore appropriate to
+use the different expertise of the partner organizations in the frames of the
+tiLIT project when a student-centered strategy for game-based learning is
+being elaborated and the games themselves are being created.
+Nowadays the application of serious games is one of the most effective
+strategies for active learning. The games raise the commitment of the students
+in the learning process and provide opportunities to practice what they have
+learned in a pleasant and fun environment, sustaining a high level of moti-
+vation in the students during the entire course. The training in information
+literacy of LIS students from three European universities (in Sweden, Italy,
+and Bulgaria) based on digital educational games will help produce a realis-
+tic evaluation of the effect of the implementation of innovative educational
+approaches that may be made in the contemporary university environment.
+REFERENCES
+American Library Association. (1989). Presidential committee on information literacy.
+Final report. Chicago: ALA.
+Candy, P. (2000). Mining in Cyberia: Researching information literacy for the digital
+age. In C. Bruce and P. Candy (Eds.), Information literacy around the world: Ad-
+vances in programs and research (p. 142). Wagga, NSW: Centre for Information
+Studies, Charles Sturt University.
+Dimchev, A. (2013). A time to do an assessment and to make projections into the
+future. Tendencies in the development of the library and information science
+education. Library, XX(2-3), 124–147.
+Encheva, M. (2013). The librarians and the modern information professions. Library,
+XX(1), 49–51.
+Kivinen, O., & Ristela, P. (2002). Even higher learning takes place by doing: From
+postmodern critique to pragmatic action. Studies in Higher Education , 27(4),
+419–430.
+National Research Council (2009). Workshop on Games and Simulations . Washing-
+ton, DC.
+Savova, J. (2012). Information professions: The place of the librarians. Soﬁa: Avangard
+Prima.
+Zagorov, V. (2014). Knowledge management and innovations in the ﬁeld of Book
+History. In S. Denchev et al. (Eds.), Contemporary strategies and innovations
+in the Knowledge Management: Collection with Papers of the First Scientiﬁc
+Conference 3–4 December, 2014 . Soﬁa: Za Bukvite—O Pismeneh. (p. 86)

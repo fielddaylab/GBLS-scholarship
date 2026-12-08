@@ -1,0 +1,474 @@
+Community & Junior College Libraries
+ISSN: 0276-3915 (Print) 1545-2522 (Online) Journal homepage: www.tandfonline.com/journals/wjcl20
+A Double Shot of Information Literacy Instruction
+at a Community College
+Jo Henry, Dana Glauner & Grant Lefoe
+To cite this article: Jo Henry, Dana Glauner & Grant Lefoe (2015) A Double Shot of Information
+Literacy Instruction at a Community College, Community & Junior College Libraries, 21:1-2,
+27-36, DOI: 10.1080/02763915.2015.1120623
+To link to this article:  https://doi.org/10.1080/02763915.2015.1120623
+Published online: 11 Feb 2016.
+Submit your article to this journal 
+Article views: 493
+View related articles 
+View Crossmark data
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wjcl20
+
+A Double Shot of Information Literacy Instruction at a
+Community College
+Jo Henrya, Dana Glaunerb, and Grant LeFoe c
+aInformation Services Librarian and Director of the Smart Start Resource Center, South Piedmont
+Community College, Monroe, North Carolina, USA; bInformation Services Librarian and Director of the
+Academic Support Centers, South Piedmont Community College, Polkton, North Carolina, USA; cDirector
+of Library Services, South Piedmont Community College, Monroe, North Carolina, USA
+ABSTRACT
+This study analyzes the effectiveness of implementing four
+information literacy sessions within two different English classes
+in a community college setting. The study found signi ﬁcant
+improvement in the comfort level of students starting,
+researching, and writing papers. Additionally, students showed
+an increased understanding in areas of pre-searching,
+researching, Website analysis, and Google advanced search. The
+results provide insight into the effectiveness of expanding from
+one shot information literacy instruction to multiple interactive
+instructional sessions at a community college.
+KEYWORDS
+Academic libraries;
+community college libraries;
+information literacy
+instruction
+Introduction
+South Piedmont Community College (SPCC) is a small community college serving
+Union and Anson Counties southeast of Charlotte, North Carolina. The college
+offers a number of degree certi ﬁcations as well as a two year associate degree.
+Approximately 25–29% of the students transfer to a four year institution (Scruggs,
+Richard, e-mail message to the author, June 17, 2015.)
+Historically, the librarians at SPCC have offered one-shot information literacy
+instruction in a limited number of classes. In an attempt to push beyond a one-
+shot offering which was overloaded with information, the librarians decided to
+focus on English 111 (ENG 111) and English 112 (ENG 112) students, since most
+majors and certiﬁcations require at least the English 111 course. Initially, librarians
+obtained approval to meet with the English faculty through the department chair.
+Faculty feedback on the student needs relating to writing academic papers was
+obtained in the spring of 2014. Faculty indicated students needed assistance
+with ﬁnding topic information in library da t a b a s e sa sw e l la sr e l i a b l eI n t e r n e t
+Websites for ENG 111. For ENG 112, faculty indicated a need to focus on
+CONTACT Jo Henry jahenry8@gmail.com Carpenter Library, South Piedmont Community College, PO Box
+5041, Monroe, NC 28111, USA.
+© Jo Henry, Dana Glauner, and Grant LeFoe
+COMMUNITY & JUNIOR COLLEGE LIBRARIES
+2015, VOL. 21, NOS. 1 –2, 27–36
+http://dx.doi.org/10.1080/02763915.2015.1120623
+
+discipline speci ﬁc database searches. During the summer of 2014, this infor-
+mation was used to develop a new information literacy instructional plan.
+This plan shifted one-shot visits to four interactive visits —two in ENG 111
+and two in ENG 112. Each visit had a unique focus and actively involved the
+students in the learning process. A presentation to the English faculty was
+made in August 2014 and, with their approval, the plan was launched in Sep-
+tember 2014.
+Literature review
+The need to actively involve students in the learning process dates back at least to
+the National Institute of Education recommendations in 1984. These included
+“organizing small group discussions,. .. requiring in-class presentations,. .. and cre-
+ating individual learning projects ” among other suggestions (National Institute of
+Education 1984, 33). This concept has been recommended for library instruction
+as well. In 2001, Michael Lorenzen noted that “cooperative learning is a model
+many librarians have turned towards ” (Lorenzen 2001, 19). This is demonstrated
+in many examples such as interactive instructional games (Walker 2008; Elzen and
+Roush 2013), active learning information literacy instructional techniques (Stec
+2006; Dabbour 1997; Van Epps and Nelson 2013; Detlor, Booker, Serenko, and
+Julien 2012), and fully integrated librarian-faculty collaboration (Hall 2009; Jacobs
+and Jacobs 2009). Active learning is especially important for the students with
+below-proﬁcient information literacy skills. A 2013 study by Melissa Gross and
+Dan Latham found these students “prefer a combination of demonstration and
+hands-on practice, and they like to have opportunities for interaction both with
+the instructor and with other students ” (Gross and Latham 2013, 430).
+Research also indicates that multiple information literacy sessions are more effective
+than single (one-shot) instructional sessions (Hollister and Coe 2003;B a d k e2009;
+M e r y ,N e w b y ,a n dP e n g2012; Van Epps and Nelson 2013). As Yvonne Mery, Jill
+N e w b y ,a n dK eP e n gs t a t e ,“information literacy is best taught through a well-designed
+online course where students have multiple opportunities to engage with information
+literacy concepts that they can apply in their English 102 courses and other courses in
+which they may be enrolled” (Mery, Newby, and Peng2012, 374). Amy Van Epps and
+Megan Nelson (2013) found in a comparison of one-shot 50 minute sessions and four
+12 minute sessions, that students attending the multiple sessions showed improvement
+in the type and quality of resources used for academic writing (Van Epps and Nelson
+2013). It is through multiple visits that active learning activities can be implemented
+and student learning is enhanced through repetition. Also supporting the theory that
+multiple instructional sessions are beneﬁcial, Rui Wang (2006) found improvement in
+both citations and grades of students completing an information literacy course com-
+pared to those who did not (Wang2006). Additionally, Shun Han Rebekah Wong and
+Dianne Cmor’s 2010 study of over 8000 students indicated the more library visits the
+higher the average student GPA (Wong, and Cmor2011). Finally, Joel C. Battle’s study
+28 J. HENRY ET AL.
+
+in 2007 showed a reduction in anxiety after a library course in the areas of beginning
+research, using library resources, and using library databases (Battle2007).
+With regard to college students’ research skills, results of the 2013 Project Informa-
+tion Literacy study of 1,941 U.S students indicates 74% of students struggled with key-
+words and searching and 51% struggle with “navigat[ing] their new and complex
+digital and print landscape” (Head, Learning the Ropes 2013, 3). The Ethnographic
+Research in Illinois Academic Libraries (ERIAL) Project (a two year study of 650 stu-
+dents) found that students struggle with e very stage of the research process, tend to
+begin their research with a Google searc h, and lack information about how search
+engines retrieve and rank information results (Head, Project Information Literacy
+2013). A 2005 OCLC study also indicated Google was the top choice for search engines
+by college students (De Rosa et. al. 2006). However, a 2011 study of community college
+science students showed a reduction on the reliance of Google after IL workshops
+when purposeful research was necessary (Henderson 2011).
+Methodology
+Participating courses
+English 111, a requirement for community college students achieving a two year degree,
+and the subsequent class, English 112, required by some of the degree majors, were cho-
+sen for this study. English 111 focuses on the writing process itself through a number of
+research assignments. English 112 focuses on in-depth, discipline speciﬁc research and
+writing. Both courses are offered in seated and online versions for 3 credit hours.
+Information literacy instruction
+Information literacy (IL) instruction was delivered twice in both ENG 111 and
+ENG 112 respectively. Assignments for both seated and online classes were the
+same. In lieu of in-person library instruction, library tutorials were used for online
+learners. A worksheet was required to be completed with all IL workshop activities,
+and these were assigned a participation grade by the English faculty.
+The ﬁrst IL session in ENG 111 involved creating an online mind map, search
+terms, and a database search. Librarians coordinated the timing of the library
+instruction with faculty to coincide with the student ’s topic selection. Students
+used a free, online mind mapping software (Popplet.com) to create a mind map
+based on their topic. From the mind map, students created three search terms or
+phrases, which were used to search a database (Academic Search Complete) to
+ﬁnd the citation of an article relative to their topic.
+The second IL session in English 111 covered Website analysis. Website URL’sa n d
+Google Advanced Search methods were explained. Additionally, the areas used in Web-
+site analysis including currency, relevancy, authority, accuracy, and purpose (CRAAP)
+were reviewed. Students were divided into 5 groups and each group was assigned a
+research topic. (Online students did this exercise individually.) Groups used Google
+COMMUNITY & JUNIOR COLLEGE LIBRARIES 29
+
+Advanced Search to choose a Website on the assigned topic and completed a CRAAP
+worksheet analysis. Groups then presented theirﬁndings and recommendations to the
+class.
+The ﬁrst IL visit in English 112 focused on database research. Students were
+asked to watch an online database search tutorial whose subject covered their
+respective major prior to class. A brief review of a database search was presented
+to the class. Finally, students were asked to explore their research from a database
+selection by major with facilitating questions listed on a slide. Then, students were
+given a reﬂective essay (see Appendix B) to answer questions about the database.
+The second IL visit in English 112 involved article analysis. Students were asked to
+watch an online tutorial comparing magazi nes and journal articles prior to class.
+Seated classes broke into small groups of three or four and were given an article to ana-
+lyze. A variety of articles were pulled from both magazines and scholarly journals. An
+analysis worksheet was completed (see Appendix C) and a representative from each
+group presented their ﬁndings. Afterwards, students completed a second, individual
+analysis on an article different from their group article. Online students chose two
+articles from the same list of six and completed two individual analysis worksheets.
+Pre and post surveys
+Anonymous surveys from fall 2014 to spring 2015 semesters were taken by the
+English 111 students prior to their ﬁrst IL library instruction and after the ﬁnal IL
+library instruction of each class. English 112 students were surveyed only once after
+their ﬁnal IL instructional session. The English 111 pre and post survey consisted
+of ten questions (Appendix C) which were a mix of ﬁll in the blank, multiple
+choice, and a rating scale (1 –5) of con ﬁdence levels. The English 112 survey con-
+sisted only of three rating scale (1 –5) conﬁdence level questions. Survey questions
+were given to both seated and online classes.
+Results
+Surveys were given to all students in ENG 111 and ENG 112 classes, including
+early college students (under the age of 18.) When responding to the initial screen-
+ing question regarding age, students under the age of 18 were sent to the end of
+the survey and asked no further questions. Out of 352, a total of 108 ENG 111 pre-
+survey students, 80 ENG 111 post-survey students, and 19 ENG 112 students were
+under age and unable to participate. The remaining responses were collected from
+244 students (66.67% female and 33.33% male) at the beginning of ENG 111 clas-
+ses. A total of 150 students (72.37% female and 28.69% male) responded to the
+ENG 111 post-survey at the end of the semester. A total of 29 students (60.71%
+female and 39.29% male) responded to the survey at the end of ENG 112. Not all
+ENG 111 students are required to take ENG 112 and this, along with non-partici-
+pation, resulted in a reduced number of ENG 112 respondents.
+30 J. HENRY ET AL.
+
+The questions regarding pre-searching skills had a 9% increase in the number of
+students understanding the variety of methods of creating brainstorming word lists
+for a topic (synonyms, subtopics, mind maps, related ideas). However, in the open
+ended ﬁll in the blank question asking what should be done if there is too much
+information available on a topic, correct responses dropped from 45.93% at the
+beginning of ENG 111 to 39.72% at the end of the semester. Additionally, there
+was nearly a 7% drop in understanding of a thesis statement. While pre-searching
+skills were addressed directly with an interactive mind mapping assignment, the
+concept of narrowing a topic and creating a thesis statement were covered by
+librarians only in an online tutorial that students were required to watch.
+In the area of research and Website analysis, students showed improvement from
+the beginning to the end of the semester. Understanding of what a library database is
+rose 7.63% from 34.87% of students to 42.5%. C hoosing the correct Internet analysis
+criteria rose 4.49% and recognizing that .edu and .gov Websites were often more reli-
+able Websites rose 1.15% and 11.21% respectively. At the end of ENG 111, 93.13% of
+students recognized .edu and 98.47% .gov asmore reliable Websites than the multiple
+choice options of .com, .tv, and .net. Additionally, understanding of Google Advanced
+Search rose 10.34%. All three of these topi cs (database, Website analysis, and URL
+endings) were covered by information literacy sessions during the semester.
+The most signiﬁcant improvements indicated by the survey came in the three quali-
+tative questions (see Appendix D). Students rated their feelings on a scale of 1–5, with
+1 being very uncomfortable and 5 being ve ry comfortable, in the areas of getting
+started with a paper, library research skills, and writing an academic paper. This survey
+was distributed at the beginning and end of ENG 111 and end of ENG 112.
+When relating to comfort levels when getting started with a research paper, there was a
+shift from 33.53% uncomfortable students to only 19.2% by the end of ENG 111. While
+those feeling neutral stayed nearly the same (36.36% to 34.40%), the balanced shifted
+towards a conﬁdent outlook (31.10% to 46.40%) by the end of the semester. When sur-
+veyed again at the end of ENG 112, even more students felt conﬁdent with getting started.
+Results indicated only 10.71% not conﬁdent, 32.14% neutral, and 57.15% conﬁdent.
+In the area of library research skills, a positive shift was also seen. While 31.55% of
+students were not con ﬁdent with researching at the beginning of ENG 111, only
+16.39% felt this way at the end. Once again, the neutral students remained consistent
+(37.86% to 36.89%) and there was a shift towards feeling con ﬁdent (30.59% to
+46.73%). At the end of ENG 112, the conﬁdent student percentage had risen to 50.00%.
+In the third qualitative question about conﬁdence in writing an academic research
+paper, there was a continued positive shift. Unconﬁdent students fell from 34.79% to
+20.16, while conﬁdent students rose 27.54% to 45.26% from the beginning to end of
+ENG 111. By the end of ENG 112, conﬁdent students increased slightly to 46.43%.
+Some slight differences were noted in the understanding of Websites and databases
+when the data was analyzed by gender. Females ranked lower than males by nearly 6%
+(87.5% to 94.2%) in their understanding that .edu and .gov were more reliable Web-
+sites. Post survey results saw females’ understanding rise to 95.4%—a jump of nearly
+COMMUNITY & JUNIOR COLLEGE LIBRARIES 31
+
+8%. (Males also rose in understanding but only by 4.37%.) Additionally, female
+understanding of Google Advanced Search settings was only 9.29% prior to IL
+instruction but rose to 59.77% post instruction. A signi ﬁcant jump was also seen in
+males (27.14% to 77.14%). Therefore, more males than females had an understanding
+of Google Advanced Search both before and after library instruction indicating a
+higher level of advanced Internet searching skills among the males. Females also
+lagged in their understanding of what a library database was. Only 33.33% of females
+compared to 36.92% of males understood what databases are in the pre-test. Post-test
+results indicated improvement in both genders. Females rose to 38.75% and males to
+48.38%. Once again, males led in understanding and also showed greater improve-
+ment in understanding of a database (11.46% jump compared to 5.42% jump in
+females). Overall, males scored higher in their understanding online resources and
+use of Google Advanced Search.
+Conclusion and recommendations
+The shift from one-shot information literacy instruction sessions to four interac-
+tive sessions spread across two English classes has positively affected the learning
+outcomes of the students at South Piedmont Community College. A double-shot
+of information literacy, combined with interactive sessions, has allowed students
+to gain more con ﬁdence in their research skills, as well as increased their ability to
+critically assess a Website and use Google Advanced Search. Additionally, coordi-
+nating the timing of IL instruction with the research papers promotes the use of
+scholarly resources. As Van Epps and Nelson noted, library instruction imple-
+mented “just prior to completion of assignments led to an increased number of
+high quality resources being cited ” (Van Epps and Nelson 2013,7 –11). The inter-
+activity allowed students a platform for discovery and to ask questions. The hands-
+on elements of the instruction sessions also allowed for librarians to assess stu-
+dents’ comprehension, especially when assisting with mind-mapping creation and
+through discussions resulting from the students ’ presentation of results.
+While the results from the ENG 111 survey were mostly positive, librarians dis-
+covered the need to place more emphasis on explaining the importance of narrow-
+ing a topic if too much information is found and the importance of using
+information found to create a thesis statement. The librarians also found that
+although the instructors felt positively about the two library sessions in ENG 111,
+they did want some ﬂexibility as to the order the classes are presented during the
+semester. Finally, the librarians felt survey questions for ENG 111 should be multi-
+ple choice to simplify taking the survey and analyzing results.
+D u et oas m a l ls a m p l es i z eo fr e s p o n d e n t sfor ENG 112 post-test (only 29 students),
+the results of that survey may not be signi ﬁcant and require additional testing of a
+larger student population. In a post-year , follow up meeting with English faculty,
+instructors indicated that the ENG 112 Research Reﬂections (Appendix B) questions
+were too esoteric. Also, some students were not able toﬁnish the reﬂections worksheet
+32 J. HENRY ET AL.
+
+within allotted class time while others ﬁnished it with 10 –15 minutes to spare, thus
+leaving students in limbo. Ins tead, faculty suggested the IL class focus on discipline
+speciﬁc, in-depth database searching for a speciﬁc student writing assignment.
+Overall, the experience has been a positive one for students, faculty, and librarians,
+and the double-shot approach will continue to be used to teach information literacy at
+South Piedmont Community College. As a League for Innovation in the Community
+Colleges project revealed, community college students must have solid research skills
+f o rt h e i rj o b s ,t ot r a n s f e rt o4 - y e a ri n s t i t u t i o n s ,a n dt of u n c t i o ni ns o c i e t y( W a r r e n
+2006). Community colleges must step up and ﬁll this information gap, ensuring that
+students are prepared for their futures, sinceﬁnding, assessing, and applying informa-
+tion is a part of any path a student will take after graduation from a two year institution.
+References
+Battle, J. C. 2007. “Information Literacy Instruction for Educators and the Role of School and
+Academic Libraries.” Texas Library Journal 83(3): 120–5.
+Badke, W. 2009. “How We Failed the Net Generation. ” Online 33(4): 47–9.
+Dabbour, K. S. 1997. “Applying Active Learning Methods to the Design of Library Instruction
+For a Freshman Seminar. ” College & Research Libraries 58(4): 299–308.
+De Rosa, C., J. Cantrell, J. Hawk, and A. Wilson. 2006. “College Students’ Perceptions Of Librar-
+ies and Information Resources. ” OCLC (2006):1–100. http://www.oclc.org/content/dam/
+oclc/reports/pdfs/studentperceptions.pdf.
+Detlor, B., L. Booker, A. Serenko, and H. Julien. 2012.“Student Perceptions of Information Literacy
+Instruction: The Importance of Active Learning.” Education for Information29(2): 147–61.
+Elzen, A. M. Vanden and J. Roush. 2013. “Brawling in the Library: Gaming Programs for Impact-
+ful Outreach and Instruction at an Academic Library.” Library Trends 61(4): 802–13.
+Gross, M., and D. Latham. 2013. “Instructional Preferences of First-year College Students with
+Below-proﬁcient Information Literacy Skills: A Focus Group Study. ” College & Research
+Libraries 74(5): 430–49.
+Hall, R. A. 2008. “The ‘Embedded’ Librarian in a Freshman Speech Class. ” College & Research
+Libraries News (January 2008): 28–30.
+Head, A. J. 2013. “Learning The Ropes: How Freshmen Conduct Course Research Once They
+Enter College. ” Project Information Literacy (December 2013): 1 –48. http://projectinfolit.
+org/images/pdfs/pil_2013_freshmenstudy_fullreport.pdf.
+Head, A. J. 2013. “Project Information Literacy: What Can Be Learned About The Information-
+seeking Behavior of Today ’s College Students? ” Association of College and Research
+Libraries (ACRL) Proceedings, April 10 –13, 472 –82.
+Henderson, F., N. Nunez-Rodriguez, and W. Casari. 2011. “Enhancing Research Skills and
+Information Literacy in Community College Science Students. ” The American Biology
+Teacher 73(5): 270–5.
+Hollister, C. V., and J. Coe. 2003. “Current Trends vs. Traditional Models.” College & Undergrad-
+uate Libraries 10(2): 49–63.
+Jacobs, H. L. M., and D. Jacobs. 2009. “Transforming the One-shot Library Session into Peda-
+gogical Collaboration: Information Literacy and the English Composition Class. ” Reference
+& User Services Quarterly 49(1): 72–82.
+Lorenzen, M. 2001. “Active Learning and Library Instruction. ” Illinois Libraries 83(2): 19 –24.
+http://www.libraryinstruction.com/active.html.
+COMMUNITY & JUNIOR COLLEGE LIBRARIES 33
+
+Mery, Y., J. Newby, and K. Peng. 2012. “Performance-Based Assessment in an Online Course:
+Comparing Different Types of Information Literacy Instruction. ” portal: Libraries and the
+Academy 12(3): 283–98. doi:10.1353/pla.2012.0029.
+National Institute of Education. 1984. “Involvement in Learning: Realizing the Potential of
+American Higher Education. Final Report of The Study Group on the Conditions of Excel-
+lence in American Higher Education. ” Institute of Education Sciences :1 –127. http://ﬁles.eric.
+ed.gov/fulltext/ED246833.pdf.
+Stec, E. M. 2006. “Using Best Practices: Librarians, Graduate Students and Instruction. ”
+Reference Services Review 34(1): 97–116. doi:10.1108/00907320610648798.
+Van Epps, A. S., and M. R. Sapp Nelson. 2013. “Once-shot or Embedded? Assessing Different
+Delivery Timing for Information Resources Relevant to Assignments. ” Evidence Based
+Library and Information Practices 8(1): 4 –18. http://ejournals.library.ualberta.ca/index.php/
+EBLIP/article/view/18027
+Walker, B. E. 2008. “This is Jeopardy! An Exciting Approach to Learning in Library
+Instruction.” Reference Services Review 36(4): 381 –8. doi:http://dx.doi.org/10.1108/
+00907320810920351.
+Wang, R. 2006. “The Lasting Impact of a Library Credit Course. ” portal: Libraries and the Acad-
+emy 6(1): 79–92.
+Warren, L. A. 2006. “Information Literacy in Community Colleges: Focused on Learning. ”
+Reference & User Services Quarterly 6(45): 297–303.
+Wong, S. H. R., and D. Cmor. 2011. “Measuring Association Between Library Instruction and
+Graduation GPA.” College & Research Libraries 72(5): 464–73.
+Appendix A
+1. Before searching for information on a research topic, what kind of list should be
+created?
+a) Synonyms
+b) Subtopics
+c) Mind map
+d) Related ideas
+e) All of the above
+2. If there is too much information on a topic it must be _________________.
+3. The _____ statement is the ﬁnal step of the topic selection process.
+4. An electronic resource provided through the library which contains quality
+information and scientiﬁc research studies is called a ___________________.
+5. If using an Internet Website, it must be evaluated on ﬁve areas to determine its
+credibility for use in a research paper. Which pair below are two of the ﬁve areas
+of Website assessment?
+a) Authorship & currency
+b) Spelling & load speed
+c) Creativity & grammar
+d) Headings & word count
+e) Navigation tabs & color
+6. Which URL endings may indicate a more reliable Website? (mark all that apply)
+B .com
+B .edu
+34 J. HENRY ET AL.
+
+B .tv
+B .gov
+B .net
+7. List the method used to ﬁlter an Internet search for a speci ﬁc URL ending.
+8. On a scale of 1 –5 (with 1 being very uncomfortable and 5 being very comfort-
+able), rate your comfort level with getting started with a research paper.
+B 1—Not at all comfortable
+B 2—Not very comfortable
+B 3—Neutral
+B 4—Somewhat comfortable
+B 5—Very comfortable
+9. On a scale from 1 –5 (1 being very uncomfortable to 5 being very comfortable),
+rate your comfort level with library research skills.
+B 1—Not at all comfortable
+B 2—Not very comfortable
+B 3—Neutral
+B 4—Somewhat comfortable
+B 5—Very comfortable
+10. On a scale of 1 –5 (1 being very low con ﬁdence and 5 being very high con ﬁ-
+dence) rate your con ﬁdence in writing an academic research paper.
+B 1—Not at all comfortable
+B 2—Not very comfortable
+B 3—Neutral
+B 4—Somewhat comfortable
+B 5—Very comfortable
+Appendix B
+ENG 112 Research Re ﬂections
+Please answer all of the questions below as thoroughly as possible. There are
+three questions total.
+1. You used a variety of source types to complete research assignments (i.e.,
+books, Websites, and library database articles). Please rank your most favorite
+down to your least favorite source type ( “1” being the most favorite), and explain
+in 1–2 sentences for each source, why you ranked it where you did. Please list and
+rank three source types.
+Source 1 (include explanation of ranking):
+Source 2 (include explanation of ranking):
+Source 3 (include explanation of ranking):
+2. Of the research strategies you learned today (1 —how to identify a scholarly
+article, 2 —how to limit to full text, 3 —how to narrow the date range, 4 —how to
+apply other limits to narrow your results list, and 5 —how to use the citation
+option), which of these strategies did you ﬁnd the most helpful? Please list at least
+COMMUNITY & JUNIOR COLLEGE LIBRARIES 35
+
+2 strategies you found helpful. For each strategy, please explain in 1 –2 sentences
+why you found these to be helpful.
+3. After having done some research on your topic, it is likely that you have come
+up with some distinct areas within that topic that you will be writing about. Please
+explain the following in a brief paragraph (approximately 5 —6 sentences):
+/C15 Did you have to modify or change your topic based on your preliminary
+research (i.e., the amount and type of information you found)?
+/C15 What interesting and new information did you ﬁnd about your topic while
+researching?
+/C15 What new information will be explored further and why?
+/C15 Did your opinion about the topic change after researching?
+Appendix C
+Article Analysis Worksheet
+Article #1
+1. When was the article written?
+2. What is the content about —studies or current events/human interest stories?
+Is it relevant to the topic?
+3. What are the author quali ﬁcations?
+4. Is it written in scienti ﬁc jargon or plain language?
+5. Are there graphs and charts present?
+6. Does the work contain citations and a reference list?
+7. Who is the publisher?
+8. Would this be an article you could use for a paper? Why or why not?`
+Appendix D
+Comfort level with getting started with a research paper
+Not at all
+comfortable
+Not very
+comfortable Neutral
+Somewhat
+comfortable
+Very
+comfortable
+111-Pre-test 11.48 21.05 36.36 24.4 6.7
+111-Post-test 6.4 12.8 34.4 31.2 15.2
+112-Post-test only 7.14 3.57 32.14 42.86 14.29
+Comfort level with library research skills
+Not at all
+comfortable
+Not very
+comfortable Neutral
+Somewhat
+comfortable
+Very
+comfortable
+111-Pre-test 5.34 26.21 37.86 24.76 5.83
+111-Post-test 2.46 13.93 36.89 35.25 11.48
+112-Post-test only 14.29 7.14 28.57 28.57 21.43
+Conﬁdence in writing an academic research paper
+Not at all
+comfortable
+Not very
+comfortable Neutral
+Somewhat
+comfortable
+Very
+comfortable
+111-Pre-test 8.7 26.09 37.68 23.19 4.35
+111-Post-test 4.84 15.32 34.68 37.1 8.06
+112-Post-test only 10.71 10.71 32.14 39.29 7.14
+36 J. HENRY ET AL.

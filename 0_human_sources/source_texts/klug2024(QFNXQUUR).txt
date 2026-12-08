@@ -1,0 +1,336 @@
+TECHNOLOGY
+It’s Your Move: Teaching Biomedical Literature Searching 
+With Gaming Technologies
+Brandy Klug
+Gibson D. Lewis Health Science Library, University of North Texas Health Science Center at Fort Worth, 
+Fort Worth, Texas, USA
+Introduction
+Incorporating gaming activities and elements into biomedical literature searching 
+instruction may be helpful for increasing engagement among adult learners in 
+higher education, medical schools, and hospital settings, but librarians may 
+experience challenges with implementation. These include a lack of time and 
+resources for necessary staff training, ongoing technology maintenance, and costs. 
+Librarians may also need to make a case to administrators and other stakeholders 
+challenging negative perceptions of games as merely recreational tools.
+Game-based learning strategies involve the use of different gaming principles 
+in the classroom with the goal of enhancing learning outcomes and increasing 
+engagement (1). They also include the simulation of real-life scenarios through 
+the use of game-based learning platforms, non-digital gaming options, and 
+conventional presentation tools like PowerPoint (2). Gamification strategies 
+allow students to complete learning tasks in creative ways while earning points, 
+badges, or prizes (1). Activities range from basic multiple-choice quiz questions 
+to more challenging puzzles and open-ended questions. Common technology 
+tools used to incorporate elements of gamification and game-based learning into 
+the curriculum include free and subscription-based options such as Kahoot!, 
+Quizizz, Poll Everywhere, and Mentimeter.
+This column will provide a brief overview of potential challenges and 
+strengths of incorporating gaming activities and elements into biomedical 
+literature searching instruction. Areas of focus include theoretical foundations 
+of learning, engagement and learning styles, resistance from various stake-
+holders, and outcomes.
+Focusing on theory
+Starting with an examination of learning theories helps provide a basic under-
+standing of the potential challenges and strengths of utilizing game-based 
+learning and other forms of educational technology to accomplish learning 
+Comments and suggestions should be sent to the Column Editor: Brandy Klug 
+ Brandy.Klug@unthsc.edu
+JOURNAL OF HOSPITAL LIBRARIANSHIP             
+2024, VOL. 24, NO. 4, 381–387 
+https://doi.org/10.1080/15323269.2024.2406176
+© 2024 The Author(s). Published with license by Taylor & Francis Group, LLC. 
+
+outcomes (3). Some of the most frequently referenced learning theories used 
+in the literature to describe foundations of game-based learning and gamifica-
+tion include cognitive learning theory, constructivist learning theory, self- 
+determination learning theory, and flow learning theory (4). The exploration 
+of these learning theories suggests the key to successful implementation is 
+finding a balance between gaming technologies and meaningful opportunities 
+for creativity, interaction, engagement, and motivation.
+Cognitive learning theory
+Cognitive learning theory is based on the belief that humans can rationally 
+think and learn through active participation rather than merely responding to 
+external stimuli (5). It can be used to create learning activities with demon-
+strations to help students create their own ideas and build understanding in 
+response to experiences and questions through interactions (3). Within the 
+framework of this theory, instructors can utilize gaming technologies to design 
+activities that illustrate various processes and create opportunities for students 
+to make connections in order to generate their own knowledge.
+Constructivism learning theory
+Constructivism learning theory is based on the belief that students learn 
+through interacting with their world and each other (5). It is a social process 
+where learners create new knowledge from existing knowledge, and is most 
+effective when students possess a level of awareness about the processes they 
+are creating (3). It places a strong emphasis on the learner, and educators can 
+harness the power of technology tools to support students in building knowl-
+edge (5). Within the framework of this theory, instructors can utilize gaming 
+technologies to design learning activities that foster socialization in the class-
+room by supporting knowledge creation and teamwork (3).
+Self-determination learning theory
+Self-determination learning theory focuses on the importance of human 
+motivation and regarding learners as goal-oriented and proactive (6). This 
+theory identifies a relationship between a learner’s ability to achieve 
+a goal and their level of competence (7). Goals help learners build 
+a positive association with learning processes, provide motivation to 
+complete tasks, and meet psychological needs for competence, autonomy 
+and relatedness (6). Competence refers to the learner’s ability to achieve 
+proficiency in completing certain tasks or activities, autonomy refers to 
+the learner’s sense of control over their goals and behavior, and related-
+ness refers to a sense of belonging or connection with their classmates 
+382
+ B. KLUG
+
+and the world around them (6). Within the framework of this theory, 
+instructors can utilize gaming technologies to design learning activities 
+with clear goals to increase knowledge acquisition and motivation in the 
+classroom.
+Flow learning theory
+Flow learning theory suggests that learners reach what is known as a state of 
+flow when they are engaged in an enjoyable activity that is well matched to 
+their skill level with clear goals and immediate feedback (4). In this state, 
+learners can enjoy active experiences with higher focus, pleasure, and con-
+centration (8). They also feel a greater sense of control and proficiency 
+regarding the learning process (8). Within the framework of this theory, 
+instructors can utilize gaming technologies to design learning activities with 
+explicit objectives and feedback to draw in students and help them become 
+more focused on the task at hand.
+Learning engagement & styles
+There is a crisis of engagement in education due to the multitude of entertain-
+ment options available at students’ fingertips versus the often stale, traditional 
+forms of instruction frequently used (9). The lecture format remains one of the 
+most common teaching methods in higher education, medical education, and 
+the library instruction curriculum that exists in these environments (3). 
+Traditional lectures typically lack interactive elements resulting in an almost 
+one-sided (speaker) activity when the focus should be on educators and 
+students engaging collaboratively in learning activities (3). Including engaging 
+activities, like interactive games, in the curriculum may help improve student 
+attention and participation, as well as increase problem solving and learner 
+motivation as compared with more conventional teaching methods (1, 10).
+Instruction based primarily in lecture format may also have a negative 
+influence on the intrinsic motivation of students due to a lack of entertaining 
+and engaging learning activities (11). Traditional literature searching instruc-
+tion often consists of lectures, PowerPoint slides, and some hands-on time for 
+learners to work independently or in groups to search one or more databases 
+for literature on a particular topic. It is crucial to keep in mind that not every 
+learning style will benefit from these techniques.
+Learners can typically be grouped broadly into auditory, visual, or kines-
+thetic learners. Auditory learners may benefit from lecture-style formats, 
+visual learners may engage with presentations if they include eye-catching 
+elements such as infographics and graphs, and kinesthetic learners may engage 
+with the parts of the presentation that include hands-on searching (12). 
+However, depending on how the information is presented and the examples 
+JOURNAL OF HOSPITAL LIBRARIANSHIP
+ 383
+
+provided in the hands-on portion, traditional formats of instruction may 
+result in students losing focus and quickly becoming disengaged (13). It is 
+also important to consider the relationship between gaming and younger 
+generations, including Generation Z and Millennials. There is a particularly 
+significant gap between traditional teaching methods and the largely hands- 
+on, kinesthetic learning style of Generation Z students, also referred to as 
+Digital Natives (13).
+Aligning activities with learning outcomes
+Aligning game-based activities with student learning outcomes is often consid-
+ered another potential challenge of utilizing gaming technology tools. Educators 
+may view game-based learning and gamification as magical solutions for solving 
+problems with conventional teaching methods and student engagement, but 
+several studies note the importance of incorporating these tools into the curri-
+culum carefully to ensure successful learning outcomes (14).
+Aibar-Almazán et al. used the game-based learning platform Kahoot! to 
+observe the impact of questionnaires administered at the end of different units 
+in college-level physiotherapy courses (1). Study results determined that the 
+addition of interactive questionnaires helped increase skills such as critical 
+thinking, attention, and problem-solving (1, 15). Garza et al. discovered that 
+learners who completed Kahoot! exercises in preparation for college level 
+neuroanatomy exams had higher scores than students who learned via tradi-
+tional methods (16). In addition, Solanki et al. successfully implemented 
+Kahoot! activities to increase satisfaction and interactivity in quizzes support-
+ing learning outcomes during a one-day course for medical students (17).
+Duke University Library’s EBP Tutorial
+The importance of aligning activities with learning outcomes can be further 
+examined by exploring the interactive exercises and game-based learning 
+activities incorporated into the popular Duke University Library EBP 
+Tutorial (18). This tutorial provides effective examples of aligning learning 
+activities with common outcomes associated with biomedical literature 
+searching instruction such as successfully formulating a research question, 
+finding the best evidence on a topic, and appraising different types of evidence 
+(18). The activities provide immediate forms of feedback and support the type 
+of hands-on learning experiences that are preferred by Generation Z and 
+Millennial learners (7). This tutorial was created for users to complete as 
+a series of asynchronous modules, but it includes many learning activities 
+that can be adapted to traditional classroom settings using various gaming 
+technologies.
+384
+ B. KLUG
+
+One example of an activity from this tutorial is focused on the PICO 
+framework which is frequently included in biomedical literature searching 
+instruction. The PICO framework is used to create research questions pertain-
+ing to intervention or treatment (19). The elements of PICO are patient, 
+intervention, control, and outcome. Conventional teaching methods may 
+include one or two presentation slides with a patient scenario, identifying 
+the four elements of the PICO question based on the scenario, and combining 
+those elements together to form the research question. The Duke University 
+Library EBP Tutorial incorporates interactive elements into the process so the 
+user can drag various descriptors to the correct PICO element (18).
+An additional example from the tutorial focuses on the evidence-based 
+pyramid, or EBM or EBP pyramid (18). Understanding the evidence-based 
+pyramid is critical for identifying the highest levels of evidence when doing 
+research. Instruction also focuses on how there is less evidence available at the 
+top of the pyramid, but those levels of evidence are the highest one can find on 
+a topic (20). There may not be high level evidence available on all topics, so 
+researchers may need to start by filtering search results at the top of the 
+pyramid and step their way down. Conventional teaching methods may 
+include one or two slides with information about each level of the pyramid 
+and the types of studies found at each level. The Duke University Library EBP 
+Tutorial incorporates interactivity into the process so the user can drag the 
+different levels of evidence in the correct order from highest to lowest.
+Resistance to gaming technologies
+As with implementing any technology into library instruction, there are 
+various resistances that may be encountered from administrators, faculty, or 
+other stakeholders. Gaming technologies may require time, training, and 
+money, which are in short supply for many institutions. The ongoing main-
+tenance of resources needed to support gaming sessions is an unavoidable and 
+essential component of using games for educational purposes (21). In addi-
+tion, there may be a need for training to help librarians build confidence and 
+knowledge of incorporating gamification principles into library instruc-
+tion (15).
+Librarians may also experience resistance due to a preference for traditional 
+lecture-based instruction. This type of instruction can typically be updated 
+easily with no extra costs or training. Administrators and other stakeholders 
+may view games as recreational tools rather than educational resources and 
+worry that using games in the classroom will detract from the seriousness of 
+instruction (7). Additionally, there may also be apprehension about the inher-
+ent negative effects of competition, as well as unease that some learners may 
+feel self-conscious and uncomfortable participating in game-based activ-
+ities (7).
+JOURNAL OF HOSPITAL LIBRARIANSHIP
+ 385
+
+Conclusion
+Although there are many challenges to consider, it is critical for librarians to 
+explore the possibilities of gaming technologies for biomedical literature 
+searching instruction. As more Generation Z students enter higher education, 
+medical education, and hospital settings, educators need to reconsider the 
+nature of learning experiences and activities. When implemented thoughtfully, 
+gaming technologies can be helpful tools for addressing generational learning 
+styles, as well as increasing overall learner motivation, satisfaction, collabora-
+tion, and engagement.
+Disclosure statement
+No potential conflict of interest was reported by the author(s).
+ORCID
+Brandy Klug 
+ http://orcid.org/0000-0002-8561-4882
+References
+1. Aibar-Almazan A, Castellote-Caballero Y, Carcelen-Fraile MDC, Rivas-Campo Y, 
+Gonzalez-Martin AM. Gamification in the classroom: Kahoot! As a tool for university 
+teaching innovation. Front Psychol. 2024;15:1370084. doi: 10.3389/fpsyg.2024.1370084  .
+2. Chang C-Y, Setiani I, Darmawansah D, Yang JC. Effects of game-based learning 
+integrated with the self-regulated learning strategy on nursing students’ entrustable 
+professional activities: a quasi-experimental study. Nurse Educ Today. 2024;139. doi:  
+10.1016/j.nedt.2024.106213  .
+3. Tuma F. The use of educational technology for interactive teaching in lectures. Ann Med 
+Surg. 2021;62:231–235. doi: 10.1016/j.amsu.2021.01.051  .
+4. Krath J, Schürmann L, Von Korflesch HFO. Revealing the theoretical basis of gamifica-
+tion: a systematic review and analysis of theory in research on gamification, serious 
+games and game-based learning. Comput Hum Behav. 2021;125. doi: 10.1016/j.chb. 
+2021.106963  .
+5. Ornstein AC, Hunkins FP. Curriculum: foundations, principles, and issues. Boston: 
+Pearson Higher Education; 2017.
+6. Guay F. Applying self-determination theory to education: regulations types, psycholo-
+gical needs, and autonomy supporting behaviors. Can J Sch Psychol. 2022;37(1):75. doi:  
+10.1177/08295735211055355  .
+7. Molins C, Martinez CM. Fun & games: using gamification to engage multi-generational 
+learners. 2021 [accessed 2024 Aug 24]. https://fcep.org/fun-games-using-gamification-to 
+-engage-multi-generational-learners/ .
+8. Miller KD. Flow theory in psychology: 13 key findings & examples [Internet]. 2024 
+[accessed 2024 Aug 10]. https://positivepsychology.com/theory-psychology-flow/ .
+9. Nadeem M, Oroszlanyova M, Farag W. Effect of digital game-based learning on student 
+engagement and motivation. Computers. 2023;12(9):177. doi: 10.3390/compu 
+ters12090177  .
+386
+ B. KLUG
+
+10. Fatima SS, Ghias K, Jabeen K, Sabzwari S. Enhancing cognitive engagement of 
+pre-clinical undergraduate medical students via video cases and interactive quizzes in 
+problem-based learning. Cureus. 2019;11(1). doi: 10.7759/cureus.3832  .
+11. Wouters P, Van Der Meulen ES. The role of learning styles in game-based learning. 
+IJGBL. 2020;10(1):54–69. doi: 10.4018/ijgbl.2020010104  .
+12. Meyers R. Game-based learning and adult learning styles [Internet]. 2016 [accessed 2024 
+Aug 28]. https://elearningindusmeyertry.com/game-based-learning-and-adult-learning- 
+styles .
+13. Saxena M, Mishra DK. Gamification and Gen Z in higher education: a systematic review 
+of literature. Int J Info Commun Technol Educ. 2021;17(4):1–22. doi: 10.4018/ijicte. 
+20211001.oa10  .
+14. Hao T, Winn JG, Qiang Q. Unlocking potential: systematic review the use of gamifica-
+tion in leadership curriculum. Educ Info Technol. 2023:1–42. doi: 10.1007/s10639-023- 
+12332-0  .
+15. Capdarest-Arest N, Opuda E, Keiko Stark R. “Game on!” Teaching gamification prin-
+ciples for library instruction to health sciences information professionals using inter-
+active, low-tech activities and design-thinking modalities. J Med Libr Assoc. 2019;107 
+(4):566–571. doi: 10.5195/jmla.2019.636  .
+16. Garza M, Olivan S, Monleón E, Cisneros AI, García-Barrios A, Ochoa I, Whyte J, 
+Lamiquiz-Moneo I. Performance in Kahoot! activities as predictive of exam 
+performance. BMC Med Educ. 2023;23(1):413. doi: 10.1186/s12909-023-04379-x  .
+17. Solanki P, Khan O, Iqbal M. Use of Kahoot! to promote interactivity and social learning 
+during multiple-choice questions. BMJ Simul Technol Enhanc Learn. 2020;6(1):35–36. 
+doi: 10.1136/bmjstel-2018-000337  .
+18. Duke University Medical Center Library. Evidence-based practice [Internet]. 2016 
+[accessed 2024 Aug 5]. https://guides.mclibrary.duke.edu/ebm .
+19. Nishikawa-Pacher A. Research questions with PICO: a universal mnemonic. 
+Publications. 2022;10(3):21. doi: 10.3390/publications10030021  .
+20. Chloros GD, Prodromidis AD, Giannoudis PV. Has anything changed in evidence-based 
+medicine? Injury. 2023;54:S20–5. doi: 10.1016/j.injury.2022.04.012  .
+21. Marklund BB, Taylor A-S. Educational games in practice: the challenges involved in 
+conducting a game-based curriculum. Electron J E-Learn. 2016;14(2):122–135.
+JOURNAL OF HOSPITAL LIBRARIANSHIP
+ 387
+
+Copyright
+of
+Journal
+of
+Hospital
+Librarianship
+is
+the
+property
+of
+Taylor
+&
+Francis
+Ltd
+and
+its
+content
+may
+not
+be
+copied
+or
+emailed
+to
+multiple
+sites
+or
+posted
+to
+a
+listserv
+without
+the
+copyright
+holder's
+express
+written
+permission.
+However,
+users
+may
+print,
+download,
+or
+email
+articles
+for
+individual
+use.
