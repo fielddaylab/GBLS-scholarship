@@ -1,0 +1,20 @@
+theme,blame,n_notes,mean_score,delta_vs_noted_corpus,p_permutation,description
+_wrote_any_note,meta,73,3.877,0.0,0.0,reviews carrying a free-text note
+language_barrier,review_conditions,2,2.5,-1.377,0.1603,rater could not read the source language
+source_defect_truncated_or_untouched,source_defect,6,2.667,-1.21,0.011,"source PDF truncated, or linked media never read"
+attribution_authorship_error,summary_fabricates,3,3.0,-0.877,0.2452,misattributes authorship or roles
+rater_effort_limits,review_conditions,3,3.0,-0.877,0.2452,source too long or hard to review properly
+inflation_false_scholarliness,summary_fabricates,14,3.143,-0.734,0.0071,imposes a research-paper frame on a source that has none
+verbosity_length,summary_style,8,3.375,-0.502,0.2132,"too long, padded, or longer than the source"
+overstatement_of_claims,summary_fabricates,11,3.545,-0.331,0.3309,overstates what the source actually claims
+factual_error_numbers,summary_fabricates,5,3.6,-0.277,0.6705,gets a specific number or statistic wrong
+resource_list_genre_mismatch,genre_mismatch,13,3.615,-0.261,0.3905,"source is a link list / resource guide, not a paper"
+citation_metadata_not_summary,out_of_scope,6,3.833,-0.043,0.9771,citation metadata wrong (not a summary fault)
+formatting_latex_artifacts,pipeline_formatting,3,4.0,0.123,0.6876,LaTeX/italics artifacts leak into the text
+omission_missing_content,summary_omits,12,4.0,0.123,0.5772,leaves out content the rater wanted
+wording_style_nit,summary_style,5,4.4,0.523,0.1431,wording or phrasing nitpick
+praise_saves_reading_time,praise,4,4.5,0.623,0.1067,praised as a time-saver over reading the source
+rater_self_expertise,review_conditions,4,4.5,0.623,0.1067,rater is an author or domain expert on this source
+praise_accurate_captures_source,praise,18,4.667,0.79,0.0001,praised as accurate and faithful
+_fabrication_vs_omission,meta,39,3.4,0.822,0.0078,omission-type criticism minus fabrication-type criticism
+_scholarly_vs_other_source,meta,167,4.58,0.58,0.0,scholarly source types minus all other source types

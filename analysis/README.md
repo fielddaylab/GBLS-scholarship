@@ -1,0 +1,63 @@
+# Analysis
+
+Reliability and comment analysis for the GBLS reviewer study. Pure Python 3
+standard library — no numpy, pandas or scipy. Every script reads from `../data`
+and writes to `../results`.
+
+```sh
+cd analysis
+python3 01_summary_quality_reliability.py
+python3 02_taxonomy_reliability.py
+python3 03_comment_themes.py
+```
+
+## Files
+
+| file | what it does |
+| --- | --- |
+| `irr.py` | Reliability statistics: Krippendorff's alpha (nominal / ordinal / interval / set-distance), Gwet's AC1, ICC(1) and ICC(1,k), article-level bootstrap CIs, permutation tests. |
+| `load.py` | Loads `../data/*.csv`. All exclusion rules live here. |
+| `01_summary_quality_reliability.py` | Scale description, reliability of the 1–5 overall score and its three dimensions, cut-by-cut agreement, and six alternative scale collapses. |
+| `02_taxonomy_reliability.py` | Per-facet reliability, multi-select vs single-label test, AI coder vs human coders, `had_issues` flag validity. |
+| `03_comment_themes.py` | Tests whether each comment theme is associated with a different score; separates summary faults from source and review-condition faults. |
+
+## Method notes
+
+**Two coefficients, on purpose.** Krippendorff's alpha estimates chance
+agreement from the observed marginal distribution. When 86% of ratings are 4 or
+5, expected agreement approaches observed agreement and alpha collapses toward
+zero even where raters almost never disagree. Gwet's AC1 estimates chance
+agreement from the propensity to answer at random instead, and is stable under
+that skew. Where the two diverge the report says which one is load-bearing and
+why; neither is quoted alone when the marginals are lopsided.
+
+**Set distance for multi-select.** Several taxonomy facets accept multiple
+values, so demanding an identical set would score two coders who both picked
+`learning_and_literacy` as being in total disagreement because one added a
+second value. `D_JACCARD` credits partial overlap. The nominal (exact-set)
+figure is reported alongside it so the gap is visible.
+
+**Items, not ratings, are the bootstrap unit.** Resampling individual ratings
+would destroy the within-article dependence that is the whole object of study,
+so `bootstrap_ci` resamples whole articles.
+
+**Permutation rather than t-tests.** The scores are ordinal, bounded and
+heavily skewed, and the subgroups are small. `permutation_subset_test` compares
+a theme against the commented-review corpus it was drawn from, not against the
+overall mean, so themes are compared with like.
+
+## Data caveats that bound every number here
+
+- Only **36–37 articles carry two or more human ratings** out of 120 reviewed.
+  Every reliability coefficient rests on that overlap set, which is why the
+  confidence intervals are wide. Treat point estimates as indicative.
+- The project lead's 20 summary reviews and 20 codings were instrument tests,
+  not data. They were deleted at source on 2026-12-08 and are absent from
+  `../data`, not filtered in code.
+- The AI rows carry three facets (`Conceptual_Theme`, `Evidence_Confidence`,
+  `Service_Conditions_Addressed`) that no human instrument ever presented. They
+  are excluded from all agreement statistics; see `AI_ONLY_FACETS` in
+  `load.py`.
+- Comment themes in `../data/comment_themes.csv` were assigned by one reader
+  over all 73 notes. They have not themselves been double-coded, so the theme
+  assignment carries no reliability estimate.

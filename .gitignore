@@ -11,5 +11,11 @@ worktrees
 *.db-shm
 *.db-wal
 
-# Local persistent data root (database + submissions)
-data/
+# Local persistent data root (database + submissions).
+# Scoped to the runtime artifacts, NOT the whole directory: data/*.csv holds
+# the committed pseudonymised research export that analysis/ reads.
+data/database.sqlite*
+data/submissions/
+data/*.db
+data/*.db-shm
+data/*.db-wal
