@@ -179,3 +179,11 @@ Contribution_Text: The article's evidence profile illustrates a gap the review i
 
 ## Productive Incongruences
 No substantial incongruence identified. The article fits well within the schema and manuscript structure. The dual coding of tabletop_roleplaying_game and gamification under Game_Format reflects the article's own framing but is worth noting for the Stage 2 audit: the event used D&D mechanics in a simplified, one-shot format that functions as much as gamification of orientation as it does as a full RPG experience. The conditional_benefits conceptual theme is a moderate fit rather than a strong one, as the authors discuss conditions but do not extensively theorize about universal versus context-dependent claims.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

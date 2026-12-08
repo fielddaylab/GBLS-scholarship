@@ -172,3 +172,11 @@ Contribution_Text: The Manifesto's emphasis on professional standards, continuin
 
 ## Productive Incongruences
 The primary incongruence is that this document does not address games-based library services at all. Its contribution to the GBLS review is indirect — it provides the policy and institutional framework within which games-based services operate, rather than evidence about games specifically. The Game_Format field is coded as "unspecified_game_format" with low confidence because games are never mentioned; the connection is entirely inferential from general language about media, technology, and creativity. The Service_Area and Service_Conditions_Addressed fields are coded at the level of general library service policy rather than game-specific practice. Stage 2 should consider whether this document belongs in the corpus at all or serves only as background policy context cited in the review's framing sections.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no
