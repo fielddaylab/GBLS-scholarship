@@ -1,0 +1,11 @@
+metric,value,model_mean,model_lo,model_hi,note
+assigned_to_0_raters,16,12.7,7,19,observed vs independent uniform random draws
+assigned_to_1_rater,36,36.8,28,46,observed vs independent uniform random draws
+assigned_to_2_raters,43,51.5,40,63,observed vs independent uniform random draws
+assigned_to_3+_raters,103,97.0,89,105,observed vs independent uniform random draws
+articles_0_reviews,85,,,,primary set
+articles_1_review,80,,,,primary set
+articles_2_reviews,27,,,,primary set
+articles_3plus_reviews,6,,,,primary set
+irr_set_scholarly_share_bias,-0.1576,,,,permutation p=0.0899; IRR subset is less scholarly than the corpus
+singly_vs_multiply_rated_score_diff,0.1091,,,,permutation p=0.4224

@@ -23,9 +23,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from irr import permutation_diff_test, permutation_subset_test  # noqa: E402
 from load import (  # noqa: E402
-    SCHOLARLY_SOURCE_TYPES,
+    FABRICATION_THEMES,
+    OMISSION_THEMES,
+    article_genre,
     load_articles,
     load_comment_themes,
+    load_comment_themes_raw,
     load_reviews,
 )
 
@@ -181,15 +184,11 @@ def main():
     print("Fabrication costs more than omission")
     print("-" * 78)
     fabricate = {
-        k
-        for theme, keys in by_theme.items()
-        if BLAME.get(theme) == "summary_fabricates"
+        k for theme, keys in by_theme.items() if theme in FABRICATION_THEMES
         for k in keys
     }
     omit = {
-        k
-        for theme, keys in by_theme.items()
-        if BLAME.get(theme) == "summary_omits"
+        k for theme, keys in by_theme.items() if theme in OMISSION_THEMES
         for k in keys
     } - fabricate
 
@@ -227,9 +226,8 @@ def main():
     print("-" * 78)
     by_source = collections.defaultdict(list)
     for r in reviews:
-        by_source[articles.get(r["article"], {}).get("source_type", "unknown")].append(
-            r["overall"]
-        )
+        source_type, _ = article_genre(r["article"], articles)
+        by_source[source_type or "unknown"].append(r["overall"])
     print(f"{'source type':38s} {'n':>4s} {'mean':>5s}")
     for source_type, scores in sorted(
         by_source.items(), key=lambda kv: statistics.mean(kv[1])
@@ -242,13 +240,12 @@ def main():
     scholarly = [
         r["overall"]
         for r in reviews
-        if articles.get(r["article"], {}).get("source_type") in SCHOLARLY_SOURCE_TYPES
+        if article_genre(r["article"], articles)[1] == "scholarly"
     ]
     other = [
         r["overall"]
         for r in reviews
-        if articles.get(r["article"], {}).get("source_type")
-        not in SCHOLARLY_SOURCE_TYPES
+        if article_genre(r["article"], articles)[1] == "other"
     ]
     diff, p = permutation_diff_test(scholarly, other)
     print(
@@ -264,15 +261,12 @@ def main():
     note_rate_scholarly = sum(
         1
         for r in reviews
-        if r["note"]
-        and articles.get(r["article"], {}).get("source_type") in SCHOLARLY_SOURCE_TYPES
+        if r["note"] and article_genre(r["article"], articles)[1] == "scholarly"
     ) / max(len(scholarly), 1)
     note_rate_other = sum(
         1
         for r in reviews
-        if r["note"]
-        and articles.get(r["article"], {}).get("source_type")
-        not in SCHOLARLY_SOURCE_TYPES
+        if r["note"] and article_genre(r["article"], articles)[1] == "other"
     ) / max(len(other), 1)
     print(
         f"   note-leaving rate: {note_rate_scholarly:.0%} on scholarly sources "
@@ -292,33 +286,97 @@ def main():
 
     # ----------------------------------------------- not the summary's fault
     print("\n" + "-" * 78)
-    print("Low scores that are not the summary's fault")
+    print("The excluded reviews: low scores that are not the summary's fault")
     print("-" * 78)
+    print(
+        "   These 13 reviews are flagged exclude_primary=1 by 00_clean_data.py\n"
+        "   and are ABSENT from every figure above.  Shown here from the\n"
+        "   sensitivity set so the exclusion is visible rather than silent."
+    )
+
+    sensitivity = load_reviews(include_flagged=True)
+    scored_all = {(r["article"], r["rater"]): r for r in sensitivity}
+    all_by_key, all_by_theme, _ = load_comment_themes_raw()
+
     not_summary = [
         t
         for t, b in BLAME.items()
         if b in {"source_defect", "review_conditions", "out_of_scope"}
     ]
-    affected = {k for t in not_summary for k in by_theme.get(t, [])}
-    affected_scores = [scored[k]["overall"] for k in affected if k in scored]
+    affected = {k for t in not_summary for k in all_by_theme.get(t, [])}
+    affected_scores = [scored_all[k]["overall"] for k in affected if k in scored_all]
     print(
-        f"   {len(affected_scores)} notes blame the source document or the review\n"
-        f"   conditions rather than the summary; mean score "
-        f"{statistics.mean(affected_scores):.2f}."
+        f"\n   {len(affected_scores)} reviews blame the source document, the review\n"
+        f"   conditions, or something out of scope; mean score "
+        f"{statistics.mean(affected_scores):.2f} against an overall mean of "
+        f"{statistics.mean([r['overall'] for r in sensitivity]):.2f}."
     )
-    for theme in sorted(not_summary, key=lambda t: len(by_theme.get(t, [])), reverse=True):
-        keys = by_theme.get(theme, [])
+    print(f"\n   {'theme':42s} {'n':>2s} {'mean':>5s}  excluded?")
+    for theme in sorted(
+        not_summary, key=lambda t: len(all_by_theme.get(t, [])), reverse=True
+    ):
+        keys = all_by_theme.get(theme, [])
         if not keys:
             continue
-        scores = [scored[k]["overall"] for k in keys if k in scored]
-        print(
-            f"      {theme:42s} n={len(scores):2d} "
-            f"mean={statistics.mean(scores):.2f}  {HUMAN_READABLE.get(theme, '')}"
+        scores = [scored_all[k]["overall"] for k in keys if k in scored_all]
+        excluded = (
+            "yes"
+            if theme
+            in {
+                "source_defect_truncated_or_untouched",
+                "language_barrier",
+                "rater_effort_limits",
+                "rater_self_expertise",
+            }
+            else "no (kept)"
         )
+        print(
+            f"   {theme:42s} {len(scores):2d} {statistics.mean(scores):5.2f}  "
+            f"{excluded}"
+        )
+        rows.append(
+            {
+                "theme": theme,
+                "blame": BLAME.get(theme, ""),
+                "n_notes": len(scores),
+                "mean_score": round(statistics.mean(scores), 3),
+                "delta_vs_noted_corpus": "",
+                "p_permutation": "",
+                "description": "EXCLUDED FROM PRIMARY: "
+                + HUMAN_READABLE.get(theme, "")
+                if excluded == "yes"
+                else HUMAN_READABLE.get(theme, ""),
+            }
+        )
+
     print(
-        "\n   These are intake-gate failures. A truncated PDF, an unread linked\n"
-        "   video, or a source in a language no rater speaks produces a 1 or 2\n"
-        "   that tells you nothing about summary quality."
+        "\n   Why these three groups are treated differently:\n"
+        "\n   * source defect / language barrier / effort limits (9 reviews,\n"
+        "     mean 2.78) -- the rater says outright they could not evaluate the\n"
+        "     summary against the source.  A PDF containing only page one, a\n"
+        "     Spanish-language article no available rater reads, a document\n"
+        "     whose substance is in an unwatched Twitch VOD.  The score\n"
+        "     measures a broken input.  EXCLUDED.\n"
+        "\n   * rater is an author or domain expert (4 reviews, mean 4.50) --\n"
+        "     not an independent judge, and the direction of the bias is\n"
+        "     upward.  EXCLUDED.\n"
+        "\n   * citation metadata complaint (6 reviews, mean 3.83) -- out of\n"
+        "     scope for summary quality, but the rater still judged the\n"
+        "     summary.  All six come from one rater, so dropping them would\n"
+        "     remove that rater's voice and bias the rater mix.  KEPT, flagged\n"
+        "     in the confound column."
+    )
+
+    # sensitivity check: does excluding them change the headline?
+    primary_mean = statistics.mean([r["overall"] for r in reviews])
+    sensitivity_mean = statistics.mean([r["overall"] for r in sensitivity])
+    print(
+        f"\n   Sensitivity: mean overall is {primary_mean:.2f} on the primary set\n"
+        f"   ({len(reviews)} reviews) and {sensitivity_mean:.2f} with all "
+        f"{len(sensitivity)} included --\n"
+        f"   a {primary_mean - sensitivity_mean:+.2f} shift.  The exclusions "
+        "remove mostly\n   low scores, so they move the headline up slightly; "
+        "every reliability\n   figure is reported on the primary set."
     )
 
     os.makedirs(RESULTS, exist_ok=True)

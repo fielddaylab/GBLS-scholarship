@@ -1,30 +1,78 @@
 # Analysis
 
 Reliability and comment analysis for the GBLS reviewer study. Pure Python 3
-standard library — no numpy, pandas or scipy. Every script reads from `../data`
-and writes to `../results`.
+standard library — no numpy, pandas or scipy.
 
 ```sh
 cd analysis
+python3 00_clean_data.py                  # REQUIRED FIRST: data/raw -> data/clean
 python3 01_summary_quality_reliability.py
 python3 02_taxonomy_reliability.py
 python3 03_comment_themes.py
+python3 04_sampling_and_coverage.py
+```
+
+`00_clean_data.py` is not optional — the other scripts read `../data/clean` and
+will tell you to run it if that directory is missing.
+
+## Data flow
+
+```
+data/raw/      verbatim pseudonymised export, 189 reviews + 414 codings
+               (includes rows the analysis excludes; never modified)
+    |
+    |  00_clean_data.py   applies exclusion rules, writes a ledger
+    v
+data/clean/    154 primary reviews + 13 flagged, 167 human codings,
+               227 AI codings, exclusions.csv
+    |
+    |  01-04
+    v
+results/       coefficients and the written report
 ```
 
 ## Files
 
 | file | what it does |
 | --- | --- |
+| `00_clean_data.py` | Builds `data/clean` from `data/raw`. Owns every exclusion rule and writes `data/clean/exclusions.csv` — one row per dropped rating with a reason. |
 | `irr.py` | Reliability statistics: Krippendorff's alpha (nominal / ordinal / interval / set-distance), Gwet's AC1, ICC(1) and ICC(1,k), article-level bootstrap CIs, permutation tests. |
-| `load.py` | Loads `../data/*.csv`. All exclusion rules live here. |
-| `01_summary_quality_reliability.py` | Scale description, reliability of the 1–5 overall score and its three dimensions, cut-by-cut agreement, and six alternative scale collapses. |
-| `02_taxonomy_reliability.py` | Per-facet reliability, multi-select vs single-label test, AI coder vs human coders, `had_issues` flag validity. |
-| `03_comment_themes.py` | Tests whether each comment theme is associated with a different score; separates summary faults from source and review-condition faults. |
+| `load.py` | Reads `data/clean`. Chooses which flagged rows an analysis sees; does not itself drop data. |
+| `01_summary_quality_reliability.py` | Scale description, reliability of the 1–5 score and its three dimensions, cut-by-cut agreement, six alternative scale collapses. |
+| `02_taxonomy_reliability.py` | Per-facet reliability, multi-select vs single-label test, AI coder vs humans, `had_issues` validity. |
+| `03_comment_themes.py` | Theme-score association, fabrication vs omission, genre effect, and what the exclusions removed. |
+| `04_sampling_and_coverage.py` | Assignment mechanism vs a random-draw model, rating-count ladder, and whether the double-rated subset is representative. |
+
+## Exclusion rules
+
+Applied by `00_clean_data.py`, in order. Hard exclusions drop the row; flags
+keep it with `exclude_primary=1` so a sensitivity analysis can restore it.
+
+| rule | n | type |
+| --- | --- | --- |
+| `R1_instrument_test` | 40 | hard — the project lead's tests, deleted from production 2026-12-08 |
+| `R2_archived` | 0 | hard — app-level `is_archived` |
+| `R3_ai_rater` | — | split into `*_ai.csv`, not dropped; the AI is a comparison condition |
+| `R4_no_overall_score` | 0 | hard — cannot enter a reliability calculation |
+| `R5_rater_could_not_judge` | 9 | flag — rater says they could not evaluate the summary against the source |
+| `R6_rater_not_independent` | 4 | flag — rater authored or is an expert on the source |
+
+Switching between the two sets:
+
+```python
+load_reviews()                      # primary: 154 reviews
+load_reviews(include_flagged=True)  # sensitivity: 167 reviews
+```
+
+Reviews whose only confound is an out-of-scope citation-metadata complaint are
+**kept**. All six come from one rater, so dropping them would remove that
+rater's voice and skew the rater mix — a worse distortion than the one it
+would fix. They carry `confound=out_of_scope_complaint`.
 
 ## Method notes
 
 **Two coefficients, on purpose.** Krippendorff's alpha estimates chance
-agreement from the observed marginal distribution. When 86% of ratings are 4 or
+agreement from the observed marginal distribution. When 89% of ratings are 4 or
 5, expected agreement approaches observed agreement and alpha collapses toward
 zero even where raters almost never disagree. Gwet's AC1 estimates chance
 agreement from the propensity to answer at random instead, and is stable under
@@ -38,8 +86,8 @@ second value. `D_JACCARD` credits partial overlap. The nominal (exact-set)
 figure is reported alongside it so the gap is visible.
 
 **Items, not ratings, are the bootstrap unit.** Resampling individual ratings
-would destroy the within-article dependence that is the whole object of study,
-so `bootstrap_ci` resamples whole articles.
+would destroy the within-article dependence that is the object of study, so
+`bootstrap_ci` resamples whole articles.
 
 **Permutation rather than t-tests.** The scores are ordinal, bounded and
 heavily skewed, and the subgroups are small. `permutation_subset_test` compares
@@ -48,16 +96,18 @@ overall mean, so themes are compared with like.
 
 ## Data caveats that bound every number here
 
-- Only **36–37 articles carry two or more human ratings** out of 120 reviewed.
-  Every reliability coefficient rests on that overlap set, which is why the
-  confidence intervals are wide. Treat point estimates as indicative.
-- The project lead's 20 summary reviews and 20 codings were instrument tests,
-  not data. They were deleted at source on 2026-12-08 and are absent from
-  `../data`, not filtered in code.
+- Only **33 articles carry two or more primary-set ratings** out of 198
+  eligible. Every reliability coefficient rests on that overlap set, which is
+  why the confidence intervals are wide. Treat point estimates as indicative.
+- **The overlap set is not a random subsample.** Assignment was random, but
+  completion was not: 13 accounts hold a queue and submitted nothing. The
+  double-rated subset is ~16 points less scholarly than the unrated remainder
+  (p = 0.090), and non-scholarly sources draw more disagreement — so the
+  coefficients are a floor, measured on the harder end of the corpus.
 - The AI rows carry three facets (`Conceptual_Theme`, `Evidence_Confidence`,
   `Service_Conditions_Addressed`) that no human instrument ever presented. They
   are excluded from all agreement statistics; see `AI_ONLY_FACETS` in
   `load.py`.
-- Comment themes in `../data/comment_themes.csv` were assigned by one reader
+- Comment themes in `data/raw/comment_themes.csv` were assigned by one reader
   over all 73 notes. They have not themselves been double-coded, so the theme
   assignment carries no reliability estimate.

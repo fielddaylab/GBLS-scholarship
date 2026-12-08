@@ -1,17 +1,21 @@
-"""Load the GBLS reviewer data from ../data into plain python structures.
+"""Load the cleaned GBLS reviewer data for analysis.
 
-Every analysis script imports from here so that the exclusion rules live in
-exactly one place.
+Reads ../data/clean, which 00_clean_data.py produces from ../data/raw.  Run
+that script first; this module raises if you have not.
 
-Exclusions applied by default:
-  * AI rater rows are separated out, never silently mixed with human ratings.
-  * Items rated by a single rater are kept in descriptives but dropped from
-    reliability statistics (they carry no agreement information).
+Exclusion rules live in 00_clean_data.py, not here, so that every dropped
+rating is recorded once in data/clean/exclusions.csv with a reason.  This
+module only chooses which of the *flagged* rows a given analysis sees:
 
-Note on the deleted test data: user_id 1 (the project lead) submitted 20
-summary reviews and 20 codings while testing the instrument.  Those were
-declared non-data and deleted at source on 2026-12-08, so they are absent
-from data/ rather than filtered here.
+    load_reviews()                        primary set, confounded rows excluded
+    load_reviews(include_flagged=True)    sensitivity set, everything
+    load_reviews(include_ai=True)         adds the AI reviews
+
+A review is flagged when the rater's own comment says they could not judge the
+summary from the source they were given (truncated PDF, unreadable language,
+substance in unread linked media), or that they authored or are an expert on
+the source.  Those scores measure a broken input or a non-independent judge,
+not summary quality.
 """
 
 from __future__ import annotations
@@ -22,8 +26,10 @@ import os
 from collections import defaultdict
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+CLEAN_DIR = os.path.join(DATA_DIR, "clean")
+RAW_DIR = os.path.join(DATA_DIR, "raw")
 
-# The eight facets every rater sees.  The AI rows additionally carry
+# The eight facets every human coder sees.  The AI rows additionally carry
 # Conceptual_Theme, Evidence_Confidence and Service_Conditions_Addressed,
 # which no human instrument ever presented -- they are not comparable and are
 # excluded from agreement statistics.
@@ -54,9 +60,29 @@ SCHOLARLY_SOURCE_TYPES = {
     "book_chapter",
 }
 
+# Which comment themes indict the summary, and in which direction.  Used by
+# the fabrication-versus-omission analysis.
+FABRICATION_THEMES = {
+    "inflation_false_scholarliness",
+    "overstatement_of_claims",
+    "factual_error_numbers",
+    "attribution_authorship_error",
+}
 
-def _path(name):
-    return os.path.join(DATA_DIR, name)
+OMISSION_THEMES = {"omission_missing_content"}
+
+
+def _require_clean():
+    if not os.path.isdir(CLEAN_DIR) or not os.listdir(CLEAN_DIR):
+        raise SystemExit(
+            "data/clean is missing or empty.\n"
+            "Build it first:  python3 analysis/00_clean_data.py"
+        )
+
+
+def _path(name, folder=None):
+    _require_clean()
+    return os.path.join(folder or CLEAN_DIR, name)
 
 
 def _num(value):
@@ -65,74 +91,120 @@ def _num(value):
     return float(value)
 
 
-def load_reviews(include_ai=False):
-    """Summary-quality reviews.  Returns a list of dicts."""
+def load_reviews(include_ai=False, include_flagged=False):
+    """Summary-quality reviews from the clean set."""
     rows = []
-    with open(_path("summary_reviews.csv"), newline="", encoding="utf-8") as fh:
-        for row in csv.DictReader(fh):
-            is_ai = row["is_ai"] == "1"
-            if is_ai and not include_ai:
-                continue
-            rows.append(
-                {
-                    "review_id": row["review_id"],
-                    "rater": row["rater_id"],
-                    "is_ai": is_ai,
-                    "article": row["article_id"],
-                    "overall": _num(row["overall"]),
-                    "dims": {
-                        d: _num(row[d]) for d in DIMENSIONS if _num(row[d]) is not None
-                    },
-                    "rubric_version": row["rubric_version"],
-                    "created_at": row["created_at"],
-                    "note": row["note"].strip(),
-                }
-            )
+    files = ["summary_reviews.csv"]
+    if include_ai:
+        files.append("summary_reviews_ai.csv")
+
+    for name in files:
+        with open(_path(name), newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                if not include_flagged and row["exclude_primary"] == "1":
+                    continue
+                rows.append(
+                    {
+                        "review_id": row["review_id"],
+                        "rater": row["rater_id"],
+                        "is_ai": row["is_ai"] == "1",
+                        "article": row["article_id"],
+                        "overall": _num(row["overall"]),
+                        "dims": {
+                            d: _num(row[d])
+                            for d in DIMENSIONS
+                            if _num(row[d]) is not None
+                        },
+                        "rubric_version": row["rubric_version"],
+                        "created_at": row["created_at"],
+                        "note": row["note"].strip(),
+                        "confound": row["confound"],
+                        "flagged": row["exclude_primary"] == "1",
+                    }
+                )
     return rows
 
 
 def load_codings(include_ai=False):
     """Taxonomy codings.  'codes' is a dict of facet -> list of values."""
     rows = []
-    with open(_path("article_codings.csv"), newline="", encoding="utf-8") as fh:
-        for row in csv.DictReader(fh):
-            is_ai = row["is_ai"] == "1"
-            if is_ai and not include_ai:
-                continue
-            rows.append(
-                {
-                    "coding_id": row["coding_id"],
-                    "rater": row["rater_id"],
-                    "is_ai": is_ai,
-                    "article": row["article_id"],
-                    "had_issues": row["had_issues"] == "1",
-                    "created_at": row["created_at"],
-                    "codes": json.loads(row["codes_json"]),
-                    "note": row["note"].strip(),
-                }
-            )
+    files = ["article_codings.csv"]
+    if include_ai:
+        files.append("article_codings_ai.csv")
+
+    for name in files:
+        with open(_path(name), newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                rows.append(
+                    {
+                        "coding_id": row["coding_id"],
+                        "rater": row["rater_id"],
+                        "is_ai": row["is_ai"] == "1",
+                        "article": row["article_id"],
+                        "had_issues": row["had_issues"] == "1",
+                        "created_at": row["created_at"],
+                        "codes": json.loads(row["codes_json"]),
+                        "note": row["note"].strip(),
+                    }
+                )
     return rows
 
 
-def load_articles():
-    """article_id -> {source_type, n_human_reviews, n_human_codings}."""
+def load_articles(queueable_only=True):
+    """The article inventory, including articles that received no ratings.
+
+    queueable_only=True restricts to the 198 articles eligible for assignment
+    (both a .json and a .pdf present), which is the denominator for every
+    coverage figure in the report.
+    """
     out = {}
     with open(_path("articles.csv"), newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
+            if queueable_only and row["queueable"] != "1":
+                continue
             out[row["article_id"]] = {
-                "source_type": row["source_type_human_majority"],
-                "n_human_reviews": int(row["n_human_reviews"]),
-                "n_human_codings": int(row["n_human_codings"]),
+                "source_type": row["source_type_human_majority"] or None,
+                "source_type_ai": row["source_type_ai"] or None,
+                "has_summary": row["has_summary"] == "1",
+                "queueable": row["queueable"] == "1",
+                "n_raters_assigned": int(row["n_raters_assigned"]),
+                "n_reviews": int(row["n_human_reviews_primary"]),
+                "n_reviews_incl_flagged": int(row["n_human_reviews_clean"]),
+                "n_codings": int(row["n_human_codings_clean"]),
+                "usable_for_review_irr": row["usable_for_review_irr"] == "1",
+                "usable_for_coding_irr": row["usable_for_coding_irr"] == "1",
             }
     return out
 
 
-def load_comment_themes():
-    """(article, rater) -> list of theme names, plus theme -> list of keys."""
+def article_genre(article_id, articles):
+    """Source type and scholarly/other, preferring human coding over the AI's.
+
+    The AI coded all 198 articles, so genre is known even for articles no human
+    ever rated -- which is what makes the coverage-bias check possible.
+    """
+    meta = articles.get(article_id)
+    if not meta:
+        return None, None
+    source_type = meta["source_type"] or meta["source_type_ai"]
+    if not source_type:
+        return None, None
+    return source_type, (
+        "scholarly" if source_type in SCHOLARLY_SOURCE_TYPES else "other"
+    )
+
+
+def load_comment_themes(folder=None):
+    """(article, rater) -> themes, theme -> keys, theme -> valence.
+
+    Defaults to the clean set (themes attached to excluded reviews removed).
+    """
     by_key = defaultdict(list)
     by_theme = defaultdict(list)
     valence = {}
-    with open(_path("comment_themes.csv"), newline="", encoding="utf-8") as fh:
+    with open(
+        _path("comment_themes.csv", folder), newline="", encoding="utf-8"
+    ) as fh:
         for row in csv.DictReader(fh):
             key = (row["article_id"], row["rater_id"])
             by_key[key].append(row["theme"])
@@ -141,16 +213,48 @@ def load_comment_themes():
     return dict(by_key), dict(by_theme), valence
 
 
+def load_comment_themes_raw():
+    """All themes, including those on reviews the primary analysis excludes.
+
+    Needed to report what the exclusions removed rather than hiding it.
+    """
+    return load_comment_themes(folder=RAW_DIR)
+
+
+def load_exclusions():
+    """The exclusion ledger written by 00_clean_data.py."""
+    with open(_path("exclusions.csv"), newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
 def load_raters():
+    """Per-rater activity counts, read from the raw export."""
     out = {}
-    with open(_path("raters.csv"), newline="", encoding="utf-8") as fh:
+    with open(_path("raters.csv", RAW_DIR), newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
             out[row["rater_id"]] = {
                 "is_ai": row["is_ai"] == "1",
                 "n_reviews": int(row["n_summary_reviews"]),
                 "n_codings": int(row["n_codings"]),
+                "n_queued": int(row["n_queued"]),
             }
     return out
+
+
+def load_queue():
+    """Queue assignments -- what each rater was given, whether rated or not."""
+    with open(
+        _path("user_article_queue.csv", RAW_DIR), newline="", encoding="utf-8"
+    ) as fh:
+        return [
+            {
+                "rater": row["rater_id"],
+                "is_ai": row["is_ai"] == "1",
+                "article": row["article_id"],
+                "position": int(row["position"]),
+            }
+            for row in csv.DictReader(fh)
+        ]
 
 
 # --------------------------------------------------------------------------

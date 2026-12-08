@@ -47,4 +47,4 @@ Audience,ai_vs_human,krippendorff_alpha_setdist,0.0431,,,167,334
 Audience,humans_plus_ai,krippendorff_alpha_setdist,0.0797,,,119,
 Intended_Outcome,ai_vs_human,krippendorff_alpha_setdist,0.2701,,,167,334
 Intended_Outcome,humans_plus_ai,krippendorff_alpha_setdist,0.2728,,,119,
-had_issues,flag_vs_summary_score,mean_score_difference,0.7102,,,166,
+had_issues,flag_vs_summary_score,mean_score_difference,0.4892,,,153,
