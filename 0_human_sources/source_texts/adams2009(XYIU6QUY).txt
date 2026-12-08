@@ -1,0 +1,361 @@
+Rapid #: -26976471
+CROSS REF ID: 61894583680002122
+LENDER: AZS (Arizona State University) :: Main Library
+BORROWER: GZM (Univ. of Wisconsin, Madison) :: Memorial Library
+TYPE: Article CC:CCL
+JOURNAL TITLE: Library review
+USER JOURNAL TITLE: Library review (Glasgow)
+ARTICLE TITLE: The case for video games in libraries
+ARTICLE AUTHOR: Adams, Suellen S
+VOLUME: 58
+ISSUE: Library review (Glasgow), 2009-03, Vol.58 (3), p.1
+MONTH:
+YEAR: 2009-03-20
+PAGES: 196-202
+ISSN: 0024-2535
+OCLC #:
+Processed by RapidX: 6/18/2026 2:11:02 PM
+This material may be protected by copyright law (Title 17 U.S. Code)
+
+LR
+58,3
+196
+Library Review
+Vol. 58 No. 3, 2009
+pp. 196-202
+# Emerald Group Publishing Limited
+0024-2535
+DOI 10.1108/00242530910942045
+Received 15 April 2007
+Reviewed 28 July 2007
+Accepted 25 August 2007
+The case for video games
+in libraries
+Suellen S. Adams
+Graduate School of Library and Information Studies,
+University of Rhode Island, Kingston, Rhode Island, USA
+Abstract
+Purpose – The purpose of this paper is to present a case for including and expanding the use of
+video gaming in the library to support the educational, recreational and democratizing goals of the
+institution.
+Design/methodology/approach – An examination of traditional models of the understanding of
+libraries and how video games fit into the picture.
+Findings – Video games can be seen to support educational, recreational and democratizing goals of
+the library .
+Practical implications – While many public libraries in the USA use video games for a variety of
+purposes, there are still many librarians who resist the trend. Even those who see the value of gaming
+in the library often have a limited view about how video games can be used in the library setting.
+Originality/value – This paper examines video games in contexts beyond the recreational and
+young adult uses.
+Keywords Video games, Public libraries, Information facilities, Leisure facilities
+Paper type Conceptual paper
+Introduction
+Despite the recent trend toward using video games in the library, particularly to draw
+in young adults there is still some resistance on the part of some libraries and librarians
+to including video gaming as one of the programs or services of the library.
+There is a belief that perhaps video games are too trivial a pursuit to bring into the
+library. This belief is shared, to some extent, by educators and academics in their
+resistance to the use of video games in educational setting and to the serious study of
+games and gaming. While this attitude appears to be changing over time, it is certainly
+still of some concern when considering the reasons for including or excluding gaming
+from the library setting.
+The lack of familiarity with the broad spectrum of video games may also present a
+problem for some. For example, there is a sense among some that games are all about
+quick reaction or ‘‘twitch’’ and require little or no thought. Also, because of the
+heightened publicity surrounding violent games, video games in general are
+sometimes seen as ‘‘destructive activities that corrupt moral capacity’’ (Halverson,
+2005). Squires observed in 1999, that, ‘‘the strong content and addictive nature [of some
+games] have led non-players to overlook the learning principles incorporated into the
+game design. Thus games have come to typify the essentially subversive side of
+computing ... ’’. While Squires was referring to educational computing, the same could
+certainly be said of computing in libraries.
+There is some suggestion that having gaming for young people in the library may
+prove disruptive to other patrons. This is especially true in libraries where there the
+capacity to provide a separate space for the activities of young people, including
+gaming, is limited. This may be of some concern, but we must also look beyond the
+assumption that young people will be the only ones interested in or benefiting from the
+gaming experience in libraries.
+The current issue and full text archive of this journal is available at
+www.emeraldinsight.com/0024-2535.htm
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+The case for
+video games in
+libraries
+197
+Finally, there is the insistence on the part of some librarians that the business of
+libraries should be the encouragement of reading and the provision of information.
+While this view is certainly not wrong, it may cause some to dismiss games altogether,
+rather than explore the possibilities that games offer in strengthening reading and
+other literacies.
+What is the purpose of a library anyway?
+There are, of course, many types of libraries with many types of missions. But
+historically, there seem to be three themes regarding the purpose of public libraries.
+These purposes seem to fall into three categories, which often co-exist and overlap in
+libraries. The three categories are educational, social and democratizing.
+Libraries have long been seen as centers of learning, institutions that aid the
+educational process by supporting curricula, aiding in information literacy and
+fostering critical thinking skills. Beyond the formal educational process, libraries are
+also places that afford patrons the opportunity to educate themselves, providing for
+life-long learning and self-improvement.
+Libraries have been taking on the role of third place that is another place to gather
+besides home and work. As such it becomes a social space, as well as a space for
+information and learning. It is not unusual for libraries to serve a community, social or
+recreational purpose. Libraries provide numerous programs for their patrons, whether
+they are story hours or crafts for the children, book clubs for the adults or space for
+people to study together. Often the library also provides meeting spaces for a variety of
+groups, from garden clubs to political groups and beyond. Nearly all public libraries
+also collect recreational reading and other forms of popular media, such as DVDs for
+their patrons.
+Finally, libraries have traditionally claimed a place in American society as a
+democratizing influence and a ‘‘leveler of the playing field’’. The purpose of the library
+in this instance is to provide information to all who seek it. In this way, the library
+seeks to prevent the disparity between those with access to information and those who
+lack the access. Furthermore, by making information from all points of view available,
+the library aids in the creation of an informed electorate.
+Do video games support these purposes?
+Having a robust video game program that is well planned and carried out, can actually
+support all three purposes delineated above. By exercising careful thought in game
+selection and gaming policies, librarians can, through the use of video game programs
+provide and support education, promote community interaction not only among young
+people, but among a broader spectrum of patrons, and even level the playing field
+between haves and have-nots.
+Educational purposes
+While some seem to believe that allowing or promoting video game play minimizes the
+significance of traditionally important skills like reading, it is important to point out, as
+Jenkins et al. (2006) do, that video games do not reduce the need for traditional text
+literacy. Many games require players to read messages and many online games allow
+or require players to communicate via online textual chat. Not only do games promote
+reading within the game spaces themselves, players also reach out to online sources
+such as official and unofficial websites, or other sources such as manuals to succeed in
+a game situation. But beyond that, Squire and Steinkuehler (2005) reported that, ‘‘Every
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+LR
+58,3
+198
+time we meet with students, we ask who has checked a book out from the library based
+on an interest generated through game play . Roughly half say yes. In fact, nearly every
+student we have met who has played Age of Empires, Civilization ,o r Rome: Total War
+has checked out a book on related topics as a result’’.
+Furthermore, there is a great deal of learning, reflection, problem solving, meaning-
+making and information seeking that goes on in the virtual play space. As Johnson-
+Eilola (1998) observed, ‘‘The interactive and dynamically updated interface panels
+require players to monitor and manipulate not merely one source of information, but
+often up to five or more, making rapid (sometimes parallel or connected) decisions
+based on options and data offered on those panels’’. Further, the information search is
+very active, and occurs outside the game itself as well as within it. Adams (2006) found
+that much of the information seeking behaviour within game worlds parallels
+everyday life information seeking models, particularly McKenzie’s (2003) model of
+information practices. Adams demonstrates that players use formal sources and active
+seeking as well as more informal and accidental sources of information.
+The ability to cope with multiple information spaces is important in conventional
+information literacy efforts. Contextualizing the need in terms of applicability and
+authenticity, whether in game or in the real world is also vitally important to
+information literacy. It is important for us to understand that there are parallels
+evident between game culture and real life information needs and uses.
+Squire and Steinkuehler (2005) point out that:
+One core competencies in gaming communities is the ability to negotiate multiple, competing
+information spaces that span different media and official/unofficial channels. Judging the
+quality of information does not simply come down to ascertaining what is official and what is
+not: it involves understanding what the information will be used for, its strengths and
+drawbacks in terms of reliability and the kind of valid conclusions one can draw from it.
+So clearly, despite fears that games are replacing literate activities, there are elements
+of gaming that reinforce the traditional literacies that are so important in libraries, and
+in life.
+Games also extend to new literacies that are also equally important in today’s world.
+Adults often misunderstand what is actually happening as kids play in, with and
+around their favourite video games. In order to accomplish the things that they do in
+regard to their games, young people must not only think about the digital, but also
+think about how different strategies work and how games relate to other things like
+books, movies, politics – in short, the real world. When played proactively, as Gee
+(2003) contends they can be and often are, games can lead not only to engaging in play
+and learning, but players developing a wide array of digital and media literacies,
+including creation of content (such as game modes, Web sites and guides).
+Another traditional function of libraries that is both educational and social is that of
+storytelling. Part of reading and storytelling is an emphatic identification with the
+protagonist of the story. Even in story hours for small children, we are teaching
+children to see through the eyes of another, as well as hopefully promoting literacy.
+Video games too involve an emphatic identification with the protagonist that is further
+heightened by the interactive nature of gaming. Not only are gamers encouraged to
+identify with characters they are given some sense of agency in creating and telling the
+story. This offers players a chance to discover the consequences of certain actions in a
+relatively risk-free environment.
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+The case for
+video games in
+libraries
+199
+In the game environment, not only to players get to create the story and identify
+with a protagonist, they often get to create or choose a character to identify with. In so
+doing, they can explore differing roles and identities for themselves. There is some
+evidence in the literature that players try out new roles, such as that of leader, in a
+digital space and eventually are able to bring some of those qualities to the rest of their
+lives (Turkle, 1994; Y ee, 2002; Lee, 2000).
+Community, social or recreational purposes
+This may be the most obvious area in which games support library purposes. In fact,
+libraries have hosted a variety of game-related programs in the past. Over the years,
+there have been chess clubs, board games and pencil and paper role-playing groups in
+libraries. The only major difference we are considering here is that the games in
+question are digital.
+Many libraries already host game nights or have young adult game rooms. The
+types of games often used to draw in young people and provide a social experience are
+games that are active and overtly social. Such games as Dance, Dance Revolution,
+Guitar Hero, Rock Band or a variety of Wii games are frequently mentioned in this
+regard. This sort of active recreational gaming has some physical benefit for people of
+all ages, as well as supporting social and community activity.
+Other types of games can support communal activity as well, for instance some
+libraries have game nights or support LAN parties in which people can also bring their
+personal computers, set up a local area network and play a networked computer game.
+In this instance, people are interacting both within the fantasy of the game, and in
+person with those seated around them.
+Single player games support recreational purposes in somewhat the same way that
+recreational reading or DVDs do. But they also support social purposes, as people often
+gather to watch each other play and to kibbutz.
+Levelling the playing field
+While video games do have broad participation of those under 30, allowing those who
+play to develop the multiple literacies and ways of thinking about information that are
+in embedded in games, not everyone is has access. Librarians understand the
+importance of providing information access to all, but it is no less important to provide
+access to those skills that often go along with the digital culture including games.
+Rather than strictly maintaining our role as arbiters of good information, we need to
+rethink our role in supporting information skills that will be important in the future,
+such as multiple ways of searching for and evaluating information, working within
+social networks and producing knowledge and content creation (Squire and
+Steinkuehler, 2005). One way to begin that process is by providing games, many of
+which by their nature encourage the development of these skills.
+What sort of programs might support or continue to support the library’s
+purpose?
+A search for gaming on the American Library Association Web site (www.ala.org)
+leads to a plethora of resources about using games in libraries. The primary focus of
+the materials is in using game tournaments or video game clubs to bring young adults
+into the library. These programs are valuable in a variety of ways, but they are really
+only the tip of the iceberg in terms of the ways games could be used in the library.
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+LR
+58,3
+200
+There is some evidence anecdotally and in some of the literature that video game
+players do also check out books from the library. Some libraries have also created video
+game/book clubs in which time interacting with a video game is used as a reward for
+reading a prescribed number of pages or writing a book report or review. This is one
+way of linking reading to gaming. Another way to connect gaming to reading could be
+simple ‘‘point of play’’ book displays. For example, if there is a station available for
+patrons to play a game such as Civilization or Age of Empires , games in which players
+explore and create alternate histories, a display of books including the alternate
+histories written by Harry Turtledove, or non-fiction on historical topics could be
+placed nearby to pique the interest of players. Fantasy role-playing games could be
+accompanied by a display of the works of such prominent fantasy authors as J.R.R.
+Tolkein or Ursula LeGuin to name only a few.
+Video games allow players of all ages to explore identities and create stories. One
+possible gaming program in the library could be created for younger children and their
+caregivers (parents, grandparents or others). Games such as the Pajama Sam or Freddi
+Fish series might be made available for the generations to share together. The
+advantages of this arrangement are not only the pleasure of creating and reading a
+story together, but also the support of the caregiver in assisting the child to play
+proactively and understand what is happening as they learn through the puzzles and
+brainteasers embedded in the games’ adventures.
+Another way to support learning and fun with multiple groups of people of varying
+ages is the use of games such as the Brain Age series. These games are based on
+neuroscientific research and are played on handheld video devices. They have been
+shown to improve some memory and other functions in adults, but they are also
+popular among younger people. A contest based on these games, especially one that is
+aimed specifically bringing a variety of groups together (parents vs kids for instance)
+might build community at the same time as it improved memory.
+Likewise contests and tournaments of active games need not be limited to children
+and young adults. The Nintendo Wii with its motion sensitive controller allows players
+to perform a variety of functions simply by moving the controller in a logical way . For
+example, to play Wii Tennis, the player swings the controller as if it were a racket. A
+Wii sports tournament could offer a fun social and recreational event for all ages. Not
+only is the Wii controller fairly easily understood, it is easy to operate well regardless of
+strength. Thus making it possible for a grandmother to be competitive against her
+strong teenaged grandson, for instance.
+Video game clubs and tournaments for seniors might also be considered in the
+library. Games have been used in a variety of settings, such as nursing homes and
+hospitals to help maintain and improve hand-eye coordination and memory function.
+The Wii, in particular is currently enjoying some popularity in use for physical
+therapy, as well.
+The above are only a few of the ways that video game programs might be used or
+expanded to support the purposes of the library. In each instance, in which we are
+encouraging a variety of groups who either not have access to games or who are not
+traditionally gamers to take part in some of these game programs, we are also closing
+the gap between digital haves and have-nots. Whether it is having the program
+available for the young person whose family cannot afford a particular piece of
+hardware or software, or whether it means some attempt to close the gap between
+Prensky’s (2001) digital immigrants (those of us who grew up in the pre-digital age)
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+The case for
+video games in
+libraries
+201
+and the digital natives (who have grown up with the technology), these programs can
+benefit patrons by leveling the technology playing field, at least a little.
+Conclusion
+While a number of libraries have chosen to include gaming in order to bring young
+adults, particularly males, into the library, evidence suggests that there are benefits to
+gaming beyond simply boosting the number of patrons that come through the door. A
+robust gaming program can support the educational, social, recreational, community
+and even the democratizing functions of the library.
+Educational researchers (Gee, 2003; Halverson, 2005; Johnson-Eilola, 1998; Squire
+and Stienkuehler, 2005) believe that there are important educational benefits to taking
+part in video games. Further these games do not detract from the needs of traditional
+literacy and may in fact promote it ( Jenkins et al. , 2006). Games also promote the
+exploration of identity in a risk-free environment and allow players to create their own
+stories as they identify with the games’ characters.
+Video games, though they may seem a solitary recreation have a variety of social
+and community elements. Naturally multi-player games and games that can be played
+in a LAN or a tournament embrace social elements. Players also create social
+connections with other players either on a face-to-face basis when they compare notes
+on their gaming experiences. Many players also interact with a larger game community
+spread throughout the world, but use of the internet. The creation of video gaming
+programs for patrons of all ages can serve to create another kind of social and
+community interaction.
+Because of the importance going into the future for the understand and use of a
+number of digital and media literacies, libraries must find a way to promote those
+literacies along with the traditional text and information literacies. While gaming is not
+the only way to experience some of the new literacies, it is one way for people to be
+exposed to them. By serving their patrons with the availability of games and gaming
+programs libraries are taking a small step toward providing all their patrons with
+opportunities to encounter and practice a variety of new digital skills.
+References
+Adams, S. (2006), Information Behavior and Mean-Making in Virtual Play Spaces: A Case Study
+of City of Heroes, ProQuest, Cambridge.
+Gee, J.P . (2003), What Video Games Have to Teach Us About Learning and Literacy , Palgrave,
+New Y ork, NY .
+Halverson, R. (2005), ‘‘What can K-12 school leaders learn from video games and gaming?’’,Innovate,
+Vol. 1 No. 2, available at: http://innovateonline.info/index.php?view¼article&id¼81 (accessed
+12 April 2008).
+Jenkins, H., Clinton, K., Purushotma, R., Robison, A. and Weigel, M. (2006), Confronting the
+Challenges of Participatory Culture: Media Education for the 21st Century , MacArthur
+Foundation, Chicago, IL, available at: http://digitallearning.macfound.org/site/
+c.enJLKQNlFiG/b.2029291/k.97E5/Occasional_Papers.htm (accessed 1 December 2007).
+Johnson-Eilola, J. (1998), ‘‘Living on the surface: learning in the age of global communication
+networks’’, in Snyder, I. (Ed.), Page to Screen: Taking Literacy into the Electronic Age ,
+Routledge, New Y ork, NY .
+Lee, K.M. (2000), ‘‘MUD and self-efficacy’’,Educational Media International, Vol. 37 No. 3, pp. 177-83.
+McKenzie, P . (2003), ‘‘A two-dimensional research-based model of information practices’’, Journal
+of Documentation, Vol. 59 No. 1, pp. 19-40.
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026
+
+LR
+58,3
+202
+Prensky, M. (2001), ‘‘Digital natives, digital immigrants’’,On the Horizon, Vol. 9 No. 5, pp. 1-6.
+Squire, K. and Steinkuehler, C. (2005), ‘‘Meet the gamers: they research, teach, learn, and
+collaborate. So far, without libraries’’, Library Journal , 15 April, available at:
+www.libraryjournal.com/article/CA516033.html (accessed 1 April 2008).
+Turkle, S. (1994), Life on the Screen: Identity in the Age of the Internet , Simon & Schuster,
+New Y ork, NY .
+Y ee, N. (2002), ‘‘Mosaic: stories of digital lives and identities’’, available at: www.nickyee.com/
+mosaic/home.html (accessed 15 January 2002).
+Further reading
+Squires, D. (1999), ‘‘Educational software for constructivist learning environments: subversive
+use and volatile design’’, Educational Technology, Vol. 39 No. 3, pp. 48-54.
+Corresponding author
+Suellen S. Adams can be contacted at: suellen@mail.uri.edu
+To purchase reprints of this article please e-mail: reprints@emeraldinsight.com
+Or visit our web site for further details: www.emeraldinsight.com/reprints
+Downloaded from http://www.emerald.com/gkmc/article-pdf/58/3/196/2829721/00242530910942045.pdf by Arizona State University user on 18 June 2026

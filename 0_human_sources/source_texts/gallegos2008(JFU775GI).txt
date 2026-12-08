@@ -1,0 +1,420 @@
+12 0 de 
+The Fletcher Library Game Project 
+Bee Gallegos and Tammy Allgood 
+The Millennial Generation 
+Games are exceptionally prevalent in our society. Board games, cards, crossword puzzles, video 
+games, and MMORPGs (Massive Multiplayer Online Role Playing Games) are just a few of the 
+different types of games that are widespread. Games are especially popular with Millennials. A 
+2003 Gallup Poll reported 69% of teenagers play video games every week. ! 
+Because of this popularity, many researchers have been looking at the learning potential 
+of games. Prensky stated that computer games have the ability to create a new learning culture 
+that matches the habits and interests of students.” Based on his research, James Paul Gee in 
+2003 stated his belief that gaming technologies for instruction will increase and eventually 
+become pervasive.’ 
+Today’s high school students and incoming first year college students are part of the Mil- 
+lennial generation that cannot remember a time when technology did not play a prominent 
+role in their lives. The Millennial generation, composed of those born between 1980 and 2000, 
+has specific characteristics that identify and distinguish it from previous generations. Generally, 
+Millennials are very social, collaborative and prefer to work in groups. Many of them prefer 
+structure and organization. This preference is mainly due to the involvement of “helicopter 
+parents” in organizing their children’s lives.* They also want activities that engage them so 
+that they can learn by doing. Multitasking comes naturally for Millennials. They often do 
+homework while listening to music, watching television, text messaging friends or being on 
+the computer. 
+ASU at the West Campus 
+Arizona State University (ASU) at the West campus is a community-focused metropolitan 
+campus located in the western area of metropolitan Phoenix. The campus, founded in 1984 as 
+an upper-division campus, is one of four campuses of ASU. During the early years of the cam- 
+pus, junior, senior and selected master’s degree programs were offered. In fall 2001, the initial 
+149 
+
+
+150 Gaming in Academic Libraries 
+freshmen class of 251 students was admitted. In fall 2006, the number of first-time freshmen 
+was 539, an average annual increase of 17 percent from 2001 to 2006.° 
+Using the West campus Library's Information Competencies, developed in the early 1990s as the 
+foundation, in 2001 the Library's Lower Division Implementation Team defined and developed a 
+list of information competencies for first-year students.’ This list, known as the /nformation Skills 
+Outcomes for First Year Students, forms the framework for a library curriculum emphasizing three 
+levels of competency in the areas of library services, research processes, online catalog, database 
+search techniques, evaluation, attribution and citation. The‘competencies link concepts and skills 
+to specific courses within the first year English curriculum providing a sequenced approach and 
+guiding the Library's development of instructional content to be offered. 
+Lower-Division Instruction Program 
+In 2003, the Lower-Division Instruction program was created to focus on providing instruction 
+for freshmen students. The Lower-Division Instruction Team was charged with the develop- 
+ment and delivery of instruction to students enrolled in first-year English Composition classes 
+and Learning Communities. 
+In early 2004, the team began a concerted effort to revamp existing instruction for fresh- 
+men. After researching Millennials, it was determined that interactive group work and hands-on 
+activities were the most effective means for delivering instruction. Educational gaming was an 
+option that was determined to be viable and, in fact, held great promise. Game-based learning 
+offers students an opportunity to learn in a non-threatening, fun, approachable and interactive 
+environment that engages them. 
+A library tour exercise previously used with English 101 students was an early target for 
+change. Students and librarians alike complained about this exercise because it was labor intensive 
+to complete and grade. The idea of creating an online version that could be administered and 
+graded automatically surfaced routinely. This thinking led to the idea of creating an exercise or 
+game that could be used to engage students while teaching them about detailed, complex and, 
+for students, very boring information processes. 
+Serious discussion regarding a game began in early 2005 with the team targeting completion 
+of the project by the start of the fall 2005 semester; however, the Game Project team was naive 
+in its estimation of this timeline. After exploring online games, it quickly became evident that 
+
+
+The Fletcher Library Game Project 151 
+the project was much too big to complete in a short few months. The decision was made to 
+design and pilot a board game to serve as a prototype for a computer-based game that would be 
+readied for fall 2006. The project plan included evaluation and assessment of the board game's 
+potential as a computer-based game. 
+In order to develop an interactive instructional tool, the Lower-Division Team recruited 
+another librarian with the technology skills needed to complete the project. In addition to the 
+technology librarian, the Game Project team consisted of the lower-division program coordina- 
+tor, two library staff who at that time were in the process of earning MLS degrees, and a new 
+library graduate hired in a split reference/instruction position. Midway through the project in 
+2006, the reference/instruction librarian left the project to pursue a position out of state. 
+The Board Game 
+In the summer of 2005 with an online game as the expected end result, the team began the 
+process of learning more about games, gaming and gameplay. Several weeks were spent playing 
+different kinds of games: board games such as Clue and Trivial Pursuit, games on DVD, Massive 
+Multiplayer Online Games (MMOGs) and online Flash games. At the same time, educational 
+gaming literature was reviewed across multiple disciplines. 
+Several approaches were reviewed as a context for the game, including scenarios that generated 
+urgency in solving a dilemma and involved identifying, locating and evaluating information as an 
+aspect of solving a problem. It was decided a game with action elements reflecting a problem-based 
+approach was appropriate for an online game but not workable for a board game. Instead, the board 
+game would follow the typical manner of gameplay for a board game. While a board game required 
+less time and money to create and was attainable by the deadline, it was a large undertaking. 
+Although it did not serve as a prototype for an online game, the board game has been 
+successfully used in the classroom with positive and enthusiastic feedback from students and 
+instructors.® The game involves students in interactive learning, incorporates chance, penalties 
+and rewards and allows non-librarians to deliver the instruction. Students learn about library 
+services and types of resources while being engaged in a team-based game. Experience with the 
+board game confirmed for the project team that game-based learning was an innovative and 
+viable teaching method. In terms of a large project, it also gave the team a preview of what was 
+to come in developing the online game. 
+
+
+152 Gaming in Academic Libraries 
+~~ Circulation Desk a 
+Figure 1—Current board image for the game, Information Pursuit. 
+
+
+The Fletcher Library Game Project 153 
+Online Game 
+The Game Project Team found the book Andrew Rollings and Ernest Adams on Game Design to 
+be an invaluable source of information during development of the online game. The authors 
+recommend a process for developing a game. They suggest three different documents to guide 
+the development: a High Concept document which contains an overview of the game and 
+serves primarily as a marketing tool; a Game Treatment document that identifies and describes 
+the characters, provides highlights of the storyline, including the back story or context for 
+the game, lists hardware and software requirements, shares the budget and includes the High 
+Concept document; and lastly, a Game Script that details the game plot, decision trees, and 
+gameplay elements. While these are listed as separate documents there is some overlap and a 
+level of duplication within the documents. The Game Treatment document serves as a bridge 
+between the shorter High Concept document used for marketing that provides a quick overview 
+for interested individuals and the Game Script document that outlines the storyline in detail 
+including the characters’ words and actions.” 
+The team decided a single-player game was the best approach for the initial version due to 
+the complexities of multi-player games and the inexperience of the team in game development. A 
+tile-based game in which the underlying game surface was laid out on a grid would simplify 
+programming and revisions. 
+The team chose Flash as the development platform to enable delivery via the web and to 
+avoid responsibility for client-side developments and updates. Identifying a programmer was 
+somewhat more involved. Advertisements were posted to local technology listservs and an 
+international Flash game programming wiki. Two Flash companies with advertisements on 
+the web were also contacted. Following review of each applicant’s online portfolio, a copy of 
+the Game Script document was sent to the top three candidates along with a nondisclosure 
+agreement. Each programmer then responded with a price quote for the project. The program- 
+mer selected for the project had the most educational gaming experience and worked in the local 
+area. He subcontracted graphic work to a designer he had worked with in the past. 
+Project management texts and the Rollings book helped the team identify the necessary aspects 
+of the project plan. Visio software was used to develop a timeline and track progress for the project. 
+The original timeline for development of the online game allowed one year for creation of both the 
+board game and the online game. In reality, development took approximately five months longer 
+
+
+154 Gaming in Academic Libraries 
+than anticipated. An early difficulty with the plan was realizing the board game was too distinct 
+from the online game for it to serve as a prototype. By spring 2006, it quickly became obvious that 
+the team was running behind schedule and could not design a game, hire a programmer, conduct 
+usability studies with students and make needed revisions prior to the start of the Fall 2006 semes- 
+ter in mid-August. Team members possessed gameplay and project management experience, and 
+instructional and technology expertise, but inexperience with game design and dissatisfaction with 
+design elements were contributing factors that had an impact on the timeline. Throughout the 
+various phases of the project, the team reviewed the progress being made, adjusted the workload 
+and updated the timeline. Team commitment to the project was high making its completion a 
+priority. Team willingness to be reasonable and flexible about the timeline and meeting benchmarks 
+set weeks prior allowed the work to flow more smoothly. Compatibility within the team, the shared 
+vision and the commitment to open communication were contributing factors as well. 
+Each team member developed at least one story line and from the array of scenarios, the 
+team members voted on their favorite game plot. The resulting scenario was a mix of aspects 
+from several plots created and suggested by members. A requirement of any plot was to create 
+a problem that could be resolved by identifying, evaluating and using information sources. 
+A second requirement was the alignment of educational concepts with those associated with 
+English 101 in the /nformation Skills Outcomes for First Year peru document. Checking this 
+alignment was ongoing throughout the process. 
+The project team established a regular one-hour meeting time each week but was flexible in 
+adding meetings as needed. For example, in order to finalize the game script, team members commit- 
+ted to meeting every day for a short time period. Creating scenarios and characters for the storyline 
+turned out to be an enormous endeavor, because a storyline needs to flow and the character's actions 
+must be believable and compatible with previous actions. As the team worked through the initial 
+game script, it discovered the storyline needed major revisions because previous words and actions 
+did not flow well. As the team continued to identify contradictions that needed resolution, there 
+was a continuing worry that each change would introduce further problems. The script needed to 
+be finished and present a cohesive story because everything that followed was dependent on it. 
+Meetings, especially those with the programmer, were documented, identifying decisions, 
+agreements and next steps. These proved invaluable as the project progressed and work with the 
+programmer intensified. Having meeting minutes helped team members remember decisions 
+
+
+The Fletcher Library Game Project 155 
+made, document group and individual action items and provide a mechanism for relaying and 
+recording communications with the programmer. 
+Although the team’s vision of the game characters, including their roles in the story and 
+their general design look was agreed upon and documented in the early game documents, the 
+design stage of developing the game took much longer than anticipated. While the team was in 
+agreement, there was difficulty in translating the vision into the graphic designs. Direct contact 
+between the team and the graphic artist would have made this aspect of the project move more 
+smoothly. An example of the disconnect between the team, the programmer, and the artist was 
+the stereotypical first design of the librarian (Figure 2). To further complicate the design stage, 
+each character required two designs: a head-shot used for interactions with the main character 
+and a full-length design when viewing the character’s actions. 
+Figure 2. Stereotypical first Figure 3. Final librarian Figure 4. Full-length design 
+design of the librarian design of the librarian 
+In addition to the characters, the campus map, exterior and interior views of buildings, 
+building icon rollovers and the online catalog, database and Web site layouts were designed 
+(Figure 5). 
+Another crucial design was the game logo. The team felt the game’s name Quarantined: Axl 
+Wise and the Information Outbreak needed to portray a certain look that related to aspects of the 
+game’s storyline. The programmer's initial design of this was on target and only needed minor 
+
+
+156 Gaming in Academic Libraries 
+Figure 5. Campus Map 
+changes in font style, size and background color. The design aspect of the logo was relatively easy 
+compared to deciding on the game's name. To assist the team in generating ideas and making a 
+decision, the team ran a contest among library staff with the winner receiving a gift certificate 
+to the campus bookstore. Library administration agreed to support this endeavor and later 
+
+
+The Fletcher Library Game Project 157 
+agreed to an additional gift certificate when aspects of several suggestions were used in the final 
+name. Not only did this contest assist the team in deciding the name, it generated excitement 
+and created support and buy-in among staff about the project. 
+After working with the programmer for five months, the team was ready to begin testing. The 
+process for testing and fixing bugs within the game was complex. As the team began playing 
+the game, they found there were so many bugs it was difficult to track them. To simplify the 
+process, an online bug tracking system was created to list the bugs identified and track their 
+solutions. The list of bugs was sent to the programmer regularly, but, as one bug was fixed, it 
+often created a new bug. 
+After the majority of bugs were fixed, the game was tested with the library’s student workers. 
+This proved to be invaluable since at this point in the process, the team had lost its ability to 
+be objective. Student workers helped the team identify additional bugs and made suggestions 
+for changes. Across the board, the students complained about the amount of text they needed 
+to read in the help screens, in the introduction to the game, and in the interactions between 
+the game’s main character, Axl, and the other characters. As a result the game’s introduction 
+with the storyline, the character’s interactions were edited to approximately half their original 
+length. The edits were made and bugs fixed prior to the start of the spring 2007 semester when 
+the online game was first used as an instructional tool in the freshmen English classes. 
+The first instructional session brought a mix of excitement and apprehension since there was 
+no way to know how students would react to the game. By the end of the semester, six out of 
+seven English 101 classes in spring 2007 had played the game. The game was set with a thirty- 
+minute time limit allowing the remaining forty-five minutes of class time for instructor announce- 
+ments, pre-game instruction by librarians, the pre-test, post-test, class discussion and an online 
+evaluation on Survey Monkey. At the start of each class, a team member offered approximately 
+fifteen minutes of instruction on accessing the library Web site and completing simple searches 
+in the catalog and a database prior to having them play the game. In addition to this instruction, 
+students were required to complete a pre-test designed to assess their knowledge of the concepts 
+and skills embedded in the game. Although the mini-lecture demonstration was prefaced with 
+a statement about its relevance to successful gameplay, students struggled with finding and us- 
+ing the appropriate information sources within the game. Logging into the password-protected 
+game was also problematic because students failed to listen and follow instructions. Though 
+
+
+158 Gaming in Academic Libraries 
+guided instruction was provided, students demonstrated difficulty in maneuvering characters, 
+reading and following instructions, using the help screens and understanding the purpose of 
+the task. This confirmed Gee's suggestion that Millennials or “digital natives” have no interest 
+or patience for reading instructions or long explanations. Their preference is to experiment and 
+ask only when necessary.'° Library instructors spent time in every session monitoring student 
+progress, providing clues as to gameplay and recording observations. The notes gathered during 
+these classes established the basis for discussion about a revised version of the game. 
+A number of changes to improve game playability were identified. Some changes resulted 
+from suggestions and requests for features from students while others came from direct obser- 
+vations of the difficulties students had while playing. The changes were organized, discussed 
+and prioritized. Those that were fairly easy to incorporate into the game or were necessary for 
+continued use of the game were identified for inclusion in version 1.1 of the game, which was 
+implemented in the fall of 2007. Those that seemed more involved were set aside for inclusion 
+in a future version. Examples of immediate changes included such things as adding the ability 
+to cut and paste text within the game, a “mission status” screen with hints for completing mis- 
+sions, fixing the “stuck in the library” bug, moveable windows for the backpack and PDA and 
+flashing interactive hotspots. 
+As previously stated, after one semester of use, minor modifications to the game were made 
+in the summer of 2007. The goals of version 1.1 upgrades were to enhance game play and align 
+it with computer games familiar to students. Because the original programmer was unavailable, 
+the team had to identify and hire a new programmer. Having been through the process before, 
+the team quickly found a replacement using CraigsList (http://craigslist.org). Although the 
+team was familiar with the process, hiring the new programmer posed some unique problems 
+due to the fact that the programmer had a company in the U.S. but was physically based in 
+India. The company charged a very reasonable cost per hour, however, and understood what 
+was needed. The programmer worked quickly and was able to complete the updates in less 
+than one month. 
+One enhancement made was the inclusion of a mission screen that allows students to check 
+progress within game play and offers assistance with expected game tasks. Adding the ability 
+to cut and paste text incorporated a task familiar to students and allowed them to move more 
+quickly through the game. Being able to move the pop-up windows of the PDA and backpack 
+
+
+The Fletcher Library Game Project 159 
+also made game play easier for students. Lastly, adding flashing interactive hotspots helped 
+players find where they needed to be on the screen. 
+Another modification was the creation and inclusion of three one-minute tutorials developed 
+in Adobe Captivate to assist students during game play. They demonstrate searching the online 
+catalog and database that are used in the game. The catalog and database used in the game 
+were created from scratch and pull from xml files to ensure full control over search results. A 
+third tutorial was created to discuss citations. Any of these can be accessed during game play as 
+students need help or as standalone products. 
+The instructional methods used with the introduction of the game in the classroom changed 
+as well during the second semester of its use. Based on observations from Spring 2007 classes, 
+students now play the game in teams rather than individually as originally planned. This builds 
+on experience with the board game and the preference of Millennial students to interact and 
+learn as a peer activity and minimizes the anxiety some students display about computer games. 
+As an added benefit, this allowed more students to complete the game within the class period 
+while actively engaging them in peer-to-peer learning. 
+Results 
+The reception from faculty and students has been overwhelmingly positive to this unique in- 
+structional tool. Faculty support is evidenced by promotion of the game within their classes. 
+The following student comments indicate they enjoyed learning new skills in a fun way: 
+¢ “Trt was very different and the graphics were cool. A very good learning tool.” 
+¢ “Tt helped us to learn how to use library resources in a creative way.” 
+¢ “T thought it was a well designed game for helping people learn how to look for books 
+and articles.” 
+¢ “Tt was actually very helpful with reading citations, some articles I thought were journals 
+were books, and vice versa. It was interesting!” 
+¢ “The game was better than a boring lecture about the fascinating world of research 
+process.” 
+Because of the high investment costs, the team was unable to embed assessment within 
+the game. Instead, a pre/post-test was developed in Survey Monkey for use in assessing student 
+learning. The pre/post-test looked at a student's ability to compare types of citations, identify 
+
+
+160 Gaming in Academic Libraries 
+parts of a citation, determine when to do a keyword search, decide where to search for books 
+and articles, and use Library of Congress call numbers. The team gathered assessment statistics 
+the first semester the game was used (Spring 2007) but decided that the game needed slight 
+modifications before solid conclusions could be drawn about the game’s value. The results of 
+the assessment discussed are from version 1.1 of the game, introduced in Fall 2007. 
+The pre/post test results indicate an increase in learning in most areas after playing the 
+game. Assessment indicates there was improvement in their understanding of library service 
+desks (Table 1), in the areas related to understanding call numbers (Table 2), and in the mul- 
+tiple aspects of searching the online catalog (Table 3). In the future, it would be interesting 
+to compare these results to matching data sets that assess improvement when only traditional 
+educational styles are employed. 
+Table 1. Understanding Library Service Desks 
+Question 6: Where should you go to find a book that an instructor has placed on reserve? 
+Answers: In the Stacks 
+At the Reference Desk 
+At the Circulation/Reserve Desk -—_—____l- 
+Percent Correct—Fall 2007 
+Pre-test Post-test 
+85.9 94.2 
+Table 2. Understanding Call Numbers 
+Question 10: What do the letters at the beginning of a call number mean? 
+% change 
+9.66% 
+Answers: They stand for the author’s initials 
+They indicate the book’s subject 
+They indicate when the book was received 
+| Percent Correct—Fall 2007 
+Pre-test Post-test % change 
+48.8 sy 22.34% 
+
+
+The Fletcher Library Game Project 161 
+Table 3. Searching the Online Catalog 
+Question 4: Generally the best way to begin a search for books on a topic in the library 
+online catalog is: 
+Title Search | 
+Subject Search 
+Keyword Search 
+Percent Correct—Fall 2007 
+Pretest | Post-test 
+rae wher bul 412 trues a! Ye 1 46n1 
+Table 4. Identification of Citation Components 
+Question 3: What is the title of the journal in this citation? Richards, T. S. (2006). Student 
+motivation. College Teaching 54 (2), 43-52. 
+Student Motivation 
+College Teaching 
+Richards 
+Percent Correct—Fall 2007 
+ee or Se ee 
+Students had issues understanding what a citation was as well as identifying the components 
+of a citation (Table 4). A notable decrease from pre-test to post-test was found when measuring 
+the ability to define a citation. In the 2007 fall semester, the students’ ability to define a citation 
+decreased by 16% in the post-test. It is unclear what is responsible for this decrease. 
+Answers: 
+% change 
+11.89% 
+Post-test 
+63.6 
+% change | 
+-6.74% 
+Recommendations 
+Despite the issues inherent in any large project such as this, the team is satisfied with the resulting 
+game. The team succeeded in completing an enormous project and learned invaluable skills and les- 
+sons in the process. Without the support of library administration, including the finances needed to 
+
+
+162 Gaming in Academic Libraries 
+produce the board game and pay a programmer for the online game, this kind of project would have 
+been virtually impossible. Buy-in from administrators who allow an atmosphere of experimentation 
+to flourish and provide members with the time to focus was crucial in successfully completing this 
+project. For anyone anticipating a similar project, here are some guidelines the team found useful: 
+¢ Get buy-in from supervisors and administrators. 
+¢ Keep the project team fairly small. 
+¢ Recruit team members with varied backgrounds and expertise, but a shared vision. 
+¢ Meet and communicate regularly and openly. 
+¢ Document everything. 
+¢ Be committed, flexible and willing to think in different ways and take chances—even 
+though it may not feel comfortable. 
+¢ Understand that the process is time consuming and members should be prepared 
+mentally to face the challenges incumbent in such a project. 
+¢ Agree upon the goals and set a timeline that is reasonable.’ Provide adequate time for 
+project completion and routinely check on progress. Holding the team as well as the 
+programmer to deadlines is a crucial aspect of the success of the project. 
+¢ Plan and prepare as much as possible down to the smallest detail but understand it is 
+a process that may change as the project progresses. 
+¢ Realize that everyone will not agree about everything; carefully pick those issues to 
+stand firm about and be prepared with a sound assessment or alternative to what is 
+being proposed when there are differing points of view. Operating by consensus is a 
+good approach for this type of project. 
+* Lastly, be committed but don’t take everything too seriously. Instead, laugh, see the 
+humor and seek opportunities to have fun. Encourage team members and recognize 
+and celebrate milestones as they are accomplished. 
+Notes 
+1. The Gallup Poll, “Grand Theft of Innocence? Teens and Video Games, “ Gallup Poll, http://www. 
+gallup.com/ poll/9253/Grand-Theft-Innocence-Teens-Video-Games.aspx (accessed December 15, 
+2007). 
+2. Marc Prensky, Digital Game-based Learning (New York: McGraw-Hill, 2001). 
+
+
+10. 
+The Fletcher Library Game Project 163 
+James P Gee, What Video Games Have to Teach Us About Learning and Literacy (New York: Palgrave 
+Macmillan, 2003). 
+Lydia Lum, “Handling ‘Helicopter Parents,” Diverse Issues in Higher Education 23, no. 20 (2006): 
+40. 
+Diane Oblinger, “Boomers, Gen-Xers, & Millennials: Understanding the New Students,” EDU- 
+CAUSE Review 38, no. 4 (2003): 40 
+Arizona State University at the West campus, Office of Institutional Planning & Research, Enroll- 
+ment at the West campus: Student Profile (ASU: Fall 2006). 
+Fletcher Library, “Information Competencies,” Arizona State University at the West campus, http:// 
+library.west.asu.edu/aboutus/libdocs/infocomp.html (accessed December 15, 2007). 
+Bee Gallegos and others, “Let the Games Begin! Changing our Instruction to Reach Millennials!” 
+in Moving Targets: Understanding our Changing Landscape, edited by Teresa Valko and Brad Sietz. 
+(Paper, Thirty-fourth LOEX Conference, College Park, Md, May 5, 2006). 
+Andrew Rollings and Ernest Adams, Andrew Rollings and Ernest Adams on Game Design (Indianapolis: 
+New Riders, 2003). 
+Scott Jaschk, “When ‘digital natives’ Go to the Library,” Inside Higher Education, June 25, 2007, 
+http://insidehighered.com/news/2007/06/25/games. 

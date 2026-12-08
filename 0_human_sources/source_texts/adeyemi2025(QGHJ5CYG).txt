@@ -1,0 +1,685 @@
+Original Manuscript
+Alexandria: The Journal of
+National and International Library
+and Information Issues
+2025, Vol. 0(0) 1 –17
+© The Author(s) 2025
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/09557490251335953
+journals.sagepub.com/home/ala
+Inﬂuence of game literacy on
+gamiﬁed library services: A
+systematic review of literature
+Ismail Olatunji Adeyemi 1 , Muhammed Lawal Akanbi 2 and
+Abdulwahab Olanrewaju Issa 2
+1Department of Library and Information Science, Kwara State University, Malete, Nigeria
+2Department of Library and Information Science, University of Ilorin, Ilorin, Nigeria
+Abstract
+There has been a continuous rise in the use of gami ﬁcation in the non-game environment
+of libraries, however little is known about the in ﬂuence of game literacy on gami ﬁed
+library services. Hence, this study investigates the in ﬂuence of game literacy on gami ﬁed
+library services. This study is a systematic review, which adopted the Preferred Reporting
+Items for Systematic and Meta-analyses (PRISMA) to select twenty-three (23) articles.
+Therefore, the literature search strategies were structured with speci ﬁed inclusion and
+exclusion criteria. Critical Appraisal Skill Programme (CASP) assessment tool was used to
+assess and conﬁrm the quality of the ﬁnal selected literature. Findings showed that there is
+low level of game literacy among librarians, highlighting that librarians that are game
+players have more general knowledge in providing gami ﬁed library services. Results
+showed that the game elements adopted by libraries include points, leaderboards, grades,
+achievements, communication, rewards, virality, self-expression, competition, immer-
+sion, role support, ﬂow enhancement, progress tracking, clues, quests, fun, motivation,
+and sociability. Library orientation, library promotion, information literacy education,
+book search and returns, and information retrieval were the library services that were
+gamiﬁed. Findings showed that game literacy in ﬂuences librarians ’ ability to engage in
+gamiﬁed library services. The study concludes that game literacy plays a pivotal role in the
+successful implementation of gami ﬁed library services. Thus, librarians must prioritise
+developing game literacy to effectively engage in gami ﬁed library services. Future studies
+should explore strategies for enhancing game literacy among librarians, particularly in
+regions or institutions where it remains low like developing countries.
+Corresponding author:
+Ismail Olatunji Adeyemi, Department of Library and Information Science, Kwara State University, Malete
+100001, Nigeria.
+Email: ismail.adeyemi@kwasu.edu.ng
+
+
+Keywords
+game literacy, gami ﬁcation, gami ﬁed library services, game elements, PRISMA
+Introduction
+Contextually, game literacy can generally be described as the ability to understand and
+interact with games in a non-game environment context. Libraries can be considered as a
+non-game environment as they are traditionally not a game environment as the services
+provided therein are not game-like. Recently, game design components are included into
+gamiﬁed library services to improve user engagement, improve educational opportunities,
+and promote involvement. Using gaming features like points, levels, challenges, and
+prizes, this method makes the atmosphere more engaging and inspiring. For instance, if a
+game system is easy for users to navigate and enjoy if they are familiar with game ideas.
+With the integration of games into library services, there could be more active partici-
+pation from library users. This could help motivate them to take part in reading chal-
+lenges, learning missions, and online scavenger hunts, among other activities. Along with
+encouraging a love of reading and learning, this helps users become more information
+literate by teaching them how to ﬁnd and assess information ef ﬁciently.
+About two decades ago, Mandigo and Holt (2004) introduced the concept of game
+literacy in an article published in Physical & Health Education Journal . The authors
+theorise “game literacy” as being able to read various scenarios in a range of games and
+react with the proper abilities, attitudes, emotions, and behaviours. The authors postulated
+that learning strategies and regulations from various games will help players identify
+situations and apply their talents appropriately. Since then, there have been different
+theoretical postulations on the concept of “game literacy”. Hung et al. (2020) synthesised
+30 peer-reviewed articles published between 2010 and 2020. The results showed that
+there is a great deal of variance in the way that the literacy-learning strategy of game
+design is being applied, concerning the tools used to create games and the people who
+participate. The study indicates the practicality of literacy learning through game-making.
+Chen et al. (2020) indicated that the essential game literacy skills to possess by an
+individual in order to adopt game include fundamental game literacy, advanced game
+literacy, instructional design, game organization and management, and game literacy
+assessment. The authors established that, out of the ﬁve elements that are the elements of
+game literacy, advanced game literacy and instructional design were found to be the most
+effective in the use of games in a non-game environment. Apperley and Beavis (2013)
+characterised game literacy as the “textual literacy ” connected to digital versions of
+“reading” (or “playing”) and “writing” (or “producing”) in combination and in multi-
+modal forms, and “literacies” particularly associated with the action-based processes of
+digital gameplay. Meanwhile, reading and writing are some of the activities that pre-
+suppose information service provision ( Mohammadi, 2024 ). This accentuates the sig-
+niﬁcance of game literacy in the non-game context of library.
+2 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Apperley and Walsh (2012) noted that people can actively incorporate games into their
+literacy training by incorporating the reading, writing, and design of digital game par-
+atexts into the literacy curriculum. The study offers a heuristic approach for understanding
+gaming literacy in order to better comprehend people ’s gaming literacy practices in
+connection to other forms of literacy practices. The heuristic approach follows gaming
+literacy through actions, designs, circumstances, and systems quadrants to give educators
+and practitioners a working knowledge of the gaming industry as well as a meta-language
+for discussing games. Bourgonjon (2015) viewed game literacy from three perspectives,
+which include operational literacy, cultural literacy, and critical literacy. The author
+postulates that the operational literacy concerns the semiotic system, which concerns the
+ability to design or play a game. Meanwhile, cultural literacy concerns the understanding
+of a game in relation to a speci ﬁc context or environment. The critical literacy perspective
+explains how human practices are based on social construction. The author concluded that
+game literacy is important to achieve or maximise the potential of gami ﬁcation.
+Wahyuni et al. (2021) noted that the promotion and socialization around game literacy
+are also recommended by this research in order to prevent the detrimental effects of
+gaming itself. De Paula (2021) noted that digital games have transitioned from fringe to
+popular over the past few decades. The author noted that game literacy —the collection of
+abilities required to participate in games in a meaningful way —has emerged as a result of
+the increased play, discussion, and interaction with these artifacts, which have grown in
+importance within modern cultures and GLAMs (Galleries, Libraries, Archives, and
+Museums). The author presented a de-colonial model of game literacy, emphasizing the
+importance of considering the production and distribution circuits of gaming in any
+initiative addressing critical and creative competencies related to gaming, which are
+essential for any citizen in modern society. To meet the contemporary demand of these
+digital natives, it becomes essential libraries, as a non-game environment, to understand
+the level of game literacy among their librarians.
+Gamiﬁcation concerns the integration of game elements in a non-game environment
+(Adeyemi, 2024; Wood and Reiners, 2015). Leitão et al. (2022) identiﬁed game elements,
+which include badges, leaderboard, points, and PBL (points, badges, and leaderboard)
+triad. Just like in marketing (Arya et al., 2024; Santos et al., 2024), employee engagement
+(Loch and Federspiel, 2024 ; Tukiran et al., 2024 ), education ( Zeybek and Sayg ı,2 0 2 4),
+and so on, game has been adopted in the non-game environment of libraries and in-
+formation centers. Gami ﬁed library services can simply be described as the adoption of
+game in the provision of library services ( Adeyemi et al., 2021 ). It has been found in the
+literature that there has been an observed adoption of gami ﬁcation in library and in-
+formation centers (Downie and Proulx, 2022; Haasio et al., 2020). However, it is observed
+that majority of these adoptions are in the developed world. In a possible adoption of game
+elements in the context of developing countries may require the understanding of the
+game literacy and its in ﬂuence on gami ﬁed library services.
+Since the notion of gamiﬁed library services began, different library services have been
+gamiﬁed. For instance, Adedokun et al. (2021) highlighted the importance of gamiﬁcation
+in e-library. The authors established that the game elements employed in e-library services
+include badges, leaderboards, prizes, points, rewards, and feedback. All these game
+Adeyemi et al. 3
+
+elements are adopted to enhance or promote enjoyment, participation, and excitement
+among e-library users. Other scholars (Adeyemi et al., 2021; Reed and Miller, 2020) have
+identiﬁed the importance of gami ﬁcation in user education. The studies highlight that
+gamiﬁcation is important in providing library orientation for the users as it enhances
+engagement and users’ experiences. Kim and Hwang (2019) reported that MDA+ (a type
+of game, which is ludo-didatics) has been used to put specialised curation services into
+place some university libraries. Panopoulou-Huovila (2020) noted that gami ﬁcation can
+also be used to enhance information retrieval in university libraries. Wintermeyer and
+Knautz (2015) reported the effectiveness of gamiﬁcation in providing information literacy
+instruction.
+Having established the various areas game elements and/or games can be applied in the
+non-game environment of libraries, it is still unclear the in ﬂuence of librarians ’ game
+literacy on gami ﬁed library services. Meanwhile, it may be complex to implement ga-
+miﬁed library services when librarians cannot make effective use of games at the
+minimum, nor understand how to develop games at the maximum. Meanwhile, there has
+been no attempt to understand the in ﬂuence of game literacy on gami ﬁed library services.
+More generally, there is still unanswered question on the in ﬂuence of game literacy on
+gamiﬁcation. This has left a signi ﬁcant gap in the body of literature. Majority of dis-
+cussions surrounding game literacy are, at best, theoretical postulations, with some
+synthesis of peer-reviewed articles to understand the concept of “gaming” and approaches
+that can be used to enhance game literacy. It is against the foregoing that this study seeks
+provide evidence on the in ﬂuence of game literacy on gami ﬁed library services.
+Research questions
+The following are the questions the ﬁndings of this study will address:
+i. What is the level of game literacy among librarians?
+ii. What are the game elements adopted by libraries?
+iii. What library services are gami ﬁed by libraries?
+iv. What is the in ﬂuence of game literacy on gami ﬁed library services?
+Methodology
+Research design
+This study adopts a systematic review methodology, which is an appropriate methodology
+to enhance access to the literature, provide trustworthiness and transparency, and uncover
+conceptual and value positions ( Bearman et al., 2012 ). Systematic literature review is
+chosen over narrative review because it helps to narrow down the search questions to a
+speciﬁc and comprehensive search ( Pae, 2015 ). This study followed the six general
+procedures proposed by Templier and Pare (2015), which include developing the research
+objectives, examining the body of literature for relevant studies, vetting potential
+4 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+inclusion, evaluating the quality of primary studies, extracting the data, and analyzing
+data to identify emergent themes.
+Instrument for data collection
+The study adopts the Preferred Reporting Items for Systematic Reviews and Meta-
+Analyses (PRISMA) statement as the technique to collect relevant evidence-based in-
+formation. The PRISMA statement is a four-stage ﬂow diagram with twenty-seven (27)
+items, and is renowned to be the standard for reporting scienti ﬁc-based or empirical
+literature with beneﬁt of demonstrating the quality of the literature in a particular area. For
+the purpose of this study, these 27 items (see Figure 1) serve as the structured approach to
+select the relevant and credible literature for the proposed study. Moher et al. ’s (2009)
+argument that PRISMA statement provides rationalization and scienti ﬁc framework for
+systematic review lend credence to the choice of the statement for the selection of relevant
+literature for the study. For this study, the provided items in Critical Appraisal Skill
+Programme (CASP) (2018) framework for qualitative and randomised controlled trial
+Figure 1. PRISMA diagram ﬂow. Source: Authors ’ self-designed (2024).
+Adeyemi et al. 5
+
+studies were adopted to ensure that all selected literature are appropriate and credible. The
+choice of the randomised control trial tool is to cater for the three (3) experimental studies
+in the ﬁnal selected literature. Long et al. (2020) submitted that CASP tool is appropriate
+for quality appraisal.
+Literature search strategy
+The databases that were used for the study include Google Scholar, Scopus, Web of
+Science, ScienceDirect, Taylor and Francis, Emerald, and PubMed. The main justiﬁcation
+for choosing these databases is that they are well-known for serving as hubs for millions of
+scholarly resources. More crucially, having access to current and reliable scienti ﬁc
+ﬁndings was made easier consulting a wide range of rich databases. The study adopts
+some words and phrases as search terms to retrieve literature. It has been proven that
+employing appropriate search queries would increase the likelihood of getting relatable
+and usable literature for review ( Eriksen and Frandsen, 2018 ), which underpins the
+legitimacy and dependability of the search results. The keywords that were used in the
+literature search include “game literacy”, “gamiﬁed library services”, and “gamiﬁcation”.
+Other synonymous words and acronyms like “gaming”, “leaderboard”, “badge”, “prize”,
+and so on were used in the literature search to ensure that desired search results were
+obtained.
+Meanwhile, Boolean operators such as “AND” and “OR” was employed in the lit-
+erature search. This enhanced the search results and as such improves the legitimacy of the
+retrieved literature ( Bramer et al., 2018 ). This engenders phrase such as “game literacy
+AND gamiﬁed library services ”, “game literacy AND gami ﬁcation”, “game literacy OR
+gamiﬁed library services ”, and “game literacy OR gami ﬁcation”. Meanwhile, search
+truncation (*) and wildcard (?) were adopted in the search of the literature to entrench the
+search results. The essence of wildcard in the literature search is to ensure that both the
+variant spellings “mutilation” and “cutting” are searched separately (Holland et al., 2021).
+V ague words or phrases were avoided in the literature search. For example, phrases like
+“the role of ….”, “the impact of ….”, “the in ﬂuence of ….”, and so forth were omitted
+because it has been suggested that they are not concepts and are rarely useful when
+searching for literature ( Cooper et al., 2018 ).
+Search results
+Adhering with the technique of PRISMA statement, the ﬁrst step is the identi ﬁcation of
+the literature, which concerns consulting different databases that relevant for the study.
+Meanwhile, other records were searched for through other sources like grey literature. The
+total articles that were returned amount 390. Meanwhile, the results from this initial search
+were vet to ensure that there is no duplicity of literature. The duplicate copies were deleted
+and the new total became 340. After this, all 340 articles were screened using their titles
+and abstracts in order to expunge articles with little or no relationship with the main
+themes of the systematic literature review. At the eligibility stage, 117 articles were
+excluded as only 223 articles had the ﬁt for the study going by their title or abstract. In this
+6 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+case, the full-texts of the remaining articles were checked for their eligibility in the study.
+Having checked the suitability of the literature whether they are primary research;
+published in or after 2014; written in English; and limited number of the appearance of the
+major themes, a total of 200 articles were excluded. This leaves the remaining number of
+articles at 23, which are considered as the included articles. These articles were used to
+answer the study ’s research questions.
+Inclusion and exclusion criteria
+Some inclusion and exclusion criteria were e mployed in the selection of the literature,
+which was to prevent unconscious bias in the p rocess of selection. Primary research of
+pertaining to the major themes of the research question of the systematic reviews
+would be considered for the study. Moreover, papers published between 2014 and the
+present (10 years period), and articles published in English are only a few of the
+factors that were taken into account when deciding which articles to be included.
+These inclusion criteria were chosen because, according to Kelly and Snowden
+(2020) , primary research is thought to be ori ginal and provide in-depth under-
+standing about a particular phenomenon; recent evidence offers up-to-date infor-
+mation and ﬁndings about the issues under study; and the acceptable medium of
+instruction is English as to this research study ( Table 1 ).
+Secondary research studies published in 2014 or prior that, and non-English language
+articles were under the exclusion criteria. There were no limitations on the location where
+the research projects reported in the articles were conducted. Meanwhile, the articles that
+were considered for the proposed study were not limited by geographical area. This is
+done to swell the search results in the literature search. This means that all study that
+concerns the in ﬂuence of game literacy on gami ﬁed library services were considered for
+the study without considering the study area or location.
+Table 1. Inclusion/exclusion.
+Inclusion criteria Exclusion criteria
+Articles published in 2014 and afterwards Articles published prior 2014
+Articles published in English language Articles not published in English language
+Primary research published in journals
+and conferences
+Secondary research like technical reports, periodicals,
+thesis and dissertations, books, and editorials
+Inﬂuence of game literacy on gamiﬁcation
+is well emphasised
+Inﬂuence of game literacy is not well emphasised
+Game literacy appears in the title or
+abstract of the article
+Game literacy does not appear in the title or abstract of
+the article
+Gamiﬁcation in library appears in the title
+or abstract of the article
+Gamiﬁcation in library does not appear in the title or
+abstract of the article
+Source: Author ’s self-designed (2024).
+Adeyemi et al. 7
+
+Methods: Quality assessment
+The Critical Appraisal Skills Programme (CASP) (2018) technique was used in the
+proposed study to evaluate the included articles ’ dependability and applicability. The
+CASP tool comprises many tools of different type of methodological approaches of
+the articles that are under review for qualit y assessment. Therefore, CASP checklists
+for qualitative and randomised controlled trial were employed for the proposed study.
+CASP (See Appendices I and II) enables the evaluation of important and genuine
+evidence to determine the applicability and relevance of the research material to
+evidence-based practice ( Nadelson and Nadelson, 2014 ). The CASP tool checklist for
+qualitative research provide answers to the following queries: Are the study ’s ﬁndings
+valid? What are they? Will they be helpful locally? Since there is no speci ﬁc checklist
+for quantitative studies, the same checklis t was used for quantitative study that is not
+experimental design. The checklist for rand omised controlled trial provides answers
+to whether the study design is valid for ran domised controlled trial, whether the
+methodology is sound, what the results are, and whether the results will be useful
+locally. All of the ﬁnal selected literature were adjudg ed to have ticked the right boxes
+regarding all of these provisions.
+Data extraction tool
+Taylor et al. (2021) described data extraction as the phase of a systematic review that takes
+place between the selection of relevant studies and data analysis, regardless of whether the
+synthesis is quantitative or qualitative and involves the pooling of data for a systematic
+review or meta-analysis. The authors argued that the objectives of data extraction are to
+gain details about the included studies. When data extraction is performed manually, it
+typically necessitates negotiation amongst seasoned systematic reviewers ( Schmidt et al.,
+2021). Pidgeon et al. (2016) noted that data extraction involves extracting relevant in-
+formation that answers the systematic review questions from the included studies. It is
+premised on this that a Table (see Appendix III), which was developed using items that are
+authors’ self-designed. These items include research title/authors (years), aims and ob-
+jectives, location of the study, research methodology, population and sample size, main
+ﬁndings, and practical implications.
+Furthermore, a data extraction worksheet touching on the key themes of the study was
+developed (Appendix IV). On this worksheet, different articles were starred in the various
+themes where their ﬁndings are relevant to this study. Since the proposed study adopted
+Templier and Pare ’s (2015) six general procedure for systematic review, the extracted
+information was qualitatively analysed under the different themes that emerged from the
+ﬁndings of the included studies. Meanwhile, MS Word was used as a tool for noting the
+data that was extracted owing to the qualitative nature of the included studies. Relational
+databases, such as Microsoft Word, are particularly well adapted for gathering infor-
+mation from primary research that fall under several areas (study publication details,
+methodological quality, and characteristics of the participants, interventions, and out-
+comes) ( Elamin et al., 2009 ).
+8 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Results
+This section presents the ﬁndings of the study based on the themes that have been pre-
+determined based on the study ’s research questions. Using this “a priori ” thematic
+analysis approach, the ﬁndings of the study are presented under different subheadings
+based on the research questions that guided this review.
+Level of game literacy among librarians
+ˇSkripcov´a (2022) highlighted that digital games can effectively teach media com-
+petence, indicating an underlying level of digital literacy required for engaging with
+gami ﬁed library services. However, these games have limits in teaching beyond
+foundational skills. This highlights that lib rarians have to be skilled and competent
+in the using game elements in the provision of gami ﬁed library services, which
+would mean that there should be a high level of game literacy. Templeton and
+Goulding (2023) found that librarians that are game players have more general
+knowledge and con ﬁdence in delivering gaming-related library services than non-
+players, suggesting higher game literacy among frequent gamers. Chen et al. (2020)
+indicated that librarians need a broad spectrum of game literacy skills, including
+basic literacy, game-based instructional design, and management skills. Wahyuni
+et al. (2021) noted differences in game literacy levels based on gender and game-
+playing durations, showing that different user groups might require different ap-
+proaches to gami ﬁcation. Meanwhile, Adeyemi et al. (2021) indicated that there is
+low awareness of game mechanics and elements among selected academic librarians
+in Nigeria. This is an indication of the low l evel of game literacy, highlighting that
+the literacy to use a game is important to handle the mechanics and elements of
+gami ﬁed library services.
+Game elements adopted by libraries
+Zhou and Yang (2023) showed that common game elements include points, leaderboards,
+and grades, which are used in information literacy education and reading promotion in
+university libraries. Some of the studies ( Jung and Wang, 2021 ; Lim, 2023 ) included
+further elaborated on game elements like gameplay, achievements, communication,
+rewards, virality, self-expression, and competition, showing a comprehensive adoption of
+diverse game mechanics. Schulz et al. (2019) detailed more complex elements such as
+immersion, role support, ﬂow enhancement, and progress tracking, suggesting deeper
+integration of game design in some libraries. Baker and Smith (2014) discussed how
+games like Get a Clue and LibraryCraft used clues, fun experiences, and quests (e.g.,
+slaying a dragon) to orient students to libraries and teach user education in creative ways.
+Casucci et al. (2020) identiﬁed elements like sociability, motivation, and fun, emphasizing
+the social aspect of gaming in library settings. Cilauro (2015) showed that game elements
+enhance social inclusion, community engagement, and literacy building in public
+libraries.
+Adeyemi et al. 9
+
+Library services that are gami ﬁed
+Jug (2023) demonstrated that gami ﬁcation is used for the promotion of library activities
+and services, highlighting the relevance of gami ﬁcation of library promotion especially to
+educators. The ﬁndings however did not provide insights on whether gami ﬁcation of
+library promotion can be enhanced among students, whether undergraduate or post-
+graduate. Meanwhile, Leenaraj et al. (2023) revealed that ﬁrst-year undergraduate stu-
+dents have preference for gami ﬁed experience to aid their knowledge retention and
+intrinsic motivation to use the library. Since the study by Leenaraj et al. (2023) is quasi-
+experimental by design, it is an indication of the cause-and-effect relationship between
+gamiﬁed library experience and usage of the library. Zhou and Yang (2023) showed that
+library services that are often gami ﬁed in Chinese university library include information
+literacy education, reading promotion, library service promotion, and library entrance
+education. It is evident from the two of the ﬁnal selected studies ( Jug, 2023 ; Zhou and
+Yang, 2023 ) that gami ﬁcation is an essential tool for library promotion. Meanwhile,
+Jerrett et al. (2017) established that gami ﬁcation can be used to reduce the risk of in-
+formation overload for the library users.
+Manu and Gala (2023) identiﬁed services like Gaming Against Plagiarism (GAP),
+reference sources, and citation awareness as popular examples of gami ﬁed library ser-
+vices. Zare et al. (2024) discussed the gami ﬁcation of traditional library services such as
+book lending, resource returns, and patron guidance, increase awareness of library
+programs, and book searches. Reed and Miller (2020) showed that library orientation,
+especially for undergraduates, is frequently gami ﬁed, making the introduction to library
+services more engaging for students. Haasio and Madge (2020) noted that younger library
+users are especially attracted to gami ﬁed learning experiences such as information re-
+trieval training. This indicates that libraries used gami ﬁcation for information retrieval.
+Similarly, one of the ﬁnal selected studies ( Taylor and Liew, 2024 ) demonstrated that
+librarians used gamiﬁcation to provide useful documents to library users, highlighting the
+spaces or helpful guide to assist in the location of documents. Essentially, this means that
+gamiﬁcation serves as library guides to help users in the location of library resources.
+Elkins and Hollister (2020) suggested that gaming-related content in LIS education is still
+underdeveloped but has potential to expand as educators become more familiar with
+gaming. This implies that there could be an increase in the application of gami ﬁcation to
+library services in the nearest future.
+Inﬂuence of game literacy on gami ﬁed library services
+Meanwhile, the study synthesises ﬁndings on the in ﬂuence of game literacy on gami ﬁed
+library services from the ﬁnal selected literature. For instance, ˇSkripcov´a (2022) dem-
+onstrated that digital literacy boosts the effectiveness of gami ﬁed library services,
+showing a direct relationship between users’ game literacy and their ability to engage with
+these gami ﬁed services. Kitamura and Sumi (2023) revealed that players with higher
+immersion and engagement in games, users tend to visit libraries more often and stay
+longer. This indicates that game literacy correlates with increased library usage.
+10 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Templeton and Goulding (2023) found that librarians who were gamers were more
+conﬁdent in delivering game-related library services and running gaming events, sug-
+gesting that higher game literacy among staff enhances the provision of gami ﬁed library
+services. Wahyuni et al. (2021) found that varying game literacy levels impact users ’
+engagement with gami ﬁed library services differently, particularly when considering
+factors like gender and time spent playing games.
+Conclusion
+The study established that game literacy plays an important role in the successful im-
+plementation of gami ﬁed library services. Librarians with higher levels of game literacy,
+especially those who are active game players, demonstrate better pro ﬁciency in providing
+gamiﬁed library services. Game elements like points, leaderboards, and quests have been
+widely adopted across different types of libraries, enriching services such as information
+literacy education, library orientation, and library promotion. However, disparities in
+game literacies, which is in ﬂuenced by factors such as gender and gaming duration,
+highlight the need for more tailored approaches to gami ﬁed library services. The study
+underscores that gami ﬁed library services enhance user engagement, especially among
+younger patrons, by enhancing motivation to use the library and reducing information
+overload. Although game literacy is currently underdeveloped in some regions, it is
+expected to expand, leading to a broader adoption of gami ﬁed strategies that can enhance
+library usage and engagement.
+Practical implications
+Based on the study ’s ﬁndings and conclusion, librarians must prioritise developing game
+literacy to effectively engage with gamiﬁed library services. Training programs that focus
+on game-based library services and game mechanics will help librarians become more
+conﬁdent in incorporating gami ﬁcation into library services. As game literacy levels vary
+across demographics, especially gender and gaming experience, it is essential for libraries
+to tailor gami ﬁed experiences for different user groups, ensuring inclusive participation.
+Incorporating diverse game elements like points, leaderboards, and achievements can
+enhance user engagement in areas such as information literacy, reading promotion, library
+promotion, and library orientation. More complex elements like immersion and progress
+tracking could create deeper learning experiences, especially for younger users. Social
+aspects of gaming, such as teamwork and competition, can further strengthen community
+involvement and literacy development in libraries, especially public libraries.
+Gamiﬁed library services should target speci ﬁc audiences, such as ﬁrst-year students,
+who prefer interactive experiences to aid knowledge retention and intrinsic motivation.
+For instance, Nigerian universities withdraw undergraduate students with poor results
+after their ﬁrst or second year, this would position librarians to be helpful in reducing the
+incidence of ﬁrst-year students being advised to withdraw. By gamifying library service
+promotion, libraries can better capture user interest, especially among students and
+educators. Gami ﬁcation also helps reduce information overload by making resource
+Adeyemi et al. 11
+
+discovery more structured and enjoyable, allowing users to navigate library systems more
+easily. As established that librarians with higher game literacy are more con ﬁdent in
+delivering gaming-related services, libraries should encourage staff to explore gaming.
+This will allow for the design of more engaging and immersive library experiences,
+ultimately increasing user satisfaction and time spent in libraries. Furthermore, game
+literacy workshops for patrons could enhance their ability to engage with gami ﬁed
+services. With gami ﬁcation becoming more prevalent, library science programs should
+include more training on game design to prepare future librarians for evolving trends in
+service delivery.
+Future research directions
+Further studies should explore strategies for enhancing game literacy among librarians,
+particularly in regions or institutions where it remains low like developing countries.
+Studies could investigate the impact of game literacy training on the effectiveness of
+gamiﬁed services and examine the role of demographic factors, such as age and gender, in
+shaping engagement with these services. Additionally, studies should focus on devel-
+oping frameworks for implementing more complex game elements, such as immersion
+and role support, in library settings, assessing their impact on learning outcomes and user
+engagement. There is also a need to explore the long-term effects of gami ﬁed library
+services on knowledge retention and library usage across different user groups, partic-
+ularly among students. Comparative studies between libraries that adopt basic versus
+advanced gami ﬁcation strategies could provide insights into the optimal level of ga-
+miﬁcation required for different types of libraries. Lastly, expanding studies on the social
+aspects of gami ﬁcation in libraries could help strengthen community engagement and
+inclusion.
+Declaration of con ﬂicting interests
+The author(s) declared no potential conﬂicts of interest with respect to the research, authorship, and/
+or publication of this article.
+Funding
+The author(s) received no ﬁnancial support for the research, authorship, and/or publication of this
+article.
+ORCID iD
+Ismail Olatunji Adeyemi  https://orcid.org/0000-0001-9822-5950
+Data availability statement
+The data for this study are available upon reasonable request from the corresponding author.
+12 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Supplemental material
+Supplemental material for this article is available online.
+References
+Adedokun FO, Ahmad N and Miskon S (2021) Gamiﬁcation elements in e-library services in higher
+education: a systematic review. In: International Conference of Reliable Information and
+Communication Technology. Cham: Springer International Publishing, pp. 723 –733.
+Adeyemi IO (2024) Ethical issues in the adoption and use of gami ﬁed library services: A narrative
+review and future research directions. Business Information Review .
+Adeyemi IO, Esan AO and Aleem A (2021) Application of gami ﬁcation to library services:
+awareness, perception, and readiness of academic librarians in Nigeria. The Electronic Library
+39(5): 767 –781.
+Apperley T and Beavis C (2013) A model for critical games literacy. E-Learning and Digital Media
+10(1): 1 –12.
+Apperley T and Walsh C (2012) What digital games and literacy have in common: a heuristic for
+understanding pupils ’ gaming literacy. Literacy 46(3): 115 –122.
+Arya V , Sambyal R, Sharma A, et al. (2024) Brands are calling your A V A TAR in Metaverse–A study
+to explore XR-based gami ﬁcation marketing activities & consumer-based brand equity in
+virtual world. Journal of Consumer Behaviour 23(2): 556 –585.
+Baker L and Smith A (2014) We got game! Using games for library orientation. In: LOEX
+Conference Proceedings 2012 . Available at: https://commons.emich.edu/loexconf2012/12/
+(accessed 29 July, 2024).
+Bearman M, Smith CD, Carbone A, et al. (2012) Systematic review methodology in higher ed-
+ucation. Higher Education Research and Development 31(5): 625 –640.
+Bourgonjon J (2015) Video Game Literacy: Social, Cultural and Educational Perspectives . PhD
+dissertation. Ghent: Ghent University.
+Bramer WM, De Jonge GB, Rethlefsen ML, et al. (2018) A systematic approach to searching: an
+efﬁcient and complete method to develop literature searches. Journal of the Medical Library
+Association 106(4): 531 –540.
+CASP (2018) CASP Checklist: 10 questions to help you make sense of a qualitative research.
+Available at: https://casp-uk.net/wp-content/uploads/2018/01/CASP-Qualitative-Checklist-
+2018.pdf (accessed 22 August, 2024).
+Casucci T, Locke AB, Henson A, et al. (2020) A workplace well-being game intervention for health
+sciences librarians to address burnout. Journal of the Medical Library Association 108(4):
+605–617.
+Chen S, Zhang S, Qi GY , et al. (2020) Games literacy for teacher education.Educational Technology
+& Society 23(2): 77 –92.
+Cilauro R (2015) Community building through a public library minecraft gaming day. Australian
+Library Journal 64(2): 87 –93.
+Cooper C, Booth A, V arley-Campbell J, et al. (2018) Deﬁning the process to literature searching in
+systematic reviews: a literature review of guidance and supporting studies. BMC Medical
+Research Methodology 18(1): 85.
+Adeyemi et al. 13
+
+De Paula B (2021) Decolonizing game literacy. In: Global Citizenship for Adult Education . New
+York: Routledge, pp. 325 –333.
+Downie S and Proulx S (2022) Investigating the role of gami ﬁcation in public libraries ’ literacy-
+centered youth programming. International Journal of Play 11(4): 382 –404.
+Elamin MB, Flynn DN, Bassler D, et al. (2009) Choice of data extraction tools for systematic
+reviews depends on resources and review complexity. Journal of Clinical Epidemiology 62(5):
+506–510.
+Elkins AJ and Hollister JM (2020) Power up: games and gaming in library and information science
+curricula in the United States. Journal of Education for Library & Information Science 61(2):
+229–252.
+Eriksen MB and Frandsen TF (2018) The impact of patient, intervention, comparison, outcome
+(PICO) as a search strategy tool on literature search quality: a systematic review. Journal of the
+Medical Library Association 106(4): 420 –445.
+Haasio A and Madge OL (2020) Gami ﬁcation and games in the libraries. In: Proceeding of In-
+ternational Scienti ﬁc Conference: eLearning & Software for Education , pp. 98 –103.
+Haasio A, Madge OL and Harviainen JT (2020) Games, gami ﬁcation and libraries. In: New Trends
+and Challenges in Information Science and Information Seeking Behaviour . Cham: Springer,
+pp. 127 –137.
+Holland M, Dutton M and Glover S (2021) How it ’s done: search tools and techniques for major
+bibliographic databases. Journal of Paramedic Practice 13(5): 210 –213.
+Hung HT, Y ang JC and Tsai YC (2020) Student game design as a literacy practice. Journal of
+Educational Technology & Society 23(1): 50 –63.
+Jerrett A, Bothma TJ and de Beer K (2017) Exercising library and information literacies through
+alternate reality gaming. Aslib Journal of Information Management 69(2): 230 –254.
+Jug T (2023) Exploring the role of games and gami ﬁcation in academic libraries from the per-
+spective of LIS educators. Education for Information 39(3): 341 –358.
+Jung K and Wang L (2021) A study on the effect of gami ﬁcation on use-intention and participation
+in libraries. ICIC Express Letters. Part B, Applications: An International Journal of Research
+and Surveys 12: 9 –15.
+Kelly L and Snowden A (2020) How to synthesise original ﬁndings back into the literature: a
+reintroduction to concurrent analysis. Nurse Researcher 28(2): 32 –37.
+Kim S and Hwang S (2019) A study on curation service in university library based on gami ﬁcation
+MDA+. Journal of Korean Library and Information Science Society 50(3): 261 –291.
+Kitamura T and Sumi Y (2023) Using gami ﬁcation to activate university library use. In: Inter-
+national Conference on Human-Computer Interaction . Cham: Springer Nature Switzerland,
+pp. 343 –359.
+Leenaraj B, Arayaphan W, Intawong K, et al. (2023) A gami ﬁed mobile application for ﬁrst-year
+student orientation to promote library services. Journal of Librarianship and Information
+Science 55(1): 137 –150.
+Leitão R, Maguire M, Turner S, et al. (2022) A systematic evaluation of game elements effects on
+students’ motivation. Education and Information Technologies 27: 1 –23.
+Lim SK (2023) On the application of gami ﬁcation elements in libraries. Journal of Information
+Science Theory & Practice 11(2): 1 –11.
+14 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Loch F and Federspiel E (2024) Supporting employee engagement and knowledge transfer via
+gamiﬁcation in the context of sheltered workplaces: a literature review and interview study. In:
+International Conference on Human-Computer Interaction . Cham: Springer Nature Swit-
+zerland, pp. 94 –111.
+Long HA, French DP and Brooks JM (2020) Optimising the value of the critical appraisal skills
+programme (CASP) tool for quality appraisal in qualitative evidence synthesis. Research
+Methods in Medicine & Health Sciences 1(1): 31 –42.
+Mandigo JL and Holt NL (2004) Reading the game: introducing the notion of games literacy.
+Physical and Health Education Journal 70(3): 4 –10.
+Manu TR and Gala B (2023) Gami ﬁcation for digital humanities in libraries: a survey of the web-
+based games on digital literacy. DESIDOC Journal of Library & Information Technology
+43(4): 241 –248.
+Mohammadi M (2024) Digital information literacy, self-directed learning, and personal knowledge
+management in critical readers: application of IDC Theory. Research and Practice in
+Technology Enhanced Learning 19(4): 1 –26.
+Moher D, Liberati A, Tetzlaff J, et al. (2009) Preferred reporting items for systematic reviews and
+meta-analyses: the PRISMA statement. Annals of Internal Medicine 151(4): 264 –269.
+Nadelson S and Nadelson LS (2014) Evidence-based practice article reviews using CASP tools: a
+method for teaching EBP . Worldviews on Evidence-Based Nursing 11(5): 344 –346.
+Pae CU (2015) Why systematic review rather than narrative review. Korean Neuropsychiatric
+Association. Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504929/pdf/pi-
+12-417.pdf (accessed 23 August, 2024).
+Panopoulou-Huovila D (2020) Gamiﬁcation for Libraries: Improving Information Retrieval
+Teaching through Gami ﬁcation. Master ’s thesis. Finland: Tempere University.
+Pidgeon TE, Wellstead G, Sagoo H, et al. (2016) An assessment of the compliance of systematic
+review articles published in craniofacial surgery with the PRISMA statement guidelines: a
+systematic review. Journal of Cranio-Maxillo-Facial Surgery: Of ﬁcial Publication of the
+European Association for Cranio-Maxillo-Facial Surgery 44(10): 1522 –1530.
+Reed K and Miller A (2020) Applying gami ﬁcation to the library orientation: a study of interactive
+user experience and engagement preferences. Information Technology and Libraries 39(3):
+1–26.
+Santos PM, Dias JM and Bairrada CM (2024) Gami ﬁcation in marketing: insights on current and
+future research directions based on a bibliometric and theories, contexts, characteristics and
+methodologies analysis. Heliyon 10(11): 1 –15.
+Schmidt L, Olorisade BK, McGuinness LA, et al. (2021) Data extraction methods for systematic
+review (semi) automation: a living systematic review. F1000Research 10: 401 –411.
+Schulz R, Martinez S and Hara T (2019) Towards a game-design framework for evidence-based
+clinical procedure libraries. In: 2019 IEEE 7th International Conference on Serious Games and
+Applications for Health (SeGAH), Kyoto, Japan, 05 –07 August 2019, pp. 1 –8. IEEE.
+ˇSkripcov´a L (2022) Media literacy in digital games. Media Literacy and Academic Research 5(1):
+131–140.
+Taylor E and Liew CL (2024) Depiction of library use in video games: a content analysis. Journal of
+Documentation 80(1): 158 –179.
+Adeyemi et al. 15
+
+Taylor KS, Mahtani KR and Aronson JK (2021) Summarising good practice guidelines for data
+extraction for systematic reviews and meta-analysis. BMJ Evidence-Based Medicine 26(3):
+88–90.
+Templeton L and Goulding A (2023) Staff engagement and perceptions of video games in public
+libraries in Aotearoa New Zealand. Global Knowledge, Memory and Communication 74:
+1–21.
+Templier M and Pare GA (2015) A framework for guiding and evaluating literature reviews.
+Communications of the Association for Information Systems 37(6): 112 –137.
+Tukiran M, Y usnita N, Sunaryo W, et al. (2024) Strategy to increase talent retention by using
+gamiﬁcation and a holistic approach in increasing talent retention and employee engagement: a
+systematic literature review. International Journal of Social and Management Studies 5(3):
+55–73.
+Wahyuni LD, Ariyani M and Hutomo BA (2021) A comparative study: the demographic differences
+of game literacy. Research and Development Journal of Education 7(2): 305 –315.
+Wintermeyer A and Knautz K (2015) Meaningful implementation of gami ﬁcation in information
+literacy instruction. In: Information Literacy: Moving Toward Sustainability: Third European
+Conference, ECIL 2015, Tallinn, Estonia, October 19-22, 2015, pp. 350 –359. Springer In-
+ternational Publishing.
+Wood LC and Reiners T (2015) Gami ﬁcation. In: Encyclopedia of Information Science and
+Technology. 3rd edition. Hershey, PA: IGI Global, pp. 3039 –3047.
+Zare SK, V arnaseri A and Bayati N (2024) Identifying the applications of gamiﬁcation for audience
+attraction in public libraries. Libri - International Journal of Libraries and Information
+Services 74(2): 171 –184.
+Zeybek N and Sayg ı E (2024) Gami ﬁcation in education: why, where, when, and how? —a sys-
+tematic review. Games and Culture 19(2): 237 –264.
+Zhou L and Yang Y (2023) Investigating gami ﬁcation services of university libraries in China.
+Digital Library Perspectives 39(3): 326 –337.
+Author biographies
+Ismail Olatunji Adeyemi is a lecturer and the director of the Sustainable Libraries and
+Gamiﬁcation (SLG-Lab) Research Group in the Department of Library and Information
+Science at Kwara State University. Formerly, he was a librarian at Pinheiro LP , a library
+ofﬁcer/administrative assistant at Olusegun Obasanjo Presidential Library, and a school
+librarian at Lamp Bearer Islamic School, Ilorin, Kwara State, Nigeria. He holds Bach-
+elor’s and Master ’s degrees in Library and Information Science from the Department of
+Library and Information Science at the University of Ilorin, Ilorin, Nigeria. His research
+interests include gami ﬁcation, green/sustainable libraries and motivational information
+systems.
+Muhammed Lawal Akanbi is an associate professor and the pioneer University Librarian of
+Kwara State University of Education, Ilorin, Kwara State, Nigeria. He is widely published
+in both local and international journals. He has interest in library management and records
+and archives management.
+16 Alexandria: The Journal of National and International Library and Information Issues 0(0)
+
+Abdulwahab Olanrewaju Issa holds Diploma in Library Science, Bachelor of Library
+Science, Master of Library Science (ABU, Zaria), Ph.D. (Ibadan) and PGDE (UDUS) and
+began his teaching career in 1992 in the Department of Library and Information Science,
+ABU Zaria. He left in 1999 as Assistant Lecturer and joined the services of the Federal
+Polytechnic, Offa, in 2000 as Lecturer I, rising through the ranks to become a Chief
+Lecturer in 2009. There, he served as Head, Department of Library and Information
+Science (2000-2004) and Director, Centre for Continuing Education (2004-2009). He
+joined the services of University of Ilorin in February, 2010, as Senior Lecturer in the
+Department of Library and Information Science in the Faculty of Communication and
+Information Sciences, where he served as Ag. HoD (2011-2016), Sub-Dean, Postgraduate
+School (2011-2018), University Librarian (2017-2022), and presently a Visiting Professor
+at the Kwara State University, Malete. His research focus is on Library and Information
+Studies, with over 80 publications in local, national and international outlets to his
+credited and has been the Editor-in-Chief of Middlebelt Journal of Library and Infor-
+mation Science, since 2012 till date. He has successfully supervised 4 Ph.Ds. with 3
+others, ongoing, aside a dozen of Masters and hundreds of undergraduate projects.He was
+appointed a full Professor in 2017 and has taught full-time in both the university and
+polytechnic systems for 29 years. He has assessed scores of candidates for professorial
+positions in several Nigerian universities, examined dozens of Ph.D. and nearly a hundred
+of Master degree candidates. He has also served as Resource Person to a Polytechnic, a
+College of Education and a University on Panels appointing their respective Librarians.
+He delivered the 2020 edition of the prestigious ‘Jire Olanlokun Memorial Lecture and
+has served as a Guest Lecturer at the 2021 Course 14, 2022 Course 15 and 2023 Course 16
+of the National Institute for Security Studies, Abuja, for consecutively three years, now.
+He was the immediate past Public Relations Of ﬁcer of the Association of University
+Librarians in Nigerian Universities.
+Adeyemi et al. 17

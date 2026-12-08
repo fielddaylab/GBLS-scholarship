@@ -1,0 +1,296 @@
+The Semiotics of
+Video Games > RU''ELLH RoE
+T ibrary workers are concerned with one thing
+I others: information. We store it. We seek itI-lWe even use it to classi$r and organize other
+information. What's more, we study the way
+people learn from, adapt to, and utilize
+information so that when they come to
+us, we can be the specialists they need.
+It is in this spirit that I want to take
+an even deeper look at information
+on the proverbial quantum level
+through the lens of semiotics.
+Semiotics is, at its basic level,
+the study of signs. A sign can be
+anything that creates meaning
+when one thing represents (or,
+more accurately, points to)
+another thing. For example, smoke
+means fire. In this case, smoke
+(the signifier) is nature's method
+of communicating the idea-not to
+mention the physical immediacy-of
+fire (the signified). Together, the signifier
+(that which communicates or points to) and
+the signified (that which is communicated or is
+pointed to) make up a sign. The most familiar system
+of signs that human beings utilize, of course, is language.
+Because we are not mind readers, we must communicate our
+thoughts, feelings, etc. (signifieds) through spoken and written
+language (signifiers). Having said this, as the dlgital revolution
+rages on around us, the signifiers utilized in technology are
+becoming increasingly prevalent in everyday information use. It
+is likely that most people reading this article will understand what
+is communicated by the symbols in the illustration below without
+having them labeled in traditional language.
+ff '%:#'#, #
+STANDARD BUTTONS WITH THE SYMBOLS FOR REWIND, PLAY FAST
+FORWARD, PAUSE, AND STOP.
+Indeed, even those who do not speak the language of this
+article may yet still understand the symbols because they are in
+a language (sign system) that transcends culture. Because we
+understand these signs-because we know what concepts are
+being signified by the symbols on each button-we are able to
+then navigate a larger body of information. If this is starting to
+sound familiar, it is, because the signifiers in this instance can be
+above most
+out.
+Unfortunately, I must also now acknowledge those
+who believe that this increasing influence of technology on
+information skills is purely detrimental. From a semiotic view,
+the move from traditional linguistic signifiers to ideogramic
+signifiers can be interpreted as regressive. If we consider piercet
+three types of signs-Indexical, Iconic, and Symbolic-ideograms
+("idea pictures," visual approximations of abstract concepti) are
+iconic because the signifiers do not bear any innate rehtlonship
+to the signifieds (i.e., smoke does not exist without some type of
+flame, hence smoke is an indexical signifier). The relationship
+is-not completely arbitrarS though, as there is some attempt
+of approximation or depiction. Whereas, traditional linguistic
+signifiers (written and spoken language) are symbolic bicause
+the relationship between objects/concepts themselves and the
+designations we have assigned to them (our words for them)
+is completely arbitrary. The obvious exception to this being
+onomatopoeia.
+It is my opinion that a system of symbolic signs is more
+advanced than a system of iconic signs because the arbitrary
+nature of the relationship between signifier and signified is more
+fluid and therefore more open to adaptation and the assimilation
+of new signifieds. In short, symbolic sign systems are more easily
+capable of new meaning and thought. I do not believe that this
+shift in signifiers necessarily heralds a loss of information-seeking
+skill or of general intelligence. My goal is to, hopefi:ll1', shors hori-
+video games can promote the same information skills r*-e libran-
+compared to the metadata used to create bibliographic records
+and classification schemes, which can point us to the
+right document, the right subsection of a larger
+document, or even the physical location of a
+document within a library. These signifiers
+allow us to understand and manipulate
+information. Now, semiotics can take
+us even further into the relationship
+between signifier and signified-
+Play and Fast Forward point in one
+direction, as opposed to Rewind;
+the use of multiple triangles to
+differentiate speeds between PIay
+and Fast Forward; the similarly
+boxy shapes of Pause and Stop,
+with Pause appearing slightly less
+formidable. Semiotics can take us
+there and beyond; however, for the
+purposes of this article, I believe it
+is sufficient to acknowledge the basic
+relationship between signifier and
+signified in order to examine horv the
+use of an alternate set of signifiers in video
+games can affect information skills in players.
+
+workers advocate, albeit using signifiers which, though they may
+not be as recognizable to us, are not fundamentally different from
+those with which we are comfortable. With that in mind, let us
+finally proceed to the games themselves.
+What we see in the symbols above is the creation of a
+sign system which, by the compact nature of its signifiers, is
+communicating relatively powerful information in a subtle,
+nonintrusive way. I do not believe myself to be out on a limb
+when I suggest this compactness is a result of ever-smaller device
+screens. Yet, whatever the direct cause, the effect is one in which
+the information being communicated-often either secondary
+information about primary information on the screen, or the
+means of manipulating said onscreen information-is done so
+with as littie distraction as possible from the user's main task
+(whatever that task maybe).
+Let's look at first- and third-person shooter video games for
+an easy example of this. Shooting games are made challenging
+through two basic factors: Enemies that can shoot back at you,
+and the requirement to accomplish your goals with a finite
+amount of resources. The former does not concern us. The
+latter concerns us because the player must manage resources
+throughout the game, and (speaking from experience) constantly
+switching between menus and the game proper in order to know
+what resources are available can be very disruptive. The solution
+is to create a system of communicating available resources to
+the player in a way that can be accessed without leaving the
+game or cluttering the screen. This is accomplished through the
+implementation of an HUD (Heads-up Display)-an overlay
+in the corners of the game screen. The most basic resources in
+shooting games are health, ammunition, and, when applicable,
+magic (also called manna). Health and magic are rarely more
+than simple, finite substances that allow you do things in the
+game. Health means you get to keep moving. Every time you
+receive damage, you lose health, and when that reaches zero yol)
+die and start over. Magic allows you to perform supernatural
+actions. Depending on the game, you may shoot fire, turn
+invisible, see through walls, summon monsters, or any number
+of visually appealing phenomena. Every time you perform one
+of these actions, it uses up a small bit of magic. Once you run
+out, you're unable to perform those actions. These are important
+elements that must be monitored throughout the game, yet can
+be communicated very unobtrusively to the player through a
+simple signifier: a bar. Hit after hit, players are able to watch their
+bars slowly drain, warned early and often about their impending
+depletion. But that is not all. Because of this immediacy, the
+unassuming signifier is also able to provide quick-minded
+players with real-time data. Ho'"v much damage does one enemy
+deal compared to another? Do different weapons deal different
+amounts of damage? How many magical actions can I still
+perform, and which one uses less manna? The answers to these
+questions-whether by design or happy accident-can be gleaned
+using this very compact, unobtrusive signifier.
+It gets even better. Blogger Dave Williams (http://www.
+gam asutra. c om /blo gs / D av eWilliam s / 20 1 3 1 0 3 0 / 20 2 i 47 / D e signing_
+the-Design-the_Semiotics_of_Choice.php) points out that game
+designers recognize the power of these signifiers and have created
+a color coding system (yet another sign system) specific to video
+games: Health is shown as a red bar, magic as blue. This is not the
+case for every game on the market, yet it is true for such a large
+number that a player could begin a game without any instruction
+and perform very well on the assumption that the red bar in the
+corner of the screen is his health and the blue bar, his magic. A
+wealth of information is communicated at a single glance using
+no traditional language at all.
+Horv does this apply to the library? We are beginning to see the
+addition of ideogramic pictures to the nonfiction section as an
+alternative to Dewey. Some catalog programs, such as Sagebrush,
+feature visual search functions that allow users to click on pictures
+depicting types of books (a magnifying glass for mysteries, a
+dragon for fantasy) rather than enter search terms into a field. The
+visual catalog offered by my library system allows search results
+to be displayed in the more graphic "flow" view. The compact,
+ideogramic signifiers used in video games and other digital
+interfaces, whatever one may think of these devices as a whole, are
+playing a larger role in libraries, both in our own retrieval systems,
+as well as the physical displays of classification and collocation. I
+will not go so far as to say video games are specifically responsible
+for this shift in signifiers, but they are heavily reinforcing this
+method of meaning-making in our users. Now, we could leave the
+discussion here-video games affect the way users interact with
+information system interfaces-and be relatively satisfied. But
+what fun would that be? Let's push a little further to see how the
+semiotics of pu,zz\e games can reinforce the information-seeking
+thought process.
+Safecracker (Wii) is a puzzle game in which the player is hired
+by relatives of a recently deceased billionaire to find his hidden
+will. In reality, the story is a peripheral element of the game which
+is little more than a series of safe puzzles. Consider this screenshot
+ofone such p:uzzire:
+Now, one important assumption can be made before we begin
+to interpret this particular sign system: the Riddler effect. The
+Riddler effect, named after
+the infamous Batman villain
+who teases the brilliance of his
+crimes through riddles, is when
+apuzzle contains clues to its own
+solution. The puzzle is, in effect,
+communicating its solution to
+the player using an artificial set
+of signifiers created by the ptzzle
+designer. The puzzle is solved
+by discovering the relationship
+between signifier and signified.
+So let's solve this puzzle together.
+We can see that the puzzle is a
+combination safe with four dials
+numbered lto 6. Some sequence
+of four numbers will open
+the safe. We also see a string
+of letters at the bottom of the
+safe. If we assume the Riddler
+effect to be in place, this string
+will communicate to us the
+AN INIAGE FROM THE NINTENDO
+WII GAME SAFECRACKER
+DEPICTING A SAFE WITH FOUR
+DIALS ON THE TOB A WHEEL
+MAICHING TWO SETS OF THE
+ENGLISH ALPHABET IN THE
+MIDDLE, AND A STRING OF
+THIRTEEN LETTERS ON THE
+BOTTOM
+combination. Unfortunately, the letters don't signify anything
+meaningful to us because they are not in the proper order for
+any English word(s). Roman numerals are a familiar sign system
+that uses letters as signifiers for numbers, but not all of the letters
+here in the puzzle are utilized in that system. Some intermediary
+piece is missing. Thus, we look at the center wheel which matches
+up two sets of the English alphabet. A substitution cipher! By
+properly lining up the wheel, the gibberish at the bottom can be
+decoded and suddenly have meaning. But how do we determine
+the proper alignment? We still know that the string of letters is
+communicating the combination. How might it be doing that?
+Numbers can be communicated through numerals, as on the
+dials, but they can also be spelled out in letters (two signifiers for
+the same signified). Is there a way to determine the possibility
+of this as a solution? 1=one, 2=two,3=three, 4=four, 5=five,
+
+and 6=six. There are thirteen letters in the string. The math
+(4+3+3+3=t3;5+4+3+3=15; 5+3+3+3=14) shows us that if
+the ptzzle is communicating the solution in this manner, the
+comtination must be comprised of all three 3-letter numbers and
+one of the 4-letter numbers. But we still don't know the order. So
+we resort to a little trial and error. If we are right Z=F,O, S, or T
+because those are the first letters of the possible first numbers in
+the combination. On the wheel we see that when Z=S, the string
+of letters spells out: SIXFOURONETWO.6412.
+So what have we done here? We assumed a desired signified (the
+combination/solution) and worked ali of the possible signifiers
+untii we created a meaningful sign. We, in the library, perform
+this process on a daily basis. Rather than a safe with a missing
+combination, consider being approached by a patron looking for
+a book they remember hearing about with little or no identifying
+information. How do we solve the puzzle? We look at the standard
+metadata-titles, authors, publication dates, etc.-and we take
+stock of the possible connections between patron and desired
+information-How/where did you hear about the book? Which
+station? Which program?-until we find that one element, that
+one tiny strand, which finally points us in the proper direction'
+These are the signifiers through which library professionals create
+meaning, and while it would be nice if our usual ptzzles suggested
+their own solutions, as above, the process for solving them is the
+same. Because we understand this process, we have standardized
+our particular set of signifiers and have built our classifications,
+collocations, and cataloging around them in order to allow
+professionals and beginners alike to determine and obtain their
+desired information, along with any meaning therein. We have
+long been the developers and teachers of these skills.
+If we consider such desirable skills to be signifieds themselves,
+then I posit that video games are one possible set of signifiers by
+which to communicate them. Just as numerical signifieds can be
+expressed both by numerals and spelling them out in traditional
+language, just as our own thoughts and feeiings can be expressed
+in r,vriting and speech, the mentai agility our information-seeking
+skills are predicated uPon can be formed by both traditional
+library teachings as well as new digital media. We may not always
+recognize these new media as signifiers, and they obviously are
+not our preferred method of communication, but they have a
+place in the meaning-making process which we cannot ignore'
+bur job, now that we are aware of this alternate method of
+communication, is to know it well enough to translate it to our
+own purposes. After all, the library and digital media may not
+haue been born with the same PurPose, and will not alrvays head
+toward the same horizon, but while we share the road, it rvould
+be loolish not to use the opportunity to the best of our abilities. r
+Russell Roe began his careet with the Contra Costa County Library
+as a volunteer and became such an integral part of the background
+scenery that the staff had no choice but to hire him as an aide'
+This led to work in both public libraries as well as several yearc at
+the Betty Frandsen Library inside the John A. Davis luvenile Hall
+where he focused on teen librarianship. Currently, Roe is a library assistant, adult
+and teen services, at the Antioch Public Library.
+zo
+e
+!t:
+B
+o
+l

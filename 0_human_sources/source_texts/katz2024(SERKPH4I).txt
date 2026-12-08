@@ -1,0 +1,1166 @@
+Using Generative Text Models to Create Qualitative
+Codebooks for Student Evaluations of Teaching
+Andrew Katz
+Department of Engineering Education
+Virginia Tech
+Mitch Gerhardt
+Department of Engineering Education
+Virginia Tech
+Michelle Soledad
+Department of Engineering Education
+Virginia Tech
+Abstract
+Feedback is a critical aspect of improvement. Unfortunately, when there is a lot
+of feedback from multiple sources, it can be difficult to distill the information into
+actionable insights. Consider student evaluations of teaching (SETs), which are im-
+portant sources of feedback for educators. They can give instructors insights into what
+worked during a semester. A collection of SETs can also be useful to administrators as
+signals for courses or entire programs. However, on a large scale as in high-enrollment
+courses or administrative records over several years, the volume of SETs can render
+them difficult to analyze. In this paper, we discuss a novel method for analyzing
+SETs using natural language processing (NLP) and large language models (LLMs).
+We demonstrate the method by applying it to a corpus of 5,000 SETs from a large
+public university. We show that the method can be used to extract, embed, cluster,
+and summarize the SETs to identify the themes they express. More generally, this
+work illustrates how to use the combination of NLP techniques and LLMs to generate
+a codebook for SETs. We conclude by discussing the implications of this method for
+analyzing SETs and other types of student writing in teaching and research settings.
+Keywords: Natural language processing, large language models, generative AI, student
+evaluations of teaching, codebook generation, qualitative data analysis
+1
+arXiv:2403.11984v1  [cs.CL]  18 Mar 2024
+
+1 Introduction
+Text and speech constitute essential elements of qualitative data utilized across various re-
+search domains [1, 2]. These data, including interviews, transcripts, reports, social media
+posts, written answers to open-ended response questions, and essays, are traditionally an-
+alyzed through methods such as qualitative thematic analysis [3]. However, these analytic
+approaches often necessitate significant research investment, incurring costs for both projects
+and researchers. For instance, conventional tools like MAXQDA [4, 5] and NVivo [6] come
+with price tags and demand extensive research hours and revisions [7]. Moreover, as the
+data grow so does the time needed for analysis. Despite these challenges, thematic analy-
+sis remains prevalent in qualitative research due to its capacity to extract detailed insights
+and themes [1–3]. Nonetheless, the relationship between data size and researcher time is
+nonlinear, making large and existing datasets increasingly difficult to manage. Additionally,
+datasets containing ill-formatted or unstructured data pose challenges to traditional quali-
+tative analysis due to their incompatibility with standard tools or varying datatype content
+[8].
+During qualitative thematic analysis, researchers scrutinize data to extract or identify salient
+themes and concepts, referred to as “codes.” This process involves applying codes based on
+choices made by researchers, such as whether to include a theoretical stance or employ an
+inductive or deductive coding approach [3]. Inductive coding, a “bottom-up” approach,
+derives codes (and resulting themes) from the data itself, allowing the data to dictate the
+identification of meaning and interpretation. Conversely, deductive coding involves applying
+existing theoretical concepts or theories as a lens to interpret the data - a “top-down”
+approach. Thus, inductive and deductive processes differ in the extent to which the data
+themselves are dictating the contents of the “codebook”. Nevertheless, both processes are
+subject to researcher subjectivity and positional bias, leading to the common suggestion that
+multiple researchers should analyze the same data [1, 3].
+Qualitative data hold substantial research potential given the density of the information they
+contain but entail costs and time-consuming processes. Fortunately, recent advancements in
+natural language processing (NLP), a subset of machine learning, integrate large language
+models (LLMs) to automate language understanding and synthesis [9, 10]. These tools offer
+significant potential for enhancing the accuracy and efficiency of qualitative thematic analysis
+[11, 12]. Current NLP applications leverage LLMs to analyze sentiment, synthesize text,
+design feedback systems, develop tutoring systems for computer education, and model stance
+in student essays [13–20]. Despite these applications, there remains considerable potential
+for NLP-directed qualitative data analysis to more closely align with current human-based
+approaches.
+In this paper, we aim to demonstrate the development and utilization of an NLP-based
+method for inductive qualitative data analysis. We demonstrate this method on a set of
+5,000 student evaluations of teaching (SETs) containing student feedback for instructors.
+Our method generates a codebook that summarizes the prevalent themes and concepts within
+these responses. We show that this generated codebook mirrors the codebook produced from
+a previously completed traditional thematic analysis on a selection of the same dataset [21,
+2
+
+22]. While previous approaches have utilized NLP for deductive qualitative coding [23, 24],
+we present a novel method for inductive thematic coding using a robust, iterative process
+that extracts, embeds, clusters, and summarizes qualitative data into a codebook akin to
+traditional inductive coding processes. This automated, data-secure method employs open-
+source LLMs, avoiding proprietary models, like OpenAI’s GPT models and Google’s Gemini
+models that may utilize user data for training [25, 26]. Additionally, our programmatic
+approach utilizes open-source APIs deployed locally on one’s computer to automate the
+coding process without the need for user interfaces like chatbots. Consequently, we anticipate
+researchers can employ our approach to conduct meaningful qualitative analysis securely,
+efficiently, and expediently. When combined with researcher oversight, there is significant
+potential for this approach to broaden the scope of qualitative data analysis.
+2 Literature Review
+This section provides insight into the use of NLP techniques for analyzing textual data. We
+explore the growing application of NLP in education research, including its use in analyzing
+educational content, generating course materials, and assisting learning processes. Further,
+we describe SETs and their use in engineering education as an example use case, which were
+used to validate the methodology. We aim to establish the theoretical and methodological
+foundations for using NLP in analyzing SETs in education by synthesizing these research as-
+pects. Furthermore, we suggest that this methodology could be applied to similar qualitative
+data beyond this context, which we will explore in a subsequent section.
+2.1 NLP Use in Education
+Machine learning (ML) continues to be a growing interest within research and industry.
+As ML technology has advanced, so too have the applications leveraging its unique pattern
+recognition and decision-making capabilities [27, 28]. Like many sectors, education is ripe for
+transformation from ML-driven tools. From their capacity to analyze textual data to insights
+from unstructured datasets like videos and audio, ML has immense potential to broadly
+disrupt learning experiences, instruction methods, and educational systems [10, 15, 16].
+Natural language processing (NLP), a sub-field of ML, entails designing algorithms and
+models that enable computers to understand, interpret, and generate human language data
+[10, 12, 29, 30]. Modern NLP tasks expand beyond single words, allowing computers to
+approximate an understanding of the context of words. Consequently, NLP models can
+classify sentences, generate text content, and summarize text, among other tasks. Here,
+“models” refer to the sets of rules or parameters that map input data to output predictions
+[29, 30]. Simply, a model takes in information (the input) and produces a result or prediction
+(the output). The model learns from examples in its training data, adjusting its internal
+parameters to improve its predictions over time. Many NLP models are often highly complex,
+requiring immense training data and tuning to achieve desired results. However, once trained,
+these models can be leveraged for a variety of use cases and analyze or generate text beyond
+3
+
+what they were trained on [29, 30]. Of course, these models are limited and may contain
+biases or exhibit unexpected behavior, requiring deliberate and careful use when employed
+[31–34].
+More recently, NLP models have become more effective at generating text given an input
+prompt [35]. As many people have experienced with chatbots like ChatGPT [36, 37], NLP
+is used to understand user queries, extract relevant information, and generate appropri-
+ate responses. This might involve tasks like entity recognition to identify key information,
+sentiment analysis to gauge the user’s mood feelings toward specific aspects, and language
+generation to craft natural-sounding replies – all carefully designed processes that combine
+into a single output [29, 30, 35].
+Given these capabilities, NLP models have begun circulating among researchers and prac-
+titioners in the educational context. Research leveraging NLP is diverse, encompassing a
+range of analysis applications and utilizing its generative capacities [10, 12, 15, 16]. These
+applications range from using NLP to extract features from text (e.g., [23, 24, 38, 39]) to
+completing engineering assessments (e.g., [40–42]). When used to analyze textual data, the
+features, summaries, and categories produced using NLP can then be used for analysis. For
+instance, NLP enables the sentiment analysis of text, whereby the model extracts the un-
+derlying tonality of a piece of text and outputs whether it is positive, negative, or neutral
+[13, 43]. These analyses can then be used to gauge overall impressions and attitudes.
+NLP models’ text generation capabilities have also been used in education to design tu-
+toring systems, educational content, and personalized learning experiences, among others
+[18, 44, 45]. These adaptive systems generate personalized recommendations and feedback
+for users, while adjusting the difficulty, level of support, and included material, among others.
+Instructors too benefit from NLP models which can automate the creation of educational
+content, saving time and resources while producing high-utility materials [46–48].
+Given the potential of NLP to analyze text, there is tremendous potential to leverage models
+for highly time- and resource-intensive processes, like qualitative thematic analysis. The-
+matic analysis is a widely used qualitative research method for identifying, analyzing, and
+reporting patterns or themes within data [1]. It is a flexible approach that can be applied to
+a range of data sources, including interview transcripts, focus group discussions, open-ended
+survey responses, and other forms of textual data [1].
+Many of the processes inherent to thematic analysis parallel the features of NLP [10, 38].
+Consequently, investigations have used NLP for deductive code analysis [23, 49, 50], whereby
+the model is asked whether an existing code applies to a piece of text. However, inductive
+qualitative analysis, where the model produces a codebook without a reference, has been
+limited [50].
+Our objective is to introduce a methodology for generating a thematic codebook utilizing
+NLP techniques, showcased through its application on a dataset comprising written feed-
+back from engineering students at a research-focused university. In the next section, we
+detail these responses, known as student evaluations of teaching, and their significance in
+educational settings. This contextualization serves to lay the foundation for subsequent
+sections of our study.
+4
+
+2.2 Student Evaluations of Teaching
+Institutions have periodically facilitated SETs [51, 52]. These surveys usually consist of
+Likert-scale items that are meant to provide students with the opportunity to ”rate” an
+instructor’s teaching effectiveness, as well as open-ended prompts meant to elicit students’
+perspectives on their learning experiences, generating quantitative and qualitative data [52,
+53]. Quantitative ratings, particularly those meant to measure overall teaching effectiveness,
+are commonly used by institutions as input into such administrative decisions as salary,
+promotion, and tenure [54, 55]. Students, however, are more likely to engage in the evaluation
+process to share their perceptions about their learning experience in the class rather than
+how their ratings may influence administrative decisions, and they share these perspectives
+primarily through their responses to open-ended prompts [56]. These prompts generate
+qualitative data that is challenging to comprehensively distill for instructors teaching large
+class sizes, which results in the underutilization of these data. That underutilization results
+in a disconnect between how SETs are used in practice and students’ motivation to engage
+in the process [54, 55].
+Natural language processing (NLP), a subset of machine learning, continues to grow in
+education research. NLP models can analyze and generate human language data, with
+applications like classifying text, generating content, and providing personalized learning
+experiences. SETs present one such use case for NLP, as the qualitative data from SET open-
+ended responses are currently underutilized. The following section describes the development
+of an NLP-based methodology for inductive codebook generation that can be used to analyze
+SET data more effectively, a process mirroring traditional inductive thematic coding.
+3 Methods
+In this paper, we are presenting a workflow that involves extracting information, embedding
+the extracted information in a high-dimensional vector space, clustering those embeddings,
+and summarizing the clusters. The goal of the extract, embed, cluster, and summarize
+(EECS) workflow presented here is to provide an easy-to-use and effective way to extract
+information from a large corpus of documents and distill it into a collection of themes. The
+process mimics the practice of codebook generation in traditional qualitative data analysis
+[57] but on a larger scale. In this case, those documents were SETs from introductory courses
+in the College of Engineering and College of Science at a large, research university. In such
+settings, it is common to have tens of thousands of SETs to analyze. The EECS workflow is
+designed to be scalable so it can be applied to a large corpus of documents beyond education
+settings. For demonstration purposes here we use a relatively small corpus of 5,000 SETs,
+but in theory, the workflow can be applied to a much larger corpus, depending on computing
+resources and the nature of the text units of analysis. Moreover, we believe the workflow
+scales beyond this specific context and can be applied to other types of documents, such as
+student essays, interview transcripts, and administrative records.
+Figure 1 shows a flowchart of the EECS workflow. The workflow begins with the extraction
+5
+
+of ideas from the original documents. The extracted ideas are embedded into a vector space.
+The embedded ideas are then clustered into groups of similar ideas. Next, those clusters are
+summarized to create a codebook, which is simplified to remove redundancies and improve
+usefulness. The overall workflow is designed to be modular so that each step can be modified
+or replaced with a different technique or model as needed. Indeed, there is reason to believe
+that optimizing each step along the workflow would yield better results - a fruitful direction
+for future work. The workflow is also designed to be scalable so that it can be applied to large
+corpora of documents. Finally, we have designed this workflow to use open-source models
+and tools for the broader research community’s use. These features allow researchers to run
+the EECS process on their own machine, thereby eliminating the need to send third-party
+providers, such as OpenAI or Google [25, 26]. The following sections describe each step in
+the EECS workflow in more detail.
+Figure 1: Flowchart of the EECS Workflow
+3.1 Extracting Ideas from Original Texts
+The first step in the EECS workflow is to extract the information from the documents we
+want to analyze. This step is intended to overcome the varied language found in respon-
+dents’ free-form SET responses because excessive variation could cause larger problems in
+the downstream analysis if too many similar options are present. This extraction step es-
+sentially is a standardization step and a way to isolate each of the ideas expressed in the
+SETs. In other words, we want to extract the main ideas from the SETs by disentangling
+them into simpler, discrete ideas.
+For this extraction step, we use a lightweight generative text model with the prompt given in
+the Appendix, section 8.1. The specific model was the dolphin fine-tuned version of Mistral-
+7b [58]. The extraction allows us to analyze each idea separately in subsequent iterations. For
+example, if a student said, “I liked the in-class demonstrations and availability during office
+hours”, we would want to extract the two ideas “in-class demonstrations” and “availability
+during office hours”. The prompt is designed to be a general prompt that can be used for
+any type of document so that the same model can be used for many other contexts. In
+practice, the model generates text from the prompt and original participant response, which
+is extracted in a short post-processing step.
+6
+
+3.2 Embedding the Extracted Ideas
+The next step in the EECS workflow is to embed the extracted ideas into a vector space. By
+doing so, we aim to represent each idea as a vector, so ideas can be compared using math-
+ematical operations such as cosine similarity, or be clustered together to find semantically
+similar ideas. We use a pre-trained text embedding model available from HuggingFace [59]
+to embed the ideas into a vector space. The specific model used here was the UAE-Angle
+model [60], but other models would also work in this step. We used that model because it
+had the highest performance across a range of performance benchmarks at the time among
+models that could be run locally on one’s machine. This was an important consideration to
+avoid sending data to third parties.
+The embedding model uses the text for each extracted idea as inputs and outputs a vector.
+The vectors from this UAE-Angle model are 1,024-dimensional, so the text for an idea
+is represented as a vector (i.e., collection of numbers) of length 1,024. The goal behind
+embedding models is to leverage the theory of distributional semantics, which asserts that
+words that appear in similar contexts have similar meanings [61, 62]. Using distributive
+semantics, we can represent the semantic meaning of words and phrases as vectors. If two
+different phrases are semantically similar, as in “used realistic examples” and “gave real-
+world scenarios” then the vector representations of these should be close to each other in
+that high-dimensional vector space even though the two strings share no words in common.
+Working in this vector space allows us to compare the meaning of words and phrases using
+mathematical operations such as cosine similarity. Cosine similarity measures the angle
+between two vectors in a high-dimensional vector space [63]. If the angle between two
+vectors is small, then the cosine similarity is high, and if the angle between two vectors is
+large, then the cosine similarity is low. In text analysis, we can use cosine similarity to
+compare the meaning of two phrases. If the cosine similarity between two phrases is high,
+then the meaning of the two phrases is similar. If the cosine similarity between two phrases
+is low, then the meaning of the two phrases is different. This contrasts older text analysis
+methods, such as bag-of-words, which do not capture the semantic meaning of words and
+phrases but rely on the presence or absence of words [64]. In that setting, “used realistic
+examples” and “gave real-world scenarios” would be treated as completely different phrases
+because they have different words, even though they are semantically similar.
+In addition to the ability to calculate semantic similarity between pairs of texts, the em-
+bedding model also allows us to calculate the similarity between a single text and a set of
+texts, as one does when using clustering algorithms. Indeed, clustering is the next step in
+the EECS workflow because once we have the vector representations of the extracted ideas,
+we have a new problem: how do we find similar ideas so that we can reduce the information
+required to represent the SETs into something far smaller, i.e., on the order of 50-100 pieces
+of information. An alternative way to frame this problem is similar to principal component
+analysis and the idea of finding the dimensions that explain the most variance in a dataset.
+In this case, we want to find the dimensions that explain the most variance in the text of
+extracted ideas. Clustering can help us step in that direction by finding groups of similar
+ideas.
+7
+
+3.3 Clustering Embedded Ideas Representations
+The next step in the EECS workflow is to cluster the extracted ideas. This is important
+because there are many instances of students commenting on similar ideas, e.g., “great notes”
+or “the notes added online were very helpful”. To find the unique themes within the SETs,
+the extracted ideas must be collapsed into a more manageable number of observations.
+This can be accomplished using a clustering algorithm, which groups similar ideas. We
+used the clustering algorithm called hierarchical density-based spatial for applications with
+noise (HDBSCAN), which was implemented using the hdbscan Python library [65]. While
+clustering, we used conservative parameter settings to encourage many small clusters. The
+goal was to have many clusters, each with a few ideas (i.e., ideally one). This was done
+to ensure that when we summarize the clusters later, we have a small number of ideas per
+cluster to summarize.
+3.3.1 Finding Representative of Each Cluster
+With the clusters created, we now want to find a single representative member to pass to the
+next step in the workflow. For example, if we clustered 5,000 pieces of extracted information
+and formed 400 clusters, then we want 400 representatives - one for each cluster - to pass
+to the generative model. The goal is to have a more manageable quantity of information
+for the model to remember in its prompt. In essence, this step compresses 5,000 pieces of
+information to 400, assuming each cluster contains a large amount of redundant information.
+Finding a representative reduces this redundancy without losing information.
+To identify a representative, we first embedded a concatenated version of the ideas in each
+cluster. For example, if a cluster contained entries such as “helpful office hours”, “lots
+of office hours”, and “good office hours”, we could combine them into a single string like
+“helpful office hours lots of office hours good office hours”, that we can then embed. These
+cluster embeddings were then compared with the embeddings for the original extracted
+information to find the most similar piece of original extracted information. We used the
+same embedding model as in the prior embedding step and calculated the cosine similarity
+between the embeddings for each cluster and the embeddings for the original extracted
+information.
+Put another way, this representative identification step selects the extracted information with
+the highest cosine similarity to the cluster embedding. This “most similar“ idea is assigned
+as the representative of that cluster. Let’s imagine that the 295th cluster had grouped six
+pieces of extracted information. We concatenate those six ideas into a single string, which we
+then embed. We then calculate the cosine similarity between the embedding for that string
+and the embeddings for the extracted information from all the 5,000 original documents.
+Finally, we select the extracted information that had the highest cosine similarity with the
+cluster embedding and assign it as the cluster’s representative. That representative is passed
+to the next step in the EECS workflow, summarization.
+8
+
+3.4 Summarizing the Clusters
+Two more steps remain in the EECS workflow: creating the initial codebook (done in this
+summarization step) and simplifying it to remove redundancies and improve its utility. In
+the last step, we found representatives for each cluster that encapsulates its main themes.
+Now, the representatives are sequentially given to a generative text model with instructions
+to summarize it. The aim is to create an initial qualitative codebook with the most common
+themes in the SETs. This codebook can then be simplified and used in downstream analyses
+to understand the prevalence of the themes in the SETs. The codebook application step is
+beyond the scope of this paper and will be described in future work. However, to generate
+the codebook, we can use the prompt given in the Appendix, section 8.2.
+This initial generative step is part of a retrieval-augmented generation (RAG) pipeline. One
+challenge in generating a codebook is that excessive entries are found, with many being
+redundant. Consequently, the prompt included instructions for the model to reference an
+existing codebook (i.e., the one we are inductively creating), and decide whether the extant
+codes cover the theme(s) in the new text under analysis. If not, a new code entry is warranted
+because the existing codes are insufficient.
+While it might seem logical to provide the entire codebook to the model as part of the
+prompt, our practical experience has shown that it’s more effective to offer the top k codes
+from the codebook. By “top k codes,” we refer to the k most probable codes based on
+semantic similarity between the cluster text and existing codes. This approach reduces the
+memory requirements on the model; rather than memorizing the entire codebook, the model
+only needs to recall the top k codes. This is a tradeoff because the model may not always
+make an informed decision about the necessity of a new code if it only has the top k codes.
+However, in our experiments, the model demonstrated the ability to make such informed
+decisions, as evidenced by the reasoning steps it provided in the output.
+To determine the top k codes, we embed each entry in the codebook using the same embed-
+ding model as in the prior steps and calculate the cosine similarity between the embeddings
+for each codebook entry and the embeddings for the cluster representative. Subsequently,
+we select the top k entries in the codebook with the highest cosine similarity with the cluster
+representative embedding as the top k codes. For instance, if the new cluster representative
+is “gave lots of examples in class,” the top k codes might include “in-class demonstrations,”
+“real-life scenarios,” and “helpful lectures.” These codes are then included in the prompt
+provided to the model.
+In response to the prompt (detailed in the Appendix, section 8.2), the model generates a
+summary of the cluster with a code, definition, and example if it determines that a new entry
+in the codebook is necessary. We subsequently extract the generated text in a short post-
+processing step. Ultimately, the text generated after the prompt serves as the codebook
+entry, which is utilized in the subsequent simplification step. Despite its complexity, the
+process is conceptually straightforward: create a codebook by examining a representative
+sample of extracted ideas, while striving to keep it concise by adding new entries only when
+essential. This necessity is determined by evaluating the existing content in the codebook.
+In essence, the EECS workflow mirrors traditional qualitative data analysis practices.
+9
+
+3.5 Simplifying the Codebook
+The concluding step in the EECS workflow involves the simplification of the codebook.
+This step is crucial as the initial codebook generated can often be lengthy and redundant,
+potentially complicating its utility in subsequent analyses. The aim is to streamline the
+codebook for easier application in downstream processes.
+We employ a generative text model utilizing a prompt outlined in the Appendix, as detailed
+in section 8.4. The design of this prompt ensures its adaptability for diverse document types,
+enabling the use of the same generative text model across various contexts. In practice, the
+model generates text based on the provided prompt and the original codebook. Subsequently,
+we extract the generated text, constituting the final version of the inductively constructed
+codebook. This approach ensures that the codebook is distilled to its essence, facilitating
+its practical application in subsequent analyses.
+4 Results
+4.1 Extracting Ideas from Original Texts
+After pre-processing and screening short responses from our random sample of 5,000 re-
+sponses, we ended up with 4,672 unique original comments. Using the EECS workflow, we
+first extracted 12,046 ideas from these 4,672 original SETs. The distribution of the extracted
+ideas is shown in Figure 2. The average number of extracted ideas was 3.3 with a median
+value of 3. The right skew of the distribution was expected because most students only have
+a few things to say while a few outliers have much more that they want to share.
+Table 1 shows an example of the extracted ideas from a single SET. In this example, two
+ideas were extracted: the instructor provided examples and the instructor explained the
+problem-solving process.
+Table 1: Extracted ideas from a single SET
+Student’s Text Model Response
+She did examples and explained how prob-
+lems were done.
+My summary:
+1. Provided examples
+2. Explained problem-solving process
+4.2 Summarizing the Clusters
+We then clustered these 12,046 extracted pieces of information into 272 clusters. Summa-
+rizing the 272 clusters yielded a codebook with 232 codes. An example of the input and
+output for this step is given in Table 2. Note that this step ran with two slightly different
+prompts. For the first k steps, the process ran without a RAG implementation since there
+10
+
+Figure 2: Histogram of Number of Extracted Ideas from Original Comments
+were not enough codes in the codebook for the RAG part of the prompt. After k steps, we
+then used the prompt in the Appendix, section 8.2, which included the top k codes from the
+codebook as the RAG implementation. Doing this split of the prompts ensured there were
+enough entries in the codebook to start using for the nearest-neighbor matching part of the
+RAG process.
+Table 2: Example of summarizing clusters
+Prompt Model Response
+Input Output
+the instructor used powerpoint
+presentations effectively
+Label: Effective PowerPoint Use
+Definition: The use of well-designed and
+engaging PowerPoint slides by instructors.
+Example: “The instructor used powerpoint
+presentations effectively.”
+4.3 Simplifying the Codebook
+From the 232 codes generated in the previous step, we simplified the codebook to 159 codes.
+This simplification proceeded in two steps. The first was a RAG implementation that asked
+the model to check each code and for a similar one already in the codebook. An example of
+that output is given in Table 3.
+11
+
+Table 3: Example of Step 1
+Input Output
+quick email response Step 1: Examine existing codebook.
+[‘insufficient detail’, ‘well prepared
+organization’, ‘lack of action suggestions’,
+‘feedback quality’, ‘response speed’]
+Step 2: Read new written response in
+<text>tag. “quick email response time”.
+Step 3: Determine if there is an existing
+label to describe the text. The given text
+discusses “email response time,” which
+seems related to “response speed.”
+Therefore, I will use this code from the
+existing codebook. Step 4: If no suitable
+label exists in the existing codebook,
+generate a new one and provide its
+definition and an example from the
+<text>tag. Since there is already a
+relevant label (‘response speed’), no new
+label needs to be suggested. No new label
+suggested.
+The second step in the codebook simplification process was a check on whether the code
+was sufficiently clear. An example of the input and output for this step is given in Table 4.
+In the example, the original code “encouraging active participation” was reviewed and the
+model suggested keeping the code because it was specific and clear enough for its intended
+purpose.
+An example of an alternative suggestion from the model is given in Table 5. In this example,
+the model was given the code “clarification and simplification” and suggested discarding this
+code and creating two new codes - “clarification” and “simplification” - to better understand
+how students responded to feedback forms.
+4.4 Comparison with the Human-Generated Codebook
+As previously mentioned, a subset of SET data was originally employed in prior studies
+investigating the teaching and learning dynamics within first-year engineering courses [21,
+22]. These SETs underwent manual thematic coding, revealing 39 distinct codes [22].
+Established frameworks provide one way of synthesizing responses to open-ended responses
+in SETs [66]. Soledad [21] leveraged the Academic Plan Model [67] for this purpose, which
+acknowledges the crucial role of students’ perspectives in curriculum planning. APM has
+informed prior work investigating students’ learning experiences and instructors’ curricu-
+12
+
+Table 4: Example of simplification step with accepted original code
+Input (Code) Output (Judgment)
+encouraging active participation My response: The given code, ‘encouraging
+active participation’, seems like a good
+code as it specifically addresses an aspect
+of teaching that instructors might be
+interested in receiving feedback on from
+their students. It is clear and informative
+for the research team to understand what
+kind of feedback they are looking at when
+analyzing responses related to this theme.
+My suggestion: Keep the code.
+Alternate suggestion: None, as the current
+code is already specific and clear enough
+for its intended purpose.
+lar decision-making processes (e.g., [68, 69]). It provides a structure for categorizing and
+presenting qualitative data on students’ learning experiences and their perspectives on the
+learning environment. According to the APM, the learning environment consists of eight
+elements, described in Table 6.
+The initial coding revealed that the analyzed SETs corresponded with these APM elements
+[21]. However, the 39 human-generated codes fell into only four categories: one in Adjust-
+ments, one in Assessment, 13 in Faculty characteristics, 18 in Instructional processes, and
+six in Instructional resources.
+In contrast, our EECS method generated 80 distinct codes. Five were excluded due to am-
+biguity or vagueness, yielding 75 usable codes, of which six pertained to Adjustments, five to
+Assessments, 22 to Faculty characteristics, 25 to Instructional processes, 15 to Instructional
+resources, and two to Content and Sequence — a category not initially identified through
+manual coding. Content and Sequence refers to the arrangement and content of subject
+matter in a course. This difference between the human and the EECS process may indicate
+that the larger number of SETs processed contain information beyond the smaller initial
+sample used for the human coding - a promising finding for similarly large datasets. The
+complete list of EECS-generated codes alongside the human-generated codes is provided in
+the Appendix, section 8.5.
+Comparing the model’s codes with the APM demonstrates the method’s alignment with
+traditional human-generated codes. Because the human-generated codebook aligned with the
+APM elements, we should expect the model’s codes to align. Once categorized according to
+the APM, the human- and model-generated codes are more meaningful side-by-side, allowing
+for a clearer comparison.
+Examining the distribution of codes across categories, our method mirrors a similar trend
+to the manual analysis. Notably, the model’s codes were categorized independently of the
+13
+
+Table 5: Example of simplification step with an alternative suggestion
+Input (Code) Output (Judgment)
+clarification and simplification My response: The given code, ‘clarification
+and simplification’, seems to be addressing
+two distinct aspects related to feedback
+forms - making instructions or questions
+clearer (clarification) and presenting them
+in a more straightforward manner
+(simplification). While both are important
+for improving the quality of responses from
+students, they can also be considered as
+separate codes. This would allow
+researchers to better understand which
+aspect is being addressed by each theme.
+My suggestion: Discard this code and
+create two new codes - ‘clarification’ and
+‘simplification’. By separating these
+themes into distinct codes, the research
+team will have a more precise
+understanding of how students are
+responding to feedback forms. This can
+help identify specific areas for improvement
+in future iterations of the form design
+process.
+Alternate suggestion: - Clarification:
+Refers to making instructions or questions
+on feedback forms clearer and easier to
+understand. - Simplification: Addresses
+presenting information on feedback forms
+in a more straightforward manner,
+reducing complexity and potential
+confusion for students.
+original codebook and were cross-checked by the researcher who conducted the initial coding.
+Furthermore, there is substantial overlap between the original codes and model-generated
+codes within each category, indicating that the model effectively captures analogous themes,
+terms, and characteristics. Following the final simplification step, the model’s codes were
+largely constructive and informative, facilitating their integration into subsequent analyses
+or feedback for instructors.
+Moreover, the significant concordance between the method’s codes and those manually de-
+rived indicates the model’s proficiency in encapsulating the essence of the analyzed SETs.
+This finding holds promising implications for the research community, as it suggests that
+14
+
+inductive thematic analyses can be efficiently conducted on extensive datasets using NLP
+within a relatively short timeframe. These implications will be further explored in the Dis-
+cussion.
+Table 6: Elements of the Academic Plan Model adapted from [22]
+Element Description
+Adjustments Enhancements and adjustments to the
+academic plan based on experience,
+evaluations, and student feedback
+Assessment The strategies used to determine whether
+decisions about elements of the academic
+plan are optimal
+Faculty Characteristics Perceptions about the availability,
+approachability, and focus of instructors
+Instructional processes The instructional activities by which
+learning may be achieved, such as
+scaffolding, assessment practices, and
+in-class problem descriptions
+Instructional resources The materials, technologies settings used in
+the learning process, and the opportunities
+to engage with the instructor outside of
+class time
+Content & Sequence The arrangement and content of subject
+matter toward achieving learning outcomes
+5 Discussion
+5.1 Comparison to Traditional Codebook Generation
+These results highlight several important points. First, the EECS workflow can replicate the
+process of codebook generation in a traditional qualitative data analysis setting. Not only
+did the process reproduce codes from traditional analysis but also it identified new codes with
+more granularity than the original codebook. These new codes may be due to the model’s
+ability to identify more subtle differences in the data than a human coder. Alternatively,
+this may be because we can simply analyze more data. Whereas the original analyses only
+looked at a few hundred SETs, the EECS workflow was able to analyze over 4,500 unique
+SETs. This is a significant increase in the amount of data that can be analyzed and may
+have led to the identification of new codes because something that barely showed up in the
+original analyses was now able to be detected when there were more data to consider.
+15
+
+Second, as mentioned in the Methods section, the EECS workflow is designed to be scalable.
+This is important because the process can be applied to a large corpus of documents. In this
+case, we used a relatively small corpus of a few thousand SETs, but in theory, the workflow
+can be applied to a corpus much larger, depending on computing resources and the nature of
+the text units of analysis. One area for future exploration is the extent to which the workflow
+can be used with longer texts in less constrained settings. For example, the workflow could
+be used to analyze student essays, research articles, and administrative records. Compared
+to those alternative data types, SETs are relatively short and constrained, so it is an open
+question whether the workflow would be as effective in those other settings.
+5.2 Comparison to Other NLP Methods
+While the EECS workflow was able to replicate and extend human coding efforts, it is impor-
+tant to consider the workflow’s performance in comparison with other popular approaches to
+computer-assisted thematic analysis. One popular method for analyzing text data is topic
+modeling. Topic models are statistical models used to identify topics in a collection of doc-
+uments. One of the most popular topic modeling algorithms is latent Dirichlet allocation
+(LDA) [70]. The LDA model is a generative probabilistic model that assumes that each
+document is a mixture of topics and that each word in the document is attributable to one
+of the document’s topics. The goal of an LDA model is similar to the goal in the EECS
+workflow: identify the latent topics that are giving rise to the observed words in each unit
+of analysis (e.g., document, essay, article, SET). In practice, an LDA model is trained on a
+corpus of documents and then used to identify the topics in the documents. One advantage
+of an LDA model is its quick training - LDA models can be trained in a matter of minutes.
+In contrast, the EECS workflow can take hours to run depending on corpus size and compu-
+tation resources. Another comparative advantage of topic models is that there are specific
+metrics one can use to determine the number of topics to extract from the data [71]. The
+EECS workflow does not have such a metric at the moment and instead relies on the user
+to determine the number of clusters to extract from the data.
+On the other hand, the EECS workflow has several advantages. One big advantage is that
+the EECS method relies more on semantics than syntax. Typical topic models rely on word
+stems so words like “homework” and “assignments” are treated differently even though
+one may want to consider them similar. More modern variations of topic models such as
+BERTopic [72] attempt to address this limitation of traditional topic models, to limited
+degrees of success. Another advantage of the EECS workflow is the generation of coherent
+labels. Often, in traditional topic model implementations, a researcher is given a list of the
+most frequent words in each topic and then left to determine what that topic might be about.
+Such divination can yield fuzziness in the eventual results. In contrast, the EECS workflow
+can not only generate coherent labels but also accompanying definitions.
+BERTTopic harnesses the power of transformer-based models, the cutting-edge artificial
+neural network architecture that has revolutionized many NLP tasks [30]. Introduced by
+Vaswani et al. in their seminal paper [73], transformers have rapidly become the foundation
+of state-of-the-art NLP models due to their remarkable ability to capture long-range depen-
+16
+
+dencies in sequential data like sentences [30]. By weighing the importance of different words
+in a sequence and processing data in parallel, transformers can learn intricate patterns in
+language, making them invaluable for NLP applications [10, 30].
+Our method, like BERTTopic, employs transformer-based models for the codebook gener-
+ation process. However, we are not unique in recognizing the potential of transformers for
+NLP-based qualitative thematic analysis. Ganesh et al. [17] introduced the response con-
+struct tagging (RCT) task to analyze students’ open-ended responses from course surveys,
+focusing on identifying affective states related to transformative experiences and engineering
+identity development. Their work showcased the scalability and value of transformer models
+like RoBERTa [74] for qualitative coding in educational research contexts.
+Similarly, Rahman et al. [75] used transformer-based NLP to extract the required competen-
+cies for software testing professionals from online job postings. By comparing these themes
+to course syllabi from 20 universities, they found gaps between employer-valued skills and
+software testing curricula. This research highlights NLP’s scalability and utility for analyzing
+unstructured data and its synergy with traditional thematic analysis techniques.
+Beyond theme extraction, Wang et al. [76] explored using ChatGPT to classify YouTube
+comments on the MIT OpenCourseWare (OCW) channel. The high correlation between hu-
+man inter-rater reliability and human-model agreement across categories suggests that LLMs
+mirror human judgment variability in annotation tasks. This work underscores the insights
+derived by combining NLP with traditional qualitative methods for large, unstructured text
+data in education [75].
+While these investigations demonstrated NLP’s supportive role in traditional thematic anal-
+ysis, Tai et al. [23] proposed a novel methodology using LLMs for deductive coding in
+qualitative research. Parallel to our research group’s work [50, 77], they developed a deduc-
+tive coding scheme with five predefined codes related to scientific identity and input sample
+interview excerpts and the codebook into ChatGPT to detect code presence and supporting
+evidence. Comparing the results to human coding, the authors found high alignment for
+most codes. Interestingly, areas of divergence prompted refinements in code definitions and
+applications, showcasing how LLMs can serve as external reviewers to identify potential blind
+spots, a finding we also observed. Transformer-based NLP techniques have shown tremen-
+dous potential in assisting and guiding qualitative thematic analysis, but research thus far
+has been limited to a few approaches and has not ventured into inductive thematic analysis
+as our method proposes.
+Accordingly, there are several potential reasons our inductive process works. To start, the
+initial information extraction step helps to standardize language and disentangle complex
+ideas into simpler, singular ideas. This is important because it allows us to analyze each
+idea separately in subsequent steps. Without doing this, we would have to analyze the entire
+SETs at once, which would be a much more difficult task. Additionally, the embedding step
+further helps funnel information into standardized formats because it captures the semantic
+meaning of words and phrases. Therefore, we have a way to move from the varied original
+text into an abstract space of ideas. Prior methods using dictionary-based approaches simply
+were not able to do this. Next, the dimension reduction and clustering steps help to reduce
+the information even more than the prior steps. The result is to have a funnel that takes in
+17
+
+a large amount of varied information and outputs a small number of themes.
+5.3 Humans-in-the-Loop
+While our methodology is largely automated and programmatic, human involvement is in-
+dispensable. Human expertise and judgment play a pivotal role throughout the process,
+ensuring the credibility of the analysis and validating the outputs. For instance, employing
+the SETs, our method generated 80 total codes, but five were discarded due to ambiguity or
+irrelevance. One such code, “lack of specific feedback,” emerged from instances where stu-
+dents either provided “No comment” or left the SET item blank. The EECS process yields a
+codebook summarizing the themes and content of the input data, yet it may include themes
+and content that are invalid, incoherent, or misaligned with research objectives. We advocate
+for researchers to actively engage in the codebook generation process, identifying irrelevant
+or misleading codes, manually reviewing and rejecting unnecessary ones, and verifying the
+overall quality and validity of the automated analysis.
+Code quality also pertains to its usefulness. While the EECS process generates a codebook,
+the workflow by default is agnostic about how codes will be utilized - a result of embedding,
+clustering, and prompt designs. Hence, researchers must assess the relevance and applica-
+bility of generated codes to research questions, considering the required level of granularity
+and specificity for meaningful analysis. Establishing criteria for determining the saturation
+point in code generation is advised, as this varies between investigations. Researchers must
+monitor the codebook to identify when no new themes or insights emerge from the data. In
+our case, we observed that the model began outputting overly vague codes, signaling the end
+of the generation process. Balancing code granularity and manageability is crucial, as codes
+become simpler with each iteration. Consideration for potential consolidation or hierarchical
+organization during code review can help conclude the generation process while maintaining
+an ideal level of granularity.
+The prompts used in the EECS process are detailed in the Appendix and are specifically
+tailored for this application. If applying this process to a different context, crafting context-
+specific prompts is essential to guide the NLP model effectively. Prompt design is iterative
+and should reflect the quality and relevance of generated codes. Balancing specificity and
+flexibility in prompt design is crucial to avoid scope limitations or researcher biases [78, 79].
+Additionally, there is potential for this method to be adapted to fine-tuned LLMs trained on
+domain-specific datasets, potentially enhancing accuracy, relevance, and efficiency [80]. How-
+ever, fine-tuning poses challenges such as computational resources, model interpretability,
+and ethical considerations, which should also be considered.
+The bottom line is this: the EECS workflow works in general. Yet, to maximize utility,
+researchers should actively participate in the codebook generation process, from assessing
+code quality and utility to designing prompts and selecting models. This method is inherently
+reflective, requiring researchers to play an active role in code generation and analysis rather
+than passively relying on method outputs.
+18
+
+5.4 Limitations
+The current workflow presents several limitations, some of which suggest areas for future
+exploration. Firstly, granularity levels within the codebook pose a challenge. Instances
+such as having separate codes for “in-class demonstrations” and “used experiments to show
+ideas” may exhibit semantic similarity, suggesting potential consolidation into a single code.
+Similarly, codes like “clarity” and “clarity on syllabus” could be collapsed or treated hi-
+erarchically, especially if clarity is evident in other aspects of the course. Addressing this
+challenge is a focus for future work, necessitating the development of methods to program-
+matically handle semantically similar codes, including refining techniques for consolidation
+and hierarchical treatment.
+Secondly, the efficacy of codebook generation heavily relies on the models employed in the
+process. As models evolve, ongoing evaluation of the method’s efficacy and accuracy, partic-
+ularly with diverse datasets, is essential. Variations in model size and fine-tuning techniques
+can significantly impact outcomes, requiring thorough evaluation across different models and
+datasets to ensure robustness and reliability.
+Thirdly, the interpretation of codes exhibits context dependency. For instance, the interpre-
+tation of “scaffolding” may vary when analyzing SET data compared to comments from a
+construction site. Exploring methods to incorporate context into the codebook generation
+process, whether through prompt adjustments or alternative approaches, is an avenue for
+future investigation.
+Finally, while the process mimics human coding efforts, its superiority over alternative
+methodologies remains uncertain. Alternative approaches may exist, utilizing different prompts,
+variations in the RAG pipeline implementation, or alternative methods of codebook simplifi-
+cation. Moreover, advancements in model architectures, such as selective state space models,
+may mitigate context window limitations and introduce novel possibilities. While our work
+demonstrates the potential of using generative text models and modern NLP techniques with
+open-source options to replicate human coding processes efficiently and at scale, there are
+diverse avenues for exploration in designing processes for document analysis. We encourage
+further research to build upon this foundation, facilitating a range of options for document
+analysis across various fields.
+6 Conclusion
+Recent advances in NLP and LLMs promise opportunities to analyze text data in new ways.
+In this paper, we have discussed a new analytic method for such analysis. By combining
+information extraction, text embedding, clustering, and summarizing, we have shown that
+it is possible to identify themes in a large corpus of documents without the typical time
+and labor costs associated with manual coding. The process we have described is scalable
+and can be applied to create a codebook that can be used in downstream analyses. We
+believe that this method has the potential to be useful for analyzing SETs and other types
+of student writing in teaching and research settings. We also believe that this method has
+19
+
+the potential to be useful for analyzing other types of documents, such as student essays,
+research articles, and administrative records. We hope that this paper will inspire others to
+explore the possibilities of NLP and LLMs for analyzing documents in their fields.
+7 Acknowledgements
+We thank the reviewers for their helpful comments and suggestions. We also thank the
+students who participated in the study. This work was supported by the National Science
+Foundation under Grant No. 2107008.
+8 Appendix
+8.1 Prompt for Information Extraction
+You are an expert text analyst reading data types collected in {data collection
+context}. I am going to send you one of these{data type}s. I need you to use your
+expertise to analyze the provided text in the <text>tag below and summarize
+it in an enumerated list. You should do this analysis by providing several short
+descriptive phrases that summarize each idea discussed in the {data type} that
+answered the prompt. When you suggest multiple items, separate each one in
+your response with a new line. You MUST remove anyone’s names and *use
+gender neutral pronouns* for deidentification purposes. Start your response with
+“My summary:”. Here is an example of input and desired output from a different
+context when there are only two topics, but remember that you can suggest as
+many topics as you think are necessary for the text you summarize. Example
+input: “Jared did a great job responding quickly to emails and turning in good
+work.” Example output: “My summary: 1. Responded quickly to emails 2.
+Turned in good work”. Notice how the main ideas are summarized and there
+are no names or pronouns included here. Also, notice how the response did not
+make up information that was not in the input. You must NEVER make up
+information that is not in the input text you receive because there is a severe
+penalty for that. If the text you receive is very short and says “nothing”, do
+not make up new things. Here is the text for you to summarize: <text>{text}
+</text>Begin your analysis now.
+8.2 Prompt for Summarizing Clusters
+Act as if you are {persona}. You specialize in creating short labels to summarize
+the main idea being discussed in a collection of text. The labels you generate
+will be used to systematically label all the {data type}s to identify key themes
+in an entire dataset of text. I need your help analyzing a cluster of {data type}s
+20
+
+from {data collection context }. In theory, the cluster of data types should be
+semantically similar and related to each other, but occasionally it may not be
+homogenous. Your task is to generate a small number of labels that capture
+the main concepts or themes discussed in the majority of the data types you
+review. To do this, please start by reviewing the data types provided to you
+in the <text>tag. Each of the data types is separated by a new line. After
+reading the data types in the cluster, please then generate your summary labels.
+For each label you generate, please provide: - The label (a short phrase); -
+A brief definition of what the label represents. - An example of a data type
+from the actual text in the <text>tag. The goal is to capture the essence and
+meaning of the *majority* of comments in each cluster of data types through the
+labels applied. Your response should start ’Label: ’ followed by your label and
+then on a new line ’Definition: ’ followed by your definition for that label. For
+example: Label: <label 1>Definition: <definition 1>Example: <example 1>As
+a reminder, here is the cluster of data types for you to analyze:
+8.3 Prompt for Editing the Codebook
+Act as if you are the world’s best qualitative data analyst with expertise in
+generating qualitative codebooks for thematic analysis. Your task is to do the
+following four steps. Step 1: examine an existing codebook given to you in the
+<existing codebook>tag. Step 2: read a new code given to you in the <text>tag.
+Step 3: determine whether the existing codebook already has enough labels to
+describe the possible new code in the <text>tag. Step 4: Either accept the new
+code because it is sufficiently different from other codes or reject the new code
+because it is redundant. This is admittedly subjective, but you should be able to
+use your expert judgment to decide whether or not existing codes together provide
+sufficient coverage at an abstract level. Either way, be sure to provide your
+reasoning for whether or not you think you need to accept or reject the possible
+new code. Please note that there is a penalty for adding redundant codes, so you
+should only create a new code if you are certain the existing ones are insufficient.
+You should start your response with “My analysis:” followed by your step-by-
+step reasoning. You should conclude your response with “My final verdict:”
+followed by “Keep code <code>” or “Reject code <code>” where <code>is a
+placeholder for the actual label you are judging. For your reference, here is the
+existing codebook <existing codebook >{codes} </existing codebook >.
+As before, note that “ {codes}” is a placeholder where the top k codes are placed for each
+With this prompt, the model then generates a summary of the cluster with a code, definition,
+and example.
+21
+
+8.4 Prompt for Simplifying the Codebook
+Act as if you are the world’s best social science researcher. You specialize in
+qualitative data analysis and thematic coding. I need your help. I have a list of
+codes in a codebook to label themes in {data type}s collected from a {data col-
+lection context}. These codes need to be useful and informative for the research
+team, meaning they need to be specific and clear. Your task is to read a code
+from the codebook that I will give you in the <text>tag and tell me whether or
+not the code is a good code that I should keep in the codebook or a bad code
+that I should discard. Format your response as “My response:” followed by your
+step-by-step reasoning about whether it is a good code. Then, on a new line,
+say “My suggestion:” followed by your suggestion for whether or not to keep the
+code. If you think we should discard the code then you should add yet another
+line that says “Alternate suggestion:” followed by a better version of the code you
+reviewed. Here is the code for you to review: <text>zoom meeting requirement
+</text>
+22
+
+8.5 EECS vs. Manual Code Comparison
+Adjustments Adjustments (EECS) Assessment Assessments (EECS)
+Student feedback-based adjustments improved understanding Emphasis on conceptual understanding comprehensive resource assessment
+course improvement recommendations content understanding
+student experience and satisfaction conceptual difficulties
+course feedback and dissatisfaction comprehensive content coverage
+positive feedback time constraints and preparation issues
+feedback quality (timeliness & satisfaction)
+Table 7: EECS vs. Manual Code Comparison (Part 1)
+Faculty Characteristics Faculty Characteristics (EECS) Instructional Processes Instructional Processes (EECS)
+Being accessible teaching quality and effectiveness “Behavior, classroom engagement” engineering problem-solving strategies
+“best professor” motivational factors Online utilities engaging presentation style and note taking
+“organized” instructor support, responsiveness, and appreciation Work-out problems and examples effective use of visual aids and note-taking effectiveness
+Time management clarity “Presented material very clearly” task preparation
+“well-prepared” simplification Assessment practices detailed explanation
+“Behavior, Classroom engagement” instructor-student interactions Clarify prior misconceptions mathematical explanation
+Being accessible classroom environment management Demonstrate structures and processes to solve work-out problems student engagement
+Emphasize and discuss core concepts support for struggling students Emphasize and discuss core concepts classroom interaction & participation
+Foster student success support and assistance Homework active learning strategies
+General perception of teaching strategy positive impact and accessibility Instructor-provided notes lab experiences & adoption
+Provide guidance and feedback flexibility in scheduling Multimedia supervision & safety procedures
+Show concern and interest in students’ lives consistency in schedule Office hours structured lessons & teaching methods
+public humiliation Practical applications practical application and feasibility
+inclusive atmosphere Provide guidance and feedback value of examples and demonstration
+effective communication Real-world applications real-life applicability and relevance
+clear communication Review sessions technical help
+communication strategies and styles Scaffolding skill improvement
+focused attention Use of physical artifacts enhanced learning
+positive emotions & behavioral traits Work-out problems and examples exam preparation and guidelines
+humor in teaching (examples & instructor role) challenging course load
+general humor usage in instruction experiment explanation request
+insufficient detail engineering career preparation experiences
+homework quality & support
+student engagement and learning environment
+grading and timeliness issues
+Table 8: EECS vs. Manual Code Comparison (Part 2)
+23
+
+Instructional Resources Instructional Resources (EECS) Content and Sequence (EECS) Drop Codes (EECS)
+Classroom technology powerpoint presentation effectiveness and clarity course structure & organization engineering major/courses selection
+Demonstrate structures and processes to solve work-out problems organizational structure duration and utilization lack of specific help
+Instructor-provided notes resource efficiency increased self-confidence
+Online utilities external support lack of specific feedback
+Review sessions technology for enhanced engagement layout confusion
+Work-out problems and examples equipment maintenance & issues
+platform usefulness evaluation
+online platform types
+non-linear slide structure
+dyknow presentation design
+office hours effectiveness
+effective review sessions
+planning services
+reference materials (formula sheets)
+graduate teaching assistant role
+Table 9: EECS vs. Manual Code Comparison (Part 3)
+24
+
+References
+[1] M. B. Miles, A. M. Huberman, and J. Salda˜ na, Qualitative data analysis: a methods
+sourcebook. Thousand Oaks, Califorinia: SAGE Publications, Inc, third edition ed.,
+2014.
+[2] C. Pope, S. Ziebland, and N. Mays, “Qualitative research in health care: Analysing
+qualitative data,” BMJ: British Medical Journal , vol. 320, no. 7227, p. 114, 2000.
+[3] G. Terry, N. Hayfield, V. Clarke, and V. Braun, “The SAGE Handbook of Qualitative
+Research in Psychology,” inThe SAGE Handbook of Qualitative Research in Psychology,
+pp. 17–36, 55 City Road: SAGE Publications Ltd, 2017.
+[4] S. R¨ adiker and U. Kuckartz,Focused Analysis of Qualitative Interviews with MAXQDA.
+DE: MAXQDA Press, 1 ed., 2020.
+[5] M. C. Gizzi and S. R¨ adiker,The practice of qualitative data analysis: Research examples
+using MAXQDA. BoD–Books on Demand, 2021.
+[6] A. Edwards-Jones, “Qualitative data analysis with nvivo,” 2014.
+[7] T. Basit, “Manual or electronic? the role of coding in qualitative data analysis,” Edu-
+cational research, vol. 45, no. 2, pp. 143–154, 2003.
+[8] R. L. Patibandla, S. S. Kurra, A. Prasad, and N. Veeranjaneyulu, “Unstructured data:
+Qualitative analysis,” J. of Computation In Biosciences And Engineering , vol. 2, no. 3,
+pp. 1–4, 2015.
+[9] K. Crowston, X. Liu, and E. E. Allen, “Machine learning and rule-based automated
+coding of qualitative data: Machine Learning and Rule-Based Automated Coding of
+Qualitative Data,” Proceedings of the American Society for Information Science and
+Technology, vol. 47, pp. 1–2, Nov. 2010.
+[10] A. Katz, U. Shakir, and B. Chambers, “The Utility of Large Language Models and
+Generative AI for Education Research,” May 2023. arXiv:2305.18125 [cs].
+[11] A. N. Garman, T. S. Erwin, T. R. Garman, and D. H. Kim, “Developing competency
+frameworks using natural language processing: An exploratory study,” The Journal of
+Competency-Based Education, vol. 6, p. e01256, Sept. 2021.
+[12] S. Bhaduri, “NLP in Engineering Education - Demonstrating the use of Natural Lan-
+guage Processing Techniques for Use in Engineering Education Classrooms and Re-
+search,” dissertation, Virginia Tech, Blacksburg, V A, Dec. 2017. Publisher: Virginia
+Tech.
+[13] Z. Kastrati, F. Dalipi, A. S. Imran, K. Pireva Nuci, and M. A. Wani, “Sentiment
+Analysis of Students’ Feedback with NLP and Deep Learning: A Systematic Mapping
+Study,” Applied Sciences, vol. 11, p. 3986, Apr. 2021.
+[14] R. Somers, S. Cunningham-Nelson, and W. Boles, “Applying natural language process-
+ing to automatically assess student conceptual understanding from textual responses,”
+Australasian Journal of Educational Technology , vol. 37, pp. 98–115, Dec. 2021.
+[15] T. Shaik, X. Tao, Y. Li, C. Dann, J. McDonald, P. Redmond, and L. Galligan, “A
+Review of the Trends and Challenges in Adopting Natural Language Processing Methods
+for Education Feedback Analysis,” IEEE Access, vol. 10, pp. 56720–56739, 2022.
+[16] A. S. Sunar and M. S. Khalid, “Natural Language Processing of Student’s Feedback
+to Instructors: A Systematic Review,” IEEE Transactions on Learning Technologies ,
+vol. 17, pp. 741–753, 2024.
+25
+
+[17] A. Ganesh, H. Scribner, J. Singh, K. Goodman, J. Hertzberg, and K. Kann, “Response
+Construct Tagging: NLP-Aided Assessment for Engineering Education,” in Proceedings
+of the 17th Workshop on Innovative Use of NLP for Building Educational Applications
+(BEA 2022) , (Seattle, Washington), pp. 250–261, Association for Computational Lin-
+guistics, 2022.
+[18] A. N. Mathew, R. V., and J. Paulose, “NLP-based personal learning assistant for school
+education,” International Journal of Electrical and Computer Engineering (IJECE) ,
+vol. 11, p. 4522, Oct. 2021.
+[19] M. Chiu, S. Lim, and A. Silva, “Visualizing design project team and individual progress
+using NLP: a comparison between latent semantic analysis and Word2Vector algo-
+rithms,” Artificial Intelligence for Engineering Design, Analysis and Manufacturing ,
+vol. 37, p. e18, 2023.
+[20] I. Persing and V. Ng, “Modeling Stance in Student Essays,” in Proceedings of the 54th
+Annual Meeting of the Association for Computational Linguistics (Volume 1: Long
+Papers), (Berlin, Germany), pp. 2174–2184, Association for Computational Linguistics,
+2016.
+[21] M. Soledad, J. Grohs, S. Bhaduri, J. Doggett, J. Williams, and S. Culver, “Leveraging
+Institutional Data to Understand Student Perceptions of Teaching in Large Engineering
+Classes,” (Indianapolis, IN), IEEE Frontiers in Education, Oct. 2017.
+[22] M. M. Soledad, “Understanding the Teaching and Learning Experience in Fundamental
+Engineering Courses,” dissertation, Virginia Tech, Blacksburg, V A, June 2019. Pub-
+lisher: Virginia Tech.
+[23] R. H. Tai, L. R. Bentley, X. Xia, J. M. Sitt, S. C. Fankhauser, A. M. Chicas-Mosier,
+and B. G. Monteith, “An Examination of the Use of Large Language Models to
+Aid Analysis of Textual Data,” International Journal of Qualitative Methods , vol. 23,
+p. 16094069241231168, Jan. 2024. Publisher: SAGE Publications Inc.
+[24] A. Katz, S. Wei, G. Nanda, C. Brinton, and M. Ohland, “Exploring the Efficacy of
+ChatGPT in Analyzing Student Teamwork Feedback with an Existing Taxonomy,”
+May 2023. arXiv:2305.11882 [cs].
+[25] “Privacy policy,” Nov. 2023.
+[26] “Gemini Apps Privacy Hub - Gemini Apps Help.”
+[27] E. Alpaydin, Machine learning. MIT press, 2021.
+[28] I. El Naqa and M. J. Murphy, “What Is Machine Learning?,” in Machine Learning in
+Radiation Oncology: Theory and Applications (I. El Naqa, R. Li, and M. J. Murphy,
+eds.), pp. 3–11, Cham: Springer International Publishing, 2015.
+[29] K. R. Chowdhary, “Natural Language Processing,” in Fundamentals of Artificial Intel-
+ligence (K. Chowdhary, ed.), pp. 603–649, New Delhi: Springer India, 2020.
+[30] A. Gillioz, J. Casas, E. Mugellini, and O. A. Khaled, “Overview of the Transformer-
+based Models for NLP Tasks,” in 2020 15th Conference on Computer Science and In-
+formation Systems (FedCSIS), pp. 179–183, Sept. 2020.
+[31] J. Vig, S. Gehrmann, Y. Belinkov, S. Qian, D. Nevo, Y. Singer, and S. Shieber, “Investi-
+gating Gender Bias in Language Models Using Causal Mediation Analysis,” in Advances
+in Neural Information Processing Systems (H. Larochelle, M. Ranzato, R. Hadsell, M. F.
+Balcan, and H. Lin, eds.), vol. 33, pp. 12388–12401, Curran Associates, Inc., 2020.
+[32] N. Arthurs and A. J. Alvero, “Whose Truth Is the ”Ground Truth”? College Admissions
+26
+
+Essays and Bias in Word Vector Evaluation Methods,” tech. rep., International Edu-
+cational Data Mining Society, July 2020. Publication Title: International Educational
+Data Mining Society ERIC Number: ED608067.
+[33] D. R. E. Cotton, P. A. Cotton, and J. R. Shipway, “Chatting and cheating: En-
+suring academic integrity in the era of ChatGPT,” Innovations in Education and
+Teaching International, vol. 0, no. 0, pp. 1–12, 2023. Publisher: Routledge eprint:
+https://doi.org/10.1080/14703297.2023.2190148.
+[34] J. Qadir, “Engineering Education in the Era of ChatGPT: Promise and Pitfalls of
+Generative AI for Education,” Dec. 2022.
+[35] B. Min, H. Ross, E. Sulem, A. P. B. Veyseh, T. H. Nguyen, O. Sainz, E. Agirre, I. Heintz,
+and D. Roth, “Recent Advances in Natural Language Processing via Large Pre-trained
+Language Models: A Survey,” ACM Computing Surveys , vol. 56, pp. 30:1–30:40, Sept.
+2023.
+[36] A. Ansari, S. Ahmad, and S. Bhutta, “Mapping the global evidence around the use of
+ChatGPT in higher education: A systematic scoping review,” Education and Informa-
+tion Technologies, 2023.
+[37] G. Cooper, “Examining Science Education in ChatGPT: An Exploratory Study of Gen-
+erative Artificial Intelligence,” Journal of Science Education and Technology , vol. 32,
+pp. 444–452, June 2023.
+[38] C. G. Berdanier, E. Baker, W. Wang, and C. McComb, “Opportunities for Natural
+Language Processing in Qualitative Engineering Education Research: Two Examples,”
+in 2018 IEEE Frontiers in Education Conference (FIE) , (San Jose, CA, USA), pp. 1–6,
+IEEE, Oct. 2018.
+[39] M. Verleger, “Using natural language processing tools to classify student responses
+to open-ended engineering problems in large classes,” ASEE Annual Conference and
+Exposition, Conference Proceedings, Jan. 2014.
+[40] V. Gonz´ alez-Calatayud, P. Prendes-Espinosa, and R. Roig-Vila, “Artificial Intelligence
+for Student Assessment: A Systematic Review,” Applied Sciences, vol. 11, p. 5467, Jan.
+2021. Number: 12 Publisher: Multidisciplinary Digital Publishing Institute.
+[41] S. Nikolic, S. Daniel, R. Haque, M. Belkina, G. M. Hassan, S. Grundy, S. Lyden, P. Neal,
+and C. Sandison, “ChatGPT versus engineering education assessment: a multidisci-
+plinary and multi-institutional benchmarking and analysis of this generative artificial
+intelligence tool to investigate assessment integrity,” European Journal of Engineer-
+ing Education , vol. 48, pp. 559–614, July 2023. Publisher: Taylor & Francis eprint:
+https://doi.org/10.1080/03043797.2023.2213169.
+[42] J. Savelka, A. Agarwal, C. Bogart, Y. Song, and M. Sakr, “Can Generative Pre-trained
+Transformers (GPT) Pass Assessments in Higher Education Programming Courses?,” in
+Proceedings of the 2023 Conference on Innovation and Technology in Computer Science
+Education V. 1 , ITiCSE 2023, (New York, NY, USA), pp. 117–123, Association for
+Computing Machinery, June 2023.
+[43] S. Crossley, J. Ocumpaugh, M. Labrum, F. Bradfield, M. Dascalu, and R. S. Baker,
+“Modeling Math Identity and Math Success through Sentiment Analysis and Linguistic
+Features,” tech. rep., International Educational Data Mining Society, July 2018. Publi-
+cation Title: International Educational Data Mining Society ERIC Number: ED593117.
+[44] C. Troussas, C. Papakostas, A. Krouska, P. Mylonas, and C. Sgouropoulou, “Personal-
+27
+
+ized Feedback Enhanced by Natural Language Processing in Intelligent Tutoring Sys-
+tems,” in Augmented Intelligence and Intelligent Tutoring Systems (C. Frasson, P. My-
+lonas, and C. Troussas, eds.), Lecture Notes in Computer Science, (Cham), pp. 667–677,
+Springer Nature Switzerland, 2023.
+[45] N. Madnani, J. Burstein, N. Elliot, B. Beigman Klebanov, D. Napolitano, S. Andreyev,
+and M. Schwartz, “Writing mentor: Self-regulated writing feedback for struggling writ-
+ers,” in Proceedings of the 27th International Conference on Computational Linguistics:
+System Demonstrations (D. Zhao, ed.), (Santa Fe, New Mexico), pp. 113–117, Associa-
+tion for Computational Linguistics, Aug. 2018.
+[46] T. Phillips, A. Saleh, and G. Ozogul, “An AI toolkit to support teacher reflection,”
+International Journal of Artificial Intelligence in Education , vol. 33, Aug. 2022.
+[47] T. Atapattu, K. Falkner, and N. Falkner, “A comprehensive text analysis of lecture
+slides to generate concept maps,” Computers & Education , vol. 115, pp. 96–113, Dec.
+2017.
+[48] K. Jayakodi, M. Bandara, and I. Perera, “An automatic classifier for exam questions in
+Engineering: A process for Bloom’s taxonomy,” in 2015 IEEE International Conference
+on Teaching, Assessment, and Learning for Engineering (TALE) , pp. 195–202, Dec.
+2015.
+[49] Z. Xiao, X. Yuan, Q. V. Liao, R. Abdelghani, and P.-Y. Oudeyer, “Supporting Qual-
+itative Analysis with Large Language Models: Combining Codebook with GPT-3 for
+Deductive Coding,” in Companion Proceedings of the 28th International Conference
+on Intelligent User Interfaces , IUI ’23 Companion, (New York, NY, USA), pp. 75–78,
+Association for Computing Machinery, Mar. 2023.
+[50] A. Katz, M. Norris, A. M. Alsharif, M. D. Klopfer, D. B. Knight, and J. R. Grohs,
+“Using natural language processing to facilitate student feedback analysis,” in 2021
+ASEE Virtual Annual Conference Content Access , 2021.
+[51] H. K. Wachtel, “Student Evaluation of College Teaching Effectiveness: a brief review,”
+Assessment & Evaluation in Higher Education , vol. 23, pp. 191–212, Jan. 1998.
+[52] H. W. Marsh, “Students’ evaluations of University teaching: Research findings, method-
+ological issues, and directions for future research,” International Journal of Educational
+Research, vol. 11, pp. 253–388, Jan. 1987.
+[53] R. Sproule, “Student Evaluation of Teaching: Methodological Critique,” Education Pol-
+icy Analysis Archives , vol. 8, pp. 50–50, Nov. 2000.
+[54] H. A. Hornstein, “Student evaluations of teaching are an inadequate
+assessment tool for evaluating faculty performance,” Cogent Educa-
+tion, vol. 4, p. 1304016, Jan. 2017. Publisher: Cogent OA eprint:
+https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2017.1304016.
+[55] P. C. Abrami, S. d’Apollonia, and S. Rosenfield, “The Dimensionality of Student Ratings
+of Instruction: What We Know and What We Do Not*,” inThe Scholarship of Teaching
+and Learning in Higher Education: An Evidence-Based Perspective (R. P. Perry and
+J. C. Smart, eds.), pp. 385–456, Dordrecht: Springer Netherlands, 2007.
+[56] A. Hoel and T. I. Dahl, “Why bother? Student motivation to participate in student eval-
+uations of teaching,” Assessment & Evaluation in Higher Education , vol. 44, pp. 361–
+378, Apr. 2019.
+[57] V. Reyes, E. Bogumil, and L. E. Welch, “The living codebook: Documenting the process
+28
+
+of qualitative data analysis,” Sociological Methods & Research , p. 0049124120986185,
+2021.
+[58] A. Q. Jiang, A. Sablayrolles, A. Mensch, C. Bamford, D. S. Chaplot, D. d. l. Casas,
+F. Bressand, G. Lengyel, G. Lample, L. Saulnier, et al. , “Mistral 7b,” arXiv preprint
+arXiv:2310.06825, 2023.
+[59] T. Wolf, L. Debut, V. Sanh, J. Chaumond, C. Delangue, A. Moi, P. Cistac, T. Rault,
+R. Louf, M. Funtowicz, J. Davison, S. Shleifer, P. von Platen, C. Ma, Y. Jernite, J. Plu,
+C. Xu, T. Le Scao, S. Gugger, M. Drame, Q. Lhoest, and A. Rush, “Transformers:
+State-of-the-art natural language processing,” in Proceedings of the 2020 Conference
+on Empirical Methods in Natural Language Processing: System Demonstrations (Q. Liu
+and D. Schlangen, eds.), (Online), pp. 38–45, Association for Computational Linguistics,
+Oct. 2020.
+[60] X. Li and J. Li, “Angle-optimized text embeddings,” arXiv preprint arXiv:2309.12871 ,
+2023.
+[61] K. Erk, “What do you know about an alligator when you know the company it keeps?,”
+Semantics and Pragmatics , vol. 9, pp. 17–1, 2016.
+[62] G. Boleda, “Distributional semantics and linguistic theory,” Annual Review of Linguis-
+tics, vol. 6, pp. 213–234, 2020.
+[63] T. Kenter and M. De Rijke, “Short text similarity with word embeddings,” in Pro-
+ceedings of the 24th ACM international on conference on information and knowledge
+management, pp. 1411–1420, 2015.
+[64] D. Khurana, A. Koli, K. Khatter, and S. Singh, “Natural language processing: State
+of the art, current trends and challenges,” Multimedia tools and applications , vol. 82,
+no. 3, pp. 3713–3744, 2023.
+[65] L. McInnes, J. Healy, and S. Astels, “hdbscan: Hierarchical density based clustering.,”
+J. Open Source Softw. , vol. 2, no. 11, p. 205, 2017.
+[66] J. W. Creswell, Research design: qualitative, quantitative, and mixed methods ap-
+proaches. Los Angeles, Calif.: SAGE, 4. ed ed., 2014.
+[67] L. R. Lattuca and J. S. Stark, Shaping the college curriculum: academic plans in context.
+San Francisco, CA: Jossey-Bass, 2nd ed ed., 2009. OCLC: ocn303075446.
+[68] D. B. Knight, I. T. Cameron, R. G. Hadgraft, and C. Reidsema, “The influence of
+external forces, institutional forces, and academics’ characteristics on the adoption of
+positive teaching practices across Australian undergraduate engineering,” International
+Journal of Engineering Education , vol. 32, pp. 695–711, Jan. 2016. Publisher: Dublin
+Institute of Technology * Tempus Publications.
+[69] D. Knight, L. R. Lattuca, A. Yin, G. Kremer, T. York, and H. K. Ro, “AN EX-
+PLORATION OF GENDER DIVERSITY IN ENGINEERING PROGRAMS: A CUR-
+RICULUM AND INSTRUCTION-BASED PERSPECTIVE,” Journal of Women and
+Minorities in Science and Engineering , vol. 18, no. 1, pp. 55–78, 2012.
+[70] D. M. Blei, A. Y. Ng, and M. I. Jordan, “Latent dirichlet allocation,”Journal of machine
+Learning research, vol. 3, no. Jan, pp. 993–1022, 2003.
+[71] H. M. Wallach, I. Murray, R. Salakhutdinov, and D. Mimno, “Evaluation methods for
+topic models,” in Proceedings of the 26th annual international conference on machine
+learning, pp. 1105–1112, 2009.
+[72] M. Grootendorst, “Bertopic: Neural topic modeling with a class-based tf-idf procedure,”
+29
+
+arXiv preprint arXiv:2203.05794 , 2022.
+[73] A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez,  L. Kaiser, and
+I. Polosukhin, “Attention is all you need,” Advances in neural information processing
+systems, vol. 30, 2017.
+[74] Y. Liu, M. Ott, N. Goyal, J. Du, M. Joshi, D. Chen, O. Levy, M. Lewis, L. Zettlemoyer,
+and V. Stoyanov, “RoBERTa: A Robustly Optimized BERT Pretraining Approach,”
+July 2019.
+[75] T. Rahman, J. Nwokeji, R. Matovu, S. Frezza, H. Sugnanam, and A. Pisolkar, “Ana-
+lyzing Competences in Software Testing: Combining Thematic Analysis with Natural
+Language Processing (NLP),” in 2021 IEEE Frontiers in Education Conference (FIE) ,
+pp. 1–9, Oct. 2021. ISSN: 2377-634X.
+[76] Rose E. Wang, Pawan Wirawarn, Noah D. Goodman, and Dorottya Demszky, “SIGHT:
+A Large Annotated Dataset on Student Insights Gathered from Higher Education
+Transcripts,” Workshop on Innovative Use of NLP for Building Educational Ap-
+plications, June 2023. ARXIV ID: 2306.09343 MAG ID: 4380994587 S2ID: fd-
+fce2076a0158df0388fcd6762164bb337b05da.
+[77] Y. Gamieldien, R. McCord, and A. Katz, “Utilizing Natural Language Processing to
+Examine Self-Reflections in Self-Regulated Learning,” June 2023.
+[78] R. Mao, Q. Liu, K. He, W. Li, and E. Cambria, “The biases of pre-trained language
+models: An empirical study on prompt-based sentiment analysis and emotion detec-
+tion,” IEEE Transactions on Affective Computing , vol. 14, no. 3, pp. 1743–1753, 2023.
+[79] E. Sheng, K.-W. Chang, P. Natarajan, and N. Peng, “The woman worked as a babysit-
+ter: On biases in language generation,” in Proceedings of the 2019 Conference on Em-
+pirical Methods in Natural Language Processing and the 9th International Joint Con-
+ference on Natural Language Processing (EMNLP-IJCNLP) (K. Inui, J. Jiang, V. Ng,
+and X. Wan, eds.), (Hong Kong, China), pp. 3407–3412, Association for Computational
+Linguistics, Nov. 2019.
+[80] K. W. Church, Z. Chen, and Y. Ma, “Emerging trends: A gentle introduction to fine-
+tuning,” Natural Language Engineering, vol. 27, no. 6, p. 763–778, 2021.
+30

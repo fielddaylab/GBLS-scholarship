@@ -1,0 +1,630 @@
+Investigating gamiﬁcation
+services of university libraries
+in China
+Lei Zhou
+School of Journalism and Communication, Anhui University,
+Hefei, China, and
+Yanni Yang
+School of Literature and Media, China Three Gorges University,
+Yichang City, China
+Abstract
+Purpose – This study aims to analyze the construction of gami ﬁcation service in university libraries in
+China and to help university libraries improve service and user experience.
+Design/methodology/approach – This study took 147 university libraries in China as research object,
+analyzed the gami ﬁcation services announced by these libraries on of ﬁcial websites, Weibo, WeChat and
+other platforms during the period from July 1, 2021 to August 20, 2022, and investigated the gami ﬁcation
+services from the four aspects of functions, forms, game elements and mechanisms.
+Findings – The results show that the gamiﬁcation service of university library in China is often used in the
+popularization of scientiﬁc and cultural knowledge, information literacy education, reading promotion, library
+service promotion and library entrance education. Questions and answers, points contests, passing the game level
+and treasure hunting are common forms of games. At the same time, many gamiﬁcation services combine game
+elements such as points, leaderboards and grades with the game mechanism to enhance readers’ participation.
+Originality/value – This study investigates gami ﬁcation services of university libraries in China and
+provides suggestions for optimizing gamiﬁcation services, which can provide reference for libraries in China
+and other countries.
+Keywords University library, Gamiﬁcation, Library service, Game element, Game design,
+Game mechanic
+Paper type Research paper
+1. Introduction
+Libraries provide important support and guarantee for the construction of universities ( Wu
+et al., 2021), which is of great signiﬁcance in assisting the construction of universities (Shao,
+2021). To enhance the service ability of libraries, colleges and universities have carried out
+various practical explorations. Carrying out gamiﬁcation services is an important aspect for
+university libraries to improve their service. Moreover, there is a growing trend of libraries
+using or designing high-tech games for library instruction, orientation and training
+(Capdarest-Arest et al., 2019).
+The word “gamiﬁcation” was ﬁrst put forward by Nick Pelling in 2002 and has been
+widely concerned by academic circles since then ( Liu et al. , 2017 ). One of the de ﬁnitions
+accepted by the public is “the use of game design elements in non-game contexts” (Deterding
+This study was supported by The National Social Science Foundation of China (project no.18CTQ033).
+DLP
+39,3
+326
+Received 26 February 2023
+Revised 29 March 2023
+Accepted 29 March 2023
+Digital Library Perspectives
+Vol. 39 No. 3, 2023
+pp. 326-337
+© Emerald Publishing Limited
+2059-5816
+DOI 10.1108/DLP-02-2023-0019
+The current issue and full text archive of this journal is available on Emerald Insight at:
+https://www.emerald.com/insight/2059-5816.htm
+
+et al. ,2 0 1 1), to motivate users to use and enhance the user experience ( Fitz-Walter et al. ,
+2011). Libraries provide an interesting platform for gami ﬁcation. Gamiﬁcation in libraries
+can play both an educational and a semi-business role. The educational function of a library
+lies in its instructional and teaching –support activities. But libraries also have semi-
+business-like functions such as marketing library services, promoting library programs to
+boost attendance and raising awareness of various learning resources that libraries offer
+(Kim, 2015b). For example, the North Carolina State University (NCSU) Libraries gami ﬁed
+traditional library instruction. As an alternative to the usual one-shot library instruction,
+which often consists of showing the library website and explaining how to use the library
+and its resources to students in a classroom, NCSU Libraries created a mobile scavenger
+hunt that gets the students out into the library itself and makes them interact with the
+library staff, explore the library spaces and discover the library ’s collections themselves
+(Anne, 2012). Pierce County Library in Washington State opened its website “Teen Summer
+Challenge” in 2012. Participants could enter the leaderboard by striving for badges and
+scores. Obtaining each badge required completing multiple activities, such as answering a
+question after watching a video or visiting a local bird sanctuary, and participants could
+earn certain points for each activity completed. The content of this gami ﬁed summer
+reading program was created by a team of youth services librarians, and the game platform
+increased participation in summer reading from about 200 participants county-wide to
+about 650 with practically no marketing ( Jami, 2014 ). In China, the libraries of Peking
+University, Wuhan University and other universities have also developed gami ﬁcation
+services, but sometimes the design of game elements and mechanisms is too arbitrary to
+achieve the desired results. Therefore, this study expects to provide methods and strategies
+for the further development of gami ﬁcation services in libraries by analyzing the
+construction of gamiﬁcation services in Chinese university libraries.
+2. Literature review
+Related research and practices of gamiﬁcation focus on the application of game mechanisms
+in non-game contexts, such as in teaching, of ﬁce work and commercial activities ( Kim,
+2015b). David Folmar proposed in his book that gami ﬁcation thinking is crucial in library
+operation and construction ( Folmar, 2015 ). Colasanti ’s research found that gami ﬁcation
+services are helpful to enhance knowledge dissemination and sharing in libraries, and
+gamiﬁcation can enhance users ’ interactions and engagement, whether online or of ﬂine
+(Colasanti et al. , 2020 ). Additional bene ﬁts of gami ﬁcation are its teaching, outreach and
+engagement functions ( O’Hanlon et al. ,2 0 0 9). Consequently, this study de ﬁnes library
+gamiﬁcation service as the realization of library-related service functions through
+gamiﬁcation.
+In 2021, the actual sales revenue of China ’s game market was 2965.13bn yuan, an
+increase of 178.26bn yuan compared with 2020, with a year-on-year increase of 6.4%.
+Meanwhile, the number of game users in China reached 6.66 million [Game Publishing
+Committee (GPC) of China, 2021], accounting for 47.17% of the total population of China.
+Gamiﬁcation services have also been applied to various ﬁelds such as education, commerce
+and health. Since the American Library Association proposed “whether libraries should
+provide game services ” in 2005, relevant research and practice have carried out many
+explorations on the gami ﬁcation services of university libraries, which can be divided into
+the following three categories.
+First, games have become an important means for libraries to achieve relevant service
+functions, such as information literacy education, advertising campaign and reading
+services based on gami ﬁcation. According to a survey of American library games in 2007,
+Investigating
+gamiﬁcation
+services
+327
+
+313 libraries reported that they had run 1,964 library programs involving games in 2006,
+and many of these programs were run multiple times throughout 2006. The average
+program attendance was 33, and the total attendance over all reported gaming programs
+was over 40,000 patrons ( Nicholson, 2009). In an effort to improve the information literacy
+skills in the community, a group of librarians created InfoSkills2Go, a Web-accessible series
+of tutorials, games and assessments for students to learn and practice information literacy
+skills ( Laubersheimer et al. , 2016 ). At the same time, many libraries are attracting users
+through games, so as to make the library a friendly place, and they further explore a suitable
+gamiﬁcation service mode to enhance promotion ability ( Kim, 2015b ). Through the
+gamiﬁcation design of reading promotion services, some libraries have also made reading
+more interesting and challenging for readers. With the deepening application of library
+gamiﬁcation services, more universities have embedded game mechanisms in database
+retrieval (Battles et al., 2011), library navigation (Nicole, 2013), collection bibliography query
+(Anne, 2012), book shelving method [1] and other aspects, which have been well received by
+users.
+Second, the main content of gami ﬁcation service practice. Related research includes:
+function-oriented game development, user-experience-oriented game design and gamiﬁcation
+for online and of ﬂine speci ﬁc activities and so on. Function-oriented game development
+includes the development of various library games such as quiz games, role-playing games
+and virtual reality games to realize functions such as information literacy education or
+library entrance education for freshmen. For example, quiz games can help users master
+information retrieval skills and methods of citing literature ( Felker and Phetteplace, 2014 ).
+User-experience-oriented game design is mainly to enhance users ’ enthusiasm and
+satisfaction, so as to improve the utilization efﬁciency of library resources and services, such
+as obtaining book borrowing rights by completing games. To complete speci ﬁco n l i n eo r
+ofﬂine activities, libraries often introduce game elements such as badges, points and
+leaderboards into activities, such as the Passport platform for digital badges developed by
+Purdue University ( David, 2013), which integrates various game mechanisms to motivate
+readers to participate.
+Third, the development and design of gami ﬁcation services include the development of
+various kinds of gami ﬁcation services and the design of game mechanisms and game
+elements. In China, typical online games include Save Xiao Bu [ 2] developed by Wuhan
+University Library, The First Encounter of the Library and The Madman ’s Plan [ 3]
+developed by Peking University Library, and Wonderful Night of the Library [ 4] developed
+by Hohai University Library. In the process of playing these games, users can learn about
+the library’s collection, resources and services. Online games in libraries of other countries
+are also extremely rich, such as the virtual space project named Second Life ( Stimpson,
+2009), a social online game called Lemontree developed by the University of Hudders ﬁeld
+Library in the UK ( Walsh, 2014 ), and “Head Hunt ” virtual reality game ( O’Hanlon et al. ,
+2009) of Ohio State University Library in the USA, which guides users to use library
+services and improve their information literacy ability. In addition, many studies focus on
+the design of game mechanics and game elements, including gami ﬁed participation
+mechanisms, incentive mechanisms and dynamic mechanisms as well as the design of game
+elements such as points, leaderboards and badges.
+The literature review found that there have been many investigations taking several
+speciﬁc library gami ﬁcation services as examples to analyze their function, content and
+design elements. Then, it is of great signi ﬁcance to evaluate the application and design of
+gamiﬁcation services. However, the general situation of gamiﬁcation service construction in
+university libraries still needs to be discussed. Given this, this study analyzes the
+DLP
+39,3
+328
+
+gamiﬁcation service construction of university libraries in China and provides references
+and suggestions for optimizing the gamiﬁcation service of university libraries.
+3. Data and methods
+3.1 Data
+In this study, the libraries of 147 top universities in China, which were announced by the
+Ministry of Education of China in 2022 [ 5], were taken as research objects. This study
+attempts to select libraries with good services and facilities, and make an investigation into
+the gamiﬁcation services provided by these university libraries on of ﬁcial websites, Weibo,
+WeChat and other platforms from July 1, 2021 to August 20, 2022. According to the survey,
+during the period from July 1, 2021 to August 20, 2022, due to the lack of access to the ofﬁcial
+website and the absence of the WeChat ofﬁcial account and ofﬁcial Weibo of the library, this
+research was unable to obtain information about the activities of three libraries, apart from
+that, four university libraries had not yet provided gami ﬁcation services, whereas the
+remaining 140 university libraries provided 1,424 gami ﬁcation services in the statistical
+period of this study.
+3.2 Methods
+This study applied an online survey to evaluate the construction of gami ﬁcation services in
+university libraries in China, and then conducted a coding analysis on the data obtained
+from the survey. In the beginning, this study investigated the gami ﬁcation services of
+university libraries. Based on the current situation and relevant research, it was found that
+gamiﬁed services can be analyzed in terms of functions, forms, game elements and game
+mechanics. After that, this study collected key information on the gami ﬁcation services of
+147 university libraries. The results were recorded in a Microsoft Excel document which
+amounted to 1,432 rows and 10 columns. The 10 columns are the serial number, the name of
+the university and the theme, launch date, function, form, platform, game elements,
+mechanic and link of the gamiﬁed service. Finally, four new Excel worksheets were created
+in this study, which were, respectively, used to calculate the number and proportion of
+libraries and gami ﬁed services under different functions, forms, game elements and game
+mechanisms, to understand the overall situation of the construction of gami ﬁed services in
+university libraries and further analyze the reasons and rules behind the phenomenon.
+4. Results
+4.1 Functions of gamiﬁcation services
+While gamiﬁcation design can be characterized as aiming for self-purposeful and hedonistic
+use, the ultimate goals of gami ﬁcation are commonly related to utilitarian ends; that is,
+gamiﬁcation aims to support extrinsic and valuable outcomes outside the gami ﬁcation
+system ( Hamari and Koivisto, 2015 ). Similarly, the reason why libraries implement
+gamiﬁcation services may be to give full play to their functions. This study analyzed the
+functions of 1,424 gami ﬁcation services carried out by 140 university libraries from July 1,
+2021 to August 20, 2022. As shown in Table 1, the main functions of library gami ﬁcation
+services include the popularization of scientiﬁc and cultural knowledge, information literacy
+education, reading promotion, library service promotion and library entrance education.
+As shown in Table 1, during the entire study period, more than 70% of libraries took the
+four functions of scienti ﬁc and cultural knowledge popularization, information literacy
+education, reading promotion and library service promotion as the ultimate goals to carry
+out gamiﬁcation services, and the number of these four types of gami ﬁcation services also
+accounted for more than 20% of the total gamiﬁcation services.
+Investigating
+gamiﬁcation
+services
+329
+
+Speciﬁcally, 124 (88.57%) libraries carried out 387 (27.18%) gami ﬁcation services aimed
+at popularizing scientiﬁc and cultural knowledge, which mainly involved classical literature
+and cutting-edge technology. A total of 123 (87.86%) libraries provided 351 (24.65%)
+gamiﬁcation services for information literacy education, involving information retrieval,
+statistical data acquisition, academic ethics, paper writing, patent retrieval and other
+aspects. Of the total, 119 (85%) libraries carried out 303 (21.28%) gami ﬁcation services
+aimed at promoting reading, that is, activities that aim to in ﬂuence students ’ attitudes
+toward reading ﬁction and nonﬁction and students’ actual reading of ﬁction and nonﬁction
+in a positive way ( Ruwette et al. ,2 0 2 0). A total of 103 (73.57%) libraries provided 302
+(21.21%) gamiﬁcation services to promote library services; the basic purpose behind the
+promotion is to educate the students and faculty members on how to use the library and its
+resources and also to upkeep their knowledge by providing information appended in various
+sources available in the library ( Patil and Pradhan, 2014). In addition, 45 (32.14%) libraries
+provided 49 (3.44%) gami ﬁcation services for library entrance education, so as to help
+freshmen to understand the layout, resources and services of libraries. A total of 26 (18.57%)
+libraries carried out 32 (2.25%) gami ﬁcation services to help students prepare for exams,
+develop self-discipline habits and relieve study pressure.
+The results show that almost every gamiﬁcation service of universities’ libraries in China
+has a clear purpose, and it pursues edutainment and fun, the learning of knowledge or skill
+is often integrated into the gamiﬁcation service.
+4.2 Forms of gamiﬁcation services
+The forms of gami ﬁcation services of university libraries mainly include questions and
+answers, points contests, passing the game level and treasure hunting, as shown inTable 2.
+Among 1,424 gamiﬁcation services carried out by 140 university libraries, 137 (97.86%)
+libraries carried out 952 (66.85%) question-and-answer gami ﬁcation services, the number
+and proportion of which far exceeded other forms of gami ﬁcation services. It can be seen
+that university libraries like to design question answering as a game task. A total of 128
+(91.43%) libraries carried out 369 (25.91%) points contest gami ﬁcation services. When
+readers complete tasks, they can obtain points or signs (such as small ﬂags) to get higher
+rankings or redeem rewards. Such gami ﬁcation services have a long cycle, usually more
+than six days, emphasizing the continuous participation of readers. A total of 30 (21.43%)
+libraries carried out 33 (2.32%) gamiﬁcation services, which are mainly based on game-level
+passing. Readers can only go to the next level after completing the tasks of the current level.
+Of the total, 22 (15.71%) libraries carried out 23 (1.62%) gami ﬁcation services for treasure
+hunting. Readers searched for treasures (such as books and cards) with clues. The amount of
+Table 1.
+Functions of
+gamiﬁcation services
+in university libraries
+Functions
+No. of libraries
+(N = 140)
+Share (%)
+No. of gamification services
+(N = 1,424)
+Share (%)
+Popularization of scientiﬁc and cultural knowledge 124 (88.57) 387 (27.18)
+Information literacy education 123 (87.86) 351 (24.65)
+Reading promotion 119 (85) 303 (21.28)
+Library service promotion 103 (73.57) 302 (21.21)
+Library entrance education 45 (32.14) 49 (3.44)
+Other functions 26 (18.57) 32 (2.25)
+Source: Table by authors
+DLP
+39,3
+330
+
+treasure obtained and the time spent searching for treasure is the ﬁnal evaluation basis. A
+total of 37 (26.43%) libraries provided 47 (3.3%) other forms of gami ﬁcation services, such
+as the combination of square elimination games and word memorization, readers can click
+on the English word and the corresponding Chinese interpretation in different squares,
+when they choose correctly, they can eliminate a pair of words.
+In a word, question-and-answer and points contests are the mainstream forms of
+gamiﬁcation services in Chinese university libraries. In addition, most gamiﬁcation services
+were carried out online, which was a major feature of their forms on the other hand.
+According to statistics, 140 (100%) libraries conducted 1,322 (92.84%) gamiﬁcation services
+online, and 43 (30.71%) libraries held 57 (4%) gami ﬁcation services of ﬂine. In total, 36
+(25.71%) libraries provided 45 (3.16%) gamiﬁcation services through both online and ofﬂine
+platforms.
+4.3 Game elements
+The techniques and resources used in digital games have elements capable of motivating the
+user, holding his interest and challenging him to solve problems ( De Sousa Borges et al. ,
+2014). In gamiﬁcation approaches, these elements are not the center of the system but have
+the purpose of motivating users to use it ( Raymer, 2011 ). The gami ﬁcation services of
+university libraries mainly applied nine game elements, which are points, leaderboard,
+status, sharing, interaction, badges, team, prop and role, as shown inTable 3.
+The results reveal that point, leaderboard and status are the three most frequently used
+game elements in these university libraries. In total, 138 (98.57%) libraries used point
+Table 3.
+Game elements of
+gamiﬁcation services
+in university libraries
+Elements
+No. of libraries (N = 140)
+Share (%)
+No. of gamification services (N = 1,424)
+Share (%)
+Points 138 (98.57) 975 (68.47)
+Leaderboard 138 (98.57) 954 (66.99)
+Status 127 (90.71) 590 (41.43)
+Sharing 102 (72.86) 171 (12.01)
+Interaction 97 (69.29) 150 (10.53)
+Badges 71 (50.71) 96 (6.74)
+Team 57 (40.71) 79 (5.55)
+Prop 18 (12.86) 18 (1.26)
+Character 12 (8.57) 12 (0.84)
+Source: Table by authors
+Table 2.
+Forms of
+gamiﬁcation services
+in university libraries
+Forms
+No. of libraries (N = 140)
+Share (%)
+No. of gamification services (N = 1,424)
+Share (%)
+Question and answer 137 (97.86) 952 (66.85)
+Points contest 128 (91.43) 369 (25.91)
+Passing the game level 30 (21.43) 33 (2.32)
+Treasure hunting 22 (15.71) 23 (1.62)
+Other forms 37 (26.43) 47 (3.3)
+Source: Table by authors
+Investigating
+gamiﬁcation
+services
+331
+
+element in 975 (68.47%) gamiﬁcation services, giving immediate feedback to users for their
+actions to understand the correlation between effort and reward ( T/C19oth and T/C19ovölgyi, 2016).
+A total of 138 (98.57%) libraries used the leaderboard element in 954 (66.99%) gami ﬁed
+services to show students’ ranking and their points (Roosta et al., 2016). It is a valuable tool
+to create competition feeling among students (Glover, 2013). This element is using the basic
+idea, which is that people want to be the best, and to be on the top of the leaderboard ( T/C19oth
+and T/C19ovölgyi, 2016). Of total, 127 (90.71%) libraries used status elements in 590 (41.43%)
+gamiﬁed services, de ﬁning a user ’s hierarchal status within a world. It is usually a good
+indicator to represent how much time they have committed to the game (e.g. they are a high-
+level warrior). Status can also be important in allowing users to enter various parts of a level
+or engage in certain challenges ( Ferro, 2021 ). In general, the higher the status, the more
+beneﬁts and rewards will the user receive.
+In addition, university libraries also attached importance to the use of social elements. In
+total, 102 (72.86%) libraries used sharing elements in 171 (12.01%) gamiﬁed services, which
+is both a channel for users to express their feelings and a way to promote gami ﬁcation
+services. In gami ﬁcation services, readers can earn points or other rewards for completing
+sharing tasks. In total, 97 (69.29%) libraries used interaction elements in 150 (10.53%)
+gamiﬁcation services. Interaction is the process in which messages are exchanged between
+members. These messages may carry task-oriented or socio-emotional-oriented content
+(Kreijns et al. , 2013 ). In total, 57 (40.71%) libraries used team elements in 79 (5.55%)
+gamiﬁcation services, and readers’ loyalty can be enhanced by participation in teams. Team
+members usually have a mutual goal to pursue, such as achieving victory in the competition
+(Liao et al.,2 0 2 1).
+Moreover, some gami ﬁcation services incorporated badges, props and characters to
+enhance user engagement and the fun of gami ﬁcation itself. A total of 71 (50.71%) libraries
+used badges of 96 (6.74%) gamiﬁed services, which are visual representations or icons that a
+user can obtain for doing an action(s) and/or completing objectives (Ferro, 2021). In total, 18
+(12.86%) libraries applied prop of 18 (1.26%) gami ﬁcation services. In the virtual context of
+online gamiﬁcation services, props can enhance the user’s ability in a certain aspect (such as
+speed and defense ability) or give them new skills. A total of 12 (8.57%) libraries used
+character elements in 12 (0.84%) gami ﬁcation services. Character is a representation of
+ourselves that is part of the game itself ( Zufri et al. , 2016 ), and users can choose their
+characters, skins and weapons (suited for the environment or problem to solve) – can be
+collected using coins/real money – increases engagement and enjoyment in playing ( Razali
+et al.,2 0 2 2).
+In short, university libraries frequently used game elements that contribute to a sense of
+competition and cooperation among users, such as points, leaderboard and interaction, while
+rarely applied game elements such as props and characters, which have a more complex
+design process.
+4.4 Game mechanisms
+Game mechanisms are methods invoked by agents within the game world, delimited or
+constrained by rules (Sicart, 2008). Game mechanisms are divided into three types, namely,
+behavioral, feedback and progress, which are called “game dynamics.” [6] Among them, the
+behavioral type of game mechanics (i.e. the behavioral game dynamics) solely focuses on
+human behavior and the human psyche and involves sharing, interaction, team and character.
+In total, 119 (85%) libraries used behavioral game mechanics in 298 (20.93%) gami ﬁcation
+services. The feedback type of game mechanics (i.e. the feedback game dynamics) are
+designed to complete the feedback loops in game mechanics, including prizes, cash, coupon,
+DLP
+39,3
+332
+
+beneﬁt and credit. In total, 137 (97.86%) libraries adopted the feedback type of game
+mechanics in 1,288 (90.45%) gamiﬁcation services. The progress type of game mechanics (i.e.
+the progress game dynamics) is used to structure and stretch the accumulation of meaningful
+skills, including points, leaderboard, status, badges and prop. In total, 140 (100%) libraries
+used the progress type of game mechanics in 1,405 (98.67%) gamiﬁcation services.
+In conclusion, the gami ﬁcation services of university libraries paid more attention to
+feedback type and progress type game mechanisms than behavioral type game mechanisms.
+5. Discussion
+The results show that the popularization of scienti ﬁc and cultural knowledge, information
+literacy education, reading promotion and library service promotion were the main
+functions of gami ﬁcation services in the university libraries. Question-and-answer and
+points contests were the mainstream forms of gami ﬁcation services in university libraries.
+Meanwhile, the vast majority of gami ﬁed services used points, leaderboards and status
+elements, as well as feedback and progress game mechanisms. These indicate that
+university libraries pay more and more attention to the use of gami ﬁcation services to
+realize their functions and use game elements and game mechanisms to enhance readers ’
+participation and enthusiasm. However, it can also be seen from the research results that
+other forms of gami ﬁcation services, except question-and-answer and points contests,
+accounted for a small proportion. Game elements and game mechanisms were often simply
+designed, and they emphasize competition and feedback rather than paying attention to
+users’ behavior characteristics. As a result, gami ﬁcation services could not fully meet the
+needs of users. They were utilitarian but not interesting, and the participation and
+enthusiasm of readers were not so high. Because of this, this study suggests that university
+libraries optimize gamiﬁcation services from the following three aspects.
+5.1 Gamiﬁcation services should be both functional and interesting
+At present, the gami ﬁcation services of university libraries focus on the realization of
+reading promotion, information literacy education and other functions but ignore the
+interest in gamiﬁcation services, which is shown in the few gami ﬁcation services for leisure
+and entertainment, the utility of gami ﬁcation service is strong and the process is boring.
+Studies have shown that a sense of engagement can only be achieved when the user is
+completely immersed in a challenging and interesting task and falls into a ﬂow state, which
+can be deﬁned as a feeling of happiness and inspiration associated with playing a game that
+prevents the user from getting bored ( Patricio et al. ,2 0 2 2). Therefore, libraries need to
+stimulate users’ curiosity about the gami ﬁcation service itself and improve users ’ gaming
+experience. At the same time, the library should also pay attention to the effect of
+gamiﬁcation services, and bring substantial bene ﬁts to users. For example, for the library,
+gamiﬁcation services realize the popularization of scientiﬁc and cultural knowledge, library
+entrance education, information literacy education and other functions. For readers,
+gamiﬁcation services allow them to broaden their horizons, understand library resources,
+enhance information retrieval skills and so on.
+5.2 Gamiﬁcation design should attach importance to user –system interaction
+Interaction is an important aspect of gamiﬁcation design. It includes not only the interaction
+between the user individual and the game system but also the interaction between multiple users.
+At present, gamiﬁcation services developed by university libraries encourage users to complete
+similar tasks independently and use game elements such as points and leaderboard to motivate
+users, such as points contest gamiﬁcation services or guide multiple users to form a team and
+Investigating
+gamiﬁcation
+services
+333
+
+stimulate users’ deep participation through user interaction, such as treasure hunting
+gamiﬁcation services. However, the current gamiﬁcation services still pay insufﬁcient attention to
+the characteristics and motivation of user–system interaction, which is manifested in the fact that
+gamiﬁcation services mainly stimulate the extrinsic motivation of users’ interaction with the
+system through prizes and cash, and pay less attention to the intrinsic motivation of users. Self-
+determination theory (SDT) posits intrinsic motivation is supported by activities that fulﬁll three
+psychological needs: competence (feeling capable of doing something), autonomy (feeling free to
+choose how to do something) and relatedness (feeling connected with other people). SDT
+researchers have demonstrated the fulﬁllment of these three psychological needs can explain why
+players enjoy games so much (Rigby and Ryan, 2011). For example, completing quests or beating
+ad i fﬁcult boss in a game makes the player feel competent. Being able to choose different paths or
+create different things makes the player feel autonomous. Finally, playing with other people (in
+cooperation or competition) makes the player feel related ( Tondello, 2016). In addition, it is
+important to optimize the user–system interaction in gamiﬁed services from the perspective of
+the narrative. Through narrative interaction and storytelling, users can enjoy an immersive
+experience.
+5.3 Game systems should be designed to match the actual goals
+The design elements and mechanisms of libraries ’ game systems should match the actual
+goals, on the one hand, to meet the needs of users, and on the other hand, to adapt to the
+technical environment ( Liu et al. ,2 0 1 7). At present, most university libraries encourage
+users to participate in gami ﬁed services through the elements of prizes, points, badges and
+so on. However, they pay less attention to the psychological differences or behavioral
+differences of users, which leads to the situation that gamiﬁed services are boring and users
+are perfunctory. Previous studies have shown that game players have obvious personalized
+preferences (Bartle, 1996; Yee, 2006). Embedding game dynamics and mechanics that appeal
+to the target group and providing the type of rewards that are attractive to the majority of
+them would signi ﬁcantly improve the attraction of gami ﬁcation. For example, medical
+students are known to be highly competitive but have little spare time. Gami ﬁcation for
+such medical students will be successful if it is designed to have the element of competition
+and can be played during a short break (Kim, 2015a). At the same time, tailored gamiﬁcation
+has become a trend that considers various techniques (e.g. user modeling, adaptation, etc.) to
+provide users with personalized experiences that are in correspondence with their personal
+preferences ( Klock et al. , 2020 ). In addition, the design of game elements and game
+mechanics is closely related to the development of information technology. Gami ﬁcation
+design should have the appropriate technical infrastructure, such as a treasure hunt based
+on mobile terminals, an interactive experience based on virtual reality technology and so on.
+6. Conclusion
+In the construction of university libraries ’ services, gami ﬁcation has been increasingly
+adopted, but not all gami ﬁcation services have reached the expected goals. Gami ﬁcation
+services are not merely embedded with game elements such as points, leaderboards and
+badges but also need to match the library ’s conditions and service functions. In order to
+describe the current situation of gami ﬁcation services of university libraries in China, this
+study analyzed 147 university libraries gamiﬁcation services. The statistical results showed
+that the vast majority of Chinese university libraries make use of gami ﬁcation services to
+realize the functions of scientiﬁc and cultural knowledge popularization, information literacy
+education, reading promotion, library service promotion, library entrance education and so on.
+The main forms of gami ﬁcation services included question and answer, points contest,
+DLP
+39,3
+334
+
+passing the game level and treasure hunting, and these gami ﬁcation services were mainly
+carried out online. In addition, this study summarized nine types of game elements, such as
+points and leaderboards, and three types of game mechanics, namely, behavioral, feedback
+and progress. Based on this, this paper proposed to optimize library ’sg a m iﬁcation services
+from three aspects: making gamiﬁcation services interesting and useful, attaching importance
+to user–system interaction and matching game system design with the actual goal, to provide
+a reference for the construction of gamiﬁcation services of university libraries.
+Due to the in ﬂuence of factors such as scale, collection resources and funds, other
+university libraries in the world may have similar or different aspects in gami ﬁcation
+service construction. This study merely analyzed the functions, forms, game elements and
+mechanisms of gami ﬁcation services as a whole, without an in-depth discussion of the
+underlying motivations behind these phenomena. Therefore, future research can compare
+and analyze the gami ﬁcation services of university libraries in different countries, and
+further explore the characteristics of gamiﬁcation services of university libraries.
+Notes
+1. https://libwebspace.library.cmu.edu/libraries-and-collections/Libraries/etc/
+2. www.lib.whu.edu.cn/webﬁle/category/New_game/423.html
+3. www.lib.pku.edu.cn/portal/cn/fw/yixiaoshijiangzuo/xinxisuyangyouxi
+4. https://mp.weixin.qq.com/s/AERvrD-lBoK4nej4H6Z1aw
+5. www.moe.gov.cn/srcsite/A22/s7065/202202/t20220211_598710.html
+6. http://badgeville.com/wiki/Game_Mechanics/Types
+References
+Anne, B. (2012), “Demystifying the library with game-based mobile learning ”, ACRL TechConnect,
+available at: http://acrl.ala.org/techconnect/?p=1418(accessed 10 February 2023).
+Bartle, R. (1996), “Hearts, clubs, diamonds, spades: players who suit MUDs”, Journal of MUD Research,
+Vol. 1 No. 1, p. 19.
+Battles, J., Glenn, V. and Shedd, L. (2011),“Rethinking the library game: creating an alternate reality with social
+media”, Journal of Web Librarianship, Vol. 5 No. 2, pp. 114-131, doi:10.1080/19322909.2011.569922.
+Capdarest-Arest, N., Opuda, E. and Stark, R.K. (2019), “Game on!’ teaching gamiﬁcation principles for
+library instruction to health sciences information professionals using interactive, low-tech
+activities and design-thinking modalities”, Journal of the Medical Library Association , Vol. 107
+No. 4, doi: 10.5195/jmla.2019.636.
+Colasanti, N., Fiori, V. and Frondizi, R. (2020),“Promoting knowledge circulation in public libraries: the role
+of gamiﬁcation”, Library Management, Vol. 41 Nos 8/9, pp. 669-676, doi:10.1108/lm-04-2020-0064.
+David, R. (2013),“How badges really work in higher education”, Campus Technology, available at:http://
+campustechnology.com/Articles/2013/06/20/How-Badges-Really-Work-in-Higher-Education.aspx
+(accessed 10 February 2023).
+De Sousa Borges, S., Durelli, V.H.S., Reis, H.M. and Isotani, S. (2014), “A systematic mapping on
+gamiﬁcation applied to education”, Proceedings of the 29th Annual ACM Symposium on Applied
+Computing – SAC ‘14, pp. 216-222, doi: 10.1145/2554850.2554956.
+Deterding, S., Dixon, D., Khaled, R. and Nacke, L. (2011), “From game design elements to gamefulness:
+deﬁning ‘gamiﬁcation”, Proceedings of the 15th international academic MindTrek conference:
+Envisioning future media environments, pp. 9-15.
+Investigating
+gamiﬁcation
+services
+335
+
+Felker, K. and Phetteplace, E. (2014), “Gamiﬁcation in libraries: the state of the art”, Reference and User
+Services Quarterly, Vol. 54 No. 2, pp. 19-23.
+Ferro, L.S. (2021), “The game element and mechanic (GEM) framework: a structural approach for
+implementing game elements and mechanics into game experiences”, Entertainment Computing,
+Vol. 36, p. 100375, doi:10.1016/j.entcom.2020.100375.
+Fitz-Walter, Z., Tjondronegoro, D. and Wyeth, P. (2011), “Orientation passport: using gami ﬁcation to
+engage university students ”, Proceedings of the 23rd Australian computer-human Interaction
+Conference. pp. 122-125.
+Folmar, D. (2015), “Game it up!: using gamiﬁcation to incentivize your library”, Vol. 7.
+Game Publishing Committee (GPC) of China (2021), “Game industry research institute of China (2022)”,
+available at: www.cgigc.com.cn/details.html?id=08da81c5-2a72-479d-8d26-30520876480f&tp=
+report (accessed 11 February 2023).
+Glover, I. (2013),“Play as you learn: gamiﬁcation as a technique for motivating learners”, Edmediaþ Innovate
+Learning, Association for the Advancement of Computing in Education (AACE), pp. 1999-2008.
+Hamari, J. and Koivisto, J. (2015), “Why do people use gami ﬁcation services?”, International Journal of
+Information Management, Vol. 35 No. 4, pp. 419-431, doi:10.1016/j.ijinfomgt.2015.04.006.
+Jami, S. (2014), “Gamiﬁcation of summer reading ”, available at: http://yalsa.ala.org/blog/2014/07/02/
+gamiﬁcation-of-summer-reading(accessed 11 February 2023).
+Kim, B. (2015a),“Designing gamiﬁcation in the right way”, Library Technology Reports, Vol. 51 No. 2, pp. 29-35.
+Kim, B. (2015b),“Gamiﬁcation in education and libraries”, Library Technology Reports, Vol. 51 No. 2, pp. 20-28.
+Klock, A., Gasparini, I., Pimenta, M.S. and Hamari, J.C.T. (2020), “Tailored gamiﬁcation: a review of
+literature”, International Journal of Human-Computer Studies, Vol. 144, p. 102495, doi: 10.1016/j.
+ijhcs.2020.102495.
+Kreijns, K., Kirschner, P.A. and Vermeulen, M. (2013),“Social aspects of CSCL environments: a research
+framework”, Educational Psychologist, Vol. 48 No. 4, pp. 229-242, doi:10.1080/00461520.2012.750225.
+Laubersheimer, J., Ryan, D. and Champaign, J. (2016), “InfoSkills2Go: using badges and gamiﬁcation to
+teach information literacy skills and concepts to college-bound high school students”, Journal of
+Library Administration, Vol. 56 No. 8, pp. 924-938, doi:10.1080/01930826.2015.1123588.
+Liao, G.Y., Cheng, T.C.E., Shiau, W.L. and Teng, C.I. (2021),“Impact of online gamers’ conscientiousness
+on team function engagement and loyalty ”, Decision Support Systems, Vol. 142, p. 113468, doi:
+10.1016/j.dss.2020.113468.
+Liu, D., Santhanam, R. and Webster, J. (2017),“Toward meaningful engagement: a framework for design
+and research of gamiﬁed information systems”, MIS Quarterly, Vol. 41 No. 4, pp. 1011-1034, doi:
+10.25300/misq/2017/41.4.01.
+Nicholson, S. (2009), “Go back to start: gathering baseline data about gaming in libraries ”, Library
+Review, Vol. 58 No. 3, pp. 203-214, doi:10.1108/00242530910942054.
+Nicole, P. (2013), “Taking a trek with SCVNGR: developing asynchronous, mobile orientations and
+instruction for campus ”, ACRL TechConnect, available at: http://acrl.ala.org/techconnect/?p=
+3342 (accessed 12 February 2023).
+O’H a n l o n ,N . ,D i a z ,K .a n dR o e c k e r ,F .( 2 0 0 9 ) ,“A game-based multimedia approach to library orientation”.
+Patil, S.K. and Pradhan, P. (2014),“Library promotion practices and marketing of library services: a role
+of library professionals ”, Procedia – Social and Behavioral Sciences , Vol. 133, pp. 249-254, doi:
+10.1016/j.sbspro.2014.04.191.
+Patricio, R., Moreira, A.C. and Zurlo, F. (2022), “Gamiﬁcation in innovation teams ”, International
+Journal of Innovation Studies, Vol. 6 No. 3, doi: 10.1016/j.ijis.2022.05.003.
+Raymer, R. (2011), “Gamiﬁcation: using game mechanics to enhance eLearning ”, ELearn Magazine,
+Vol. 2011 No. 9, available at: http://elearnmag.acm.org/featured.cfm?aid=2031772 (accessed
+9 March 2022).
+DLP
+39,3
+336
+
+Razali, N.E.M., Ramli, R.Z., Mohamed, H., Mat Zin, N.A., Rosdi, F. and Mat Diah, N. (2022), “Identifying
+and validating game design elements in serious game guideline for climate change ”, Heliyon,
+Vol. 8 No. 1, p. e08773, doi:10.1016/j.heliyon.2022.e08773.
+Rigby, S. and Ryan, R.M. (2011), “Glued to games: how video games draw us in and hold us
+spellbound”, Choice Reviews Online, Vol. 49 No. 1, pp. 49-99, doi:10.5860/choice.49-0099.
+Roosta, F., Taghiyareh, F. and Mosharraf, M. (2016), “Personalization of gami ﬁcation-elements in an
+e-learning environment based on learners ’ motivation”, 2016 8th International Symposium on
+Telecommunications (IST),d o i :10.1109/istel.2016.7881899.
+Ruwette, M.L., Van Schooten, E.J. and De Glopper, C.M. (2020),“Teachers’ reading promotion activities:
+variation, structure and correlates”, L1 Educational Studies in Language and Literature, Vol. 20,
+pp. 1-27, doi: 10.17239/l1esll-2020.20.01.09.
+Shao, M. (2021), “Discuss the assistance of university libraries to ﬁrst-class undergraduate education
+and talent training from the perspective of resource construction”, Library Work in Colleges and
+Universities, Vol. 41 No. 1, pp. 1-47.
+Sicart, M. (2008), “Deﬁning game mechanics”, Game Studies, Vol. 8 No. 2, pp. 1-14.
+Stimpson, J.D. (2009), “Public libraries in second life ”, Library Technology Reports , Vol. 45 No. 2,
+pp. 13-20.
+Tondello, G.F. (2016), “An introduction to gami ﬁcation in human-computer interaction ”, XRDS:
+Crossroads, the ACM Magazine for Students, Vol. 23 No. 1, pp. 15-17, doi:10.1145/2983457.
+T/C19oth, Á. and T /C19ovölgyi, S. (2016), “The introduction of gami ﬁcation: a review paper about the applied
+gamiﬁcation in the smartphone applications ”, 2016 7th IEEE International Conference on
+Cognitive Infocommunications (CogInfoCom),d o i :10.1109/coginfocom.2016.7804551.
+Walsh, A. (2014), “The potential for using gami ﬁcation in academic libraries in order to increase
+student engagement and achievement ”, Nordic Journal of Information Literacy in Higher
+Education, Vol. 6 No. 1, pp. 39-51, doi:10.15845/noril.v6i1.214.
+Wu, A., Wang, S. and Zhang, C. (2021), “Research on the think tank service of ‘double First-Class’
+construction university libraries”, Journal of Modern Information, Vol. 41 No. 1, pp. 94-100.
+Yee, N. (2006), “Motivations for play in online games ”, CyberPsychology and Behavior , Vol. 9 No. 6,
+pp. 772-775, doi: 10.1089/cpb.2006.9.772.
+Zufri, T., Hilman, D. and Pratama, W. (2016),“Character design as bridging tools of ideological message
+in game”, IEEE Xplore, doi: 10.1109/ICGGAG.2016.8052646.
+About the authors
+Lei Zhou is a graduate student at the School of Journalism and Communication, at Anhui University,
+Anhui, China. Her research interests are digital libraries and new media publishing. Lei Zhou is the
+corresponding author and can be contacted at: zl156689@foxmail.com
+Yanni Yang is an Associate Professor at the School of Literature and Media, China Three Gorges
+University, Hubei, China. She received PhD degree from Wuhan University in China. Her research
+interest is digital library services.
+For instructions on how to order reprints of this article, please visit our website:
+www.emeraldgrouppublishing.com/licensing/reprints.htm
+Or contact us for further details: permissions@emeraldinsight.com
+Investigating
+gamiﬁcation
+services
+337
+
+Reproduced with permission of copyright owner. Further
+reproduction prohibited without permission.

@@ -1,0 +1,358 @@
+Bioterrorism at UF: Exploring and Developing a 
+Library Instruction Game for New Students 
+Sara Russell Gonzalez, Valrie Davis, Chelsea Dinsmore, Cynthia Frey, Carrie 
+Newsom, Laurie Taylor 
+Introduction 
+Educational computer games emerged out of the larger class of educational entertainment 
+materials, also known as edutainment, and were soon dubbed edugames. Because of the many 
+problems with edutainment and edugames, the most recent movement has rebranded itself under 
+the classification of “serious games”! Serious games seek to model complex situations and then 
+test players’ ability to reason through the simulated process. Simulations have been used for 
+military, medical, and emergency training, testing, therapeutic treatment of anxiety, and legal 
+scenarios, many of which have been expanded into serious games to allow users a greater deal 
+of interaction with each of the component variables underlying the simulated systems.’ Serious 
+games, like simulations, facilitate active learning of complex and contextualized information 
+by requiring users to both process and apply their new knowledge. Ian Bogost has argued that 
+videogames enact a “procedural rhetoric,” meaning that games present their content within and 
+through a system with its internal rules and options for use.’ Serious games take advantage of 
+gaming's ability to create simulations that allow users to learn, test, and refine their actions within 
+certain parameters. Mainstream videogames construct fictive worlds for players to explore in 
+the same manner, but their emphasis is on the entertainment value of the fictive game worlds 
+rather than teaching or training, which serious games emphasize. Serious games thus present 
+a shift in emphasis but not in the method for the creation and application of the game world. 
+Because popular and serious games are parallel in terms of their underlying logic, methods for 
+popular game design are also applicable for serious game development. 
+As exploratory research spaces, libraries have experimented with using various non-electronic 
+games like word puzzles based on clues found in the stacks and scavenger hunts designed to teach 
+164 
+
+
+Bioterrorism at UF 165 
+library technologies through the hunt for information. The University of Florida regularly holds 
+library learning scavenger hunts based on themes like pirates and crime. In more recent years, 
+libraries have expanded into board games and electronic games in order to interest patrons and 
+to present the many complicated and interrelated technologies available.‘ 
+Motivation 
+A conversation between two University of Florida librarians who both enjoy playing a wide 
+variety of games provided the impetus for developing Bioactive, a library game designed to teach 
+research skills to undergraduate students. Both librarians recognized the importance of library 
+instruction and were frustrated over the lack of student interest during instruction sessions. Ad- 
+ditionally, one class period designated for library instruction was never enough time to cover the 
+technical issues associated with accessing the library, much less more advanced research topics. 
+A new instructional strategy to teach basic technical skills in an interactive environment that 
+allowed students to learn on their own time was needed. 
+The “game team” developed gradually as different people expressed an interest in the project. 
+Team members work in all areas of the library, some with more experience in instruction, others 
+in reference, and others as teachers bringing students to library instruction classes. Electronic 
+gaming background is similarly varied, with some playing games only intermittently since 
+childhood and others regular gamers. The common tie between members is a feeling that an 
+educational game might be a possible instructional solution given the growing student interest 
+in games and a turn towards interactivity in library instruction. 
+Information Gathering: Impressions of Other Games and Interviews 
+Prior to game development, we undertook an information gathering process that included an 
+examination of serious games currently available and interviews with academic institutions who 
+were designing their own library games. This research revealed many common obstructions in 
+game production, introduced us to the various styles of games we could create, and gave recom- 
+mendations on how best to approach our game design. 
+It was important to explore the serious games currently available, since our previous 
+gaming experiences were with entertainment-based games containing complex graphics and 
+systems. Below is a list of games that were either a strong influence on the development of 
+
+
+166 Gaming in Academic Libraries 
+Bioactive, in their approach to game play, or demonstrate what we envision for future versions 
+of Bioactive. 
+ECON201: Principles of Microeconomics was presented at an Educause Learning Initia- 
+tive by Jeffrey Sarbaum, Assistant Professor at the University of North Carolina at Greensboro. 
+The game, which is being offered as an economics course by the University, is full of small 
+puzzles that teach the player the theories of microeconomics. ECON201 was created using 
+Flash, a possible solution for keeping game creation in-house, and was a collaborative effort of 
+storywriters, faculty, artists, designers, and coders from various University departments.’ This 
+game dissects the various learning objectives and separates them into different games within 
+the larger game system. 
+A group at Arizona State University, mainly librarians, began to investigate the viability of 
+providing virtual library instruction. The team determined that educational gaming had the 
+most potential for delivering virtual library instruction and in the spring of 2006, they created 
+Quarantined: Axl Wise and the Information Outbreak. Quarantined is a first-person adventure 
+game in which players are given the task of virtually utilizing library resources to conduct re- 
+search that will enable them to save the world from a deadly viral outbreak. 
+University of Michigan’s School of Information released a game, The Defense of Hidgeon: 
+The Plague Years, designed to teach information literacy to new undergraduates.’ The Defense 
+of Hidgeon was created to address what the team perceived as a problem with lack of context 
+for research in online environments. It instructs undergraduates in the steps for conducting 
+research utilizing a general to specific research model. The team calls The Defense of Hidgeon a 
+board game for the Web and coined the term storygame to describe the game. 
+Two years prior to our interview, American University began planning a game to teach 
+upper-level criminal justice students how to use JSTOR, Bureau of Justice Statistics, and Lex- 
+isNexis. This game was targeted to one department which led to collaborative work between the 
+library, game developers, faculty within that department, and the curriculum committee. Due 
+to many concerns, American University librarians decided to “get out of the game business” 
+and instead create Adobe Captivate tutorials for instructional needs. Their concerns included: 
+lack of an in-house programmer and an already over-taxed systems department, revision of the 
+curriculum of their focus department; difficulty of including tutorials within the game, alternate 
+technology was available for developing interactive library instruction (e.g. many populated 
+
+
+Bioterrorism at UF 167 
+classrooms already used Clicker technology), and lack of resources due to the decision to avoid 
+grant writing. 
+George Washington University (GW) developed a Massive Multiplayer Online Role-Play- 
+ing Game (MMORPG) similar in design to the popular online role-playing game Everquest. 
+The development of their “muckraking” game involved three librarians and one staff member. 
+They hired a programmer, a PhD student in their Computer Science department, who was 
+interested in “serious” games and paid for artwork. One member felt strongly that tutorials no 
+longer suffice, as there is never one right answer to library research.’ The GW librarians wanted 
+to ensure the game allowed exploratory learning and would be played a few days before the first 
+library instruction. Two constraints in developing their graphic-heavy MMORPG were people 
+and money. The three librarians developed the dialogue, the design, the tasks, and the plot. 
+The single programmer created the game in Flash 8, but work halted as programmers left the 
+project. At the time of the interview, the game cost was up to $15,000. Although it was close 
+to being finished, it was not functioning at the time of the interview. 
+These case examples underscored the importance of administrative support, including re- 
+lease time for game development and funds to hire a programmer, and limiting the scope of the 
+project to our skill level: We were not prepared to begin a project that required a majority of our 
+time due to already tight staffing and the abundance of responsibilities of the team members. 
+We also could not take on a project requiring excessive financial support given the state of our 
+University’s budget. Our solution was to explore game options that would not require funding, 
+excessive time or hiring a programmer. 
+Choice of Game Development Software 
+There is a tremendous amount of commercial and non-commercial game development software 
+available online. Unfortunately, mainstream commercial game design is too expensive and re- 
+source intensive for most educational projects.’ Aside from price, there were a number of other 
+constraints we needed to take into consideration while searching for a development platform. 
+Mainly, we needed an open source and freely available game development platform that pro- 
+duced a game which could run on any operating system. The development system also needed 
+to be well-documented, with ample support for new users since most of the group are novice 
+programmers. The software could not require expensive add-ons to produce a quality game, and 
+
+
+168 Gaming in Academic Libraries 
+the game would ideally be playable via a Web browser and independent of operating system. 
+If this game was assigned by a teacher or recommended to an incoming group of students, we 
+wanted it to be available to as many students using their own computers as possible. 
+The students’ perception of the game was another factor in deciding upon a software pack- 
+age. Due to complex 3-D games that are created for popular gaming systems, expectations for 
+graphic quality and game effects are high. It is not possible for a group of new programmers 
+to equal such games and we needed to be realistic about the style of game that was achievable. 
+We wanted to develop a game that was enjoyable for the students but did not highlight its 
+deficiencies. 
+The game development system we converged upon is interactive fiction (IF). IF is char- 
+acterized by a predominantly text-based game where the player, acting as the main character, 
+navigates through a world using textual commands to explore regions and solve puzzles. The 
+history of IF extends back to the late 1970’s with the first games of Adventure and Zork developed 
+for mainframe computers.'” While IF games are no longer viewed as commercially marketable, 
+there is a strong Internet community devoted to the continued play and development of old 
+and new IF games. Interactive fiction has a comparatively simple development process and has 
+been used extensively for various educational projects.'' Interactive fiction games can also eas- 
+ily be played through a Web browser. Unlike the original IF games, you can now incorporate 
+images into the game but support for video and sound remains limited. 
+Recently, a new system for creating interactive fiction, Inform 7, reinvented the way these 
+games are programmed. In keeping with the nature of text games, Inform 7 uses natural language 
+in English to describe the game world, actions, in-world objects, and rules.'? While there is a 
+strict set of rules underlying the programming environment, the game code is very understand- 
+able even for a novice programmer. The software is freely available and runs in both Windows 
+and Mac OSX. Inform 7’s documentation is extensive and includes numerous examples. Addi- 
+tionally, the community support is considerable with an active forum on the rec.arts.int-fiction 
+newsgroup willing to answer basic programming questions and freely contributed extensions 
+to add more functionality. 
+Several of the librarians had played IF many years ago and were familiar with its unique 
+language and game structure. With this background knowledge, it was a logical decision to 
+select Inform 7 as the programming environment for the game. Initially there was concern 
+
+
+Bioterrorism at UF 169 
+about Inform’s minimal support for graphics and the resulting impact upon students’ interest 
+in the game, however we decided to proceed with IF since many students are used to playing 
+retro games on their cell phones and other mobile devices. The entire group downloaded the 
+development software onto their work computers and very quickly created a sample game world. 
+Since the IF game is playable as soon as the world parameters are specified, we could program in 
+our world, comprised of the library and its five floors, even before the game plot was developed. 
+While the basic game world was swiftly programmed, we quickly realized the sheer amounts 
+of description necessary for the world to be believable and decided to limit the play to just the 
+Marston Science Library rather than the entire campus or all the libraries. 
+Learning Objectives 
+We developed the learning objectives for the game in consultation with the ACRL Information 
+Literacy Competency Standards for Higher Education.'* Each objective corresponds to an un- 
+derstanding with an associated set of knowledge and skills. Structuring the learning objectives 
+as understandings ensured we focused on the “big ideas” we wanted students to understand 
+while the knowledge and skills sections provided a way to measure the understandings. For 
+example, one of our objectives was to make sure students understood that the catalog contains 
+materials (books, journals, videos, etc.) that are available electronically or at various libraries 
+on campus. We wanted students to know that call numbers organize materials by subject and 
+indicate the physical placement of materials and to demonstrate how the catalog can lead you 
+to library materials. 
+During programming we found it impossible to have learning stay completely within the 
+game play due to the difficulty of mimicking complex library tools via text and the changes 
+constantly happening within the library research environment (e.g. interface changes, a new 
+catalog, and updated subject guides). We were also concerned students would not recognize 
+skills they learned within the game as applicable to the real world environment of library re- 
+sources. Research using alternative or augmented reality games (ARGs) supported combining 
+the game with external, real world components.'* So we developed the game to take advantage 
+of multiple windows. Students play the game in one window and use actual library resources 
+outside of the game in another window. The answers found are used inside the game to solve 
+the game puzzle. 
+
+
+170 Gaming in Academic Libraries 
+Game Plot 
+A significant challenge for the development team was conceiving a plot that was engaging 
+to the students yet allowed us to incorporate the learning objectives in a believable manner. 
+Brainstorming the background story took several sessions as we discussed numerous potential 
+scenarios that would hopefully pique the students’ interest. From the beginning, the group 
+leaned towards a disaster scenario that involved the UF campus and researchers. We considered 
+various science-related plots because we decided to limit the libraries in the game world to just 
+the Marston Science Library and many of the game team were science librarians. 
+One of the early topics we discussed was bioterrorism, but the group initially shied from 
+it due to the sensitive nature of bioterrorism at a university campus. However, we ultimately 
+decided it would be feasible if we interjected the story with humor and biologically unrealistic 
+ingredients. This plot story was quickly developed with tasks included to meet the learning 
+objectives described above. 
+Three of the four game tasks require the player to utilize library resources outside of the 
+game. Players must open a browser window and search the library catalog, the database Aca- 
+demic Search Premier, and locate a subject guide. Although game play might be smoother if 
+everything was incorporated within a single window, having players jump into library resources 
+prevents the game from quickly becoming obsolete and ensures the player develops expertise 
+with the actual resources. The fourth task requires the player to use.a call number to locate a 
+book within the virtual library. The virtual library is a mirror of the real science library so the 
+player gains a familiarity with the layout and location while learning how to use call numbers. 
+The game ending is triggered when the student solves all four game tasks and is fairly short since 
+the bulk of the game play is spent using the library resources to solve the tasks. 
+Programming 
+All programming for the game took place in the Inform 7 programming environment. The 
+display consists of a split window with one side containing the game code and the other side 
+showing documentation or the compiled game to play. The game files were in a shared folder 
+on the library system, however, each team member interested in programming had to install the 
+programming software on their computer. There is no way to “check out” the game when you 
+are programming, so group members relied on e-mails to communicate that the game file was 
+
+
+Bioterrorism at UF lal 
+in use. Without this communication it would be possible for multiple versions of the game to 
+be developed simultaneously—each programmer wiping out changes made by the others. 
+Initially, two group members expanded the game plot into detailed steps, two began pro- 
+gramming, and one took photographs for the game. The programmers transformed the storyline 
+into a working game that consisted of the basics, but lacked many objects, descriptions and 
+synonyms. After the game was fully playable, much work was necessary to add descriptions and 
+synonyms for all objects in the game. At this point, everyone on the team was encouraged to 
+help with programming and progress was detailed using a shared Google Documents file. 
+Once the game was sufficiently developed for outside players, we presented the project at 
+the UF Libraries’ Journal Club and sent out an e-mail to all library staff requesting volunteer 
+beta testers. Each tester was asked to download the game and send a transcript of the entire 
+game play with an estimate of the time spent and any comments or suggestions. The response 
+was tremendous and it was invaluable to see the game from different perspectives. In addition 
+to library staff, some testers recruited their student workers and children to play, and one group 
+member asked her World of Warcraft guildmates to test the game. Several aspects of game play 
+proved extremely challenging for the testers and will require modification before release to the 
+general UF community. Through the beta-testing process, we found users are willing to use help 
+pages, and that the pages provided seemed thorough enough for inexperienced gamers. 
+Web Site Development 
+We designed the game Web site (http://www.uflib.ufl.edu/games/bioactive) to be a link to the 
+game executable and to provide tutorials and help documentation for the library resources used 
+in the game play. The Web site complements Bioactive's text-based personality through the use 
+of a fixed width font and page layout with minimal graphics. The Web site serves not only for 
+background and promotion of the game, but also as documentation on the project and as a contact 
+point for others interested in learning from our or sharing their game development experience. 
+Promotion and Integration into Classes 
+Many schools may face difficulty promoting or integrating games into classes. However, the 
+University of Florida has several well-established and easily-accessible communication lines and 
+media venues for promotion. A weekly aggregated e-mail newsletter containing announcements 
+
+
+172 Gaming in Academic Libraries 
+from students, staff, and campus organizations, “The Gator Times,” is one of the more guaranteed 
+methods for communicating with students. 7he Alligator, an independent student newspaper 
+on the University of Florida campus, is printed every weekday and widely read by students. The 
+campus and city of Gainesville is served by Zhe Gainesville Sun newspaper. We plan to contact 
+these media outlets to gain UF faculty and student awareness about Bioactive. 
+In addition to promoting the game through standard news avenues, the University of Florida 
+Libraries teach a number of library orientation classes each semester, including first-year writing 
+classes, the first-year orientation class “First Year Florida,” honors research courses, and others. 
+Each of these classes is taught by a librarian and covers searching the literature in a research 
+library. Bioactive was developed for use in these classes, and that use will in turn promote Bioac- 
+tive to the students and instructors. 
+Challenges and Advice in Developing a Game 
+Integrating the skills, experience and work of six team members to successfully create Bioactive 
+was a huge challenge. Each member came into the project with unique skills and gaming experi- 
+ence. Early on, the team subdivided the work into areas, and members volunteered for the tasks 
+based on their interests and skills. The varied abilities and interests of team members worked 
+in our favor because developing the game required a wide range of skills (e.g. programming, 
+writing and design). The range of team member's experience with interactive fiction, from those 
+unfamiliar with the genre to experienced players, provided constructive perspectives in creating 
+the game for players of all experience levels. Although the members worked in the same library, 
+coordination and preventing duplication of work was difficult. We tried shared folders, a group 
+e-mail account, and meetings, but the final solution was to create a shared document in Google 
+Documents that all members could edit and record their progress. 
+Including all possible synonyms and actions a player may try to use when playing the game 
+is a challenge in writing any IF game. Our development group alone could not conceive of the 
+unexpected actions and words players would try to use while playing the game. The beta-testing 
+process was crucial for making us aware of additional actions and responses we need to include 
+in the released version. 
+In today’s graphic and visual world, it is important to choose every word with care in a 
+game that is all text. We needed to capture the player’s attention swiftly and did not want to 
+
+
+Bioterrorism at UF 173 
+overwhelm them with a wall of text. Word choice was also a primary concern when referring to 
+library resources. This is one area in which having a diverse team was not always beneficial, since 
+uniformity of terminology is less confusing for players and is necessary for Inform to function 
+properly. Beta testing proved helpful in identifying some conflicts with terminology. 
+Another issue the team encountered while creating Bioactive was ensuring the results of 
+puzzles were relevant and significant. There was a delicate balance between creating a vibrant 
+game world with idiosyncrasies and humor that engaged the player and a game world that 
+frustrated or distracted players from the learning objectives due to conundrums. 
+Game projects that begin with a defined need and audience are more likely to succeed. 
+Established time allocations and a ready set of beta testers are especially helpful. Additionally, 
+beginning game development after a solid storyline and learning objectives are established 
+speeds the process. In game development, like software development, each significant change 
+adds exponentially to the requirements for time and resources. 
+Future Plans 
+As exhibited by the number of articles and conference presentations about games in libraries, 
+many libraries are interested in using games for library instruction. Unfortunately, most libraries 
+do not have much money or time to invest in game projects. Once the IF version of Bioactive is 
+fully tested, it will be offered to other academic institutions for local customization. The Inform 
+7 development environment is easy to learn, so it is anticipated interested libraries will not have 
+to invest many resources in creating a workable IF game. They will only need to update the 
+pictures and text to reflect their own institution. 
+Though initial beta-testing with library staff is complete, we plan to include play of Bioac- 
+tive as an activity in several library instruction sessions in Fall 2008. This will allow us to collect 
+feedback from students, gauge general interest in the game, and determine its effectiveness as a 
+tool for teaching library searching skills. Assuming positive feedback we will apply for funding 
+to develop a more graphic intensive and complete version of Bioactive, again with the goal of 
+releasing the revised game to other academic institutions. 
+Notes 
+1. Justin Peters. “World of Borecraft: The Trouble with Serious Games,” Slate (June 27, 2007) hetp:// 
+
+
+174 Gaming in Academic Libraries 
+www.slate.com/id/2169019/ (accessed January 2, 2008); Ian Bogost. “Persuasive Games: Why We 
+Need More Boring Games,” Gamasutra (May 21, 2007), http://www.gamasutra.com/view/fea- 
+ture/1417/persuasive_games_why_we.php (accessed January 2, 2008). 
+Richard E. Ferdig, ed. Handbook of Research on Effective Electronic Gaming in Education (Hershey, 
+PA: Information Science Reference, 2008). 
+Ian Bogost. Persuasive Games: the Expressive Power of Videogames (Cambridge, MA: MIT Press, 
+2007). 
+Ameet Doshi. “How Gaming Could Improve Information Literacy,” Computers in Libraries 26, no. 
+5 (2006). , 
+Jeff Sarbaum. “ECON201: Principles of Microeconomics,” University of North Carolina at Greens- 
+boro, http://www.uncg.edu/bae/people/sarbaum/webpage/click_index_file_to_view_content/ (ac- 
+cessed January 2, 2008). 
+Tammy Allgood. “Quarantined: Axl wise and the information outbreak in Arizona State University,” 
+Arizona State University, http://www.west.asu.edu/libcontrib/game/website/ (accessed January 2, 
+2008). \ 
+Karen Markey. “Storygame Project,” University of Michigan, http://www.si.umich.edu/%7Eylime/ 
+storygame.html (accessed January 2, 2008). 
+Ann, P. Ceccarini Brown and C. Eisenhower. “Muckrakers: Engaging Students in the Research Process 
+Through an Online Game,” in 13th National Conference Proceedings (Baltimore, MD: 2007). 
+Edward Castronova. “Arden Slows Down, Takes Breather,” 7erra Nova Blog, http:// terranova.blogs. 
+com/terra_nova/2007/10/arden-slows-dow.html#more (accessed February 1, 2008). 
+. Nick Montfort. Twisty Little Passages: An Approach to Interactive Fiction (Cambridge, MA: MIT Press, 
+2003). 
+milbids 225. 
+. Inform 7: A Design System for Interactive Fiction (2006), hetp://www.inform-fiction.org (accessed 
+January 2, 2008). 
+. Association of College & Research Libraries. “ACRL Information Literacy Competency Standards,” 
+American Library Association, http://www.ala.org/ala/acrl/acrlstandards/ informationliteracycompe- 
+tency.cfm (accessed January 2, 2008). 
+“Developing the Ultimate Urban Adventure Game for Middle School Girls,” in Proceedings of Women 
+in Games (June 10-11, 2005), http://upclose.Irdc.pitt.edu/publications/pdfs/W1IG%20Click2005. 
+doc (accessed January 2, 2008). 

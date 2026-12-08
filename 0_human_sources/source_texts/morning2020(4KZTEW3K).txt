@@ -1,0 +1,559 @@
+5
+team of dedicated student employees to host these game events. A typical
+Game Night includes a variety of tabletop games to check out and play, an
+“arcade” room ﬁlled with various gaming consoles, a student-led group party
+game, a virtual reality room, and plenty of snacks to enjoy.
+ 
+Figure 1.1
+Oxford College students playing Cards Against Humanity at the spring 2018
+Game Night at the Library. Photo credit: June Kwon 18OX.
+The Gaming Program at Oxford College Library
+ 
+We implement something different each time, such as an apocalypse-
+themed escape room, to make each Game Night unique and memorable. We
+have found Game Nights to be a crucial component of developing a gaming
+program in the library. These gaming-fo-cused events market the library as
+student-friendly and encourage students to explore our spaces, socialize and
+
+have fun, and see library staff in a new light.2 Game Nights attract students
+who might otherwise not associate the library with student life on campus,
+gain-ing new student users who develop a positive image of the library.
+The library employs a number of strategies to make each Game Night a
+success. Perhaps most successful is partnering with student organizations to
+promote the event and assist with various activities. These partnerships with
+students increase attendance at library events and give students the
+opportunity to build leadership and event-planning skills. We have an
+established partnership with the student console gaming club, Game Central
+Station, which organizes game tournaments at each Game Night. Mario Kart
+races and Super Smash Bros. tournaments are popular among students,
+especially since these games are available on a variety of Nintendo consoles,
+including the Switch, Wii U, Nintendo 64, and Super Nintendo. The library
+does not circulate console games, but between personal collections owned
+by library staff and students, there are enough consoles and games to support
+the event.
+Our successful collaboration with Game Central Station on the game
+competitions at Game Night resulted in students’ creation of a new club
+focused on playing board games. While some gamers enjoy both console and
+board games, there can be a divide among students who have a preference.
+Thus, a group of Oxford College students formed the new board game club
+called Games, Cards, and Pieces. I serve as the club advisor and view the
+student members as essential partners in the planning process for Game
+Night. The club also keeps the momentum of Game Night going by hosting
+smaller board-game-focused events on select nights throughout the academic
+year. The club uses funding from the Student Government Association to
+supplement the circulating game collection in the library by purchasing extra
+copies of popular games. They communicate with library staff about game
+requests from students and update the student body when the library makes
+new acquisitions. Other academic libraries, such as the Sister Mary Joseph
+Cunningham Library at Georgian Court University, found success
+collaborating with departments such as Student/Campus Life and tapped into
+their knowledge of the campus and student population to determine the ideal
+date, time, and event structure.3
+
+Around the middle of Game Night, we host a game open to all event
+attendees. Social deduction games, such as One Night Ultimate Werewolf
+(“Werewolf”), are ideal games for large groups because they can
+accommodate a high number of players and require minimal materials.
+These games are great for gathering a group of students who other-wise
+might not hang out together, encouraging socialization in the library. Players
+must communicate with one another and use deductive reasoning skills to
+advance and ulti-mately win the game. The library advertises the start time
+and location of the group game and a student employee explains the rules,
+sets up the game, and facilitates gameplay.
+We’ve found an unexpected beneﬁt to offering social deduction games at
+our events. Oxford College has a large international student population,
+primarily from mainland China. The International Student Association,
+aware of the reputation of Game Night and 6 Games and Gamiﬁcation in Academic
+Libraries
+ 
+the robust gaming collection at the library, proposed a series of Werewolf
+tournaments designed to bring domestic and international students together.
+Chinese international students are familiar with the Werewolf game genre
+and often play it together. However, they are not always comfortable playing
+the game in English and branching out from their fellow international
+students. Werewolf and similar social deduction games provide the
+opportunity for students to play a game that is within their comfort zone,
+practice speak-ing in a second language, and socialize with students from
+different cultural backgrounds.
+We try to incorporate a new element to Game Night each semester to
+differentiate each event. In spring 2017, we created an escape room game
+called “Escape from the CDC!” in a library study room. Since Oxford
+College is located outside of Atlanta, where the Center for Disease Control is
+located and the show The Walking Dead was ﬁlmed, we were inspired to
+create an escape room that was zombie apocalypse-themed. The prompt was,
+“You and your friends are trapped in the CDC surrounded by zombies. There
+is a cure to the zombie virus, but it’s locked in a safe and all the members of
+the Zombie Outbreak Response Team are dead. If that weren’t bad enough,
+
+your intrusion triggered a self-destruction bomb set to go off to destroy the
+building! You have 20 minutes to ﬁnd the passcode to unlock the safe which
+contains the antidote, escape from the CDC, and save humanity.” We
+decorated the library study room to look like the abandoned research facility
+for the made-up Zombie Outbreak Response Team at the CDC. Inspired by
+Library Lockdown,4 a program devel-oped at Morton-James Public Library
+in Nebraska City, NE, we used Python to create a simulation of a
+monochrome terminal in a government facility for students to answer ques-
+tions to retrieve the passcode to unlock the safe.* Questions included “In
+which country did the ﬁrst outreach of the zombie virus occur?” and “What
+is the key ingredient in the antidote?” Answers to the questions were
+scattered around the room in various clues such as a map with notes,
+photographs on the wall, journal entries from members of the Zombie
+Outbreak Response Team, and even Morse code transcriptions. Anticipating
+the escape room would be popular, we asked students to sign up in groups of
+ﬁve for a twenty-minute slot at the beginning of Game Night. The slots ﬁlled
+quickly, within the ﬁrst thirty minutes, for a total of twelve groups
+attempting to escape. We timed each group with a twenty-min-ute timer
+projected on a screen overlaid with zombie sounds. The zombie sounds were
+designed to escalate in volume and intensity as time ran out. A talented
+student employee created cute props for student groups to hold to indicate
+whether or not they escaped.
+While students really enjoyed the escape room and we received several
+word-of-mouth requests for more escape room programming in the library, it
+was a considerable amount of work for library staff. Due to time constraints,
+we weren’t able to fully test the game before the event, so there were a few
+snafus with the Python program. These snafus did not detract from the
+student experience but were a major source of stress for library staff during
+the event. If we do another escape room, we would use a premade kit from
+Break-out EDU that used resettable locks instead of a do-it-yourself
+approach.† * The author commissioned a software engineer to create the program “Escape
+from the CDC!” in Python.
+† BreakoutEDU sells escape room games intended for academic settings with a focus on
+fostering teamwork and developing critical thinking skills. Students must complete several
+puzzles in order to open a locked box.
+
+7The Gaming Program at Oxford College Library
+ 
+Figure 1.2
+Oxford College Library student employees enjoying the escape room at the
+spring 2017 Game Night at the Library. Photo credit: Oxford College
+Library.
+In partnership with Oxford College’s Academic Technology department,
+we now offer a virtual reality option for students at Game Night. The
+Academic Technology depart-ment has HTC Vive headsets and a variety of
+virtual reality games. In fall 2018, a tempo-rary virtual reality lab was
+established in the library, solidifying our partnership with the Academic
+Technology department. Students primarily use the virtual reality lab for
+academic purposes, such as embarking on a virtual tour of galleries and
+museums for art history classes. Game Night provides students the chance to
+
+explore virtual reality games intended for leisure. There are several virtual
+reality escape room games, such as Belko VR: An Escape Room Experiment,
+available for purchase on Steam, an online platform for purchasing and
+playing video games, that we plan to offer at future Game Nights. Virtual
+reality is a great addition to Game Night for library staff because Academic
+Technology’s student employees run this station.
+Due to our focus on student outreach and events, Game Night is
+generously funded by the library each semester. We budget enough funds to
+serve a catered spread of foods and snacks to fuel gamers throughout the
+event. Even though our Game Nights are held late on Friday evenings, we
+have found the most success with breakfast foods such as bagels, pastries,
+fruit, and coffee. We also hand out snack packs at the end of the evening 8
+Games and Gamiﬁcation in Academic Libraries
+ 
+as a thank you to students who attended the event. The snack packs usually
+include chips, fruity candy, gummies, chocolate, and a pencil or other useful
+item.
+Food is a critical component of our success. It’s no secret that students
+will ﬂock toward free food on campus. My philosophy is that while food
+may bring students in the door, the fun atmosphere and variety of gaming
+options keep them there. When students discover a fun event on campus,
+they will spread the word with their friends on social media. Successful
+events develop a positive reputation which brings new faces and repeat
+participants at future events. For example, ﬁrst-year students at orientation
+shared their excitement for Game Night, demonstrating that the event is a
+highlight for students attending Oxford College. We’ve received requests to
+offer more Game Nights at the library. However, because this is a “go big or
+go home” type of event, we believe our success derives from considerable
+time and effort from library staff that we simply cannot put in every week or
+even every month. We prefer to partner with student organizations such as
+the board game club to host smaller game events throughout the academic
+year and limit the library-sponsored Game Night to once a semester.
+Best Practices for Success
+
+• Partner with student organizations and other departments on campus
+to promote
+your events.
+• Host gaming events on Friday evenings since students don’t have
+class the next day
+and aren’t in weekend mode yet.
+• Provide food and beverages to get people in the door. • Offer a variety
+of games, including tabletop games and video games, to appeal to
+all gamers.
+• Partner with friendly local game stores (FLGS)* or video game stores
+such as
+GameStop to source consoles and games for the library event.
+ 
+Game Collection
+Oxford College’s location in a suburban town outside of Atlanta means that
+students rely on campus resources for leisure activities. The popularity of
+gaming events in the library resulted in requests for the library to offer a
+gaming collection. Many libraries with circulating game collections focus on
+video games. Our campus has a HotSpot gaming room with various consoles
+and games. The space is managed by Oxford College IT and Academic
+Technology, so the library didn’t want to duplicate efforts by collecting
+video games. Therefore, we decided to focus our collection on tabletop
+games, which can be deﬁned as anything played on a table, i.e., board
+games, dice and card games, and role-playing games. Inspired by student
+interest in games at the library, I worked on a proposal to develop a
+circulating tabletop game collection. I researched academic library game
+collections, reviewed major game resources such as BoardGameGeek, and
+polled
+
+9
+* FLGS, or “friendly local game store,” is commonly used to describe independently owned
+gaming stores that focus on both tabletop and board games.
+The Gaming Program at Oxford College Library
+ 
+students at our spring 2017 Game Night to get input on the games they
+wanted in the collection. Since college libraries prioritize academic
+resources over leisure collections, I wanted to make sure the collection
+proposal featured educational games to support existing and future gaming
+initiatives in the classroom. The library was lucky to have a supportive dean
+who approved the proposal and provided $2,000 for the initial invest-ment in
+the collection. Upon receiving approval to start the collection, our focus
+shifted toward sourcing games.
+After establishing funding for the collection, I curated a list of titles with
+the intent of having something for everyone, from party games like Cards
+Against Humanity to strategic games like Catan to classic games like
+Monopoly. Our collection development policy for the games is essentially
+demand-driven acquisition; we do not have a designated ongoing budget for
+the game collection and we will only purchase new games based on patron
+requests. Since library vendors do not typically sell tabletop games,
+librarians must look elsewhere to purchase games for library collections. We
+do not have a friendly local game store in our area, so we purchased most of
+the games in our collection from Amazon and Cool Stuff Inc. We even
+supported a Kickstarter campaign for an educational game called Dialect that
+interested a faculty member at our college. We received a shout-out in the
+game’s handbook, but I don’t recommend relying on these campaigns for the
+bulk of a library’s game collection. It took nearly a year to receive a print
+copy and games funded by crowd-sourced campaigns may never make it
+into production.
+In addition to purchasing games, many libraries rely on donations to start
+their game collections. We have not accepted any donations to date. Often,
+donated games are older, somewhat worn, incomplete with missing pieces,
+and not ﬁt for circulation in a library game collection. While we have been
+approached with donations, we are focused on curating a “lean and mean”
+
+game collection designed for faculty and students at Oxford College rather
+than letting the collection grow without direction.
+As a new format for our library, the game collection required new
+policies, procedures, and circulation workﬂows.5 We debuted the collection
+in fall 2017 with more than 100 well-rounded titles to suit all gaming needs
+and tastes. We opted to do a manual checkout log where we recorded the
+title, student name and ID number, and due date on a physical log at the
+information desk. We offered a three-day checkout for each game and
+emailed overdue notices to students. This worked well for debuting the
+collection and making it accessible to patrons. After one year of manual
+checkouts, our acquisitions and cataloging coordinator was able to ﬁnally
+catalog the collection. As noted by Slobuski et al., there is a lack of guidance
+in cataloging non-print materials such as games.6 We decided to cata-log the
+collection with brief records to quickly and efﬁciently enter them into Alma,
+our integrated library system. The records are suppressed in the system and
+therefore do not appear in Primo, our discovery tool, because the collection
+is restricted to Oxford College faculty and students. Cataloging the
+collection allows staff to easily check out or return games, rely on automatic
+due dates and overdue notices, and generate circulation statistics for the
+entire collection. We placed barcodes on each game box along with a sticker
+that indicates the item belongs to the library’s game collection and has a
+checkout period of three days. We manage small pieces by putting them in
+plastic bags to prevent materials 10 Games and Gamiﬁcation in Academic Libraries
+ 
+from being lost when loaned and returned. We do not limit the number of
+games a patron can check out. Since our library only charges ﬁnes for course
+reserves and equipment, patrons do not accrue overdue ﬁnes for the
+collection.
+Despite not being discoverable in the catalog, the game collection is quite
+popular, with hundreds of checkouts, surpassing DVDs, graphic novels, and
+other leisure collections in circulation statistics. Rather than rely on subject
+headings and other forms of discov-erability, we created a game collection
+guide via the LibGuides platform. This guide has an A–Z list and is
+organized by game type, learning skill, number of players, and game length.
+
+The game collection guide functions as both a discovery and informational
+tool.7
+Due to space constraints, the games are stored in the library’s staff area.
+Patrons can either ask for games by title at the desk or request access to the
+staff area to see the full collection and choose the titles they want to check
+out. While some libraries require that checked out games be played inside
+the library, we allow students to leave the library with our games. Since we
+are located on a small campus, students usually do not venture too far away
+from the library.
+Once the games were cataloged, we shifted our focus to the maintenance
+and preser-vation of the collection. Durability is a concern due to the
+fragility of game boxes, cards, and pieces. Currently, we do not reinforce
+game boxes with tape or use archival sleeves for cards. The amount of staff
+time this level of processing would take negates the effort, and we would
+rather just replace a game. However, we do want to maintain the collec-tion
+to the best of our ability. We developed a checklist for each game in our
+collection that lists all the components, such as the number of cards and
+pieces, and verify these items upon return of a game to the library. This way
+we can evaluate the condition of each game and record any missing pieces
+before the next checkout. We store card games in appropriately sized plastic
+containers. To date, we have only replaced one game, Uno, because the card
+box wore out. When deciding if it’s worth it to replace a game, it’s best to
+judge on the speciﬁc game. Replacing items such as scorecards or notepads
+can be prohibitively expensive because it may be cheaper to replace the
+entire game than to order game-speciﬁc replacement pieces. Alternatively,
+librarians may be able to download and print replacement sheets from the
+game company’s website or the resources provided on the BoardGameGeek
+database. Some libraries have found weighing games a good strategy for
+tracking game components without spending too much time counting each
+piece.8 We opted not to weigh the games upon return. Instead, we put
+returned games in a designated space and have one of our forty-plus student
+employees check for missing pieces or damage to the game before
+reshelving items.
+Best Practices for Success
+
+11
+• If your administration needs convincing, write a well-researched
+proposal that
+outlines the educational beneﬁts of games and highlights potential ties
+to the curric-ulum at your institution.
+• Reach out to your friendly local game store and other gaming vendors
+to see if they
+would be willing to donate to your collection.
+The Gaming Program at Oxford College Library
+ 
+• Use resources like BoardGameGeek to source game rankings and
+popularity. • Survey faculty and students to ﬁnd out what titles they
+want to see in the collection. • Curate a well-rounded collection so
+there’s something for everyone:
+– The most popular games in our collection include 7 Wonders,
+Bananagrams,
+Cards Against Humanity, Catan, Clue, Exploding Kittens, Forbidden
+Island, King of Tokyo, Munchkin, Scrabble, Sushi Go, Tokaido, and
+Uno.
+– Some of the educational games in our collection are Compounded,
+Cytosis,
+Dialect, Evolution, and Spanish Scrabble.
+– Popular social deduction games in our collection include Coup, One
+Night
+Ultimate Werewolf, Secret Hitler, Spyfall, The Resistance, and The
+Resistance: Avalon.
+
+– Some non-Western games in our collection are Mancala, Parcheesi,
+Halli Galli,
+and Go.
+• Avoid legacy games, such as Gloomhaven, because these require
+permanent phys-
+ical changes, such as placing stickers on the board or opening sealed
+packages to the game during play.
+• Have generic spare parts, such as dice and pawns, on hand as replacements.
+ 
+Teaching with Games
+As head of the library’s Research Practices information literacy program,
+teaching is my main priority. I curated the collection with learning in mind
+because games have been shown to increase student engagement and
+motivation, especially in one-shot library instruction sessions. Games are a
+fantastic way to create regular student patrons in the library but may also
+serve as a gateway to teaching students about research.9 MidAmer-ica
+Nazarene University’s Center for Games & Learning10 is a valuable resource
+for game design and game research for use in educational settings. In
+addition to resources for instructors and librarians interested in incorporating
+games into their classrooms, the center has a comprehensive list of games
+organized by twenty-ﬁrst-century learning skills. The center advocates for
+the usage of games as a platform to help students learn and prac-tice these
+skills in a social and playful setting. I categorized the games in our collection
+by the following learning skills: collaboration, communication, critical
+thinking, economics, information literacy, language, leadership, numerical
+literacy, problem-solving, science, and visual literacy. These essential
+twenty-ﬁrst-century learning skills align with the liberal arts-focused
+curriculum at Oxford College. Three learning skills in particular stand out as
+core values at Oxford: critical thinking is valued across the disciplines,
+information literacy is an essential outcome in the Discovery Seminar
+
+courses for ﬁrst-year students, and leadership is a valued skill developed in
+the Learning to Lead course co-facilitated by peer student leaders and a
+faculty or staff member.
+In addition to these important learning skills, the game collection supports
+existing gaming initiatives in the curriculum at Oxford. Before the library
+developed a game collec-tion, I presented on Gamiﬁcation in the Classroom
+to Oxford College faculty during a “Lunch and Learn.” This presentation
+established the connection between the library 12 Games and Gamiﬁcation in
+Academic Libraries
+ 
+and games to set the stage for success when we introduced the collection.
+According to a conversation with Alicia DeNicola, associate professor of
+anthropology at Oxford College, games are fascinating to cultural
+anthropologists because they have cross-cultural applications, are fun but
+can also be serious, and appeal to both children and adults.11 In ANTH 101:
+Introduction to Anthropology, students work in groups to create their own
+games based on Trobriand Islands culture, speciﬁcally the economic and
+kinship systems. Students must think critically about rules that guide
+behavior and practice in life and culture. The library’s game collection
+contains playing cards, pawns, and dice for students to incorporate into their
+gaming creations. Students bring their games to class and rotate around the
+room to teach and play each game. Librarians attend class and complete
+evaluations for each game, which are factored into the students’ project
+grades.
+In ANTH 353: Economics of Anthropology, students play the strategic
+game Catan (formerly Settlers of Catan) in class. This game reinforces
+economic principles introduced in the course, such as a barter system, the
+connections between culture and worth, and the beneﬁt of getting ahead by
+attaining more resources. The game encourages students to think about
+success, the ideology of growth, and how systems and culture are
+constructed. Henry Bayerle, associate professor of classics, teaches The
+Threshold of Democracy: Athens in 403 B.C.E., a course developed as part
+of the “Reacting to the Past” pedagogy developed at Barnard College of
+Columbia University.12 “Reacting to the Past” is a series of games set during
+
+13
+a key moment in the past. Students take on roles informed by classic texts
+and play the game over several class sessions. The games do not have a ﬁxed
+script or outcome, so students must use their knowledge of their assigned
+character’s philosophies and goals to advance, win the game, and change the
+course of history.
+There are many reasons that using games in instruction is appealing. They
+appeal to various learning styles, encourage students to work together to
+build bonds, foster critical thinking, teamwork, leadership, and problem-
+solving, and give instant feedback and gratiﬁcation for achievements. Games
+are also memorable to students and may help with retention of library
+concepts. Broussard’s article on the Secret Agents in the Library game states
+that one student remarked, “The game we played in the library was
+awesome!” during end-of-the-year course evaluations.13 Effective games for
+teaching and learning have clear learning objectives, engage students
+through social interaction, are simple, and are challenging but not
+frustrating. However, incorporating games into the classroom does have its
+challenges. Educational games must be tied to the course curriculum and
+learning outcomes. Unlike recreational games, they are not voluntary for
+students so they require motivational strategies such as grades, points, and
+credits.14 They also require in-class time to teach and play.
+There are two ways to approach teaching and learning with games:
+gamiﬁcation and game-based learning. Gamiﬁcation is the application of
+gaming elements to non-gam-ing scenarios. The qualities that make games
+so successful at engaging and motivating individuals can be applied to the
+classroom. Points can be used to motivate students to accomplish tasks.
+Students may work harder in exchange for points as a “reward” for their
+effort. Points are also a way for instructors to provide feedback quickly and
+frequently. Points can be used to assign levels to students and motivate them
+to continue learning.
+The Gaming Program at Oxford College Library
+ 
+Leaderboards show students how they compare with their peers by
+displaying the entire class’s points and/or levels. Digital badges are a visual
+
+indicator of accomplishments in a learning environment and act as a
+validation of knowledge. Gamiﬁcation elements are particularly useful in
+online classroom environments where instructors and students may not
+interact face-to-face. Distance learning librarians with access to learning
+management systems can assign badges, such as MLA Master, when
+students successfully complete research modules. Librarians managing
+student employees can use gamiﬁcation strategies to make training fun while
+increasing productivity and interest. Gamifying library instruc-tion may be
+easier rather than adapting existing games to information literacy concepts.15
+Game-based learning is “a structured experience in which students
+compete under a common set of rules and guidelines in order to achieve a
+common goal.”16 Educational games require mental effort and do not rely on
+luck or chance. They should be challeng-ing yet not impossible and provide
+feedback often enough to drive students to continue playing and learning. It
+can be challenging for librarians to adapt existing games to the information
+literacy classroom. I have had success playing Jeopardy! and Bingo games to
+teach research skills. Jeopardy!-style games have been implemented in
+library instruction by academic libraries such as the one at Pennsylvania
+State University’s Berks campus.17 The Jeopardy! game introduces key
+library terminology and collections to new student employees as part of their
+research skills training. Students select categories and respond to prompts
+such as “A one-on-one appointment with a librarian” with questions such as
+“What is a research consultation?” Depending on the group size, students
+can either work individually or in teams. For more seasoned student
+employees, I use Bingo as a refresher on using library resources like the
+catalog and databases. Each box has a category such as “Search in the
+catalog for a book on leadership” and students have a certain amount of time
+to play and complete the tasks quickly and accurately in order to win Bingo.
+Librarians who primarily teach one-shot information literacy instruction
+sessions may ﬁnd it difﬁcult to incorporate gaming into lesson plans. An
+effective strategy is to use gamiﬁed quizzes for assessment purposes. After
+all, games with real-time feedback are already a form of assessment.18
+Kahoot! is a free game-based response system that allows students to work
+individually or in teams to answer questions. The questions are timed, so
+participants are scored not only on correct answers but also on how quickly
+they respond. Kahoot! displays a scoreboard between each question so
+
+players can see their process throughout the game. Once the game is over, a
+leaderboard displays the top three players and their scores. I have found
+success getting students to use pseudonyms, such as Zelda, for fun and to
+respect anonymity. Kahoot! was designed as a fun way to assess student
+learning, review key concepts, and facilitate classroom discussion.
+Instructors can employ strategies such as allowing multiple correct answers
+to spark discussion or debate. While I primarily use Kahoot! at the
+conclusion of my class, it can be used at the beginning to introduce new
+material or throughout class as a formative assessment to identify gaps in
+understanding. Formative assessment is useful because it asks students,
+“How am I doing?” rather than “How did I do?” Using games for formative
+assessment checks on student learning during class and allows teachers to
+make adjustments as necessary.19 14 Games and Gamiﬁcation in Academic Libraries
+ 
+Librarians have found ways to incorporate speciﬁc game titles into library
+instruction with success. My favorite adaption of an existing game into the
+information literacy class-room was invented by Queens College librarian
+Nancy Foasberg, who describes using the game Spyfall to teach the ACRL
+Framework for Information Literacy for Higher Education threshold concept
+of Scholarship as Conversation.* Social deduction games such as Spyfall are
+information games because players rely on information to make crucial
+decisions and must have conversations and gain information from others to
+advance in the game. Librar-ians can intersect the game structure of Spyfall
+with the Burkean Parlor Method often used to describe Scholarship as
+Conversation to students. In Spyfall, the hidden location is the parlor and
+spies must listen closely enough to gain information and understand the
+context. Other non-spy players are the experts who use shared language and
+clues to show how they belong to the location. The hope is that students
+learn the skills they need to join the scholarly conversation as newcomers.
+Game-based learning offers a chance for librarians to translate information
+literacy concepts in a way students will understand and practice in an
+informal way. This is the next step for the gaming program at Oxford
+College Library: adapting games from our collection, such as social
+deduction games like Spyfall, to the information literacy classroom.
+Best Practices for Success
+
+• Find out if any faculty currently teach with games or are interested in
+game-based
+teaching.
+• Incorporate gaming into one-shot instruction sessions through
+gamiﬁed assess-
+ment tools like Kahoot! or Jeopardy!
+The effort to integrate gaming into all areas of library services resulted in
+a true program connecting our outreach initiatives, physical library
+collections, and information literacy instruction. The most successful
+student-focused library event, Game Night, led to the creation of the most
+popular leisure collection in the library, which is now being adapted to the
+information literacy classroom in addition to supporting the Oxford College
+curric-ulum. These coherent and collaborative gaming efforts established
+Oxford College Library as a center for games and learning.
+ 
+Endnotes
+1. “IGW History,” Games in Libraries, ALA GameRT, accessed February 1, 2019,
+http://games.ala.org/
+igw-history/.
+2. Sheree Fu, “Hosting Game Events in a Small, Liberal Arts Academic Library,” in Gaming
+in Academic
+Libraries: Collections, Marketing, and Information Literacy, eds. Amy Harris and Scott E.
+Rice (Chicago: American Library Association, 2008), 90.
+* As Foasberg states, “In Spyfall, the importance of information is very clear. The rules are
+simple: all players are together in an imaginary location. Each player receives a card with
+the name of this location, except for the spy, whose card reads only ‘Spy.’ The spy’s mission
+is to correctly identify the location. The other players’ goal is to identify the spy. Players
+
+15
+accomplish these goals by asking other questions and giving (often non-committal) answers,
+until the non-spy players can name the location.”
+The Gaming Program at Oxford College Library
+3. Jeffrey C. Donnelly and Barbara R. Hebert, “Calling All Gamers: Game Night in the
+Academic
+Library,” College & Research Libraries News 78, no. 7 (2017): 389.
+4. fattyduck, “Library Lockdown,” GitHub, last modiﬁed June 12, 2016,
+https://github.com/fatty-duck/
+lib-lockdown.
+5. Faye A. Chadwell, “Games and Gaming in Academic Libraries,” Collection Management
+36 (2011):
+199.
+6. Teresa Slobuski, Diane Robson, and PJ Bentley, “Arranging the Pieces: A Survey of
+Library Practices
+Related to a Tabletop Game Collection,” Evidence Based Library and Information Science
+12, vol.1 (2017): 5.
+7. “Game Collection,” Research Guides, Oxford College Library, accessed December 13,
+2018, http://
+guides.oxford.library.emory.edu/games.
+8. Slobuski et al., “Arranging the Pieces,” 12.
+9. Mary Laskowski and David Ward, “Building Next Generation Video Game Collections in
+Academic
+Libraries,” The Journal of Academic Librarianship 35, vol. 3 (2009): 267–73.

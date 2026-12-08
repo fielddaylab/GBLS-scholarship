@@ -1,0 +1,400 @@
+a eth are A 6 
+7 a CHAPTER 3 
+Positioning the Library as a Source for Industry and 
+Career Information for the Videogame Business Tracey Amey 
+Introduction 
+Libraries all over the country, including university libraries, have seen the benefit of adding 
+gaming tournaments to their programming or including games in the circulating collection, 
+but the field of gaming, as a developed, persistent industry, is largely ignored. Many academic 
+librarians believe that adding some titles on game design and game research is enough. For an 
+accurate reflection of today’s videogame field, it is not enough. A business that has captured the 
+imagination, attention and time of so much of the academic population, including students, 
+faculty and staff, deserves a collection development policy that supports its considerable expan- 
+sion and evolution. 
+In 2005, at the Pennsylvania College of Technology (Penn College) in Williamsport, PA, 
+we decided to create a collection development policy that reflected the state of the videogame 
+industry, from its origins to its current unrestricted growth. The motivation behind developing 
+such a collection was to position the campus library as the number one resource place for this 
+highly influential industry. We had questions coming from all representatives of our campus 
+community, students, faculty and staff that pertained to any number of questions about the 
+industry. How did one go about breaking in to the field? Where could one find research on the 
+influence of games on learning? Did the library have any books on DirectX, the graphics software? 
+In response, we developed a policy directing us to focus on a variety of types of materials: 
+¢ Professional journals 
+* Current design program books 
+¢ Retrospectives or titles chronicling the history of the videogame industry 
+¢ Non-print media to represent the visual aspects of videogames 
+¢ Key Web sites that provide current industry events and developments 
+39 
+
+
+40 Gaming in Academic Libraries 
+¢ Published academic research on the educational and social influence of gaming 
+¢ Titles representing expansions into new fields for videogames, such as fiction or movies 
+The underlying intent of the policy was to not only support new classes on game design offered 
+in the computer science curriculum, but also to provide the resources to help students and faculty 
+become literate on the deep and wide range of information resources related to the industry. 
+The incitement for this new policy came first from the students at Penn College. As students 
+neared graduation, they came to the library looking for resources on how to find a job in the 
+videogame industry. While traditional resources such as Occupational Outlook Handbook and 
+VGM’s Opportunities in series provided basic information on the computer science field, these 
+titles did not provide information on the unique culture of the game design field or how one 
+went about finding a job in a field where following traditional job search paths may not be the 
+best strategy. All one needs to do is watch the series of streaming media shorts on how to break 
+into game design from Paul Barnett, Creative Director at Electronic Arts (EA) Mythic, to see 
+how the tried and true methods for getting an entry level position would not necessarily be the 
+best choice in this field.! 
+‘The series consists of words of advice on how to get a job in the videogame industry, available 
+from a creative director at one of the most successful companies in the field. This would make a 
+great resource for anyone starting their job search strategy. The catch is that this information is 
+available only on the internet. In a nutshell, collection development policies for the videogame 
+industry must include a view that encompasses all the fields that are intersecting and cross-pol- 
+linating with the industry in order to be truly relevant to the end user. This policy should include 
+gaming's influence on fields such as education, advertising, fiction writing and movie making. 
+Along with the growing divergence of the field itself, a collection development policy for 
+this industry must also commit to collecting diverse resources in a wide variety of formats. Tra- 
+ditional resources, such as books, are not always the best mode to reach the technology-savvy 
+users the collection will appeal to, nor are books the first place the industry promotes itself. 
+To that end, this chapter will provide examples from all formats and kinds of resources, from 
+printed materials to Web sites and streaming media. 
+This chapter will not, however, attempt to identify a complete title list of resources for the 
+game industry. Indeed, that would be impossible and against the nature of the ever-evolving 
+videogame field. Instead, it will focus on resources that are the best starting places to find the 
+
+
+Library asa Source 41 
+most current, relevant information and resources. These resources will continually lead to spe- 
+cific titles on the most recent software that is being employed by coders and designers or to the 
+current academic research on videogames. These sources have been selected as places you can 
+turn to time and again to keep current with the industry. Keeping current and relevant with the 
+field will aid in promoting the library as a continually valid resource center for all your users. 
+Along with these specific resources, this chapter will also have sections on outreach op- 
+portunities and ways to promote the library’s collection and position the library as the campus 
+source for your users’ information needs regarding the videogame industry. 
+Building a Gaming Industry Collection 
+Journals 
+If you subscribe to one professional journal in the videogame industry, there is no question that 
+it should be Game Developer Magazine (ISSN 1073-922X) published by CMP Media. Game 
+Developer is the print journal source for developers, programmers, marketers and job seekers 
+in the gaming field. Each issue has articles that range from the latest shadowing techniques to 
+the pros and cons of the contractual career path. The interviews and roundtables as well as the 
+“State of the Industry” articles series provide the industry leader names. Even the advertisements 
+for upcoming conferences and for open positions are gems for anyone trying to start a career in 
+the field. This title is one of the best for keeping current on the information and developments 
+in the field. It is a resource you should not only have, but read regularly to keep abreast of any 
+new resource collection needs. 
+The Easter eggs of Game Developer (in electronic media, an “Easter egg” is a hidden feature 
+or novelty), are the journal’s annual lists and salary surveys. The surveys cover award winners for 
+best programs, tools, books and hardware. Top publishers are listed every year in the October 
+issue. There is also a Fall Career Guide supplement published annually. All this information is 
+vital for a library to be aware of if its goal is to be a viable resource center. Finally, what every 
+would-be game designer wants to know is covered in every April in the Salary Survey issue. ‘This 
+issue alone is worth the modest subscription price of approximately $50 and holds important, 
+difficult-to-find-elsewhere information for any type of library and user. The most recent salary 
+information was published in the April 2008 issue and can be found in the journal published 
+annually at approximately the same time every year.” 
+
+
+42 Gaming in Academic Libraries 
+Research publications are often mentioned in game industry journals and the trade publica- 
+tions alone can help you keep abreast of the current trends in videogame research, but consider 
+adding to your collection one or two peer-reviewed titles as well. Games and Culture: A Journal 
+of Interactive Media is a peer-reviewed quarterly journal publishing research in the field of game 
+studies and Game Studies, the International Journal of Computer Game Research (ISSN 1604-7982, 
+http://gamestudies.org/) is an online research journal you can add to your RSS reader. 
+Finally, there is no better source for what is up and coming and who is hot than the popular 
+gaming journals themselves. Games for Windows (ISSN 0744-6667), PC Gamer (ISSN 1080- 
+4471), Game Informer (ISSN 1067-6392), Electronic Gaming Monthly (ISSN 1058-918X), and 
+Game Pro (ISSN 1042-8658) are examples of popular videogame magazines and are inexpensive. 
+These titles are excellent resources for keeping on top of anticipated releases, and they demon- 
+strate your library’s willingness to support the user experience of gaming. 
+Programming Titles 
+An important aspect in Penn College's collection development policy was to actively maintain titles, 
+whether in print or electronic format, on the current software used in game design. This included 
+not only resources exclusively on game design software, but also resources on software used by 
+players after a game has been released into the market, such as modification creation software. 
+Many popular games now allow users to create what are known as “mods,” or modifications, 
+to game titles. These can be user interfaces or graphics modifications or new maps and environs 
+that a player creates to change the look or experience of the original game. The modification 
+creator then makes them freely available to other players. Users can utilize all types of software 
+to create these modifications. ‘The academic library can support these efforts by providing the 
+titles that may be tutorials or how-to's for gaming software. The importance of the library sup- 
+porting this kind of activity is not simply supporting students’ hobbies. In fact, creating mods 
+can lead to a career in the game design field. Game design companies regularly ask for any 
+mods a potential recruit has created to be included in their portfolio as a means of evaluating 
+the individual’s abilities. Mod creation is, in fact, a serious exercise. 
+For many years now, DirectX has been the Windows standard gaming program used for 
+graphics and sounds. However, Microsoft periodically releases new versions of DirectX. As new 
+video cards and games are released, they often take advantage of the most current release of 
+
+
+Library asa Source 43 
+DirectX. It is important to keep resources on the most current DirectX available. Professional 
+trade journals, such as Game Developer and game development Web sites (to be discussed later) 
+are often the best sources for information on upcoming releases of DirectX. 
+Another popular graphics language currently being used is OpenGL. This 3D language has 
+become a de facto standard supported in Unix, Windows and Macintosh computers. XNA and 
+the Unreal Engine are other game design programs to be aware of in your collection develop- 
+ment policy. Again, getting familiar with the trade publications will keep you abreast of new 
+software developments. 
+History of Gaming 
+You wouldn't think an industry that began just over twenty-five years ago would necessarily have 
+a lengthy narration, but as with many aspects of the videogame business, this one is unique. The 
+industry has naturally developed as quickly as the computer industry that is its backbone and at 
+this time, the tables have turned in many respects. The videogame industry is challenging the 
+computer industry, requiring improvements in components such as processor speeds and graphic 
+cards to meet the needs of the videogame community. However, videogames have a beginning 
+unique from that of the computer industry and the titles that follow document some of that 
+history. For the most part, they are considered to be classics by the very audience that watched 
+and read them. Again, this is not necessarily a checklist, but these are titles to be aware of, as 
+the games or developments they represent play a significant role in the history of the field. 
+Doom, the game that many say started the videogame revolution, and its creation at the 
+hands of John Romero and John Carmack, is chronicled in the classic title Masters of Doom: 
+How Two Guys Created an Empire and Transformed Pop Culture. Doom is considered by many 
+gamers to be the grandfather of all personal computer games, and its importance should not be 
+overlooked. Similarly, The Ultimate History of Video games: From Pong to Pokemon— The Story 
+Behind the Craze That Touched Our Lives and Changed the World is a tribute to “all things vid- 
+eogame” from the very beginning. From personal anecdotes from the original game designers 
+themselves to the founding of the big names in videogames, like Sega and Nintendo, this book 
+covers the early history of the industry, and is, again, representative of the industry's history. 
+Undeniably, Japan has had a defining influence on videogames. This influence should be 
+acknowledged in any good gaming collection. Power-Up: How Japanese Video Games Gave the 
+
+
+44 Gaming in Academic Libraries 
+World an Extra Life by Chris Koehler incorporates rare insights into the design industry in Japan. 
+Koehler lived in Japan and speaks Japanese. Consequently, his book is one of the few English- 
+language books with a real insider's look into videogame design history in Japan. 
+Equally important to books in the gaming industry is visual media. Videogame design and 
+production does not simply center on releasing a piece of software anymore. Games are often 
+seen as potential movies. Of course, one movie that first portrayed the potential of computers 
+and their interconnectivity is Tron (Disney Pictures, 1982). Many things make Zron worthy 
+of including in a videogame industry collection. First, its very use of computers in production 
+represents Hollywood’s first toe in CGI waters. Secondly, the story itself is about computer games 
+and the ability to connect to other game players. While the film missed winning an Oscar, it 
+has long been considered important not only for its portrayal of videogames, but mostly for its 
+groundbreaking use of computers in filmmaking.‘ 
+Tron, of course, spawned a successful videogame. The films-to-videogame phenomenon has 
+long been a staple of the videogame industry. However, the games-to-film genre has had some 
+commercial success with film series such as Resident Evil. You may also want to consider titles 
+such as Lara Croft: Tomb Raider, Mortal Kombat and Doom as successful examples of videogames 
+made into motion pictures. 
+And finally, there is World of Warcraft. What history of the videogame industry would 
+be complete without at least an acknowledgement of the behemoth that is Blizzard’s mas- 
+sively multiplayer online role-playing game (MMORPG)? At the time of this writing, 
+several books that focus on the phenomenon that is World of Warcraft are in the publication 
+process. At Penn College, we currently have several books on the game, including research 
+publications and strategy guides. Given the historical significance of this videogame, I am 
+certain much more research on it will be published in the future, and we intend to watch 
+for titles attentively. 
+Other Recommended Titles 
+The following titles represent what I believe are essential books for anyone who is developing a 
+gaming resources collection. They not only help the reader understand the videogame phenom- 
+enon (which is vital if you are attempting to become a viable resource center for the industry), 
+but they are also significant to the field in and of themselves. 
+
+
+Library asa Source 45 
+Published in 2004, Got Game? How the Gamer Generation is Reshaping Business Forever by 
+John Beck is one of the first titles to take a research approach to explaining the impact of vid- 
+eogames on the behaviors and attitudes of those raised from infancy with videogame controls in 
+their hands. Beck looks at gamers’ behaviors from a positive stance and asks older generations 
+to think about how best to get through to this very different group of potential employees and 
+customers. 
+In 2003 at the first Austin Game Conference, Raph Koster presented “A Theory of Fun” 
+as the keynote. The subsequent book (A Theory of Fun, Paraglyph Press, 2004) has become a 
+must-read for any would-be game designer, or in fact, anyone interested in why it is people 
+play games and what they get out of them. This title is not only a slice of videogame industry 
+history as a manifestation of the first Austin conference, but it also makes academic research in 
+the field accessible to all. 
+Web Sites 
+‘The gaming industry moves at a rapid pace and there is no better way to keep on top of industry 
+developments than by using the Web. At Penn College, we made the decision to incorporate 
+game-related Web sites into our online catalog. Part of our positioning strategy was to provide 
+our users with a single place to go to find all kinds of resources about the videogame industry, 
+whether they were physically in our collection or not. With that goal in mind, including Web 
+sites important to the videogame field in our catalog was essential. The Web sites below are not 
+only good resources to include in any game discipline collection, but they are also excellent 
+sources for the news, events and information that any librarian interested in the industry should 
+be aware of and have in their RSS reader. 
+Leading the teeming pack of gaming sites is Gamasutra.com. The CMP Game Group, 
+publishers of Game Developer Magazine, has this to say about its site and I could not think of 
+any better way to put it: 
+Gamasutra.com provides features, industry news, product news, job listings, comprehensive 
+resume and contractor databases, and a directory of schools and training programs relevant to 
+game developers. In essence, Gamasutra addresses everything game developers need to improve 
+their skills, interact with other developers, learn about products, find work and locate services 
+in their areas.° 
+
+
+46 Gaming in Academic Libraries 
+Along with Gamasutra, we have included the Web site for the Entertainment Software As- 
+sociation in our catalog (http://theesa.com). The ESA is one of the top sites for statistical data 
+about the game industry, from sales data to the demographics of game players and buyers. If 
+you see data quoted on the industry, chances are the source is ESA. 
+Trade shows and conventions are also very important in the industry. The Electronic Enter- 
+tainment Expo (E3) is covered internationally and is considered the place to unveil upcoming 
+games and company plans. Although attendance is by invitation only, coverage is available from 
+a variety of Web sites including official coverage at E3 Insider (http://e3expo.com). Another 
+industry conference that must be followed is the Game Developer Conference (http://gdconf. 
+com). For those hoping to break into the industry, there is always a career pavilion and several 
+career events at the conference as well as an online list of companies at the career exhibit for 
+those unable to attend in person. 
+Finally, the last component I feel would be valuable to include, but not strictly neces- 
+sary, is a representation of how the gaming industry has branched out into other areas of 
+publishing. Any gamer will get excited at the thought of getting their hands on a strategy 
+guide for a newly released title. I include these in Penn College’s collection for two reasons. 
+The first is that they represent a career path for someone who is interested in game develop- 
+ment, but may not be interested in being a designer and secondly, it stimulates interest in 
+other titles related to gaming. The cost of strategy guides is relatively minor, but including 
+these titles in an academic collection can lead to the campus community discovering other 
+titles about gaming in the collection. Along those lines, we have also included fiction works 
+and soundtracks that are related to some of the most popular games, such as Halo or World 
+of Warcraft. 
+Collection development in the game industry must, I believe, be conceptualized outside 
+traditional physical representations. The industry itself exists so wholly outside the printed 
+word that to attempt to represent it in the same manner in an academic library collection 
+goes against logic. The latest and most sought after information exists, at this time, on 
+the Internet. The industry itself is represented in software and in non-print media. So to 
+conceptualize your collection development policy, look and listen to the gaming world 
+around you as your guide. The users themselves will tell you where you will want to take 
+your collection. 
+
+
+Library asa Source 47 
+Outreach Opportunities 
+Faculty Outreach 
+As student demand for classes about gaming increased, the faculty of Penn College looked to 
+the library for resources not only related to the design aspects, but also information about the 
+field as whole. The videogame industry was a new area for everyone, and the entire campus 
+community required a place they could learn about all of its aspects, not just practical design 
+applications and software. To introduce the faculty to the industry, a bibliography of library 
+resources was created. This list was used by the computer science faculty in formulating a new 
+curriculum for a proposed four-year degree on gaming and simulation. A current list of Penn 
+College's videogame industry resources can be found on the web at http://home.pct.edu/~tamey/ 
+resources/video_game_resources.pdf. 
+In the spring of 2007, the library wanted to offer students a workshop on how to land a 
+job in the videogame industry, one of the most frequent career requests we received from our 
+computer science students. Our Computer Science faculty were consulted during the planning 
+stages of the workshop. Soliciting their input provided not only valuable information for the 
+workshop, but also opened the door for faculty/librarian collaboration outside the traditional 
+classroom. The faculty had the chance to see how the resources of the library could comple- 
+ment the information literacy needs of our students outside the standard research paper. Our 
+collection, with its depth of coverage of the industry, provided an educational experience for the 
+faculty as well as the students. Indeed, the workshop was attended by the faculty in addition to 
+students, because the faculty also felt they had a great deal to learn about the field. 
+These opportunities, such as the resources list and the workshop, threw open wide the 
+door between the Computer Science faculty and me, their subject librarian. By providing a 
+resource list, the faculty was able to see how deep and wide our collection ranged. Our col- 
+lection represented sectors of the videogame field previously unknown by the faculty. The 
+workshop provided the opportunity to show faculty information literacy at work: preparing 
+students to use information resources in a real-world setting by incorporating them into 
+a career workshop. Projects proposed by the library are now enthusiastically welcomed by 
+the faculty and promoted to their students in the classroom. Also, the faculty continuously 
+consults with the library first as their source for current, relevant, and reliable information 
+on the videogame field. 
+
+
+48 Gaming in Academic Libraries 
+Student Outreach 
+One of our challenges at Penn College at the start of our project to build a gaming collection 
+was the lack of any curriculum related to gaming. Without our traditional access road of the 
+formal information literacy classroom experience, reaching students interested in the field— and 
+there were many of them—called for new methods. First, I became involved as an advisor for 
+the campus gaming organization. This provided me with direct access to those students already 
+aware and highly interested in the field. At informal discussions during club meetings, I asked 
+them directly what the library could do to support them: First, they asked for a place to play 
+their videogames as a group. Library gaming tournaments have been known to be wildly popu- 
+lar for some time now, but we looked for additional opportunities to have gaming experiences 
+piggy-back off of previously untapped events in the library. We included a gaming component 
+in the library’s Casino Night as well as providing our TV-equipped study rooms during off 
+hours for group console playing. 
+They also asked for books that supported not only videogames, but also pen-and-paper role 
+playing games, such as Dungeons and Dragons. After attending one of their scheduled gaming 
+sessions, their reasons for wanting the books became apparent. Gamers are good multi-taskers 
+and more than one student would be playing a videogame on a laptop while seated at a table 
+simultaneously playing a pen-and-paper game. We made a small investment of a few basic vol- 
+umes of role-playing game books, which were instantly popular. Our openness to purchasing 
+these books made the students see the library in a different light. 
+Finally, these discussions provided valuable information as to what the students were 
+actually doing in these videogames. As stated previously, “mods,” or modifications, are highly 
+popular among videogame players. Players create, share and use them freely. I found students 
+anxious to share all kinds of valuable information, such as what software they used to create 
+mods or what games had the most mods available. This information fed directly into our col- 
+lection development policy. If the game industry looked to hire the creators of the best mods, 
+then we wanted to have the resources for our students to create these mods. Again, supporting 
+our students with these non-traditional academic resources paid off with a collection of books 
+that flew out our doors. 
+Many students also expressed interest in finding a job in the videogame industry, but felt 
+they had no information on how they could go about getting one. These discussions led to 
+
+
+Library asa Source 49 
+the library's first information literacy workshop for gamers. The presentation, entitled “Got 
+Game? What You Need to Know to Break in to the Gaming Industry,” was designed to give 
+students who were interested in working in the videogame field information that went beyond 
+Occupational Outlook Handbook or a traditional career book. The session covered such topics 
+as the wide variety of jobs in the videogame field, jobs beyond game design, such as those 
+involved in writing or marketing. It covered resources for basic job information such as the 
+salaries of specific jobs. We also covered how to find out who the biggest game producing 
+companies were and what the highest selling types of games were currently. The underlying 
+goal of the session, never once directly discussed with the students, was to teach them to be 
+literate in the information resources of the field of their interest. We discussed resources for 
+job outlooks, professional trade publications, and even how to determine the reliability of 
+information all within a workshop not related to any specific class. Instead, the class related 
+to a specific industry. Our plan is to run the workshop every spring for graduating students. 
+A copy of the PowerPoint used in the workshop is available at http://home.pct.edu/-~tamey/. 
+Also, an accompanying list of tagged web resources distributed to the class is available at 
+http://gamingcareers.blinklist.com/. 
+The Library as the Source for Game Industry Information 
+The final piece of the initial project was to build campus-wide awareness of the library as the 
+resource on campus for information on the videogame industry. We wanted our students, faculty 
+and our staff to explore this new collection we built. Some of our efforts have already been dis- 
+cussed: faculty outreach and non-traditional workshops for students and advising gaming-related 
+clubs. However, we also wanted the collection to have a highly visible and visual position on 
+campus. We wanted to draw the community’s attention to the gaming resources and ultimately, 
+to the library. We wanted the collection to take them by surprise. After our initial acquisition 
+of books and materials, we devised our first display dedicated to gaming. 
+The goal of our first display was to showcase the gaming industry's expansion into different 
+arenas. Following the industry's lead, we created a graphically colorful display that highlighted 
+the new areas that videogames had ventured into by showcasing professional journals in the 
+field, research publications, and game design books. We judged our success by how quickly the 
+resources were checked out or taken from the display. They went quickly. 
+
+
+50 Gaming in Academic Libraries 
+Since this first display, we have actively planned and scheduled regular displays related to 
+the game industry. Some of our displays have coincided with major game releases or events in 
+the industry. We felt this showcased the library not only as a place for gaming resources but 
+also as a resource for up-to-the-minute coverage of events in the industry. For example, the 
+library celebrated the release of Halo 3, the highest pre-ordered videogame in the history of the 
+market, with a display on the game’s ubiquitous influence in artwork, in computer graphics, in 
+videogame design and even in the research of play. We have also had displays on game design 
+software releases such as DirectX 10 and XNA and highly anticipated game expansion releases 
+such as World of Warcrafts Burning Crusades. The students and faculty have been very responsive 
+and even the administration has taken note of our efforts. 
+Conclusion 
+The goal of Penn College's gaming collection development policy was twofold. We wanted not 
+only to build a physical collection representing the entirety of the burgeoning field of videogames, 
+but also to position the library as a vital, contemporary and persistent resource for information 
+on the industry. While offering gaming nights in the library computer lab is an excellent way to 
+bring students into the library environment, this project’s goal was to show our user community 
+that we recognize videogames as a field growing in influence and importance in the modern 
+world, a field that is rapidly moving beyond its computer science roots and into education and 
+social research. Our policy plan, which included physical and virtual collection building, out- 
+reach to faculty and outreach to students has turned Penn College’s Madigan Library into the 
+place students, faculty and administration look to first for the most up-to-date and important 
+information available on the videogame industry. 
+Notes 
+1. Paul Barnett, “How To Get Into the Industry,” IGN, http://media.pc.ign.com/articles/792/792352/ 
+vids_1.html (Accessed November 5, 2007). 
+2. Jill Duffy, “Game Developer's 6th Annual Salary Survey,” Game Developer 14, no. 4 (2007): 7-13. 
+3. Hector Postigo, “Of Mods and Modders: Chasing Down the Value of Fan-Based Digital Game 
+Modifications,” Games and Culture 2, no. 4 (2007): 300. 
+4, Ellen Wolff, “Tron Then and Now,” Millimeter 35, no. 4 (2007): 30. 
+
+
+Library asa Source 51 
+5. “CMP Game Group Asserts Editorial Authority in Game Industry by Winning a Webby Award for 
+Gamasutra.com and a Maggie Award for Game Developer,” United Business Media, http://ubm- 
+technology.mediaroom.com/index.php?s=43 &item=1698 (Accessed December 18, 2007). 

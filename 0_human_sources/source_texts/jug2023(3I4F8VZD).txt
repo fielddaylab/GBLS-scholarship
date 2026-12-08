@@ -1,0 +1,741 @@
+Education for Information 39 (2023) 341–358 341
+DOI 10.3233/EFI-230038
+IOS Press
+Exploring the role of games and gamiﬁcation in
+academic libraries from the perspective of LIS
+educators
+Tjaša Jug
+Department of Library and Information science and Book Studies, Faculty of Arts, University of Ljubljana,
+Ljubljana, Slovenia
+E-mail: tjasa.jug@ff.uni-lj.si
+In the library environment, games and gamiﬁcation can be used to improve various services and
+activities. Although many successful gamiﬁcation projects have already been implemented, some librarians
+still lack knowledge and are sceptical about the use of games in libraries. This is also the case in Slovenia,
+where library gamiﬁcation projects are rarely formalised and publicised. Moreover, not much is known
+about whether Slovenian librarians obtain any knowledge about these approaches during their formal
+education. For this purpose, interviews were conducted with ten main compulsory course holders at the
+Department of Library and Information Science and Book Studies at the Faculty of Arts, University of
+Ljubljana. The main objective of the study, which was carried out in January 2021, was to investigate the
+attitudes of Slovenian Library and Information Science (LIS) educators towards the inclusion of games and
+gamiﬁcation in their courses and in academic library services. The results showed that they rarely cover
+games and gamiﬁcation-related topics in their lectures, nor do they use them for knowledge transfer. They
+especially see the potential to design games and gamiﬁcation activities that would promote departmental
+library, its services and activities, motivate students for independent research and support the educational
+process.
+Keywords: Games, gamiﬁcation, academic libraries, higher education, LIS curricula
+1. Introduction
+The rapid technological development and a huge range of alternatives pose a great
+challenge for libraries. Not only do they have to offer high quality services, but
+they also have to prove their attractiveness and irreplaceability. Games can help
+librarians achieve this goal, as they are not only an entertaining activity, but can
+also strengthen cognition, creativity, collaboration, and communication skills. Even
+among adults, about 66% are considered (video) gamers (Entertainment Software
+Association, 2022). Although games can be offered for circulation as library materials
+they can also be used as a tool to enhance library services and reinforce learning.
+Meanwhile gamiﬁcation represents an activity in which game elements are integrated
+into a non-game context in order to motivate and encourage a desired behaviour. In
+the past, gamiﬁcation has been used effectively to promote collaboration in companies
+and other organisations, enhance sports activities, improve learning, and engage users
+in various activities (Gangadharbatla & Davis, 2016; Kim, 2015). Gamiﬁcation has
+0167-8329/$35.00 c© 2023 – IOS Press. All rights reserved.
+
+
+342 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+a long history in libraries as well, although some activities and services have not
+been previously recognised as gamiﬁcation. Summer reading programmes, orientation
+games, storytimes, and other events organised by librarians are a good example of
+such activities (Downie & Proulx, 2022).
+Although games and gamiﬁcation are often associated with public and school
+libraries, they are also suitable for higher education. In addition to supporting research
+and pedagogical process by providing specialized resources, academic librarians can
+also offer direct assistance with education (Curzon & Quinñónez-Skinner, 2019).
+Their involvement is even more important within the Library and Information Science
+(LIS) higher education programmes, where librarians should not only instruct but also
+serve as role models for their students. According to the IFLA Guidelines (Chu et
+al., 2022) LIS education programmes should, among other things, prepare future LIS
+professionals to develop a wide range of pedagogical knowledge and skills. Therefore,
+the inclusion of games and gamiﬁed activities in the LIS educational process can also
+serve as a practical demonstration and thus better prepare students for their future
+profession.
+Despite the ongoing popularity and effectiveness of games and gamiﬁcation in the
+library setting, there is little research on whether LIS educators incorporate these
+topics into their courses, whether they use game-based approaches to impart knowl-
+edge, and what role their academic library can play in supporting such activities. The
+purpose of the present study is to ﬁll this gap and investigate educators’ attitudes to-
+wards inclusion of games and gamiﬁcation into Slovenian LIS curricula and academic
+library services.
+2. Theoretical framework
+Since early childhood, play has been an important part of our lives. Even though
+the word “play” is frequently used in the context of both games and interaction with
+toys, there is an important difference between these two concepts. Groh (2012) ex-
+plains that playing describes a free-form, expressive and improvisational behaviours,
+while gaming characterises a rule-based activity with determined goals. Similarly,
+McGonigal (2011) believes that all games share the following four deﬁning traits:
+Goals, rules, feedback system and voluntary participation. Meanwhile, Kapp (2012,
+p. 9) summarises that a game is a procedure where “a player gets caught up in playing
+a game because the instant feedback and constant interaction are related to challenge
+of the game, which is deﬁned by the rules, which all work within the system to provoke
+emotional reaction and result in a quantiﬁable outcome within an abstract version of
+a larger system.”
+While the main purpose of many games may be competition, social interaction,
+or relaxation, some of them provide much more than entertainment. Susi et al.
+(2007) discussed so-called serious games, which can be used in a wide range of
+application areas such as military, government, education, and healthcare. These types
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 343
+of games include short-term activities and simulations that contribute to skill building,
+knowledge acquisition and targeted problem solving, and are often integrated into a
+fully virtual environment (Folmar, 2015; Kapp, 2012; Kim, 2015; Susi et al., 2007).
+Although widely used in education due to their cognitive development, not all serious
+games are educational (Tanes, 2016). According to Gredler (2004), educational games
+differ from other types of serious games by not only allowing players to practise
+current knowledge and develop new skills, but also to build new knowledge and apply
+it in a different context.
+Meanwhile, gamiﬁcation represents a related concept that incorporates various
+game elements and mechanics such as goals, competition, achievements, rewards, sto-
+rytelling, and personalisation into non-game contexts, products, activities, and services
+to stimulate a desired behaviour and motivate individuals to achieve a speciﬁc goal
+(Deterding et al., 2011; Jackson, 2016; Kapp, 2012; Kim, 2015; McMunn-Tentangco,
+2017; Werbach and Hunter, 2012). When implemented correctly, gamiﬁcation can
+increase motivation, engagement, learning, and problem solving (Kapp, 2012). Un-
+like games, which typically have a completion stage within a well-designed game
+space, gamiﬁcation aims to create continuous and long-lasting engagement and solve
+real-world problems (Folmar, 2015; Kapp, 2012; Kim 2015). In other words, game-
+based learning means learning through play, while gamiﬁcation is based on providing
+incentives and motivation to learn (Pavey, 2021). Although different types of ed-
+ucational gaming activities can be strictly distinguished from gamiﬁcation, some
+scholars such as Kapp (2012) and Ahmed and Sutton (2017) consider gamiﬁcation as
+a meta-concept or a “wrapper” for other similar concepts.
+Games and gamiﬁcation have proven to be effective tools in many ﬁelds such as
+education (e.g. Zainuddin et al., 2020), health (e.g. Al-Rayes et al., 2022), and work
+(e.g. Larson, 2020), but they have also found their place in libraries. Haasio and
+Madge (2020) distinguish between three different types of roles that games can take
+in libraries. They can be used as part of the collection, as part of the leisure activities
+organised by the library or as an educational tool. They are also aligned with the
+objectives of all types of libraries as they support the development of various skills
+and promote activities related to literacy (Games & Gaming Round Table, n.d.).
+Games and gamiﬁcation projects can be developed and used effectively for library
+introduction and orientation. Activities, such as escape rooms and scavenger hunts,
+have proven to be an effective approach for students to become familiar with library
+spaces, services, resources, and librarians (e.g., Felker, 2014; Malone, 2018; Nourse
+Reed & Miller, 2020; Tang, 2021). From the perspective of engagement, motivation for
+reading and library material circulation the Accelerated Reader program (Pavey, 2021)
+and summer reading clubs (Downie & Proulx, 2022) are the most commonly used
+methods. By awarding points, badges, and awards these activities encourage readers to
+visit the library, access library resources more frequently, or borrow books for longer
+periods of time (Felker, 2014). Some more advanced projects, such as the online
+application Lemontree, were also very well received. This fully gamiﬁed activity
+awarded points and badges for borrowing and returning items, leaving reviews, using
+
+344 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+online resources, or even entering library spaces (Walsh, 2014). While games and
+gamiﬁcation can be used to increase patron engagement and promote library services,
+it may also support education and help to introduce less attractive subjects, such as
+classiﬁcation, in an entertaining way (Pavey, 2021). Especially in school and academic
+setting librarians frequently provide instruction and information literacy courses,
+which also offer a good opportunity for implementing games and gamiﬁcation. Tewell
+and Angell (2015) found that their online game can be a very powerful tool for
+information literacy courses that focus on identifying citation types and developing
+keywords. Meanwhile, librarians at the University of Tennessee at Chattanooga
+created a board game called The Game of Research that helps players identify good
+and bad practises related to the research process (Tekulve et al., 2015). Similarly,
+Smale (2015) developed a card-based information literacy game that encourages
+brainstorming in the process of designing educational games, and Koelling and Russo
+(2020) created The Mystery Room, an information literacy-based educational escape
+room.
+Although some approaches are more commonly used for a speciﬁc purpose, such
+as scavenger hunts for library orientation, board and video games for information
+literacy courses, and gamiﬁcation for item circulation, these methods can be used to
+achieve a variety of goals. For example, virtual escape rooms created with Google
+Forms can be used for library orientation (Baroody, 2022), promotion of resources
+and special collections (Kretz et al., 2021), as well as for education (Yeomans, 2020).
+In addition, it is important to note that one type of game or gamiﬁcation approach can
+be implemented in a variety of ways. While some activities, such as library orientation
+games (Tang, 2021), information literacy courses (Tewell & Angel, 2015) or the
+promotion of library services and resources (B˘alu¸ toiu et al., 2019; Walsh, 2014), can
+be enhanced by using online platforms, mobile applications, and virtual or augmented
+reality, technology is not a prerequisite for creating an effective gamiﬁed project.
+Despite the proven positive effects and encouraging results of the game-related
+projects already implemented, not everyone is in favour of games. Some believe
+that they do not provide learning opportunities, are addictive, too passive or even
+compete with books and reading (Games & Gaming Round Table, n.d.). Similarly,
+some academics consider games to be childish and not suitable for higher education
+(Alexander, 2019). Therefore, even motivated librarians may be discouraged from
+developing gamiﬁed activities. For example, West and Witt (2020) reported that they
+were nervous about how students would react to their gamiﬁed information literacy
+sessions and that they would ﬁnd the lessons childish or nerdy. Designing effective
+gamiﬁed activities also requires careful planning and a variety of skills that many
+librarians do not have (Felker, 2014; Haasio & Mage, 2020). Game development is
+challenging and time-consuming, especially if we want to create an enjoyable activity
+that is also consistent with learning outcomes (West & Witt, 2020). Commercial
+games can be ﬁerce competition for educational games and can create misconceptions
+about the experience they should provide (Alexander, 2019). Furthermore, uncare-
+fully designed games and gamiﬁcation can even reduce motivation to participate in a
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 345
+particular activity, especially when extrinsic motivators, such as rewards, are removed
+(Felker, 2014; Folmar, 2015; Kapp, 2012; McMunn-Tetangco, 2017). Another poten-
+tial obstacle to gamiﬁcation is that it is sometimes difﬁcult to determine its success.
+While the response and participation in some gamiﬁed events may be low, participants
+usually provide very positive feedback (Felker, 2014; McMunn-Tetangco, 2017).
+Even though various gamiﬁcation projects are carried out, libraries do not always
+formalise and publicise their gaming initiatives. There are many webinars, reports
+and resources with detailed instructions on how to run successful library gamiﬁcation
+and game-related projects (e.g. Kroski, 2020a, Kroski, 2020b; Walsh, 2018), however
+some researchers (e.g. Adeyemi et al., 2021; Haasio & Madge, 2020) have found
+that many librarians still have low awareness and knowledge of the use of games and
+gamiﬁcation and are therefore sceptical about their suitability in the library setting.
+On the contrary, librarians who have learned the beneﬁts and potential of games and
+gamiﬁcation consider them a valuable part of the library and its services (Adeyemi
+et al., 2021, Martin & Martinez, 2016). Unfortunately, although some universities
+already offer courses that address the use of games and gamiﬁcation in librarianship
+(e.g. Barriage et al., 2022), they are rarely included in LIS curricula (Elkins &
+Hollister 2020; Hollister & Elkins, 2017). In their research, Elkins and Hollister
+(2020) found that some gaming-exclusive LIS educators still have no interest to
+include games into their courses or lack this knowledge themselves and are therefore
+unsure how gaming could be related to their work or how to integrate it into their
+lectures. Therefore, instead of acquiring knowledge about games and gamiﬁcation of
+library services during their formal training, many librarians and even LIS educators
+have to learn about this topic through their personal academic reading, conference
+workshops, course modules, and best practise guidebooks (Adeyemi et al., 2021;
+Elkins & Hollister, 2020). Interestingly, one of the participants in the study conducted
+by Adeyemi et al. (2021) stated that although they had never heard of gamiﬁcation
+of library services, they believe it is a novel and stimulating area for libraries. They
+admitted that the research topic was the main motivation for participating in the
+interview.
+Similar to the ﬁndings from some other countries, no clear evidence of the inclusion
+of games and gamiﬁcation-related topics in courses and lectures in the curriculum
+of the Slovenian LIS educational programme were found. Therefore, the aim of
+this study was to investigate the attitudes and practises of Slovenian LIS educators
+regarding games and gamiﬁcation at the Department of Library and Information
+Science and Book Studies at the Faculty of Arts, the only Slovenian higher education
+institution preparing librarians and information specialists for their future profession.
+The study sought to explore optimal ways to introduce games and gamiﬁcation into
+departmental library services in order to meet user needs as well as to support the
+curricula and achieve the goals of the higher education programme.
+
+346 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+3. Research questions
+Since core knowledge and skills of future librarians are acquired during their
+studies, the intention was to examine current inclusion of games and gamiﬁcation in
+the Slovenian LIS curricula. One of the goals was to ﬁnd whether educators introduce
+this topic in their lectures, as well as if they are using games and gamiﬁcation as tools
+to deliver knowledge to the students. The ﬁrst research question was:
+RQ1. What are the attitudes of LIS educators towards the inclusion of games and
+gamiﬁcation in their courses?
+Games and gamiﬁcation can also be used to enhance library orientation and in-
+formation literacy courses, familiarise users with library services and collections, or
+even increase their engagement and book circulation. In academic libraries, they can
+also support education and the research process. The second research question was:
+RQ2. What goals could an academic library achieve by introducing games and
+gamiﬁcation into its services, and how can this approach support the (LIS) educational
+process?
+As seen from previous successfully executed projects, various tools and methods
+can be used to achieve library and educators’ goals. Therefore, the third research
+question was:
+RQ3 What gamiﬁed and game-related activities would be most suitable for imple-
+mentation in academic library services?
+The intention of this research was to propose an effective gamiﬁcation project
+design that can be implemented in collaboration between LIS educators and their
+academic library.
+4. Methodology
+In order to better understand the attitudes of LIS educators towards the incorpo-
+ration of games and gamiﬁcation into the academic library and educational process,
+interviews were conducted with the main compulsory course holders at the De-
+partment of Library and Information Science and Book Studies at Faculty of Arts,
+University of Ljubljana, in January 2021.
+The interview questionnaires consisted of two parts. In order to familiarize par-
+ticipants with games and gamiﬁcation, the ﬁrst part provided basic deﬁnitions and
+descriptions of various existing projects. The second part contained 11 open-ended
+questions and sub-questions regarding their practises, attitudes, and willingness to
+incorporate games and gamiﬁcation into their lectures, as well as their opinion about
+the role gamifying could play in the departmental library.
+Since the research was carried out during the COVID-19 pandemic, when most
+educators were working remotely, and to ensure the best possible response rate, par-
+ticipants were offered to conduct the interviews via Zoom video call or by completing
+questionnaires in a Word document, which was followed by an email correspondence.
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 347
+Out of twelve educators invited, ten agreed to participate in the research while
+one declined to participate, and one did not respond to the invitation. The sample
+consisted of two men and eight women. At the time of the study, two participants
+were younger than 40 years old, three were between 40 and 60 years old, and ﬁve
+were older than 60. One professor teaches courses in book studies, four are experts
+in information science and ﬁve cover librarianship subjects. Only three participants
+chose to answer the questions by video call, while the others chose to communicate
+by email and complete the questionnaire individually.
+Interviews conducted by Zoom were recorded and manually transcribed into Mi-
+crosoft Word documents while listening to the recordings. For the data analysis,
+thematic analysis was used since it represents a ﬂexible qualitative method for identi-
+fying, analysing and reporting patterns within the data (Braun & Clarke, 2006). To
+ensure clarity and ease of interpretation of the collected data, responses were coded
+and analysed separately for each respondent and for each question. Similar codes
+were then grouped into categories, which were used to generate ﬁve main themes
+identiﬁed in the interviews. The results were summarised and presented according to
+the different themes that emerged in the interviews.
+5. Results
+5.1. Inclusion of games and gamiﬁcation in the courses
+The results of the study revealed that Slovenian LIS educators rarely include game-
+related topics in their courses. To the question, whether any of their lectures are related
+to games and gamiﬁcation, most (8) participants provided negative response. PAR04
+even said, that she could not imagine this relation and PAR05 admitted that she does
+not know enough to include this topic in her courses. Meanwhile PAR02 usually
+roughly mentions the possibility of using games and gamiﬁcation in the context
+of public library services and collections. In the past she also collaborated with an
+assistant who presented gamiﬁcation and crowdsourcing during the Digital library
+course. Participant, teaching in the Book Studies Field, brieﬂy refers to games and
+gamiﬁcation at marketing course and in lectures focused on primary and secondary
+school textbook publishing and designing electronic learning materials. Even though
+most of the participating LIS educators have not yet directly included games and
+gamiﬁcation-related topics in their lectures, they recognized the connection to their
+courses during the interviews. They mainly see the opportunity to introduce this
+subject in lectures related to motivation, learning, developing reading habits, patron
+types, and cataloguing non-book materials, such as games and toys.
+Furthermore, only four participants conﬁrmed that they had used gamiﬁed ap-
+proaches in their lectures or seminars in the past. Although most of the other respon-
+dents had also tried various techniques such as competitions, leaderboards, points,
+
+348 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+quizzes, role-playing, and awards, they have not identiﬁed these techniques as ele-
+ments of gamiﬁcation before participating in the interview. They agreed that certain
+activities could be turned into a competition or game, however, two participants
+admitted that their lack of knowledge in this area prevents them from using diverse
+techniques and tools. PAR08 explained:
+“We have worked with Kahoot! on several occasions. If I knew more options, I
+would probably use games and game elements more often.”
+5.2. Expected impact of introducing gamiﬁcation in the academic library services
+and activities
+According to their responses, all participants consider the academic library an
+indispensable part of LIS students’ education. They all stressed the importance of
+independent research, which they consider an essential activity to learn about libraries,
+and their services and to develop a higher level of information literacy skills. PAR05
+summarised:
+“For our students, visiting the library is very important. They should gain experi-
+ence from the users’ perspective as well as from future librarians’ point of view. I think
+that the research process and learning about working situations in libraries, such
+as searching, recognising different contexts of information needs, using information,
+working with users, etc., are very valuable.”
+The vast majority of participants (9) agree that the introduction of games and
+gamiﬁcation would be a very positive addition to library services. In their opinion,
+gamiﬁcation could serve as a promotional tool and raise awareness of the academic
+library. Most participants (8) pointed out that games and gamiﬁcation could improve
+students’ knowledge of the library collection, its services, and the work of librarians,
+which is also a prerequisite for efﬁcient searching and use of information. By using a
+playful approach, academic library could attract new members, encourage their visits,
+and increase the circulation of its resources. However, according to the educators’
+responses, this would probably only be a side objective. For example, PAR10, who
+ﬁnds it difﬁcult to imagine incorporation of games and gamiﬁcation into basic library
+services, stated:
+“I associate gamiﬁcation with technology and learning speciﬁc skills “by heart” in
+the process, where participants can track their progress, unlock levels, and compete. In
+a context where success does not necessarily depend on the quantity of use of a speciﬁc
+service, gamiﬁcations does not seem meaningful to me. For example, borrowing a
+book does not necessarily mean that the user has read it, and going to the library
+does not guarantee better exam results.”
+Similarly, many other participants believe that the main objective of introducing
+games and gamiﬁcation in the academic library is not only to motivate users for
+to visit the library and borrow books, but rather to activate and motivate them to
+research independently and learn how to use resources and information efﬁciently
+while working on a particular topic. Furthermore, PAR02 pointed out that students
+should realise the importance of their library in achieving good academic results.
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 349
+5.3. Suitability of the different game elements and gamiﬁcation approaches for the
+academic environment
+When asked whether general games that focus on library facilities and services
+or games associated to a speciﬁc LIS content related to lectures would be more
+appropriate for academic libraries, respondents provided mixed answers. PAR10
+believes that in larger academic libraries, orientation game would be interesting,
+while PAR04 favours games that encourage association with the library collection
+and learning materials. PAR03 and PAR06, on the other hand, believe that games
+with speciﬁc and customized content would be more useful. Other participants (6)
+recognised the beneﬁts of both types of games, depending on the learning objectives
+and target audience. PAR01 explained:
+“Perhaps for the ﬁrst-year students more general games for learning about library
+services, spaces and resources would be helpful. Meanwhile, for the upper-year stu-
+dents, games related to the speciﬁc courses and content would be more appropriate.”
+PAR09 suggested that, for example, general game might be suitable for illustrating
+learning through play, while speciﬁc game could help to demonstrate more complex
+cognitive processes associated with familiarisation with the library environment.
+PAR02 pointed out that designing generic games could be more pragmatic as they
+may be suitable for various occasions and can be reused for different courses, however,
+she believes that the major advantage of games that focus on a speciﬁc topic is that
+the content conveyed through such activities would be much more memorable and
+therefore more effective.
+Although participants were introduced to some practical examples of games and
+gamiﬁcation in the library setting before taking part in the interviews, they were
+mostly hesitant to give a clear answer when asked what activities and tools would be
+most effective in supporting their courses. PAR07 said that the appropriate approach
+would probably depend on course objectives, available resources, and time. He said
+that in theory all methods should have an impact, however, without prior experience
+it is difﬁcult to determine which is most effective. Similar comments were made by
+PAR01:
+“I really do not have a strong opinion on this because I do not know enough about
+the subject. I suppose we would have to try out several different methods and then see
+which is the most suitable for our students. Although studies on this subject probably
+exist, we cannot merely transfer their ﬁndings to our environment because our culture,
+libraries, and services are different.”
+PAR04 also pointed out that she does not know enough about the present generation.
+She wondered whether they would be motivated by board games or if they are only
+interested in video games. She was also not sure if students would still be enthusiastic
+about points, badges and leaderboards, even if their success in gamiﬁcation would
+not have a direct impact on their ﬁnal exam results.
+Although PAR02 admitted that she has no experience in this area, she believes
+that collecting points and badges would likely be less attractive than a one-time
+
+350 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+event that could provide an intense emotional experience. Similarly, other participants
+assume that educational games would be more effective than gamiﬁcation. They most
+frequently suggested the suitability of escape rooms (5), quizzes (4) and board games
+(4), while one participant also mentioned role-playing games. During the interviews,
+they have come up with some speciﬁc topics where games and gamiﬁcation could
+support the learning process. For example, two participants believe that an escape
+room would be a great approach for library orientation and exploring the library
+collection, while PAR03 would welcome a relaxing board game that could make
+difﬁcult topics, such as conceptual models, less scary. PAR06 would use various game
+elements, such as points and badges, in her courses on cataloguing and catalogue
+searching, while PAR04 would gamify her lectures on authority control. PAR02 also
+imagined a gamiﬁed activity related to open science and the promotion of electronic
+resources that could be useful for both students and researchers.
+5.4. Willingness to collaborate in the implementation of gamiﬁed activities
+Most (7) of the LIS educators would be willing to test themselves as participants
+in a gamiﬁed project or a game prepared by their library. Some were even very
+enthusiastic about this idea as they would like to experience gamiﬁed project from the
+students’ point of view. Meanwhile, three participants are not keen to try themselves
+in a player role. PAR01 said:
+“Since I have no interest in games and am not usually attracted by them, I found it
+difﬁcult to imagine what would motivate me to participate in such activities.”
+Even though not all educators are eager to participate in gamiﬁed projects, most of
+them (9) are willing to contribute appropriate content and help design such activities
+for their lectures. Some of them see this only as a side project as they pointed out that
+their involvement would depend mainly on the time available. Nevertheless, they all
+answered that they would be willing to reward students for successful participation in
+a gamiﬁed project related to their courses, especially if the participants would acquire
+relevant competences during these activities. They particularly see the opportunity of
+doing this in the context of seminars and practical work, while PAR04 suggested that
+students could earn points that would substitute a part or even the whole exam.
+5.5. Potential barriers to the implementation of games and gamiﬁed projects in the
+academic environment
+During the interviews, participants also recognized potential barriers related to
+the design and implementation of games and gamiﬁed projects. Five participants
+expressed concerns related to suitability of such activities for the academic envi-
+ronment. PAR01, for example, believes that students are more difﬁcult to motivate
+than children, especially if the activity is voluntary. Furthermore, PAR02 warns that
+students may feel humiliated if games are not designed at their level and seem too
+childish. In her personal experience, Kahoot! was the most problematic and therefore
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 351
+not suitable for an academic audience. Similarly, PAR03, who only teaches in the
+master degree programme, also considers gamiﬁcation less suitable for this level of
+education, which is supposed to be a transition to professional life where games do
+not play an important role. However, she believes that gamiﬁcation could be effective
+if it was very carefully designed and focused on a speciﬁc topic, without simpliﬁ-
+cations, understatements and sensationalism. Four other participants also stressed
+that gamiﬁed projects should be aligned with library and/or learning objectives, or, as
+PAR07 said:
+“Gamiﬁcation for gamiﬁcation’s sake is not necessarily the best solution. In this
+case, there is the question of its long-term impact”.
+LIS educators are aware that designing games or gamifying lectures could be
+technically and organizationally very challenging and time-consuming project which
+would demand strong collaboration. In their interviews, six participants stated that
+they have insufﬁcient knowledge about games and gamiﬁcation, their possibilities,
+various tools, procedures or even their target audience, and therefore would need some
+help in implementing such activities. At the end of her interview, PAR02 concluded:
+“I am glad that you have taken up this subject and that you are pushing us to get
+out of our comfort zone to try new approaches. The main question is to what extent we
+would be able to put them into practice. In my opinion, it is crucial that such projects
+are created within a good team and with people who have experience in this ﬁeld. It
+is also important to inspire individuals, who are fond of games.”
+6. Discussion
+Similar to the ﬁndings of research in other countries (Elkins & Hollister 2020;
+Hollister & Elkins, 2017), the results of our study suggest that educators at the De-
+partment of Librarianship, Information Science and Books Studies rarely include
+game-related content in their courses, leaving future librarians and information pro-
+fessionals potentially unprepared to work with games or use them as part of their
+services. Comparable to some librarians (Adeyemi et al., 2021; Haasio & Madge,
+2020), their lack of knowledge and skills prevents them from imagining and designing
+gamiﬁed projects that could be used during their lectures to meet learning objectives.
+Although participants were mostly in favour of incorporating games and gamiﬁcation
+into library services and the higher education process, they admitted that they are
+not familiar with the students’ attitudes toward games and whether these techniques
+would motivate them and facilitate their learning. Many of them also pointed out that
+they do not know enough about games and gamiﬁcation to predict which approaches
+would be best to achieve the intended goals. They emphasized that all activities should
+be carefully designed to meet both libraries and lecturers’ objectives.
+Participants believe that the academic library plays an important role in LIS educa-
+tion. It does not only provide study materials, but also offers a practical demonstration
+of library procedures and the work of librarians. By introducing gamiﬁed activities
+
+352 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+into its services, the library could raise awareness of its services and collection and
+consequently attract new members, encourage their visits, and increase the use of
+its resources. However, participants pointed out that the main focus should be on
+supporting the educational process and achieving learning objectives. In their opinion,
+gamiﬁed activities could motivate students for independent research and help to intro-
+duce difﬁcult topics in a playful way. They also believe that games and gamiﬁcation
+could increase students’ motivation to use library resources, improve their search
+skills, help them master study materials, and make lessons more enjoyable. As previ-
+ously noted by several scholars and practitioners (Felker, 2014; Folmar, 2015; Kapp,
+2012; McMunn-Tetangco, 2017, West & Witt, 2020), participants also recognized
+many barriers that may be encountered when developing games and gamifying lec-
+tures. Therefore, most participating LIS educators see the opportunity to collaborate
+with their academic library to design such projects and are also willing to reward
+students for participating in these activities.
+According to the responses, various gamiﬁed approaches can be used to engage
+different target audiences and achieve different goals. Similar to Malone (2018),
+Nourse Reed and Miller (2020), and Tang (2021), Slovenian LIS educators believe
+that, especially for new students, more general games such as escape rooms, that would
+introduce library services, spaces, and resources may be appropriate. Meanwhile,
+for upper-level students, games should be integrated into the curricula and therefore
+focus on speciﬁc subjects. Participants suggested that board games would be effective
+for knowledge acquisition and introduction to new topics and concepts. This method
+was also previously tested by Tekulve et al. (2015) and Smale (2015). Meanwhile,
+gamiﬁed activities involving quizzes, points, and badges would be better suited for
+repetition activities that would consolidate knowledge and reinforce acquired skills.
+A similar approach was also used in the experiment conducted by Tewell and Angell
+(2015).
+Based on the ﬁndings, a game design model suitable for implementing games or
+gamiﬁcation projects in academic setting was proposed (Fig. 1). It presents eight
+stages of gamiﬁed project design. In the ﬁrst stage we must deﬁne what is the problem
+we want to solve. For example, students may not be motivated to independently
+explore optional reading material, or they may have difﬁculties in learning more
+challenging topics. In the next step, we should consider what the main objectives
+of our project might be. In this phase it is important to determine what is the target
+audience of the activity and what we want to achieve. Based on our goals, we need
+to decide whether a one-time event or an ongoing activity is more appropriate. If
+we conclude that a game is best suited to achieve our goals, we must also select
+meaningful game elements, such as components, mechanics and dynamics that also
+deﬁne game type (e.g. board game, card game, escape room etc.). If, on the other
+hand, we decide to gamify, we need to determine which gamiﬁcation elements (e.g.
+points, badges, leaderboards, etc.) we can incorporate into an existing service or
+course. At this early stage we may already realise, for example, that we do not have
+enough resources or skills to implement the desired project and therefore have to
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 353
+Fig. 1. Game design model.
+opt for another type of activity. After selecting the appropriate strategy and initial
+set of elements, we enter the design process phase, where we assemble the selected
+elements into an integral whole that will constitute a functional activity. During this
+process we may ﬁnd that some of the key elements are missing or are not suitable
+for our purpose, therefore we may take a step back and re-select them. The design
+process should lead to a prototype of the activity that needs to be play-tested by
+designers, experts and/or individuals of the target group. The next step is to evaluate
+our prototype, to determine, if the objectives have been achieved, and to identify any
+shortcomings. This can be done using a variety of methods, such as observing how
+the game is played or conducting focus groups, surveys and knowledge assessments.
+If we detect any issues, we can return to different stages of our design. For example, if
+we encounter difﬁculties regarding aesthetics or minor ﬂaws in the game mechanics,
+we may revisit design phase. On the other hand, if a major revision of the game
+mechanics and elements is required, we can return to the element selection stage.
+However, if we conclude that the designed activity does not work as intended or
+does not achieve the main objectives, we can even return to the game or gamiﬁcation
+selection phase. Once we are sure that the activity is suitable for the public, we need
+to implement it and put it into practise. Even when the project is completed, we
+need to evaluate it after each execution to ensure its timeliness, inclusiveness, and
+applicability in different contexts.
+In the academic library environment, collaboration with educators can be included
+at every stage of the design process. They can point out current issues that could
+
+354 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+be addressed through educational game or gamiﬁcation and deﬁne the goals of
+such activities. Furthermore, they can be part of the design process and help by
+contributing content related to their courses or deﬁning how various game elements
+can be integrated into their lectures. In the last phase they can even assist with the
+implementation of the activity and provide rewards to successful participants in the
+form of extra points or grades.
+The proposed game design model was also tested on several occasions. For example,
+shortly after the research was carried out, one of the professors expressed the need to
+improve the tutorials on Universal Decimal Classiﬁcation that students encounter in
+all three years of the undergraduate LIS programme. A lot of practise is needed to
+build the appropriate skills and enhance the knowledge of classiﬁcation, therefore, a
+decision was made to design interactive exercises that would motivate and engage
+students. In these exercises, various gamiﬁed activities such as quizzes, badges, and
+games were integrated. The improved activities were tested and implemented at
+the Subject Representation of Documents course. At the end of the semester, an
+anonymous survey was conducted among the participating students, asking them to
+rate various aspects of the approaches used on a 5-point semantic differential scale.
+According to the results, solving tasks in Word documents, which had been the most
+common approach in the past, was rated as the least efﬁcient. Meanwhile, Moodle
+quizzes were considered to be very understandable, the easiest to use and the most
+suitable for mastering the subject matter and receiving feedback. Furthermore, digital
+badges were rated as the most attractive, fun and motivating, while the game was
+found to be very entertaining, but not easy to use. Therefore, especially with the game,
+we had to go back to the design phase and revise the identiﬁed shortcomings.
+Before conducting the interviews, participants were familiarized with the basic
+deﬁnitions and elements of games and gamiﬁcation. Although they were not aware of
+it, some of them were already using simple gamiﬁcation techniques in their courses,
+such as quizzes, points, leaderboards, role-playing games and awards. Participating
+in the study helped them to realize the potential of gamiﬁcation and gave them new
+ideas on how to incorporate this topic into their courses as well as how to use different
+game elements to deliver knowledge. Furthermore, the research has also raised the
+awareness and interest of the professional audiences from the librarianship ﬁeld and
+motivate some individuals to design their own gamiﬁed projects.
+7. Conclusion
+Games and gamiﬁcation have proven to be an effective tool to motivate and en-
+courage the desired behaviour in a variety of contexts. Although they are well suited
+to library settings, games are still surrounded by stereotypes and scepticism. One
+of the main reasons for this attitude could be that in some countries these topics
+are rarely included in the LIS curricula. In this research, where interviews with ten
+Slovenian LIS educators were conducted, it was found that this is also the case in
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 355
+Slovenia. The results show that educators do not include game-related topics in their
+lectures or use gamiﬁed approaches because they themselves lack knowledge and
+skills in this area. However, many of them are willing to change their practices and
+are prepared to collaborate with the academic library to develop gamiﬁed activities
+that would support the achievement of the learning outcomes of their courses. Since
+technology can further enhance the gaming experience, it would also be useful in the
+future to consult external information technology experts in the gamiﬁcation ﬁeld and
+incorporate these types of skills into LIS curricula.
+Nevertheless, the present study was not without limitations. First of all, it is im-
+portant to emphasise that the sample of the study was purposive. Although most
+Slovenian LIS holders of main compulsory courses agreed to participate in the re-
+search, some other (external) educators who also give lectures or are responsible for
+seminars and tutorials at the Department were not included. Furthermore, since only
+Slovenian LIS educators were interviewed, the results cannot be generalised and can
+only serve as an example. Additionally, even though there is not much research on the
+inclusion of games and gamiﬁcation in LIS curricula, this does not necessarily mean
+that these topics are not present in higher education programmes around the world.
+Finally, the proposed game design model was developed in a speciﬁc setting and
+has not yet been tested in different contexts. Therefore, further research is needed to
+conﬁrm its general suitability for various user groups and multicultural environments.
+Even though our research provides important ﬁndings and has already inﬂuenced
+Slovenian LIS educators’ attitudes and awareness of the beneﬁts of games and gami-
+ﬁcation, it does not bring any scientiﬁc results on the actual performance of gamiﬁed
+activities in Slovenian LIS education or the evidence of the long-term impact on their
+practices. However, this is the possible ﬁrst step toward changes that could beneﬁt
+the development of library services. It is important to keep in mind that former and
+future librarians must keep up with ever-changing trends and be willing to expand
+their knowledge of the various ways to meet the needs of their patrons. To effect a
+long-term change in a profession, we need to start with the curricula taught in higher
+education.
+Funding
+The author acknowledges the ﬁnancial support from the Slovenian Research
+Agency (research core funding No. P5-0361).
+Acknowledgments
+The author would also like to thank the participants of the research and anonymous
+reviewers whose useful and constructive comments helped improve the paper.
+References
+Adeyemi, I. O., Esan, A. O., & Aleem, A. (2021). Application ofgamiﬁcation to library services: awareness,
+
+356 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+perception, and readiness of academic librarians in Nigeria. The Electronic Library, 39(5), 767-781.
+Ahmed, A., & Sutton, M. J. (2017). Gamiﬁcation, serious games, simulations, and immersive learning envi-
+ronments in knowledge management initiatives. World Journal of Science, Technology and Sustainable
+Development, 14(2/3), 78-83.
+Al-Rayes, S., Al Yaqoub, F. A., Alfayez, A., Alsalman, D., Alanezi, F., Alyousef, S., AlNujaidi, H., Al-Saif,
+A. K., Attar, R., Aljabri, D., Al-Mubarak, S., Al-Juwair, M. M., Alrawiai, S., Saraireh, L., Saadah, A.,
+Al-Umran, A., & Alanzi, T. M. (2022). Gaming elements, applications, and challenges of gamiﬁcation
+in healthcare. Informatics in Medicine Unlocked, 31. doi: 10.1016/j.imu.2022.100974.
+Alexander, B. (2019). Gaming and gamiﬁcation: high hopes and campusrealities. In B. Alexander, K.
+Ashford-Rowe, N. Barajas-Murphy, G. Dobbin, J. Knott, M. McCormack, J. Pomeranz, R. Seil-
+hamer, & N. Weber (eds.),EDUCAUSE Horizon Report: 2019 higher education edition (pp. 38-41).
+EDUCAUSE. https://www.zbw-mediatalk.eu/2019/05/horizon-report-2019-how-new-technologies-
+lead-to-a-redesign-of-learning-and-teaching/.
+B˘alu¸ toiu, M. A., Gr˘adinaru, A., Moldoveanu, A., Moldoveanu, F., Morar, A., Nazare, A. K., & R˘adoi, M.
+(2019). LibQuest – Revitalize libraries and reading through gamiﬁcation. In Proceedings of the 15th
+International Scientiﬁc Conference eLearning & Software for Education (pp. 173-180).
+Baroody, K. E. (2022). Breaking out while staying in: The pandemic-driven rise of virtual escape rooms.
+Journal of New Librarianship, 7(1), 73-79. doi: 10.33011/newlibs/11/8.
+Barriage, S., DiGiacomo, D., & Greenhalgh, S. (2022). Thinking beyond library and information science:
+Interdisciplinary inspiration for children and youth services curricula.Journal of Education for Library
+and Information Science, 63(1), 1-18.
+Braun, V ., & Clarke, V . (2006). Using thematic analysis in psychology.Qualitative Research in Psychology,
+3(2), 77-101. doi: 10.1191/1478088706qp063oa.
+Chu, C. M., Raju, J., Cunningham, C., Ji, J., Ortíz-Repiso Jiménez, V ., Slavic, A., Talavera-Ibarra, A. M., &
+Zakaria, S. (2022). IFLA guidelines for professional library and Information Science (LIS) education
+programmes. IFLA. https://repository.iﬂa.org/handle/123456789/1987.
+Curzon, S., & Quiñónez-Skinner, J. (2019). Academic libraries. In J. D. McDonald, & M. Levine-Clark
+(eds.), Encyclopedia of Library and Information Sciences (pp. 1-13). CRC Press.
+Deterding, S., Dixon, D., Khaled, R., & Nacke, L. (2011). From game design elements to gamefulness:
+Deﬁning “gamiﬁcation”. In Proceedings of the 15th international academic MindTrek conference:
+envisioning future media environments(pp. 9-15). Association for Computing Machinery.
+Downie, S., & Proulx, S. (2022). Investigating the role of gamiﬁcation in public libraries’ literacy-centered
+youth programming. International Journal of Play, 11(4), 382-404.
+Elkins, A. J., & Hollister, J. M. (2020). Power Up: Games and gaming in Library and Information Science
+curricula in the United States. Journal of Education for Library and Information Science , 61(2),
+229-252.
+Entertainment Software Association. (2022). Essential Facts About the Video Game Industry. https://www.
+theesa.com/wp-content/uploads/2022/06/2022-Essential-Facts-About-the-Video-Game-Industry.pdf.
+Felker, K. (2014). Gamiﬁcation in Libraries: The State of the Art. Reference and User Services Quarterly,
+54(2), 19-23.
+Folmar, D. (2015). Game it up!: Using gamiﬁcation to incentivize your library. Rowman & Littleﬁeld.
+Games & Gaming Round Table. (n.d.)Why have games in libraries? Dealing with obstacles and challenges
+to bringing games into the library. American Library Association. https://games.ala.org/why-have-
+games-in-libraries/.
+Gangadharbatla, H., & Davis, D. Z. (eds.). (2016). Emerging research and trends in gamiﬁcation. Informa-
+tion Science Reference.
+Gredler, M. E. (2004). Games and simulations and their relationships tolearning. In D. Jonassen, & M.
+Driscoll (eds.), Handbook of research on educational communications and technology (pp. 571-581).
+Routledge.
+Groh, F. (2012). Gamiﬁcation: State of the art deﬁnition and utilization. In N. Asaj, B. Könings, M.
+Poguntke, F. Schaub, B. Wiedersheim, & M. Weber (eds.),Proceedings of the 4th Seminar on Research
+Trends in Media Informatics (pp. 39-46). Institute of Media Informatics, Ulm University.
+
+T. Jug / Exploring the role of games and gamiﬁcation in academic libraries 357
+Haasio, A., & Madge, O. L. (2020). Gamiﬁcation and games in the libraries. eLearning & Software for
+Education, 1, 98-103.
+Hollister, J. M., & Elkins, A. J. (2017). Power up: Gaps in and opportunities for gaming in LIS curricula.
+Poster presented at the 2017ALISE Annual Conference, Atlanta, GA, January 17–20.
+Jackson, M. (2016). Gamiﬁcation Elements to Use for Learning. Enspire. https://trainingindustry.com/
+content/uploads/2017/07/enspire_cs_gamiﬁcation_2016.pdf.
+Kapp, K. M. (2012). The gamiﬁcation of learning and instruction: Game-based methods and strategies for
+training and education. Pfeiffer.
+Kim, B. (2015). Understanding gamiﬁcation. American Library Association.
+Koelling, G., & Russo, A. (2020). The Mystery Room: Discovering the ﬂexibility of an information literacy-
+based educational escape room. Public Services Quarterly, 16(1), 1-11. https://www.tandfonline.com/
+doi/full/10.1080/15228959.2019.1666779.
+Kretz, C., Payne, C., & Reijerkerk, D. (2021). Study room time machine: Creating a virtual library
+escape game during COVID. College & Undergraduate Libraries, 28(3/4), 273-295. doi: 10.1080/
+10691316.2021.1975341.
+Kroski, E. (2020a). DIY escape rooms and other immersive experiences in the library [Webinar]. Central
+NY Library Resources Council.
+Kroski, E. (ed.). (2020b). 52 Ready-to-use gaming programs for libraries. ALA Editions.
+Larson, K. (2020). Serious games and gamiﬁcation in the corporate training environment: A literature
+review. TechTrends, 64, 319-328. doi: 10.1007/s11528-019-00446-7.
+Malone, D. (2018). Escaping library orientation: The introduction of escape rooms into ﬁrst-year ex-
+perience courses for library orientation and familiarization. The Journal of Creative Library Prac-
+tice. https://creativelibrarypractice.org/2018/01/03/escaping-library-orientation-the-introduction-of-
+escape-rooms-into-ﬁrst-year-experience-courses-for-library-orientation-and-familiarization/.
+Martin, C., & Martinez, R. (2016). Games in classroom and practice in library and information science
+education. On the Horizon, 24(1), 82-87.
+McGonigal, J. (2011). Reality is broken: Why games make us better and how they can change the world.
+Penguin.
+McMunn-Tetangco, E. (2017). Gamiﬁcation: A practical guide for librarians. Rowman & Littleﬁeld.
+Nourse Reed, K., & Miller, A. (2020). Applying gamiﬁcation to the library orientation. Information
+Technology and Libraries, 39(3-3). doi: 10.6017/ital.v39i3.12209.
+Pavey, S. (2021). Playing games in the school library: Developing game-based lessons and using gamiﬁ-
+cation concepts. Facet Publishing.
+Smale, M. A. (2015). Play a game, make a game: Getting creative with professional development for
+library instruction. The Journal of Creative Library Practice. https://creativelibrarypractice.org/2015/
+05/18/play-a-game-make-a-game/.
+Susi, T., Johannesson, M., & Backlund, P. (2007). Serious games: An overview. University of Skövde,
+School of Humanities and Informatics.
+Tanes, Z. (2016). Three perspectives on video game learning: Behaviorism, cognitivism, and constructivism.
+In H. Gangadharbatla, & D. Z. Davis (eds.), Emerging research and trends in gamiﬁcation(pp. 167-
+195). Information Science Reference.
+Tang, Y . (2021). Help ﬁrst-year college students to learn their library through an augmented reality game.
+The journal of academic librarianship, 47(1), Article 102294.
+Tekulve, N., Cowden, C., & Myers, J. (2015). The Game of Research: [board] gamiﬁcation of library in-
+struction. The Journal of Creative Library Practice. https://creativelibrarypractice.org/2015/09/23/the-
+game-of-research/.
+Tewell, E., & Angell, K. (2015). Far from a trivial pursuit: Assessing the Effectiveness of Games in
+Information Literacy Instruction. Evidence Based Library and Information Practice, 10(1), 20-33.
+Walsh, A. (2014). The potential for using gamiﬁcation in academic libraries in order to increase student
+engagement and achievement. Nordic Journal of Information Literacy in Higher Education , 6(1),
+39-51.
+Walsh, A. (2018). Librarians’ book on teaching through games and play. Innovative Libraries.
+
+358 T. Jug / Exploring the role of games and gamiﬁcation in academic libraries
+Werbach, K., & Hunter, D. (2012). For the win: How game thinking can revolutionize your business .
+Wharton Digital Press.
+West, B. K., & Witt, A. (2020). Challenge, fantasy, and curiosity: Activating students’ intrinsic
+motivation within information literacy sessions. The Journal of Creative Library Practice. https://
+creativelibrarypractice.org/2020/08/31/challenge-fantasy-and-curiosity-activating-students-intrinsic-
+motivation-within-information-literacy-sessions/.
+Yeomans, J. (2020, October 30). Learn about data management concepts in this online Data Horror
+Escape Room. https://digitalscholarshipleiden.nl/articles/learn-about-data-management-concepts-in-
+this-online-data-horror-escape-room.
+Zainuddin, Z., Chu, S. K. W., Shujahat, M., & Parera, C. J. (2020). The impact of gamiﬁcation on learning
+and instruction: A systematic review of empirical evidence. Education Research Review, 30. doi:
+10.1016/j.edurev.2020.100326.

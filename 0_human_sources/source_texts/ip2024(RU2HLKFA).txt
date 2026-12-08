@@ -1,0 +1,273 @@
+Journal of Electronic Resources Librarianship
+ISSN: 1941-126X (Print) 1941-1278 (Online) Journal homepage: www.tandfonline.com/journals/wacq20
+Check it Out: Video Game Collection at the
+University of Alberta Library
+By Andrew C. H. Ip, University of Alberta
+Andrew C. H. Ip
+To cite this article: Andrew C. H. Ip (2024) Check it Out: Video Game Collection at the
+University of Alberta Library, Journal of Electronic Resources Librarianship, 36:2, 142-147, DOI:
+10.1080/1941126X.2024.2337595
+To link to this article:  https://doi.org/10.1080/1941126X.2024.2337595
+Published online: 01 Jun 2024.
+Submit your article to this journal 
+Article views: 176
+View related articles 
+View Crossmark data
+Citing articles: 1 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wacq20
+
+E-Resource Round Up
+Robert E. Wolverton and Karen Davidson, Column Editors
+From the column editors:
+Welcome to another edition of E-Resource Round Up! This issue features:
+/C15 Managing a video game collection in an academic library
+/C15 An overview of the Lantern Project digitization program
+/C15 Online Resources For Cataloging Non-Roman Script Materials
+/C15 A discussion of NISO information standards
+/C15 Reports from the AI4libraries AI in Library Technical Services conference
+/C15 The interaction between ProQuest Dissertations and Theses with EBSCO Discovery Service
+If you would like to send a submission, please contact either of the column ’s coeditors:
+Robert E. Wolverton, Jr., Professor/Coordinator of Metadata and Cataloging Initiatives,
+Mississippi State University Libraries, P.O. Box 5408, Mississippi State, MS 39762. Email: bwol-
+verton@library.msstate.edu and Karen Davidson, Associate Professor/Coordinator of Special
+Collections Cataloging and Metadata Librarian, Mississippi State University Libraries, P.O. Box
+5408, Mississippi State, MS 39762. Email: kdavidson@library.msstate.edu
+Robert E. Wolverton
+Karen Davidson
+Check it Out: Video Game Collection at the University of Alberta Library
+By Andrew C. H. Ip, University of Alberta
+Introduction
+The video game collection at the University of Alberta (UofA) Library was established by the end
+of 2017 in response to growing demand prompted by the introduction of new course offerings.
+This demand became particularly evident with the Certificate in Computer Game Development
+offered in the Media and Technology Studies Department, highlighting the need for a dedicated
+collection to support evolving teaching and learning needs.
+To initiate the collection, a list of games for initial purchase was collaboratively developed with faculty
+members. As an ongoing collection development strategy, the Library also established pre-publication
+(pre-pub) ordering arrangements with a video game vendor to facilitate timely acquisitions of games
+released by certain game series, publishers, and developers, and for specific console versions, ensuring
+the collection remains relevant to course syllabi. As of the end of 2023, the Library has acquired a total of
+125 video games; three of them are currently missing. The collection encompasses 122 games across
+eight platforms, with a modest annual budget of approximately CAD 1,000 allocated for its expansion.
+This article will explore the establishment, development, and circulation of the collection since its
+creation. It will delve into challenges related to pre-publication ordering (pre-pub) arrangements
+and discuss the integration of video games in academic libraries.
+This article has been corrected with minor changes. These changes do not impact the academic content of the article.
+JOURNAL OF ELECTRONIC RESOURCES LIBRARIANSHIP
+2024, VOL. 36, NO. 2, 142 –168
+https://doi.org/10.1080/1941126X.2024.2337595
+
+Initial setup and pre-pub arrangements
+The first batch of 56 games was purchased in December 2017 and started to circulate in Q1 2018.
+These acquisitions were guided by the preferences of faculty members; titles such as Minecraft,
+the Assassin’s Creed series, and the Final Fantasy series were prioritized. Along with these initial
+purchases, the Library has established pre-pub arrangements with a vendor to acquire every
+future release by the following publishers, developers, and series:
+/C15 Developers: BioWare, Telltale Games
+/C15 Publishers: Bethesda, Rockstar Games, Ubisoft
+/C15 Game series: Assassin’s Creed, BioShock, Dragon Age, Grand Theft Auto, Mass Effect, The Elder
+Scrolls, and Tomb Raider
+Local interest also played a role in shortlisting pre-pub developers and publishers. For instance,
+BioWare, established in Edmonton in 1995, was founded by alumni of the UofA, operating in the
+same city as the university. Similarly, Bethesda and Ubisoft, both of which have games recom-
+mended by faculty, have a Canadian office.
+Collection and circulation
+The Table 1 presents a summary of video game usage broken down by console, including total
+and average lifetime checkouts for each platform; the chart outlines the distribution of games the
+Library owns across different console generations Figure 1 .
+Overall, the circulation figures are underwhelming, with an average of only 2.08 checkouts per
+game. PS4 games have the highest number of checkouts and nearly account for half of all transac-
+tions; this is primarily because PS4 titles make up almost half of the video game collection.
+Switch games lead the average checkouts at 3.73 per game, indicating their popularity among
+users. In comparison, 7th-gen console games see a perceptibly lower engagement, with an average
+of just 1.11 checkouts across nine games, while 8th-gen and 9th-gen consoles average 2.22 and
+1.83 checkouts respectively.
+Games with the most total checkouts are Uncharted 4: A Thief ’sE n d on PS4 and Sports Party on
+Switch, each with eight checkouts, followed by The Last of Us Remastered , Far Cry 5 ,a n d Assassin’s
+Creed Odyssey on PS4 and Mario þ Rabbids Sparks of Hope on Switch with seven. On the Xbox
+platform, the most used title is Xbox One ’s Bioshock: The Collection that has been borrowed four
+times since 2018. On the contrary, a total of 19 items —over 15% of the collection —have not been
+checked out at all, spanning across all consoles in the collection except for the Switch. Three games
+in particular have no checkout on multiple consoles —Just Dance 2019 , Just Dance 2021 ,a n d Tom
+Clancy’s Ghost Recon: Breakpoint . Notably, a couple of volumes in the Assassin’s Creed series and
+the Mass Effect series have not been loaned out for some of the older platforms.
+Table 1. Number of games and checkouts by consoles.
+Consoles Number of games Total checkouts Average checkouts
+Nintendo Switch 11 41 3.73
+Nintendo Wii 1 0 0
+PlayStation 3 4 7 1.75
+PlayStation 4 51 121 2.37
+PlayStation 5 11 23 2.09
+Xbox One 33 49 1.36
+Xbox 360 4 3 0.75
+Xbox Series X 7 10 1.43
+122 254 2.08
+JOURNAL OF ELECTRONIC RESOURCES LIBRARIANSHIP 143
+
+Limited visibility and awareness of the video game collection could have led to the subdued
+circulation of a media type that is typically popular among users, particularly students. This
+small collection was set up to support the teaching needs of several video game-related courses.
+While library resources designated by course instructors are placed in a separate section for
+course materials, which are subject to a reduced borrowing window of two hours to allow for
+wider accessibility, this brief loan period is impractical for video games, in part due to the
+Library’s lack of gaming consoles at that time. As a result, video games are part of the general
+collection shelved under call number GV and circulated on standard-term loans but have not
+been widely promoted. Furthermore, they are catalogued and discoverable on the Library ’s
+online catalogue.
+Limitations of previous pre-pub arrangements
+/C15 Varied release cycles : Game publishers and developers noted in the arrangements have varied
+release cycles. For instance, Ubisoft is a prolific publisher with games released on all major
+platforms. To acquire every title Ubisoft publishes presents a risk of consuming a significant
+portion of the budget, and in turn, restrains the Library from acquiring games of greater rele-
+vance or of more use. An example is the Just Dance series it develops and publishes: the
+Library owns 4 Just Dance titles in total —Just Dance 2019–2022—on all platforms other than
+Figure 1. Number of games by console generations.
+Note. The 7th generation of consoles refers to Sony ’s PlayStation 3 (PS3), Microsoft ’s Xbox 360, and Nintendo ’s Wii. The subse-
+quent 8th generation covers the PlayStation 4 (PS4), Xbox One, and Nintendo Switch, while the most recent, the 9th generation,
+features the PlayStation 5 and Xbox Series X/S, both of which were released in late 2020. An article by BBC (n.d.) traces the evo-
+lution of video game consoles from the very first generation.
+144 E-RESOURCE ROUND UP
+
+the PS3, including a Wii version of Just Dance 2020 , combining 14 copies. With 22 total
+checkouts, the usage is admittedly not horrid; specifically, the Switch versions have seen a
+decent amount of use (12 total checkouts across three installments). Nonetheless, it remains
+arguable as to whether the Library should invest in four consecutive installments of a motion-
+based dancing game series, which now represents over one-tenth of the entire collection.
+In comparison, Rockstar Games have much longer development cycles. Its last new title was
+released in 2018, in addition to the remastered version of the Grand Theft Auto trilogy from
+the early 2000s released in 2021. In other words, since 2017 only 2 Rockstar Games titles have
+been acquired through these pre-pub arrangements. While maintaining publishers and devel-
+opers with extended production cycles on the pre-pub list is beneficial to secure their newest
+releases, in years when they did not release any games, a major portion of the modest budget
+was inadvertently spent on more prolific studios, such as the aforementioned Ubisoft.
+/C15 Game series are typically short : Pre-pub arrangements for game series have similar issues
+with publishers and developers described above: it is difficult to predict when the next install-
+ment of a game series will be released. An additional limitation unique to game series is their
+typically brief nature, often concluding after just a few installments. Five out of the seven-
+game series noted in the pre-pub arrangements have not released a new title since 2018.
+Developing an acquisition strategy around game series would require frequent monitoring,
+review, and update, contradicting the intention of the pre-pub arrangements.
+/C15 Duplicate purchases : The UofA Library typically refrains from acquiring multiple copies of the
+same title regardless of format. Nonetheless, when it comes to acquiring video games, the strategy
+has to deviate from this standard practice due to the need for different hardware to support vari-
+ous game versions; acquiring multiple versions is essential to accommodate a broader user base.
+Early literature also encouraged libraries, budget permitting, to adopt a more flexible approach
+regarding duplicate purchases of game titles on “a broad spectrum of platforms to reach the most
+patrons” (Laskowski and Ward, 2009, 269). Nonetheless, in the UofA Library ’s context, it is
+worth considering a more stringent approach which would be more appropriate to the Library ’s
+budget. When the pre-pub arrangements were set up in late 2017, the sales of the 7th-generation
+consoles had waned whereas the 8th-generation was at its prime (Sherif, 2023; Sherif, 2024). Had
+the Library concentrated its acquisitions on the newer generation, it might have avoided accumu-
+lating 14 copies of Just Dance, and instead developed a broader selection of titles.
+Considerations for academic libraries
+/C15 Selection and acquisition: One of the challenges academic libraries face in developing a video
+game collection is keeping up with new game releases. In contrast to the targeted offerings of
+ebooks and journals, the gaming industry seldom approaches academic libraries with lists of
+games tailored to their unique educational and research needs. This lack of support complicates
+libraries’ efforts to acquire titles that align with the institution ’s educational and research needs.
+Just as approval plans often incorporate award nominees and winners to ensure the acquisition
+of titles that might have been overlooked otherwise, The Game Awards, founded and hosted
+annually by Canadian game journalist Geoff Keighley since 2014, could serve as a valuable
+resource for libraries seeking to identify quality games most pertinent to their specific context
+and needs. The Game Awards has a total of 31 awards, including the Game of the Year; each
+award has five to six nominees and one winner, whereas one game can win multiple awards.
+Award categories cover a wide range of game genres and aspects of game design, accommodat-
+ing the different foci of different libraries. Institutions specializing in game design and develop-
+ment might particularly benefit from games recognized in categories such as Best Game
+Direction, Best Art Direction, and Innovation in Accessibility. These awards respectively high-
+light excellence in creative vision, esthetic design, and advancements in making games more
+JOURNAL OF ELECTRONIC RESOURCES LIBRARIANSHIP 145
+
+accessible to all players (The Game Awards, n.d.-b). Nominees for Best Narrative, Best RPG
+(role-playing games, known for their emphasis on story), and Games for Impact —awarded to
+games that offer “thought-provoking [content] with a pro-social message ”—could be great
+teaching and learning tools for courses such as Literature in the Digital Age , Cyberliterature,
+and Digital Storytelling (The Game Awards, n.d.-a).
+/C15 Platform: What consoles? What about PC games? The previous section has touched on the
+topic of gaming platforms. During the years when video game consoles transitioned into the
+next generation, it was not unusual for games to be released on multiple consoles —sometimes
+on varying release dates, to further complicate the matter. Minecraft, for instance, was released
+in December 2013 on the 7th generation and in September 2014 on the 8th generation con-
+soles. For libraries operating with limited budgets, it is crucial to strategically determine the
+most opportune moment to transition and focus their acquisitions on a single generation of
+consoles. Take Elden Ring , the 2022 Game of the Year, for example. The game was released at
+a retail price of CAD 79.99 across two generations of PlayStation and Xbox platforms.
+Acquiring both new and older console versions of the game means purchasing four copies:
+one each for PS4, PS5, Xbox One, and Xbox Series X. One title will have already accounted
+for one-third of a CAD 1,000 annual budget, underscoring the financial implications and the
+need for strategic planning in collection development.
+This column has not acknowledged PC games (computer games) until now, as this is uncharted
+territory for the UofA Library. Physical releases for PC games have become an outlier rather
+than the norm; on the rare occasions a game is available in disk format, the installation process
+would involve an authentication step that binds the user license to one specific account. This
+mechanism renders the game nontransferable, barring any subsequent user from legally access-
+ing or using the software on another account. Libraries acquiring new PC games typically install
+these games on their in-house computers, allowing users to play the games on these devices. On
+one hand, this approach enables libraries to navigate the challenges of software licensing and
+account binding by providing direct access to the games within the library setting. On the other
+hand, it highlights the inherent limitations in facilitating the circulation of PC games, as there
+seems to be no practical method to enable their borrowing and use outside the library space.
+/C15 Other considerations: Academic libraries can further leverage video games to enhance collabor-
+ation and programming. It is worthwhile to evaluate whether your library can offer the space
+and necessary equipment for users to engage in video gaming. The Digital Scholarship Center at
+the UofA Library has recently opened a Gaming Studio. This studio is available for reservations
+and equipped with a PS5, a Switch, and a TV, providing the necessary hardware for a gaming
+session. Possessing the appropriate equipment opens up numerous opportunities for program-
+ming. Game nights, for example, can be organized in collaboration with student clubs to pro-
+mote the use of the game collection and space. Furthermore, “Unwind Your Mind ” is a mental
+health initiative at the UofA the Library is involved in, aimed at helping students relieve stress.
+With the Gaming Studio, the Library is poised to leverage both the hardware and software to
+design group gaming sessions, utilizing the motion-based games and party games in the collec-
+tion. In addition, the hardware the library owns can also in turn guide its purchase decisions.
+When integrating video games into circulation, considering the loan terms is essential due to the
+varying play time required for different games. Notably, several Game of the Year winners in
+recent years —Baldur’s Gate 3 (2023), Elden Ring (2022), and The Witcher 3: Wild Hunt (2015)—
+have estimated playtimes that exceed 100 h (HowLongToBeat.com, n.d.). This substantial duration
+surpasses the standard loan terms of most public libraries, which usually span a few weeks, and
+aligns more closely with the longer-term loans more commonly adopted by academic libraries.
+Coordination between public and academic libraries can facilitate the allocation of their budgets
+toward games that align with their respective lending policies and terms.
+146 E-RESOURCE ROUND UP
+
+Conclusion
+With its primary video game vendor ceasing to operate late last year, the UofA Library is seeking
+to refresh its acquisition strategy as it searches for a new supplier. Whereas the collection has
+been adequate in supporting relevant programs, the strategy for title selection can be further
+refined with the aid of industry awards to inspire selection. In addition to enhancing how titles
+are selected, there are valuable opportunities to expand the Library ’s engagement and collabor-
+ation with various departments and groups within both the Library and the broader campus com-
+munity. Not only can this effort advertise the collection more effectively but also integrate it
+more deeply into programming that benefits UofA ’s strategic research and innovation goals.
+ORCID
+Andrew C. H. Ip http://orcid.org/0009-0007-1760-2170
+References
+BBC ( n.d). The 8 Generations of Video Game Consoles . BBC. https://www.bbc.co.uk/archive/the-8-generations-of-
+video-game-consoles/zvcjkty
+HowLongToBeat.com. ( n.d). HowLongToBeat. HowLongToBeat.com. https://howlongtobeat.com/
+Laskowski, M., & Ward, D. ( 2009). Building next generation video game collections in academic libraries. The
+Journal of Academic Librarianship , 35(3), 267 –273. https://doi.org/10.1016/j.acalib.2009.03.005
+Sherif, A. ( 2023). Xbox gaming consoles unit sales worldwide 2022 . Statista. https://www.statista.com/statistics/
+680526/global-xbox-gaming-consoles-unit-sales/
+Sherif, A. ( 2024). Sony PlayStation sales by console worldwide 2011 –2023. Statista. https://www.statista.com/statis-
+tics/222403/unit-sales-of-sonys-gaming-hardware-by-category/
+The Game Awards. ( n.d.-a). Games for Impact . The Game Awards. https://thegameawards.com/nominees/games-
+for-impact
+The Game Awards. ( n.d.-b). Nominees. The Game Awards. https://thegameawards.com/nominees
+Andrew C. H. Ip
+Academic Library Resident
+University of Alberta, Collection Strategies Unit
+cip@ualberta.ca
+# 2024 The Author(s). Published with license by Taylor & Francis Group, LLC
+https://doi.org/10.1080/1941126X.2024.2337595
+The Lantern Project
+By Jennifer McGillan, Mississippi State University
+The Lantern Project ( https://www.lanternproject.msstate.edu/) is a collection of digitized legal
+records of enslaved persons in Mississippi and Alabama. The project is a joint effort between
+Mississippi State University, the University of Mississippi, Delta State University, Historic
+Natchez Foundation, Columbus-Lowndes Public Library, and the Montgomery County (Alabama)
+Archives and was funded by the National Historic Publications and Records Commission
+(NHPRC) of the United States National Archives and Records Administration. The project is lim-
+ited to material found in the collections of the participating institutions and is not comprehensive
+for the state or the region. Types of records in the digital collection include probate records;
+JOURNAL OF ELECTRONIC RESOURCES LIBRARIANSHIP 147

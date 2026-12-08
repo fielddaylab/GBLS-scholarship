@@ -1,0 +1,423 @@
+Education on a Shoestring: Creating an Online 
+Information Literacy Game University of North 
+Carolina Greensboro 
+Scott Rice 
+Gaming has gotten attention in the wider world for the ways in which it can foster interest and 
+facilitate learning. The Summit on Education Games hosted by the Federation of American 
+Scientists reported that “Given the digital natives’ affinity for digital technologies, digital games 
+for learning could be potentially powerful tools for teaching them the skills they will need to 
+succeed.”' Richard Van Eck, in the Educause Review, noted that “Several reviews of the literature 
+on gaming over the last forty years ... have consistently found that games promote learning 
+and/or reduce instructional time across multiple disciplines and ages.”? Libraries have begun 
+to hop aboard this bandwagon, seeing gaming as a way of introducing library content while 
+engaging students with an activity that is familiar to them as “digital natives.” 
+The University of North Carolina at Greensboro is a doctoral-granting institution of 16,000 
+students with a Carnegie classification of “high research.” The University Libraries reaches first- 
+year students through required courses such as English 101, Communication 105, and fresh- 
+men seminars. The First-Year Instruction Coordinator teaches approximately ninety instruction 
+sessions each academic year. These instruction sessions are the typical one-shot introductions 
+to the library and its services, with little chance for follow up or reinforcing concepts. We were 
+looking for a way to engage students with the information presented during these sessions and 
+provide a casual, fun review in order to improve retention. 
+In 2006, we started a collaboration between the reference department and the library’s IT 
+department. Amy Harris, the First Year Instruction Coordinator and Scott Rice, the Networked 
+Information Services Librarian, were both interested in introducing gaming to the library. 
+Along with a once-a-semester Game Night for students, we wanted to actually incorporate 
+gaming into instruction. We envisioned a computer game that could be used as a complement 
+175 
+
+
+176 Gaming in Academic Libraries 
+to library instruction, not a replacement. If there was a fun way to reinforce library concepts 
+outside of class, or break the ice in an instruction session, then a game seemed the right way 
+to go about it. 
+Goals 
+The first goal of the project was that the game should be simple to use. We wanted to produce 
+a game that would be fairly self-explanatory and allow students to dive right in and get started. 
+This was one of several reasons that the game ended up in the board game format. A board game 
+format, specifically one involving answering questions while moving around a board, is a very 
+familiar game format, popularized by such games as Trivial Pursuit. Students would not need 
+extensive instruction to play; they would just “get it’ right away. The rules presented on the Web 
+site for the game reflect this philosophy as they are just a few short paragraphs intended to get 
+across the basics of game play and the icons used in the game. 
+‘The second goal of the project was that the game, inasmuch as was possible given our back- 
+grounds as librarians and not game designers, should be engaging and fun. This goal affected 
+several design decisions throughout the creation of the game. We specifically wanted to avoid 
+the “lame factor” often referred to in discussions of educational games. ‘The special squares on 
+the board reflect efforts toward engagement, by throwing in random game elements, adding 
+an element of chance to offset the simple question-answer format. For this reason, a whimsical 
+approach was taken when faced with several game design choices, such as the icons that players 
+select to represent themselves in the game. We also felt this added personality to the game. 
+Portability and easy adaptability was the third goal of the project. We wanted other librar- 
+ians to be able to use the game. In order for the greatest number of people to use the game, the 
+technology bar had to be significantly lowered, so that librarians with relatively little techni- 
+cal ability would be able to set up and modify the game to accomplish their own educational 
+goals. This was accomplished through our design choices, including what technologies we used 
+to create the game, the amount of documentation provided, and the amount of support we 
+provide to those wishing to adopt the game. 
+Usability was the fourth goal of the project. Not only did we want librarians of all back- 
+grounds to be able to set up the game, but we wanted as large a variety of people as possible to 
+be able to play the game. A number of steps were taken to realize this goal, including the choice 
+
+
+Education on a Shoestring 177 
+of technologies used to implement the game, the physical layout of the board and questions, 
+compatibility with screen-reading software and the availability of either mouse or keyboard 
+input to accomplish game tasks. 
+The fifth goal was that the game should meet the requirements of at least a few of the ACRL 
+information literacy standards, in order to be viable as an educational tool. This goal was mainly 
+met in the categories and styles of questions that were asked. This was also one of the driving 
+reasons behind the web evaluation exercises in the game. 
+Technology 
+AJAX (Asynchronous JavaScript and XML) was chosen as the technology to implement the game, 
+for a number of reasons. One of the most important reasons was that as the person who would 
+be doing the programming, I already knew some JavaScript. JavaScript also does not involve any 
+server-side programming, which meant that the resultant game could be implemented much 
+more widely, because adopting the game would not involve talking any Tech departments into 
+installing software on a server. As a JavaScript program, the game could simply be placed in a 
+Web space like any other HTML page, and it would work. 
+XML also had several advantages, in that it would be easy to edit. Originally, it was thought 
+that all configuration and question sets would be placed in XML files, but a small JavaScript file 
+which was heavily documented ended up being implemented as it was easier to program that 
+way. The question sets were in XML both for the ease of editing the questions and for the utility 
+of reducing the downloading overhead by breaking up the content into pieces. This would make 
+the game easier to access for off-campus students or anyone with a slow Internet connection. 
+ADA Compliance 
+One of the most important goals in designing and programming the game was to be as ADA 
+compliant as possible. Several steps were taken to render the game as playable as possible for 
+differently abled patrons. 
+Sound cues were added to the game for on-screen events like getting an answer right or 
+wrong, or rolling the dice. Also, a tone sounds at the end of every player's turn to let the next 
+player know it is their turn. The game is screen reader compatible and was tested with the use 
+of the JAWS software in UNCG’s accessibility lab. On the way to making the game usable by 
+
+
+178 Gaming in Academic Libraries 
+screen reader, the game board and text areas had to be swapped, as initially the game board 
+was on the left and questions were presented on the right hand side. This arrangement made it 
+so the screen reader would first read the names of players in the game before it would read the 
+questions and answers. 
+The game will accept either keyboard or mouse input from the user. Every mouse click 
+has a corresponding keyboard activity that will achieve the same outcome. This was done to 
+eliminate any reliance on one form of input device over another, for those users who may be 
+limited to one. 
+After input from a co-worker, the game was changed slightly to accommodate those users 
+with color blindness. After a player gets a wrong answer, the correct answer was highlighted 
+in a red font. This was changed by adding a dotted underline to the correct answer, so that 
+colorblind players could easily detect the difference. 
+To make it possible for those with sight difficulties to resize the game and typeface without 
+adversely affecting playability, the game was changed so that it did not need to be opened in a 
+fixed-size window. The game also automatically shifts the game board and pieces whenever the 
+window is resized. 
+Rules of the Game 
+The game is in a question and answer format. First, players are presented with a screen where 
+players are asked to input their name and select a character icon to represent them. Originally, 
+the plan was to create icons such as might be seen on a Monopoly board. But I learned of the 
+existence of an animated Web show called Odd Job Jack that was releasing all of its images 
+under a Creative Commons License. ‘There were a great number of images of various characters, 
+some famous, that could be selected from. Sixteen of the characters were selected and used for 
+the icons in the game. 
+After the icons are selected and names entered, the game begins. The players take turns 
+rolling the die by clicking on it or pressing the “D’ key. There are four different colored squares 
+that represent four categories of questions. There are exclamation point, light bulb and ques- 
+tion mark icons which represent special spaces. Game play involves rolling the die and moving 
+around the board answering questions in order to get a circle (referred to as a “light”) of each 
+color. Once this is accomplished, the player is set on an inner track, where he or she must again 
+
+
+Education on a Shoestring 179 
+answer one question correctly from each of the four categories to win the game. After a player 
+wins the game, a web page is presented with statistics of the game session showing what per- 
+centage of questions were given and answered correctly in each category. This will allow both 
+students and teachers to have some idea where deficiencies in the player's knowledge might be 
+and further instruction can be amended to address these. 
+John 
+Website Evaluation 
+Examine these websites and answer the 
+following question correctly for a free 
+light. 
+Answer incorrectly and lose a light! 
+Which of these two websites would 
+be likely to have more accurate 
+information? 
+http-//library uncg.edu 
+http //www theonion.com 
+1. Website A 
+2. Website B 
+aes 
+research assistance 
+Figure 1. Gameboard 
+The questions are in four categories, represented by the four colors on the game board, red, 
+green, blue, and purple. The categories are: Choose Your Resource, which gives an information 
+
+
+180 Gaming in Academic Libraries 
+need and asks the player to identify the best source (book, magazine, Web site, or scholarly 
+journal) to meet that need; Searching and Using Databases, which asks players questions about 
+database concepts such as Boolean operators, keywords, and truncation; Cite Your Sources and 
+Avoid Plagiarism, which asks players to ask questions about APA/MLA formatting and recog- 
+nizing the importance and means of avoiding plagiarism; and Library Wild Card, which gave 
+players a mix of questions, many of which had to do with specific information about UNCG’s 
+library. 
+The light bulb space represents a different type of question. These are Web evaluation exer- 
+cises that ask the player to look at either one or two Web sites. Links to Web sites open up ina 
+new window when clicked on. The computer randomly chooses whether one or two Web sites 
+are to be used. If one Web site is examined, then the player is asked to identify some informa- 
+tion about the Web site, such as the author, how often it has been updated, or the presence of 
+contact information. If two Web sites are to be examined, then the player is asked to compare 
+the two with regard to considerations such as currency, bias, or trustworthiness. The Web evalu- 
+ation exercises provide the most active learning experiences in the game. 
+An exclamation point space sits in each corner, which is meant to introduce a random 
+element to the game, hopefully making it more fun. The computer randomly chooses one 
+of a number of things that can happen when a player lands on one of these spaces. The 
+player can lose a turn, or select another play to lose a turn. The player can be sent backward 
+or forward on the board anywhere from 1 to 5 spaces. The player can also gain or lose a 
+‘light.’ 
+The solo version of the game allows one player to play against a time clock while answering 
+questions. Twenty seconds are allowed for questions to be answered and an X is given if time 
+runs out or the question is answered incorrectly. The fifth X ends the game. The Web evaluation 
+exercises are not timed, as this would not be practical. ‘These exercises are meant to produce 
+more reflective thought on the player's part and also involve some detective work, and putting 
+that under a time constraint would be self-defeating. 
+Addressing Information Competency Standards 
+Three of the four question categories in the game address a part of the ACRL Information 
+Literacy Competency Standards for Higher Education.’ 
+
+
+Education on a Shoestring 181 
+Choose Your Resource category 
+Standard 1, “The information literate student determines the nature and extent of 
+the information needed” 
+Searching and Using Databases 
+Standard 2, “The information literate student accesses needed information effectively 
+and efficiently” 
+Cite Your Sources and Avoid Plagiarism 
+Standard 5, “The information literate student acknowledges the use of information 
+sources in communicating the product or performance” 
+The Web evaluation exercises are there to meet Standard 3, “The information literate student 
+evaluates information and its sources critically and incorporates selected information into his or her 
+knowledge base and value system.” These exercises are one of the most valuable parts of the game for 
+addressing information literacy competency, as players are required to demonstrate both the skill to 
+find the needed information on the Web sites as well as the understanding to answer the question. 
+Testing and Feedback 
+Testing was performed on the game before roll-out. Student workers in the library were asked 
+to play the game and provide feedback on its playability, ease of use, and any other factors that 
+came to mind. Library staff were also asked to play the game and provide feedback. As a result 
+of comments made, a few tweaks were made to the game. One of the changes was the addition 
+of the dotted underline to correct answers mentioned earlier. Another change was the amount 
+of time allotted to answer questions in the solo version of the game. The original amount of 
+time allowed was ten seconds. Player feedback quickly made it clear that this was not long 
+enough for a player to read the question, comprehend it, read all the answers, and choose the 
+correct one. The time was changed to fifteen seconds, and then to the current twenty seconds. 
+A planned improvement for the game will allow adopters of the game to choose the amount of 
+time that solo players can take to answer questions. 
+Feedback is also solicited through a voluntary survey that is presented on the statistics screen 
+presented after the game ends. Three statements are presented for the survey, and the respondent 
+
+
+182 Gaming in Academic Libraries 
+is asked to what degree he or she agrees or disagrees with the statement. 
+Statement 1: The game was challenging 
+Statement 2: The game was fun to play 
+Statement 3: I learned something new 
+We limited the survey to these three simple statements to try to encourage participation. 
+Responses collected after a six month time period are reflected in the following graphs: 
+Statement 1. The Games Was Challenging Statement 2. The Games Was Fun to Play 
+Strongly Disagree, 
+Somewhat 5% 
+Disagree, 26% 
+Strongly Disagree, Somewhat 44% 
+Disagree, 18% 
+Strongly Agree, 
+19% 
+Somewhat Agree, Strongly Agree, 
+28% 43% 
+Somewhat Agree, 
+50% 
+Statement 3. | Learned Something New Roll-out 
+The game was officially rolled out to students in 
+Somewhat Strongly Disagree, Fall 2007. The game was completed in January, 119% : Disagree, 18% 3 which would have made a spring roll-out pos- 
+sible. However, we decided to wait until the be- 
+ginning of the fall semester because the majority 
+of English 101 and other first-year courses are 
+Sever at ert ee taught during this time. Before the fall semester 
+28% 43% began, the first-year instruction librarian showed 
+the game to new teaching assistants during their 
+orientation, in order to facilitate introduction to 
+first-year students. The game was also included 
+
+
+Education on a Shoestring 183 
+on each class's customized subject guide page and mentioned to students during the library 
+instruction session. 
+Information about the game, as well as the URL, was also placed in the textbook for 
+UNCG’s University Studies 101 classes. This class is a one-hour university acculturation class 
+where students visit various important locations across campus, including the library. Students 
+were encouraged through the textbook to play the game as a follow-up to their reading of the 
+chapter and visit to the library. 
+The game has also been marketed directly to students on the library's Web site and through 
+Blackboard, UNCG’s course management software. 
+What Can Be Changed? 
+As the creators of the game, we urge anyone with an interest to download the game files and modify 
+them to make your own version of the game. Many of the features of the game can be customized eas- 
+ily for use in other institutions. A short list of the easily modifiable features includes the following: 
+¢ Board game image 
+¢ Dice images 
+e Character images 
+* Questions 
+¢ Sounds 
+¢ Solo or no-solo play 
+¢ Help File 
+¢ Results Screen 
+¢ Library information and links 
+¢ Use of web evaluation questions 
+¢ Game messages 
+¢ Markers for correct questions 
+Most of these options can be changed simply by using any text editor to change the config. 
+js file. Changing sounds requires slightly more expertise, at it involves knowing which parts of 
+a few lines of JavaScript to change. Directions for all changes are found in a text file included 
+with the game, and are also present in the config file itself, which is heavily commented to make 
+it more understandable. 
+
+
+184 Gaming in Academic Libraries 
+Institutions Adopting the Game 
+Following is a list of just some of the institutions that are modifying their own version of the 
+Information Literacy Game for use. 
+¢ Brigham Young University—Hawaii 
+* Carroll College 
+¢ Forsyth Technical Community College 
+¢ Humboldt State University 
+¢ Ivy Tech Community College 
+¢ Las Vegas-Clark County Library District 
+¢ Moses Cone Health System Medical Library 
+¢ Tidewater Community College 
+¢ Truman State University 
+¢ University of Portsmouth 
+¢ University of Wales 
+¢ University of Waterloo 
+¢ University of Wisconsin—LaCrosse 
+¢ Washburn University 
+¢ Western Illinois University 
+Game Improvements 
+‘There have been a number of improvements to the game since its release in Spring 2007. The 
+possibility of creating several different question sets for use with different classes or different 
+patron groups was added in to the game. In the configuration file, any number of different 
+combinations of question sets can be set up. To access the different set, the URL used to link to 
+the game would have an added parameter pointing to the correct set. Also, a parameter identify- 
+ing a particular group taking the questions can be added on to the URL. This identifier could 
+be any string, so individual games as well as groups could be tracked. 
+A version of the game that uses JSON (JavaScript Object Notation) instead of XML was 
+also released after reports from some adopters that they could not get their game to retrieve the 
+questions properly in the XML format. JSON files are served as text files and seem to produce 
+fewer server-side troubles. The JSON format is at least as easy as the XML format is to under- 
+
+
+Education on a Shoestring 185 
+stand and edit. Again, all that is needed to change questions is a text editor. Looking at the file 
+it is obvious what needs to be changed and what format to put questions in. 
+Another improvement was the addition of a different picture of the board itself and the dice 
+graphics. Both the old and the new graphic sets are included with the game files and adopters 
+are free to use any, all, or none of the above in any combination. I know of at least one library 
+that has created their own graphics for the “lights” which denote correct answers. 
+The original game opened up in a window of fixed size, which was quickly perceived to be 
+a problem, both because some adopters did not know how to link to the game properly to open 
+the window in the right size, and because players who wished to change the font size would 
+quickly find the information unreadable in the small size window. So the game was corrected 
+to allow running in a window of any size, and the board and pieces would move to fit. Resizing 
+is also possible after the window is open and the game will shift pieces around correctly. 
+Future improvements will include more options for configuration, such as being able to set 
+the time for questions in solo play. Also, another set of player icons to choose from would be a 
+worthwhile addition. A generic version of the game will also be introduced, with UNCG-specific 
+questions removed or altered. In this way, we hope to make it even easier for other librarians 
+to implement the game. They would simply need to grab the file, unzip it, upload it to their 
+Web server, and start playing. 
+Lessons Learned 
+* Keep it simple 
+¢ Ifyou program it yourself, do as little original programming as possible 
+¢ Have a plan for assessment and marketing 
+¢  Playtesting is critical 
+¢ We could build it ourselves 
+¢ The game has wider application than libraries 
+Keep it Simple 
+The more complexity you add to the game, the harder it will be to program, to write the con- 
+tent for, to work out the bugs, etc. A simple game is often a game that can be implemented 
+simply. This does not reflect its educational value or playability. Our game shows that a great 
+
+
+186 Gaming in Academic Libraries 
+deal of content can be packed into a simple package. Some extremely simple games are very 
+playable as well, such as Tetris. The combination of the two is definitely the hard part. 
+If you Program it Yourself, do as Little Original Programming as Possible 
+This piece of advice is one I wished I had when embarking on this project. There are many 
+ways to cut down on the amount of programming you have to perform. One of these (if you 
+are programming in JavaScript) is to use a JavaScript framework, such as jQuery, Script.acul. 
+ous, or mooTools. A JavaScript framework already comes with a number of tools that can save 
+you hours of your own programming time. In developing another game, I used the mooTools 
+framework and saved an incredible amount of programming time very easily. I was able to use 
+effects that I would not have been able to program myself, at least not easily, which made it 
+possible to concentrate more on the actual game development rather than the mechanics of 
+making it happen on-screen. 
+Another way of making programming easier is to start with a game that has already been 
+created. There are many open source games available for modification on the Internet, as well 
+as commercial games that can be modified to fit educational goals. Games such as Civilization, 
+Neverwinter Nights, and X have already been successfully modified and used as educational games 
+in other contexts, and it should be possible to do so in a library context as well. 
+Have a Plan for Assessment and Marketing 
+For our game, assessment is possible through the game itself, by collecting the statistics of players 
+who have completed the game. We also included a voluntary survey that was made available on 
+the Web page that is presented when a game has been completed, and we have received a great 
+deal of feedback that way as well. But further assessment is needed to show the educational value 
+of the game. Pre- and post-testing would make a stronger case for the presence of gaming in in- 
+struction in general, and the usefulness of this particular game in library instruction in particular. 
+Also, the educational value of a tool is greatly diminished if no one knows anything about it. In 
+future projects of this nature, a strong plan for publicizing the game will be a high priority. 
+Playtesting is Critical 
+When creating this game, we played it ourselves hundreds of times, we wrote the questions, and 
+
+
+Education on a Shoestring 187 
+found the Web sites to be evaluated. As such, we had little idea of how easy or hard it would be 
+for the average first-year student to answer the questions or evaluate the Web sites. Playtesting 
+made it possible for us to have a certain measure of confidence that the game that we were 
+creating would accomplish our educational goals. Playtesting revealed that there was some am- 
+biguity in the questions that asked a player to pick out what the best source for a given type of 
+information is, and also showed us that the players of the solo game required much more time 
+to read and understand the questions and answers than they were currently given. 
+We Could Build it Ourselves 
+When embarking on the project, we thought it important to create something useful without 
+needing to go into advance planning, grant writing, committees, and the other accompani- 
+ments of significant projects. We wanted to see if we could create a usable computer game on 
+our own, in addition to our regular duties. And we wanted to do it quickly, with our original 
+timeline for the project a slim three months. The first version of the game was complete in ap- 
+proximately seven months, and our desire to do playtesting and time the release of the game to 
+the academic year expanded our schedule. 
+The Game has Wider Application than Libraries 
+Up through the point at which we started publicizing the availability of the game to the larger 
+library world, we were under the impression that only librarians would be interested in it. We 
+soon found, however, that educators in a variety of settings saw some value in the game as an 
+educational tool. We had received feedback from a K-12 teacher that she would be using the 
+game in her class. A professor teaching elementary education explained that she would be as- 
+signing the game to her students for them to use as an educational tool in their classes. We have 
+also had interest from public libraries and special libraries as well. It quickly became apparent 
+that the setup of the game made it possible for it to be used for nearly any audience and edu- 
+cational material, and changes to the game since that time have only made it more usable in a 
+wider variety of situations. 
+The Information Literacy Game has undergone a number of changes even during its brief 
+time out of the development phase. I hope to continue to refine the game and have plans to 
+continue to refine the code and add on new functionality. In addition, I continue to provide 
+
+
+188 Gaming in Academic Libraries 
+support for those people wishing to adopt the game for their own institutions. The Information 
+Literacy Game has proven itself to be adaptable to a wide variety of contexts and be usable enough 
+that people with very little in the way of technology skills can create their own version. 
+Notes 
+1. Federation of American Scientists, “Harnessing the Power of Video Games for Learning,” Report of The 
+Summit on Educational Games (Washington D.C.: October 2006), http://www.fas.org/gamesum- 
+mit/Resources/Summit on Educational Games.pdf (accessed January 15, 2008). 
+2. Richard Van Eck. “Digital Game-Based Learning: It’s not just the Digital Natives who are Restless,” 
+Educause Review 41 (2006):16-30. 
+3. Association of College and Research Libraries, “/nformation Literacy Competency Standards for Higher 
+Education,’ American Library Association, http://www.ala.org/ala/acrl/acrlstandards/information- 
+literacycompetency.cfm (accessed January 15, 2008). 

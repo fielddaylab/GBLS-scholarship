@@ -1,0 +1,1086 @@
+Considerations and challenges for collecting digital games in
+academic libraries
+Colin Post*, Jerry Reed, Chloe Lanham
+Department of Information, Library, and Research Sciences, University of North Carolina – Greensboro, Greensboro, USA
+ARTICLE INFO
+Keywords:
+Electronic resource management
+Digital media licensing
+Video game collections
+Digital games
+ABSTRACT
+Academic libraries face a serious obstacle that will inhibit their ability to continue growing robust video game
+collections. The gaming industry is increasingly moving toward the digital distribution of games, making games
+availableasdigitaldownloadslicensedtosingleend-userconsumersfromonlinestorefrontsratherthanreleasing
+games on physical media like discs or cartridges. Libraries have adapted to similar shifts in the distribution of
+booksandaudiovisualmaterialslargelybylicensingcontentfromebookanddigitalvideovendors,butthereare
+currently no such vendors or platforms set up to license digital games to libraries in ways comparable to these
+otherkindsofelectronicresources.Thispaperreportsonfindingsfrominterviewswithlibrariansat13academic
+libraries in the US who are beginning to explore digital game collecting efforts, presenting some of the key
+considerationsforhowlibrariesmightapproachdigitalgamelicensesaswellasthemajorchallenges,issues,and
+factors that will influence digital game collecting. While digital game collecting will require engagement with
+gamepublishersandotherstakeholders,thisresearchseekstoestablishasharedunderstandingamongacademic
+librarians of their own needs and priorities for this emerging collecting area.
+Introduction
+As gaming has exploded in popularity and become a subject of
+scholarshipacrossdisciplines,academiclibrarieshaverespondedtothe
+needs of faculty, students, and staff by collecting discs, cartridges,
+consoles, and controllers. Nicholson (2013) demonstrates that game
+collections and programs are by no means new phenomena: from chess
+clubstopuzzlecontests,NorthAmericanlibrarieshaveprovidedaccess
+togamesforover150years.Today,videogamecollectionsinacademic
+libraries are not especially novel either. Although Paskoff (1989) men-
+tionsthatgamesandotherrecreationalsoftwarearecommonlyfoundin
+publiclibrariesbutexcludedfromacademiclibrarycollections(p.304),
+academiclibrarianshavebeendiscussingaspectsofgamecollectingfor
+nearly 20 years (Kane et al., 2007; Squire & Steinkuehler, 2005; Tap-
+peiner & Lyons, 2008). Alongside other popular media like film and
+video, the value and demand for video game collections in academic
+librariesisfirmlyestablished.While academiclibrarieshavedeveloped
+collectionmanagementstrategiesforgamesreleasedonphysicalmedia,
+libraries lack scalable methods for acquiring and providing access to
+digital-onlyreleases—thedistributionmodelthatthegamingindustryis
+rapidly shifting to.
+The technological platforms, along with the attendant legal and
+economic models, for the digital-only distribution of video games have
+steadily developed over the past 20 years. Steam, an enormously pop-
+ular online storefront for PC games started by the Valve Corporation in
+2003(Wilde &Sayer,2022),hasledtheway,buttherestofthegaming
+industry is quickly catching up. Sony and Microsoft, two of the three
+major console manufacturers, now offer digital-only editions of their
+consoles without disc drives, and the gaming community anticipates
+that the future of console gaming will be all digital (Welsh, 2023). As
+Mattioli(2021)observes,theCovid-19pandemicacceleratedanexisting
+trend by curtailing access to in-person shopping, but technical im-
+provements in processing power, faster Internet connectivity, and con-
+sumer preference for the convenience of digital downloads are the key
+drivers(p.62).Bycuttingoutintermediariesneededtoproduceandsell
+physical games and eliminating the secondary market for used games,
+the digital-only distribution model is a very profitable business model
+for game publishers (Plant, 2021).
+The shift away from physical media undermines the ability of li-
+braries to collect and provide access to games—both now and over the
+long-term.Withouttherightoffirstsaledoctrinethatlibrariesapplyto
+circulate physical media to borrowers, libraries must negotiate licenses
+* Corresponding author.
+E-mail address: ccpost@uncg.edu (C. Post).
+Contents lists available at ScienceDirect
+The Journal of Academic Librarianship
+journal homepage: www.elsevier.com/locate/jacalib
+https://doi.org/10.1016/j.acalib.2024.102931
+Received 3 June 2024; Accepted 17 July 2024
+The Journal of Academic Librarianship 50 (2024) 102931 
+Available online 25 July 2024 
+0099-1333/© 2024 Elsevier Inc. All rights are reserved, including those for text and data mining, AI training, and similar technologies. 
+
+withcopyrightholderstoenableaccessforlibraryusers(Chou &Zhou,
+2005). While libraries have such models in place for other kinds of
+electronic resources, there are currently no game platforms or vendors
+that cater to libraries, effectively blocking libraries from collecting and
+providing access to digital-only games. This paper explores potential
+models for collecting digital games, engaging with academic librarians
+in the US who are currently exploring digital game collecting to better
+understandtherangeofissuesthatwillneedtobeaddressedinlicensing
+frameworks and acquisition and access models in order for academic
+libraries to build on the strong foundations of existing collections of
+video games released on physical media.
+Related work
+Neither collecting games nor licensing digital media are new areas
+for academic libraries, but the prospect of licensing digital games is a
+novel concern that differs in important ways from existing practices.
+Librarians can apply knowledge about the distinct needs and re-
+quirements of game collections and lessons learned from decades of
+licensing other kinds of electronic resources to develop strategies and
+approaches for collecting and providing access to digital games.
+Collecting games in libraries
+Video games are an enormously popular entertainment medium,
+evidenced by the hundreds of millions of Americans that play games
+every week across mobile devices and dedicated gaming platforms
+(EssentialFactsAbouttheUSVideo GameIndustry, 2023).Responding
+to patron demands for popular information resources, many public li-
+brarieshavebuiltvideogamecollectionsandrungamingprogramslike
+tournaments and eSports leagues (Koster & Haines, 2020; Neiburger,
+2007;Nicholson,2009).AsBoyle(2018)pointsout,popularvideogame
+collections in academic libraries can get students into the library,
+helpingtomakeconnectionstothecampuscommunityandencouraging
+students to use other collaborative learning spaces in the library (p. 2).
+Beyond entertainment, many academic libraries support faculty and
+students involved in game studies and game design scholarship and
+degreeprograms(Smith,2008;Wood &Carter,2018).Inauserstudyat
+the University of Minnesota, Farrell et al. (2017) find that faculty and
+students across academic disciplines work with games in teaching and
+scholarship for a wide range of purposes, including interpreting games
+asculturaltexts,applyinggame-basedpedagogicalstrategies,designing
+games, and using games as instruments or interventions in research
+studies(pp.680–682).Forparticipantsinthisstudy,PCgames(i.e.titles
+now distributed as digital-only downloads through platforms like
+Steam) “are used almost as much as nearly all other types of games
+combined (console, mobile, and web-based),” though the authors note
+that most academic libraries exclusively collect console games released
+onphysicalmediabecausethesearemucheasiertocollectandlendthan
+digital-only games with prohibitive digital rights management re-
+strictions(p.697).Theexistingliteraturedemonstratesthatvideogame
+collectionssupportthebroadermissionsandgoalsofacademiclibraries,
+but librarians at large have not yet grappled with how changes in the
+production and distribution of video games threaten to dramatically
+inhibit these collecting efforts—if not stop them altogether.
+While representing a radical shift in how consumers (and libraries)
+acquiregames,digitaldistributionmethodshavemadeiteasierforsmall
+studios and independent (indie) game creators to release their games.
+Over a decade ago, Robson and Durkee (2012) signaled the new op-
+portunities that the expanding market of indie games presented for ac-
+ademiclibraries,withnewkindsofseriousandartisticgamesavailable
+fromdigitalgamingplatformsandstorefronts.Drawingcomparisonsto
+independentmusicandcinema,Juul(2019)highlightsthepotentialfor
+indie games to introduce diverse stories, innovative gameplay, and cri-
+tiquesofmainstreamgamingculture(pp.12–14).Forinstance,thegame
+Undertale(2015), created largelybythe solodeveloperTobyFox, takes
+the classic video game setup of a hero fighting their way through a
+dangerous world and spins a morally ambiguous story with complex
+commentary on themes of violence, gender, and sexuality (Ruberg,
+2018).BrowsingSteamandotherdigitalplatformstoday,librarianswill
+find a plethora of games meeting virtually any user need or interest;
+however,librarianssimplycannotcollectthelatestindiegamesreleased
+on Steam with existing methods. As Robson et al. (2020) summarize,
+“gameplatformlicensesin2020areinthesameplacethattheywerein
+2009withlimitedornoinstitutionallicensingavailableforlibraries”(p.
+3). If libraries do not develop methods for collecting and providing ac-
+cess to digital games soon, librarians will not only miss out on the op-
+portunitiestoexpandanddiversifytheircollectionsbutquicklylosethe
+means to support current game-related programs and services.
+Licensing electronic resources
+Academic libraries have collected ebooks, electronic journals, and
+digital video and music for decades, with historical trends indicating
+thatacademiclibrariesspendanincreasingportion(andinsomecasesa
+majority) of their budgets on electronic resources (Kortick, 2021).
+Licensing digital games promises similar benefits—and pitfalls—as
+ebook and digital video collections. Electronic resources can be made
+moreeasilyaccessibletoagreaternumberofusersthanphysicalmedia,
+but libraries need to engage in difficult negotiations with vendors or
+copyright holders to secure the rights necessary to provide this access.
+As Fowler (2005) recounts, libraries struggled with book and journal
+publishers in the early days of licensing to arrive at shared un-
+derstandings about some of the key rights and considerations for both
+parties,whilepublisherseventuallyacceptedthat “theirlifebloodwould
+not be sucked out by librarians in the frightening new electronic envi-
+ronment”(p.182).Farfromit,largepublishershavecapitalizedonthis
+arrangement, introducing ‘big deal’ licensing packages that have
+consolidated their economic power and strained library budgets (Ball,
+2004; Chamberlain, 2022). In many licensing arrangements, libraries
+dependonpublishersorvendorstomanageresourcecollections,moving
+libraries away from their traditional stewardship roles and putting the
+long-term preservation of this digital information in doubt (Bigelow,
+2021; Farb, 2006). Since the early 2000s, libraries have expanded into
+licensingdigitalaudiovisualcontent,thoughhighcostandlimitedlong-
+term control over collections remain challenges in these areas as well
+(Adams & Holland, 2017). While academic publishers and vendors for
+text-based collections tailor their licenses to library needs, film, televi-
+sion, and music are increasingly available through consumer-oriented
+streaming platforms that “come packaged with boilerplater terms that
+challenge bedrock contract principles for libraries” (Cross, 2016, p. 2).
+Digital games are in a similar spot as these other emerging streaming
+media collections, distributed primarily to individual consumers as
+popular entertainment but of serious interest to academic libraries.
+Research questions
+The game industry's shift to digital distribution requires libraries to
+makesome difficultadaptations in howthey collectand provideaccess
+togames.Librariescanapplylessonslearnedfromcollectingotherkinds
+of electronic resources, though games introduce new challenges and
+considerations distinct from existing electronic resources collections:
+gameshavemoredemandingandprecisetechnicalrequirements,many
+games revolve around multiplayer interactions, and game studies and
+design scholarship use cases can involve creative and transformative
+activities like the modification, or modding, of game assets. Just as li-
+braries have worked collectively to negotiate with large commercial
+publishers and vendors forother kinds of electronic resources, libraries
+must work collectively from a shared understanding of their needs and
+prioritiesforgamecollections.Thisresearchseekstojumpstartbroader
+conversations across the profession by posing the following research
+questions: 1) what are the main provisions and rights that academic
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+2 
+
+librarians would like to see covered in licenses for digital games? 2)
+What major challenges or issues do librarians anticipate for licensing
+digital games? 3) What are some potential strategies for building the
+necessary connections among librarians and the gaming industry to
+advance this collecting area?
+Methods
+While trends in video game distribution and academic library
+collection management strongly indicate that libraries will need to
+developlicensingmodelsinordertocollectandprovideaccesstodigital
+games, this is an untested collecting area that only a few libraries are
+actively exploring right now. We used a purposive sampling method to
+identify a set of US academic libraries demonstrating an interest in
+growing digital game collecting programs, for instance building a PC
+gaming lab, advertising access to the latest generation of consoles, col-
+lecting student-made digital games, or maintaining Libguides with re-
+sources about digital-only indie games. Through WorldCat searches to
+find libraries holding the latest generation of consoles and web search
+queries combining “academic library” with various keywords like
+“gaminglab,” “PCgames,”and “indiegames,”wedevelopedasampleof
+32 academic libraries in the US. We sent study recruitment emails to
+librarians most closely associated with the existing video game collec-
+tion at each institution. Librarians at 12 institutions agreed to partici-
+pate. Given the impossibility of comprehensively identifying all
+academic libraries interested in building digital game collections, we
+used an additional snowball sampling technique, asking all recruited
+participantstoshareinformationaboutthestudywithlibrariansatother
+institutions exploring digital game collecting. This sampling method
+identified three additional libraries, and of these, librarians at one
+institution agreed to participate in the study. Librarians at a total of 13
+libraries participated in the study. For this exploratory research, we
+were primarily concerned with recruiting participants who could pro-
+vide rich data on an emerging topic, though the libraries in the sample
+werealsoquitediverseintermsofsizeofoverallcollections,geographic
+location, and type of academic institution they support, from small
+liberal arts schools to large research universities. The findings from the
+study represent the perspectives of librarians from institutions with
+different collecting budgets and priorities and serving different user
+communities.
+We conducted interviews via virtual videoconferencing software
+with each librarian or set of librarians from the 13 libraries. In some
+cases, the librarian we initially contacted at an institution wanted to
+bringinanadditionaloneortwocolleaguesinvolvedindifferentaspects
+of managing video game or electronic resource collections. For these
+libraries, we conducted group interviews to ensure that the various
+relevant perspectives represented by each of those individuals were
+covered. We followed a semi-structured interview protocol, asking
+participants to consider standard components of digital resource
+licensingagreements,whichweadaptedfromHarris(2018,pp.51-93),
+and to discuss how they would approach these facets for collecting
+digitalgames.Weinstructedparticipantstoconsiderarangeofpossible
+scenarios for these hypothetical digital game licenses, taking into ac-
+count different anticipated factors internal and external to their insti-
+tutional context that might influence their library's tact and priorities.
+We posed follow-up questions throughout to prompt participants to
+elaborateonthesevariousfactorsandtoexplaintheirthoughtprocesses.
+Each interview lasted approximately 60 to 90 min.
+Wethentranscribedtheinterviewstopreparethedataforqualitative
+analysis. Because the interviews touched on legal issues that could
+potentiallyimpactcurrentorfuturenegotiationswithcopyrightholders,
+weanonymizedthedataduringthetranscriptionprocess.Wethenused
+ATLAS.titocodethedata.Oneauthorconductedtworoundsofcoding,
+first applying a structural coding technique to group data into topical
+categories reflecting different facets of licenses and factors impacting
+licenses,forinstance “collectingtosupportcurricularneeds”toidentify
+instances of participants discussing the use of games for teaching as a
+motivation to build collections, and then a second cycle to develop
+broader code groups such as “collection development factors” to group
+togetherallofthecodesdiscussingfactorspotentiallymotivatingdigital
+game collecting (Salda˜na, 2016, p. 98). That author developed a code
+book with definitions for each code and code group. Another author
+reviewedthecodebook,andthenexaminedfourofthecodedinterview
+transcripts to identify any missing or inconsistent codes; this review
+surfaced no major issues. We generated a report synthesizing the find-
+ings from the analysis and shared that with all participants for their
+review and feedback. Participants affirmed that the report represented
+their perspectives accurately and offered no further comments or re-
+visions.Thesectionsbelowpresentthefindingsoftheresearch,covering
+the major considerations for various facets of digital game licenses and
+several factors internal and external to libraries that participants
+anticipated will shape their approaches to collecting digital games. In
+thefindingsbelow,weusetheanonymizedlabelstorefertothelibraries
+(e.g. Librarian 5). In cases where multiple librarians participated in an
+interview, we differentiate between specific participants using an al-
+phanumeric label (e.g. Librarian 1a).
+Major facets for digital game licenses
+In this section, we discuss participants' perspectives on the major
+components of licenses for digital games and highlight some of the
+factors and considerations influencing how libraries might approach
+these various facets. Throughout, participants made comparisons to
+current practices for licensing and managing other electronic resource
+collections; six libraries directly expressed the desire to have the same
+sorts of rights afforded to digital games as other kinds of electronic re-
+sources, hoping that both vendors and other librarians alike can
+approach digital games as just another library collection with similar
+considerations, needs, and priorities. As Librarian 1b asserts, “it just
+makesiteasiertosaylibrarieshavetheserightsandtheserightsapplyto
+allofourcollections.Wewouldn'tnecessarilywanttosinglegamesout
+in any way.” Digital games involve some considerations distinct from
+these other resources, but participants generally sought ways to bring
+these collections in line with other electronic resource collections.
+Access models
+The most essential facet of the license—the aspect that impacts all
+further licensing considerations—is what the library actually acquires
+with the license: the files constituting the game itself or access to the
+game managed by some vendor or platform external to the library?
+Nearly all libraries (12) expressed that they would prefer working with
+external vendors and platforms for most if not all of their digital game
+collecting. As Librarian 9 observed, “most libraries are decreasing the
+number of staff and having technical staff to deal with this, having the
+spacetokeepthefiles,justmanagingthat…Iknowwewouldn'twantto
+do that.” This resembles how libraries currently approach collecting
+other electronic resources, with external platforms taking on the re-
+sponsibility for managing the actual content and libraries linking their
+users to that platform for access. As Levenson and Lombardo (2023)
+discuss in their review of the state of digital video in academic library
+collections,third-partyplatformsprovidemoreconvenientandbroader
+access to resources by making it possible for multiple people to use an
+item simultaneously and to access resources remotely on their own de-
+vices, but there are also significant trade-offs to this arrangement as li-
+brarians often pay recurring fees to retain accessover time and give up
+local control over these collections in the process (p. 399). Seven li-
+brariesrecognizedthatthelong-termavailabilityofcontentonexternal
+platforms is unpredictable and unstable, an issue they already struggle
+with for ebooks and digital video. Librarian 5 worried that “we're
+constantly getting lists of titles that are coming and going from those
+services. It all feels very temporary.” Despite these limitations, seven
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+3 
+
+libraries emphasized that these platforms do promote access to collec-
+tionsrightnow,andprovidingasmuchaccessaspossiblewouldbetheir
+primary goal for digital game collections.
+Five libraries suggested that working with external platforms is
+appealing precisely because this outsources the maintenance of the
+infrastructure needed to provide access to games. Comparable to
+readinganebookonProQuest'splatformorwatchingadigitalvideoon
+Kanopy, participants envisioned library users being able to go through
+existing library authentication mechanisms and then either play games
+throughacloud-basedserviceordownloadgamestolocaldevicesfrom
+an external platform. Five libraries pointed out that these services
+currently exist for individual users, such as Netflix Games and Xbox
+Game Pass, indicating that this kind of access model is already techni-
+cally possible even if institutional licensing models for libraries are
+lacking.Evenstill,participantsanticipatedsignificanttechnicalhurdles
+in scaling up institutional access to games on an external platform.
+Librarian1bcautionedthat “unlikestreamingvideo,wheremostofthe
+students' tech can handle it, we might be in a position where…your
+laptop's not going to support [a game].” While a licensing agreement
+may require the external platform to provide technical support,
+Librarian 7 remarked that “my experience tells me that we will be the
+frontline of contact for when something is not working. It won't be the
+provideroftheplatformthatwillbedoingthebulkoftheusersupport;it
+will be us.” Some games may require more computing power than a
+typical student's laptop or involve other complicated system configura-
+tions and requirements. For these reasons, eleven libraries considered
+use cases for providing access on dedicated gaming computers in the
+library to supplement distributed access through an external platform.
+In these cases, the game vendor or external platform may ultimately
+managethegamefilesbutenablethelibrarytodownloadandinstallthe
+game on library machines to facilitate in-person access. Ten libraries
+alreadyhavesomededicatedgamingspaceorgaminglabsetup,sothis
+would extend access models that are already in place.
+Whilethebulkofcollectionsmaybeacquiredviaexternalplatforms,
+seven libraries saw value in developing locally managed collections of
+game files for select titles that are directly relevant to the institution's
+long-term collectinggoals,suchasgamesmadebyfaculty andstudents
+or other local developers. For instance, Librarian 13b mentioned an
+indie game made by members of a nearby Native American tribe as an
+example of something their library would want to ensure is accessible
+well into the future. For certain academic libraries, the preservation of
+video game history is core to their collecting mission, and these in-
+stitutions would wantto developmuch more robust localcollections of
+digital games. One library in the study has such a broader preservation
+remit and anticipated focusing efforts on building locally managed
+collections of digital games; but this library also expressed interest in
+supplementing these collections with a subscription-based model to
+provideaccesstocurrentpopulartitlesonalimitedbasis.Inadditionto
+the finished version of the game files, ten libraries were interested in
+collecting ancillary promotional materials and gameplay manuals to
+support studying the history and context of a game. These paratextual
+materials have traditionally been packaged with games released on
+physical media, though Librarian 7 posited alternative forms of docu-
+mentationfordigitallyreleasedgames,likescreenshotsofagame'spage
+on a digital storefront.
+Overall, how libraries might provide access to digital games would
+depend upon various factors, though cloud-based access to a game
+throughacontrolledplatformwouldaccommodatemostanticipateduse
+cases. For games that are locally managed by the library, an in-person
+access model where games are loaded onto machines in a library
+space would be the easiest to support. Six libraries also considered the
+possibility for users to temporarily download games onto personal de-
+vices,whichLibrarian10suggestedwouldsupportselectusecasessuch
+as a user needing offline access to a game or a user wanting to conduct
+specialized analysis of a game that involves software or hardware not
+available at the library. As we will touch on throughout the findings,
+there is no one-size-fits-all solution to any aspect of collecting digital
+games,evenifthereareapproachesthatfitmostcasesmostofthetime.
+In how games are acquired and made accessible, participants expected
+to develop and support a variety of models.
+Access and usage rights
+Whether accessed through external platforms or hosted locally,
+licenses cover the various rights that libraries and library users are
+afforded in how they make use of the resource. Throughout the in-
+terviews, participants weighed the most important rights that libraries
+wouldneedtosupportfaculty,students,andstaffinusingdigitalgames.
+All libraries emphasized that they would seek rights supporting the use
+of games in classes and curricular development. This accords with how
+librarians more broadly approach streaming film and video, with
+“impact on instruction” constituting the main factor influencing
+collection building decisions (Cooper et al., 2022, p. 4). In addition to
+thistoppriority,ninelibrariesmentionedsupportingstudentrecreation
+andhealthbymakinggamesavailabletoplayforfunandrelaxation,and
+seven libraries mentioned supporting student and faculty research
+needs.Evenifsupportforcurricularusesisthemaindrivingfactor,nine
+libraries stressed that they would not want language in licenses dis-
+tinguishing between ‘scholarly’ and ‘recreational’ uses of games.
+Librarian 3 noted that vendors can occasionally insist on these distinc-
+tions but that these terms can be essentially impossible to enforce in
+practice. Others underscored that monitoring why a patron is using an
+itemrunscountertoprofessionalvaluesandethics.AsLibrarian8putit,
+“if a person wants to check out Harry Potter to read for fun over the
+weekend or if they're reading it for an English assignment, we don't
+reallycare.Wejustwanttoprovidethemfortheirneeds.”Patronsmay
+use games for a variety of reasons, and libraries want to secure the
+broadest rights possible to cover this full range of use cases.
+To this end, two key considerations emerged that would ensure
+robust support for using games in classes as well as for broader use by
+the campus community: all libraries highlighted the importance of
+remote,off-campusaccesstogames;andtenlibrariesdiscussedtheneed
+topushforasmanysimultaneoususersaspossible.Librarian4cpointed
+tothegrowingpreferenceforacademiclibraryuserstoaccessresources
+remotely, a trend catalyzed by the Covid-19 pandemic but accelerated
+by other factors like the increasing number of hybrid courses and dis-
+tanceeducationdegreeprograms.Evenforresidentialdegreeprograms,
+the ways that students prefer to study have changed. As Librarian 5
+mentioned for digital videos assigned in classes, “I'm just increasingly
+hearing…alackofinterestinevenattemptingforstudentstocometothe
+library to watch something.” For games collected primarily to support
+curricular needs, nine libraries recognized that they would want a suf-
+ficient number of seats to enable everyone in a given class to play the
+gamesimultaneously.Asclasssizescanvaryfromahandfultohundreds
+of students, and as multiple classes may want to use a particular game,
+an unlimited number of simultaneous users would be the ideal. Five li-
+braries observed that games with multiplayer modes would need to
+support multiple simultaneous users to enable that gameplay option, a
+consideration unique to collecting games. As Librarian 9 compared,
+“howdoestheplatformallowforindividualstoworktogether,playthis
+gametogether,modthisgametogether?That'snotreallysomethingyou
+have to worry about in other areas.” As we discuss below, how the
+numberofusersimpactslicensingfeesshapesthinkingonthisfacet,but
+in terms of access, participants generally want to secure rights for as
+many simultaneous users as possible.
+Beyond the general categories of use mentioned above, participants
+considered specific waysthat patronsmight use games for educational,
+research, and recreational purposes, including capturing screenshots or
+videos, streaming games on platforms like Twitch, or creative and
+transformative uses like modding or remixing game assets. While par-
+ticipants envisioned patrons using games in this variety of ways, many
+were hesitant to outline specific permitted or prohibited activities in a
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+4 
+
+license.Twolibrariesdirectlystatedthattheywouldnotnegotiateover
+rights and activities already protected as exemptions under copyright
+law,andeightlibrariescontendedthatmanypotentialusesofgamesare
+clear examples of fair use and do not differ markedly from how other
+electronic resources are used for scholarly or personal purposes.
+Transformativeandcreativereusesofgamespresentdifferentquestions:
+modding activities like altering game assets or creating new levels are
+popularinthegamingcommunity,andareevenoccasionallyembraced
+bythegamingindustry,butoccupymurkierlegalstatus(Kretzschmar &
+Stanfill, 2019). No libraries in this research are currently supporting
+activities related to game modding or reuse of game assets for new
+creative projects, but nine libraries indicated an interest in supporting
+these uses at some point, and one library has built a collection of
+student-made games with the aim of making these games available for
+future students to remix. Especially for students and faculty studying
+gamedevelopmentanddesign,librariesmaywanttodevelopresources
+and programming for hands-on learning experiences, helping students
+to tinker with existing games to better learn how to make their own
+games, but securing these rights will likely be challenging and quite
+different from licensing for other kinds of electronic resources. As
+Librarian12reflected, “Idon'twanttolimitourpatrons,butIdon'twant
+to get a certified letter from Nintendo sent to my legal department
+either.” Supporting more radical creative and transformative uses may
+only be possible by securing these rights directly from the copyright
+holder, for instance through a game studio that has a collaborative
+relationship with a particular university. Participants recognized that
+their digital game collections mayhave new kinds ofuses distinct from
+othercollections,buttheextenttowhichlibrarieswillbeabletosupport
+these emergent uses is an open question.
+Collection management rights and activities
+Participants also considered the rights that libraries would need to
+administer game collections, for both locally managed game files and
+titles accessed via external platforms. To support discovery, eight li-
+brariesdiscussedrepresentingdigitalgamesinlibrarycatalogs,withsix
+emphasizing this as critically important and two seeing this activity as
+beneficial but not essential. Among the former group, Librarian 12
+framedthisasafundamentalissue: “wewouldnotdoanythingthatwe
+couldn't make discoverable in our catalog. That's just non-negotiable.”
+The latter group pointed to examples of other kinds of software or da-
+tabases in library collections that are not represented in the catalog,
+which the library directs users to through LibGuides or other discovery
+portals. Integrating games into traditional catalogs, though, can be a
+challenging and labor-intensive process: there are no readily available
+MARC recordsforthe latest digitalgames,and catalogingrules need to
+beadaptedtoaccuratelyrepresentkeycharacteristicsofgames(Barrett
+etal.,2023).Librarian7offeredthatvendorsinterestedinappealingto
+the library market could include quality MARC records as part of their
+digitalgamepackages.Inadditiontosupportingthediscoveryofgames
+within a library's collection, eleven libraries contemplated possibilities
+forsharinggamesacrossinstitutionsthroughinter-libraryloan(ILL);all
+anticipated that securing these rights might be difficult and none saw
+this as a top priority. Participants mentioned that they do not typically
+loan electronic resources to other libraries, though efforts have been
+made to push for ILL rights in licensing agreements in the past (Croft,
+2005) and more recent projects have presented ILL models for digital
+video(DiVittorioetal.,2019).Gamesthatareoutofprintorotherwise
+no longer commercially available is one area where ILL may be espe-
+ciallyimportant.Thesearelikelythekindofgamesthatlibrarieswitha
+preservation focus would collect and manage locally, making ILL more
+feasible than for games accessed via external platforms.
+Participants discussed several other collection management activ-
+itiesthatwouldbeimportanttoaddressinlicensesforlocallymanaged
+games, including making backup copies and caching files on library
+servers.Theabilitytomakebackuppreservationcopiesisanecessityfor
+all locally managed library collections, and this activity is protected
+underSection108oftheCopyrightAct.Ninelibrariesexplainedhowthe
+abilitytomakelocalbackupcopiesofgamesprimarilyaccessedthrough
+external platforms would also be useful, as this would give the library
+assurance of continued access if the platform itself goes away, which is
+especiallyimportantincaseswherethelibraryhaspaidforalong-term
+license. Librarian 5 made a comparison to some digital video vendors
+that offer backup and reproduction rights for the ‘life of the file.’ This
+term forecloses migration to new file formats and is thus more limiting
+than securing similar rights ‘in perpetuity,’ but securing these rights in
+some form is nonetheless significant. As Librarian 5 elaborated, “any-
+thingthatallowsustoprovidelong-termaccessandguaranteedaccessis
+goingtotrumpanyofthose[otherrights].”Makinglocalbackupcopies
+would provide a foundation for long-term access and decrease some of
+the dependence on external platforms, but preservation activities
+beyond this baseline present thornier issues.
+Participants generally recognized the importance of preserving to-
+day'sdigitalgamesforfutureusers,butfewforesawtheirlibrariestaking
+on a significant preservation role. The long-term preservation of games
+involves many challenges, such as maintaining legacy hardware or
+implementing complex technical infrastructures to support emulation
+(Sk¨old, 2018), that are beyond the capacity of many libraries. Eight li-
+brariesarguedthatcertainorganizationshavetakenonthepreservation
+ofvideogamehistoryasacoremission,includingmuseumsinaddition
+to research libraries, and these institutions should lead the way in pre-
+serving digital games as well. For libraries interested in long-term
+preservation, digital games present new challenges that will need to
+be addressed. Unlike older games, where the final stable version was
+released on a cartridge or disc, current digital games receive continual
+updates, both minor bug fixes and major releases of new content
+(Newman, 2012). As Librarian 13b contemplated, “as those games age,
+isWindows11goingtobecompatiblewithhalfofourgamecollection?
+And if it isn't, what do we do about it?” Migration and emulation,
+established preservation strategies for other kinds of digital media,
+promise viable solutions but raise copyright concerns and are thus
+fiercely contended by the gaming industry (Lee, 2018). Every three
+years, libraries can make a case to the US Copyright Office for further
+exemptionsthatwouldenableabroaderrangeofpreservationactivities
+(Orland, 2024), but the cultural heritage community is still trying to
+makethesestridesforphysicalgamesandhasnotyetturnedattentionto
+the added complexities of digital-only releases. The preservation of
+digital games will require either further exemptions for libraries under
+copyright law or rights in licenses to take preservation actions, though
+both potential paths are full of obstacles.
+Licensor and licensee obligations
+In addition to covering how a resource may be used and made
+accessible, licenses outline obligations that both licensor and licensee
+have to the other party. Related to the question of preserving ongoing
+access, eleven libraries expected the licensor (whether the library is
+accessing games from an external platform or managing the game
+locally)tosupplyupdatesandpatchestothegametokeepitfunctional,
+though five libraries noted that this could only be reasonably expected
+forsomelimitedperiodoftime.Librarian8acknowledgedthatvendors
+orexternalplatformswouldnotwanttocommitthemselvestoproviding
+support beyond a point where they could foresee potential technical
+issues, and Librarian 10 similarly stated that they would not expect to
+receive updates and patches from publishers or developers far into the
+future for games managed locally by the library. For both Librarian 2
+and 10, they would expect the library to receive the same term of sup-
+port that a platform, publisher, or vendor has granted to an individual
+consumer who purchased the game. Along with the most up to date
+versionofagame,fourlibrariesexpressedinterestinretainingaccessto
+previous game builds, as faculty and students may be interested in
+studying a specific iteration or examining how a game changed over
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+5 
+
+successive updates.
+Drawing parallels toebook and digitalvideo platforms, participants
+discussedothercommonobligationsforlicensorslikesustainingcertain
+levels of performance on the platform and notifying libraries of antici-
+pated downtime or breakdowns in service. Six libraries stressed the
+importance of external platforms providing usage statistics. Librarian
+13aemphasizedthisasacriticalfeatureofanylicense: “thisisimportant
+intermsofreturnoninvestment.Arewegettingtheimpactonouruser
+groups through thesegames?Arewe really contributing tostudentand
+academicsuccess?”Usagestatisticsinformdecisionsaboutwhatlicenses
+toreneworwhatnewtitlestoacquire(Gilbertson &Zou,2019),andthis
+information would be particularly important for shaping this novel
+collecting area. However, three libraries observed that games would
+likely require new kinds of usage statistics that better represent how
+people are interacting with various games. Librarian 13a followed up
+withsuggestionsofprogressmadeinagame,timespentinagame,and
+how many times individual users played a particular game. Four li-
+braries discussed the increasing importance of including accessibility
+requirements in e-resource licenses (Milewski, 2019, p. 87–88), and
+indicated that they would want to see similar language included in
+digital game licenses.
+In terms of obligations for libraries, participants contemplated the
+extenttowhichlibrariescanorshouldberesponsibleformonitoringand
+reporting unauthorized use of collections. As discussed above, partici-
+pants argued against the need to distinguish between ‘legitimate’
+scholarly use and recreational use of a game, and similarly, seven li-
+braries expounded that policing what users do with library materials
+goesagainstprofessionalvaluesandethics.AsLibrarian9summarized,
+“we're providing the resource. What they do with it at the other end is
+oftentimes unknown to us.” In cases where an external platform man-
+ages the materials, seven libraries highlighted that catching unautho-
+rizeduseshouldfalltothevendor.Librarian4aputitinstarkterms: “we
+shouldnotbeinthebusinessofsecuringsomebodyelse'scopyright;we
+shouldbeontheothersideofit,pushingtheboundariesofthecopyright
+system.” While libraries may not prioritize proactively catching unau-
+thorizeduses,participantspresentedtherangeofreasonableeffortsthat
+libraries could take on this issue. Twelve libraries described processes
+for authenticating users that they have in place for other electronic
+resourcecollections,andthesecouldeasilybeextendedtodigitalgames;
+however, three libraries added that they would seek to protect patron
+privacyinthisprocessandbehesitanttoagreetoanyarrangementthat
+involvedsharingpersonalpatrondata.Eightlibrariessuggestedthestep
+of notifying patrons of the terms and conditions of use before making
+games accessible, comparable to notices displayed by scanners to
+caution against extensive copying of books. Libraries have a re-
+sponsibilitytorespondtobreachesinauthorizedusewhentheseoccur,
+but participants generally favored passive measures that did not inter-
+ferewithpatronprivacy,inlinewithhowotherlibrarycollections,both
+physical and digital, are administered.
+Licensing fees and acquisition models
+Whatlicensingfordigitalgamesmightcostisafundamentalfactorin
+howlibrarieswillapproachthiscollectingarea,butwecannotyetwork
+with concrete numbers because there are no existing models for multi-
+user institutional licenses for digital games. As we discuss more below,
+thegamingindustrywillneedtostartseeinglibrariesasaviablemarket
+before significant progress can be made, but eight libraries feared that
+prices for digital games could become prohibitively expensive and
+foreclose the possibility of collecting at all. Lacking extant payment
+structures for digital game licenses, participants made comparisons to
+modelscurrentlyinplaceforotherelectronicresourcesandextrapolated
+these models to digital games. For games that the library is collecting
+and managing locally or single-user licenses attached to dedicated ma-
+chines, five libraries made the case that the cost for these should be on
+par with the retail price point for a single consumer. Librarian 10
+pointed out that this would essentially mirror how libraries acquire
+physical games, with the only difference that libraries would receive a
+digital file rather than a disc. The situation becomes more complicated
+when licensing multi-user access to games via an external platform, as
+the factors of how many simultaneous users are allowed and the dura-
+tion of the license directly impact pricing. Just as perpetual, multi-user
+licenses for ebooks and digital video typically cost several times the
+retailprice,tenlibrariesanticipatedthatlicensingfeesfordigitalgames
+would follow a similar pattern. As discussed above, licenses providing
+unlimitedaccesstoallcampususerswouldbestsupportthebroadrange
+ofusecaseslibrariansforeseefordigitalgamecollections,thoughthese
+licenses may not be available—or affordable—for all games.
+Participants expressed a general preference for securing perpetual
+access to titles licensed from external vendors, which Bulock (2014)
+frames as an effort to “retain some of the norms of the print world” (p.
+97). As Bulock elaborates, merely securing perpetual access rights does
+not guarantee access in perpetuity: vendors can remove titles from
+packages and platforms can become defunct with limited means for li-
+braries to regain access to that content (pp. 98, 102). As noted above,
+thisissuehighlightstheimportanceoflong-termpreservationprograms
+for digital games. Participants also harped on the inconvenience of
+limited-termlicensesthatneedtoberenewedona1,3,or5-yearbasis;
+these licenses introduce administrative burdens and limit the ability of
+faculty to design courses around specific titles. Librarian 8 recounted
+conversations with faculty members where they have had to explain,
+“Sorry, thatwasoneofthoseweird licensesthatexpired.” Tenlibraries
+weighed the pros and cons of patron-driven acquisition (PDA) models,
+where vendors display their entire catalog to library users and the li-
+braryischargedlicensingfeesonlywhenanitemgetsused,asawayto
+collect titles on a limited-term basis while lessening some of the
+administrative challenges. Participants noted that PDA models can
+become exorbitantly expensive if there are no guardrails in place,
+though platforms like Kanopy now include mechanisms for mediating
+patronrequests.Mason(2022)discussesimplementingamediatedPDA
+model for streaming video licenses, which centers around clearly
+communicating to faculty members when titles could not be renewed
+due to low usage. Eight libraries also considered a subscription-based
+model, where a library would pay a flat rate to access an entire data-
+baseofgamesforalimitedtime,losingaccessoncethesubscriptionruns
+out, though four libraries followed up that the subscription fee would
+depend on the size and quality of the games in the database.
+Across the interviews, the benefit of having many different acquisi-
+tion models and payment structures for collecting games became clear.
+As with other e-resources, some video games will only be needed on a
+short-term basis, while others should be added to the permanent
+collection at the library. Balancing a variety of models can add admin-
+istrative challenges, but participants recognized the value of this flexi-
+bility, especially when working within the constraints of limited
+budgets. Librarian 5 presented cases where one-year licenses would be
+preferred, “tokeepourbudgetinshapeandtomeetasmanyrequestsas
+possible,” such as courses taught by adjuncts or experimental courses.
+Different acquisition models and licenses with different levels of usage
+andaccessmeetvaryingneedsandusecasesthatlibrariesanticipatefor
+digital games. Contrasting subscription models with perpetual access
+models,Librarian7explainedthat “they'realmostlikepolaroppositesof
+thelicensingspectrum,butthey'reveryclearwithwhatyou'regetting.”
+When vendors and platforms offer a range of acquisition models with
+straightforwardpaymentstructures,librariansarebetterabletodevelop
+collections with an eye to both present and future needs.
+Barriers and strategies for advancing digital game collecting
+While librarians have to develop licensing frameworks for digital
+gamesthatsatisfytheneedsandprioritiesdiscussedabove,participants
+also considered barriers within their institutions, issues across the pro-
+fessional community, and obstacles to building working relationships
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+6 
+
+with the gaming industry that need to be addressed to move forward
+with digital game collecting in academic libraries.
+Institutional factors
+Librarians interested in developing digital game collections must
+garner institutional support to make the investments needed to launch
+this emerging collecting area. While academic libraries have extensive
+experience collecting games onphysical media andlicensing streaming
+media,licensingdigitalgameswillrepresentnewexpensesformaterials
+budgets, likely involve building relationships and engaging in negotia-
+tions with new vendors, and potentially require additional technical
+infrastructure and IT support. Librarians have firmly established that
+video games belong in academic library collections, but are games so
+essential as to warrant the investment needed to adapt to digital dis-
+tribution? Ten libraries made the point that, ultimately, investment in
+digital game collecting will have to be motivated by use of games in
+teaching and research, though the institutional context and anticipated
+need varied among participants in this study. For instance, several li-
+braries have seen significant growth in the game studies and game
+design degree programs on their campuses and have received active
+encouragement from library and university administration to expand
+game collecting efforts, while other libraries do not support gaming-
+specific degree programs and have only acquired games through small
+discretionaryfundingpools.Forthelatter,one-offpurchasesofphysical
+mediagamesatpricepointssimilartoprintbooksandDVDshavebeen
+much easier to justify compared to the prospect of an expensive sub-
+scription to a digital game database. Libraries dedicate sizable portions
+of their budgets to databases for sciences, business, and humanities
+disciplinesbecausetheseareperceivedasessentialtothecoremissionof
+theuniversity,andgamingisstill amarginalifgrowingacademicarea.
+Forexample,Library13isbuildingagaminglabtosupportanewgame
+studies minor, but they are carefully developing their collection to
+meet—notexceed—anticipateduse.AsLibrarian13bexplained, “We're
+not envisioning being a full game development campus that will help
+you get that career. I think the costs that we would be willing to bear
+needtobefairlymodest,untilwecanshowjustificationthatthereisuse
+there.” Libraries may need to take a cautious ‘if we build it, they will
+come’approachtolaunchdigitalgamecollectingefforts:pilotingdigital
+gamecollectionstogaugethedemandandgatherconcreteevidencethat
+demonstrates the utility of these collections.
+Librarians will also likely need to collaborate with other units on
+campus,includingacademicdepartments,campusIT,andevenathletics
+and recreation to bolster support from library administration. Five li-
+braries related how academic departments or individual faculty mem-
+bers have directly supported game collecting efforts, by contributing
+departmentorgrantfundstopurchasegamesandhardwareordonating
+items from personal collections for library use. Three libraries
+mentioned academic departments maintaining in-house game collec-
+tionsspecificallyfortheirstudents.Digitalgamecollectingeffortscould
+involvecollaborationswithacademicunitsfacilitatedbysubjectliaison
+librarians—or could be entirely driven by faculty. Librarian 13b pro-
+posed a scenario where faculty or students acquire licenses to digital
+games and then use the more powerful machines in the library gaming
+labtoplaythegames.Withthematurationofcollegiateesportsleagues
+and programs (Kauweloa, 2021), libraries may want to partner with
+administrative units overseeing athletics and recreation to align digital
+game collecting activities. Five libraries referenced esports arenas or
+loungesthatareactiveontheircampusesnow,thoughinallcasesthese
+have no current relationship with the respective libraries. Esports fa-
+cilitiesmayserveverydifferentneedsthanlibrarygamecollections—for
+instance, esports arenas will likely provide access to only a narrow
+subsetofgamesandprioritizeusebystudentsonesportsteams—butin
+an environment characterized by shrinking budgets, libraries may find
+themselves competing with other campus units investing in digital
+gaming,gettingedgedoutbeforebeingabletodemonstratethedistinct
+benefits of the library collecting and providing access to digital games.
+Building relationships with the gaming industry
+If garnering institutional support is the main internal factor for li-
+braries seeking to collect digital games, getting the gaming industry to
+the table to negotiate selling digital games to libraries is the major
+external—and frankly, existential—factor. Until game publishers and
+platforms establish frameworks for licensing digital games comparable
+to those that currently exist for ebooks and digital video, libraries will
+notbeabletodevelopsignificantdigitalgamecollections.WhileSteam
+does provide one model for multi-user licenses, their PC Caf´e platform,
+five librariesmentionedexploringthissolutionand founditlackingfor
+libraryandlibraryuserneeds:onlyselectgamesareavailableonPCCaf´e
+andthepricingandlicensingtermsaredesignedforcommercialsettings
+like arcades. As Librarian 11b assessed this option, “you're either a
+business client or an individual, and there's no in between.” Five li-
+braries expressed doubts as to whether the gaming industry would see
+libraries as a viable market worth catering to, and six libraries high-
+lighted the profit motives of large game publishers as a significant
+obstacle to convincing these companies to sell games to libraries.
+Invoking the anxieties of book and journal publishers in decades past,
+Librarian 9 surmised, “that's always their fear: they're going to lose
+moneybecausewhywouldwewanttobuyitifwecangetaccesstoitat
+the library?” Although major publishers seem to have little interest in
+supporting educational and research uses for digital games, librarians
+can point to other collecting areas where substantial progress has been
+made to collect titles from large commercial entities. For example,
+Librarian1crecountedhow “intheearlydaysoffilmlicensing,wenever
+dreamedthatwewouldbeabletolicenseanythingfromthebigstudios
+ever.” Libraries can present game publishers with models already in
+placethatlargelymeetlibraryneedsandarenotthreateningtobankrupt
+Hollywood studios.
+Despite little movement to date from major gaming platforms and
+publishers, indie developers and studios may be more interested in
+getting their games used in classrooms and collected in libraries. Five
+libraries offered that indie creators may see library collections and
+classrooms as avenues for getting wider exposure to their games. Par-
+ticipants provided anecdotal evidencethat indiecreators are interested
+inworkingwithlibraries,presentingsomepromisingleadsthatwarrant
+furtherresearch.Librarian11bdescribedanextensiveprojecttocollect
+gamesmadebyfacultyandstudentsinthegamedesignprogramattheir
+university, prompted by requests from faculty for the library to better
+document their department's activities. Three other libraries discussed
+thepotentialtobuildrelationshipswithrisinggamedesignstudentsand
+to maintain those relationships when they become alumni working in
+theindustry.Twolibrariesdetailedcaseswheredevelopershaveoffered
+freeaccesstostudentsinparticularclasses,forinstancebysharingone-
+timekeystodownloadtheirgamesfromSteam.Theparticipantsdidnot
+seethisasasustainablesolution,asthereisnoguaranteeforlong-term
+access nor access to the broader community of library users, but this
+indicatesthatsomeinthegamingindustryseethevalueofworkingwith
+educationalusers.Twolibrariesconsideredworkingdirectlywithindie
+studios to license games, following processes in place for collecting in-
+dependent films. Librarian 12 observed that this model is more labor-
+intensive and difficult to scale because “you're dealing with a thou-
+sand individuals or abunch ofreally small companies,”but Librarian5
+notedthatthesearrangementstypicallyresultinperpetuallicensesthat
+givethelibrarycontrolandflexibilityinhowtheyprovideaccesstothe
+films. As with digital video, both game creators and libraries stand to
+benefit from platforms facilitating larger-scale collecting, but both cre-
+atorsandlibrariesmayneedtoestablishtheviabilityofsuchaplatform
+beforemajorcommercialpublishersthrowtheirweightbehindthiskind
+of initiative.
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+7 
+
+Increasing professional capacity
+Librarians must work collectively first to make the case that digital
+games belong in academic libraries and then to build licensing frame-
+works and shape acquisition and access models to meet library needs.
+Four libraries urged that this has to gain momentum within the pro-
+fession first before libraries can engage seriously with the gaming in-
+dustry and other stakeholder groups—but indicated that these
+conversationsarenotyethappening,oratleastnotinaconcertedway.
+Librarian1aremarkedthat “Wedon'treallyhaveanadvocacygroupfor
+what academic libraries need for gaming at all right now.” They sug-
+gested that the American Library Association Games and Gaming
+Roundtable would be a natural place tofoster thisactivity, but this has
+nothappenedyet,inpartbecausethemembershipskewstowardpublic
+librariesandthegroupfocusesonboardgamesandphysicalvideogame
+collections. As emphasized above, digital-only distribution is the
+imminent future of video games, so this and other groups will need to
+confront these issues soon in order to continue collecting games in li-
+braries. Librarian 7 asserted that academic libraries will need to “draft
+off of” strategies and platforms designed for public libraries to collect
+games,astheyrepresentalargermarketforpopularmaterials,similarto
+howacademiclibrariesutilizeOverDriveforebooks.Librarian9advised
+following models used for digital video collecting, specifically pointing
+to Video Trust as an exemplary organization that provides professional
+development resources, hosts formal and informal communication
+channels,andadvocatesonbehalfoflibrarianswithcommercialstudios
+and platforms. As with digital video, libraries simply do not have the
+sameestablishedrightsformanagingdigitalgamecollectionsastheydo
+forgamesonphysicalmedia,soprofessionalorganizationsrepresenting
+coalitionsofacademicandpubliclibrarianswillhaveanessentialroleto
+play moving forward.
+To broaden and strengthen this coalition, models for collecting dig-
+ital games must be accessible to as many libraries as possible. Four li-
+braries briefly considered how consortia could help to expand digital
+gamecollectingtomorelibrariesbutconcludedthattheseorganizations
+typically focus on shared management of physical resources. Librarian
+4asuggestedthatconsortiacouldcoordinatecollectingscopesforthose
+games that are managed locally for long-term preservation to avoid
+duplication,butconsortiawouldlikelynotworktoshareaccesstotitles
+managed by external platforms. Rather, six libraries advanced the
+notion that models for collecting digital games need to be flexible and
+scalablesothatlibrarieswithoutstrongvideogamecollectingprograms
+can jumpstart collecting efforts. Similar to ebooks and digital video,
+licensing games from external platforms would lower the barrier to
+entryforlibrariesinterestedinstartinggamecollections,offsettingsome
+of the technological hurdles involved in locally managing game collec-
+tions.Librarians3and8addedthatexternalplatformsandvendorscan
+alsoassistwithcollectiondevelopment,recommendinggamestocollect
+based on a library's existing collections and user community. Perhaps
+mostimportantforlibraryadministration,thismodelwouldalignvideo
+game collections with existing electronic resource workflows and
+practices. As Librarian 6 affirmed, “I think the easiest sell to my own
+team,acquisitionsandcollectiondevelopment,istosay,‘thisisthesame
+modelthatwealwaysuse,it'sjustgames.’”Afewlibrariesmayneedto
+pioneer digital game collecting, but these efforts need to result in
+straightforward solutions accessible to all kinds of libraries for digital
+games to become fixtures in library collections like other kinds of elec-
+tronic resources.
+Conclusion
+Academiclibrarianshavefoughtfordecadestoestablishthevalueof
+games to support scholarship, teaching, and recreation at colleges and
+universities, but the nature of game distribution is changing, and li-
+brariesneedtoadapt.Fortunately,librarianshavemadesimilarchanges
+to continue growing collections of books and audiovisual resources as
+these materials have likewise moved to digital formats. Librarians can
+applywhathasworkedwellforebooksanddigitalvideo—andstriveto
+developlicensingframeworksfordigitalgamesthataddresssomeofthe
+limitationsandconstraintslibrarianshaveexperiencedwiththeseother
+electronicresourcecollections.Asanextstep,librarianscanfostermore
+robust conversations to develop strategies that will best ensure that
+acquisitionandaccessmodelsmeettheneedsandprioritiesoflibraries.
+This research also suggests librarians should strengthen relationships
+with indie game developers and small studios, as these creators are
+alreadyreleasingtheirgamesinfullydigitalformatsandmayreadilysee
+the value of libraries collecting their games more so than major com-
+mercial studios and publishers. We are currently undertaking further
+research to better understand the needs and priorities of indie game
+creatorsandtoassesstowhichtheirexpectationsalignwithlibraries.If
+licensing frameworks and access platforms can be developed that meet
+the needs ofbothlibraries andindie game creators,these models could
+serveasaproofofconceptthatpavesthewayforallkindsoflibrariesto
+collect all kinds of digital games. However, libraries need to act now: a
+future where video games are exclusively distributed as digital down-
+loadsthroughonlinestorefrontsandplatformsismaterializingquickly,
+andlibrariesneedtoshiftswiftlytoembracelicensingdigitalgames,or
+risk losing the ability to collect and provide access to this vital body of
+cultural heritage.
+Research support
+Colin Post reports financial support was provided by UNC
+Greensboro.
+Relationships
+There are no additional relationships to disclose.
+Patents and intellectual property
+There are no patents to disclose.
+Other activities
+There are no additional activities to disclose.
+CRediT authorship contribution statement
+Colin Post: Conceptualization, Formal analysis, Investigation,
+Methodology, Writing – original draft. Jerry Reed: Data curation,
+Investigation.Chloe Lanham: Validation, Writing – review & editing.
+Declaration of competing interest
+Funding for this research was provided by the University of North
+Carolina at Greensboro's GP3 Seed Grant Program.
+References
+Adams, T. M., & Holland, C. C. (2017). Streaming media in an uncertain legal
+environment: A model policy and best practices for academic libraries. Journal of
+Copyright in Education & Librarianship, 1(2), 1–32. https://doi.org/10.17161/jcel.
+v1i2.6550
+Ball, D. (2004). What’s the “big deal”, and why is it a bad deal for universities?
+Interlending & Document Supply, 32(2), 117–125. https://doi.org/10.1108/
+02641610410538586
+Barrett, M., Hutchinson, J., Kudo, Y., Moore, J., Jemison, K., Scott, A., … Burel, M.
+(2023). OLAC best practices for cataloging DVD-video and blu-ray discs, objects,
+streaming media, and video games using the original RDA toolkit and MARC 21. Online
+AudiovisualCatalogers,Inc..https://cornerstone.lib.mnsu.edu/olac-publications/28
+Bigelow, J. (2021). The steward of book history in the digital age: The struggles and
+rewards of collecting e-books for special collections institutions. RBM: A Journal of
+Rare Books, Manuscripts, and Cultural Heritage, 22(2), 63–70. https://doi.org/
+10.5860/rbm.22.2.63
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+8 
+
+Boyle, C. (2018). Play time: Why video games are essential to urban academic libraries.
+Urban Library Journal, 24(1). https://academicworks.cuny.edu/ulj/vol24/iss1/3.
+Bulock, C. (2014). Tracking perpetual access: A survey of librarian practices. Serials
+Review, 40(2), 97–104. https://doi.org/10.1080/00987913.2014.923369
+Chamberlain, S. (2022). Lessons learned from reevaluating big deals with unsub. Serials
+Review, 48(3–4), 234–237. https://doi.org/10.1080/00987913.2022.2132090
+Chou, M., & Zhou, O. (2005). The impact of licenses on library collections. The
+Acquisitions Librarian, 17(33–34), 7–23. https://doi.org/10.1300/J101v17n33_02
+Cooper, D. M., Ruediger, D., & Skinner, M. (2022). Streaming media licensing and
+purchasing practices at academic libraries. Ithaka S+R. https://doi.org/10.18665/
+sr.316793
+Croft, J. B. (2005). Interlibrary loan and licensing. Journal of Library Administration, 42
+(3–4), 41–53. https://doi.org/10.1300/J111v42n03_03
+Cross, W. (2016). More than a house of cards: Developing a firm foundation for
+streamingmediaandconsumer-licensedcontentinthelibrary. Journal of Copyright in
+Education & Librarianship, 1(1), 1–24. https://doi.org/10.17161/jcel.v1i1.5919
+DiVittorio, K., Gaddis, P., Browning, S., Rainard, M., & Brammer, C. (2019). SILLVR:
+Streaming interlibrary loan video resources: Collaborative librarianship.
+Collaborative Librarianship, 11(4), 295–312.
+Essential Facts About the US Video Game Industry. (2023). Entertainment software
+association. https://www.theesa.com/wp-content/uploads/2023/07/ESA_2023_Ess
+ential_Facts_FINAL_07092023.pdf.
+Farb, S. (2006). Libraries, licensing and the challenge of stewardship. First Monday.
+https://doi.org/10.5210/fm.v11i7.1364
+Farrell, S. L., Neeser, A. E., & Bishoff, C. (2017). Academic uses of video games: A
+qualitative assessmentof researchand teachingneedsat alarge researchuniversity.
+College & Research Libraries, 78(5), 675–705. https://doi.org/10.5860/crl.78.5.675
+Fowler, D. C. (2005). Licensing: An historical perspective. Journal of Library
+Administration, 42(3–4), 177–197. https://doi.org/10.1300/J111v42n03_12
+Fox, T. (2015). Undertale [video game]. https://undertale.com/.
+Gilbertson,M.,&Zou,T.J.(2019).Usageanalysisandassessmentofstreamingvideo.In
+E. Hartnett (Ed.), Guide to streaming video acquisitions (pp. 55–75).American Library
+Association.
+Harris, L. E. (2018). Licensing digital content: A practical guide for librarians (3rd ed.).
+American Library Association.
+Juul, J. (2019). Handmade pixels: Independent video games and the quest for authenticity.
+The MIT Press.
+Kane,D.,Soehner, C.,&Wei,W.(2007).Building acollectionof videogamesin support
+of a newly created degree program at the University of California, Santa Cruz.
+Science & Technology Libraries, 27(4), 77–87. https://doi.org/10.1300/J122v27n04_
+06
+Kauweloa, N. S.(2021). Theemergence of college esports in NorthAmerica. In D. Y. Jin
+(Ed.), Global esports: Transformations of cultural perceptions of competitive gaming (pp.
+262–280). Bloomsbury Academic. https://doi.org/10.5040/9781501368745.0022.
+Kortick, Y. (2021).Changingpriorities: Trends in physical andelectronic resource usage
+in US academic libraries. Technicalities, 41(2), 17–20.
+Koster, A., & Haines, C. (2020). Esports: A guide for public libraries. Pottsboro area
+library. https://www.webjunction.org/content/dam/WebJunction/Documents/we
+bJunction/2020-08/EsportsGuidePublicLibraries.pdf.
+Kretzschmar,M.,&Stanfill,M.(2019).Modsaslightningrods:Atypologyofvideogame
+mods, intellectual property, and social benefit/harm. Social & Legal Studies, 28(4),
+517–536. https://doi.org/10.1177/0964663918787221
+Lee, Y. H. (2018). Making videogame history: videogame preservation and copyright
+law. Interactive Entertainment Law Review, 1(2), 103–108.
+Levenson, H. N., & Lombardo, S. V. (2023). The state of streaming video content at
+academic libraries. Collection Management, 48(4), 397–408. https://doi.org/
+10.1080/01462679.2023.2255561
+Mason,K.F.(2022).Managingstreamingvideolicenserenewals. Serials Review, 48(3–4),
+206–207. https://doi.org/10.1080/00987913.2022.2097849
+Mattioli, M. (2021). History of video game distribution. IEEE Consumer Electronics
+Magazine, 10(2), 59–63. https://doi.org/10.1109/MCE.2020.3032778
+Milewski,S.(2019).StreamingVideoaccessibility.InE.Hartnett(Ed.), Guide to streaming
+video acquisitions (pp. 83–90). American Library Association.
+Neiburger, E. (2007). Gamers…in the library?!: The why, what, and how of videogame
+tournaments for all ages. American Library Association.
+Newman,J.(2012).Portsandpatches:Digitalgamesasunstableobjects. Convergence, 18
+(2), 135–142. https://doi.org/10.1177/1354856511433688
+Nicholson,S.(2009).Gobacktostart:Gatheringbaselinedataaboutgaminginlibraries.
+Library Review, 58(3), 203–214. https://doi.org/10.1108/00242530910942054
+Nicholson, S. (2013). Playing in the past: A history of games, toys, and puzzles in North
+American libraries. The Library Quarterly, 83(4), 341–361. https://doi.org/10.1086/
+671913
+Orland, K. (2024, April 25). Can an online library of classic video games ever be legal? Ars
+Technica. https://arstechnica.com/gaming/2024/04/can-an-online-library-of-class
+ic-video-games-ever-be-legal/.
+Paskoff, B. (1989). Microcomputer software in library collections. Library Trends, 37(3),
+302–315.
+Plant,L.(2021,March31). Why digital games could totally dominate physical formats in just
+a few years. IGN. https://www.ign.com/articles/why-digital-sales-could-totally-
+dominate-physical-formats-in-just-a-few-years.
+Robson, D., & Durkee, P. (2012). New directions for academic video game collections:
+Strategies for acquiring, supporting, and managing online materials. The Journal of
+Academic Librarianship, 38(2), 79–84. https://doi.org/10.1016/j.acalib.2012.01.003
+Robson, D., Sassen, C., & Rodriguez, A. (2020). Advances in academic video game
+collections. The Journal of Academic Librarianship, 46(6), 1–10. https://doi.org/
+10.1016/j.acalib.2020.102233
+Ruberg, B. (2018). Straightwashing “Undertale”: Video games and the limits of LGBTQ
+representation. Transformative Works and Cultures, 28. https://doi.org/10.3983/
+twc.2018.1516
+Salda˜na, J. (2016). The coding manual for qualitative researchers (3rd edition). Sage.
+Sk¨old, O. (2018). Understanding the “expanded notion” of videogames as archival
+objects: A review of priorities, methods, and conceptions. Journal of the Association
+for Information Science and Technology, 69(1), 134–145. https://doi.org/10.1002/
+asi.23875
+Smith, B. (2008). Twenty-first century game studies in the academy: Libraries and an
+emerging discipline. Reference Services Review, 36(2), 205–220. https://doi.org/
+10.1108/00907320810873066
+Squire, K., & Steinkuehler, C. (2005). Meet the gamers. Library Journal, 130(7), 38–41.
+Tappeiner,E.,&Lyons,C.(2008).Selectioncriteriaforacademicvideogamecollections.
+Collection Building, 27(3), 121–125. https://doi.org/10.1108/01604950810886040
+Welsh,O. (2023,September20). Xbox kills physical media with its new Series X — For real
+this time.Polygon.https://www.polygon.com/23881253/xbox-series-x-all-digital-no
+-disc-analysis.
+Wilde, T., & Sayer, M. (2022, September 12). The 19-year evolution of steam. PC Gamer.
+https://www.pcgamer.com/steam-versions/.
+Wood, K., & Carter, D. S. (2018). Art and technology: Archiving video games for
+humanities research in university libraries. Art Libraries Journal, 43(4), 185–195.
+https://doi.org/10.1017/alj.2018.29
+C. Post et al. The Journal of Academic Librarianship 50 (2024) 102931 
+9 

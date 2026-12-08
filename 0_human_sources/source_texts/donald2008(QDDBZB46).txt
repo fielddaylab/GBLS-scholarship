@@ -1,0 +1,685 @@
+The ‘Blood on the Stacks’ ARG: Immersive 
+Marketing Meets Library New Student Orientation Jeremy Donald 
+Introduction 
+What is the single best thing you can teach new users about your library, and who are the most 
+powerful role models of library use? When the staff at the Coates Library at Trinity University 
+asked themselves these questions, we found that our answers were as follows: we most wanted 
+new users to feel comfortable with library resources and staff, and returning students are the 
+most influential role models of library-related attitudes, opinions, and behaviors. 
+Luckily, the goal of promoting comfort with campus places, people, and behaviors among 
+new students was shared by the very people we had in mind: the New Student Orientation 
+planning team in the office of Campus and Community Involvement, which designs the cam- 
+pus-wide orientation for new students. This group consisted of both full-time professionals and 
+student residential life staff members known as Resident Mentors (RMs). To update, expand, and 
+improve our traditional library scavenger hunt orientation, the librarians of Trinity University 
+chose to adapt the model of the alternate reality game (ARG) to create a dynamic multimedia 
+library orientation that would fully engage library staff, new students, and Resident Mentors. 
+Background 
+Trinity University is a private master’s-level university in San Antonio, Texas, with 2,467 full 
+time undergraduate students in the 2006-2007 school year. There were 656 new first-year 
+students in the fall of 2006, 70% of whom were from Texas. Living in on-campus residence 
+halls is required for three years prior to graduation. ‘The Coates Library plays a central role in 
+the daily lives of students, with a popular coffee shop and 140 general use computers spread 
+over two floors. Despite the popularity of the library as a place to work, socialize, and study, 
+anecdotal evidence from library instructors working with senior seminars suggested that many 
+experienced students were not well-acquainted with many of the ever-increasing number of 
+189 
+
+
+190 Gaming in Academic Libraries 
+library services and resources. The arrival of a new information literacy coordinator in 2003 
+resulted in a substantial increase in the number of library instruction classes taught to lower- 
+division students, but concerns remained about the best way to encourage new students to 
+engage more fully with library staff and services in their first weeks on campus. 
+Moving from a scavenger hunt model which had used popular movies as themes for a fun 
+and lively orientation to major library places and service points, the librarians took up the Uni- 
+versity Librarian’s charge to adopt a mystery tour model incorporating digital media and non- 
+librarians as participants. A group of two librarians and a member of the teaching faculty with 
+an expertise in online gaming formed a committee to explore this idea. The theme of ancient 
+Egypt was chosen, and the gaming expert suggested the ARG as a model for the orientation. 
+What is an ARG? 
+According to CNET, an alternate reality game is a “young medium...that blends real-life 
+treasure hunting, interactive storytelling, video games and online community and may, inci- 
+dentally, be one of the most powerful guerrilla marketing mechanisms ever invented.” ' The 
+distinctive characteristic of an ARG is the immersion players experience because elements of 
+the game world and the real world overlap. Fictional events may involve real world people and 
+places; players meet in real time, under instructions from game characters who communicate 
+by e-mail and cell phone; clues may appear in newspapers, on television, or movie posters. The 
+extent to which an ARG’s status as a game is evident in the game’s content varies. The lack of 
+self-identification as a game is referred to as This Is Not a Game, or TINAG. A recent trend in 
+ARGs has been to downplay this element, with many games openly announcing their status as 
+a game, their rules, and the locations of initial clues.’ 
+Academic Libraries, Gaming, and Orientations 
+The use of games as platforms for library orientations is only recently being discussed in the 
+professional literature, though the literature on library orientations in general is plentiful. In 
+seeking evidence of game- and mystery-based orientations, especially those that combine the 
+elements of marketing with goals related to raising patron comfort levels, a number of examples 
+emerge. Real-time treasure/scavenger hunts, themed activity-centered events, and online games 
+with varying amounts of real-world interaction comprise the examples discussed below. 
+
+
+The ‘Blood on the Stacks’ ARG 191 
+Marcus & Beck assert that orientation tours raise the comfort level of new students in the 
+library.* They found that students completing a self-guided orientation based on a treasure hunt 
+had higher satisfaction ratings regarding the library resources and staff than students who com- 
+pleted a traditional library tour. Students completing the self-guided treasure hunt also scored 
+slightly better than the control group on a post-test designed to test their knowledge of library 
+resources.” Cahoy and Bichel identified “students’ fear of using the library” as the primary target 
+of their library's luau-themed self-guided tour.° A mystery tour was used to introduce first-year 
+students to the library as a “first step in a continuum of information literacy instruction for 
+undergraduates” at the Niagara University Library, with success in meeting learning objectives 
+including improved familiarity with the resources, services, and physical layout of the library. 
+’ The Brill Science Library at Miami University found that a large majority of attendees of a 
+themed orientation involving elements of information literacy and outreach reported feelings 
+of comfort and understanding with library services, and indicated they knew whom to contact 
+for research help.* 
+Recent examples of gaming in library orientation and instruction include an online inter- 
+active game called “Head Hunt: The Game,” designed to orient new first-year students to The 
+Ohio State University libraries before arriving on campus, which went live in Summer 2007. 
+The game uses a map of campus as a starting point for players to learn about libraries and play 
+games and find clues in the process, ultimately using the clues to find the mystery location of 
+the missing head of the OSU mascot.’ In the fall of 2007, a fully-realized alternate reality game 
+called “Help Me Solve a Mystery,” designed to teach information literacy and critical thinking 
+skills, was launched by educators at Western Washington University.'° 
+While the literature has yet to discuss the implications of this trend in applying games 
+to library orientation, information literacy instruction, and marketing efforts, the literature 
+that is currently extant offers a positive appraisal of creative and fun-oriented efforts like those 
+described above. 
+Campus Role Models 
+Our experience of past library orientations consistently underscored the powerful role of the 
+Resident Mentors (RMs)—returning students who serve as paraprofessional student life staff 
+and support small groups of new students throughout their first year on campus."' Informal 
+
+
+192 Gaming in Academic Libraries 
+observations made it clear that when a resident mentor showed little or no enthusiasm for the 
+library orientation, the members of her group were likely to have a negative response to the 
+activities. Likewise, when an RM was actively engaged in the orientation as a leader and as a 
+participant, the students in that group would have a positive first experience in the library and 
+come away with a lasting impression of the library as a fun and helpful place. 
+There is ample evidence to suggest that upper-division students are dependable role models 
+for new students. The discourse surrounding student learning communities highlights the role 
+of undergraduate mentors in both residential and classroom contexts. Benjamin notes the high 
+degree of satisfaction new students experienced with residential and classroom mentors of both 
+genders in a study at lowa State University, and reviews the theory of challenge and support 
+which she suggests may explain students’ experience of satisfaction with their peer mentors.'* 
+New students at Portland State University report their peer mentors have significant impacts on 
+their level of comfort and success at the university.'* At Trinity University, RMs are positioned 
+to have maximum contact with new students, notably during New Student Orientation, a 
+campus-wide, week-long series of programs and events designed to acclimate new arrivals to 
+the campus community." 
+Little of the literature surveyed discussed the role of upper-division and/or residential 
+life-employed students in helping orienting new students to the library. Kuh and Gonyea, 
+considering the potential of libraries to achieve campus-wide information literacy, emphasized 
+collaboration with the rest of campus, including student affairs professionals.'’ A library peer 
+mentoring program at Utah State University which employed upper-division students to offer 
+library services at the reference desk and in the classroom met with positive results.'° Informal 
+discussions of orientations with librarians from other institutions highlight the valuable con- 
+tributions student library employees have made to orientation planning and preparation, and 
+this has been true for past orientations at Trinity University. 
+Designing the Outcomes 
+To accomplish the goal of improving the comfort level of students in the library, the librarians 
+involved began by convening focus groups of students, including first-year students, library 
+work-study employees, and upper-division residence life staff and resident mentors. The first 
+goal of these focus groups was to identify the most intimidating or conceptually challenging 
+
+
+The ‘Blood on the Stacks’ ARG 193 
+aspects of the library, in order to create a list of goals for the orientation. A second goal was to 
+come up with ideas for making the game fun and engaging for new students. 
+Focus group participants identified a number of resources, skills, services, behaviors, and 
+concepts they considered a barrier to optimal library use and comfort, and resoundingly stated 
+that they had found the library intimidating as new users. The most popular recommendations 
+from the group emphasized promoting familiarity with the library homepage, scholarly database 
+interfaces, the library printer system, and the experience of getting help from a librarian or staff 
+member (no ranking implied). To improve the game’s appeal, respondents strongly supported the 
+element of competition between RM groups, with a point system in place to encourage effort 
+at every stage of the game. Marketing the game to the RMs and educating them as “insider” 
+participants were major concerns, and an awareness campaign integrated into the week of RM 
+training was strongly suggested. 
+Librarians and staff provided their own perspective by performing a review of current li- 
+brary usage trends. An early consideration was information from our Web site usage statistics, 
+which indicated that our campus users were visiting the library Web site in high numbers both 
+during operating hours and overnight while the building was closed. Usability studies had led to 
+improvements in the design and content of the library Web site and had also indicated a surpris- 
+ing level of challenge faced by all students in navigating the vast number of pages and resources 
+included on the library’s Web site. This led us to place a high degree of emphasis on orienting 
+students to the library Web site as a ‘library environment on par with the physical space. 
+A second consideration had to do with social trends in library use. Many of our recent de- 
+cisions in terms of designing and furnishing library spaces focused on supporting group work. 
+Our Information Commons space is frequently the site of both planned and impromptu student 
+collaboration, as are the many comfortable seating areas throughout the building. Moreover, 
+the anecdotal evidence reported by the public service librarians pointed to increased group 
+work among students, impacting use of group study spaces and even the nature of reference 
+desk transactions and research appointments. Yet our orientations had in the past focused on 
+cultivating awareness of the physical layout of the building in individual new students. Though 
+students had completed the scavenger hunt in small groups, the space to which we sought to 
+orient them was intended for individual task completion rather than collective, collaborative 
+effort. 
+
+
+194 Gaming in Academic Libraries 
+Lastly, it was agreed that a library orientation was too brief and de-centered to accomplish 
+any substantial information literacy instruction. However, the orientation must remain con- 
+sistent with the principles of information literacy and with the information literate behaviors 
+the library promotes throughout the year. An initial idea for approaching this goal focused on 
+encouraging new students to ask for help from library staff whenever possible, emphasizing the 
+theme of the library as a place to ask and answer questions with information. 
+Designing the Delivery 
+It should be stated here that it was not the goal of the librarians to create and deliver a fully-real- 
+ized ARG, but rather to use the guidelines of ARG design to create a collaborative and immersive 
+library experience across media, one that bridged new students’ pre- and post-arrival experiences 
+of the University. Our final product—by its second iteration in 2007—was a hybrid of an ARG, 
+a self-guided mystery tour, an online multimedia game, and a treasure/scavenger hunt. 
+The librarians agreed upon the theme of Egyptology, 
+chose the name ‘Blood on the Stacks’ (BOTS), and authored 
+a mystery involving a missing canopic jar stolen from a library 
+exhibit, with the thief at large. With help from a graphic 
+designer, an iconic image of the god Anubis was created to 
+serve as the game's (and, temporarily, the library’s) logo and 
+would serve to brand people, materials, and resources that 
+were involved in the game. Using a list of library resources 
+and locations, a list of media we planned to use in deliver- 
+ing clues, and a roster of available participants—including 
+Co ates Libra ry Resident Mentors, librarians, library professional and student 
+staff, and administrators—the core committee of one refer- 
+Figure 1. “Blood on the Stacks” ; ence/instruction librarian and the manager of access services 
+ogo drafted a game plan. New students would be introduced to 
+the game by receiving an e-mail directing them to the online “rabbit-hole,” or portal site, for the 
+game. This site included an introduction to the mystery, the rules of the game, and the prizes. 
+Centrally located on the homepage was a two-minute movie created with help from a student 
+library employee which dramatized the mystery and established the game's context within the 
+
+
+The ‘Blood on the Stacks’ ARG 195 
+Weleometo 
+BLOOD ON THE STACKS, 
+a mystery game 
+centered on 
+Trinity University's Coates Library. 
+<<Click Here Now*>> 
+*Enter this URL: http:/Avww trinity edw/jdonald/bloodonthestacks html 
+in our web browser if fou have trouble with the lank. ; ees 
+A rare ce jar has been stolen, 
+a mysterious, possibly deranged person is making demands 
+on the library, and you have the chance to have fun, win 
+prizes, and solve the mystery... 
+Von H ee a hace a come to the ier ana hunt —= is - 
+for the jar during Orientation Week. 
+You can also try and solve the mystery for a 
+chance to win $75 incash. 
+That's all you need to know...for now. 
+Figure 2. “Blood on the Stacks” E-mail 
+world of the library and its resources. The site also contained a video clue which players could 
+solve—by following directions to use the online catalog—to earn points for their Resident Mentor 
+(RM) group. A scoring system would allow members of each RM group to gather points col- 
+lectively and establish a clear winner once all groups had competed. ‘Three days were allotted for 
+the in-house orientation and subsequent work on bonus clues and questions. The prize was to be 
+an all-expenses paid study break (valued at $150) for each of the two top-scoring RM groups. 
+
+
+196 Gaming in Academic Libraries 
+Suspect Clue: 
+We have reason to believe that the 
+culprit worships the falcon-headed 
+god Horus. He has a great love of 
+birds. 
+Find these books vwyith call number 
+DS62 .F79 2006 
+DS62 .P385 1983 
+DS61.7.B37 L85 2006 
+for your next clue. 
+Hint: 2° Floor, Behind the Staircase 
+Vos 3. 
+Figure 3. “Blood on the Stacks” Suspect Clue 
+
+
+The ‘Blood on the Stacks’ ARG 197 
+SUSPECT RAP SHEET 
+Name: Jerry Hernandez 
+Alias: JH; Officer Friendly; 
+D.O.B: Same as the birth of Rock ‘n Roll 
+Distinguishing Traits and features: 
+Bilingual; Works with BC; Name means ‘Son of fernando’; 
+works for archaeologist Clint Chamberlain in the Serials 
+dept; Part Time Wildlife officer; Bird watching addiction 
+Prior Convictions: Once called the International Space 
+Station from extension 8307; outstanding warrant for 
+barbequing w/out requisite safety padding; Repeat offence: 
+wearing white pants during NIOSA. 
+Figure 4. “Blood on the Stacks” Suspect Rap Sheet 
+
+
+198 Gaming in Academic Libraries 
+The in-house orientation would allow several RM groups to compete against each other, 
+with up to one hour to follow a series of clues to various library locations and resources. Each 
+orientation clue also contained a clue about the identity of the culprit. After a brief welcome 
+and introduction by a library staff person, each RM group would split into small teams to fol- 
+low clues throughout the building. Once reunited, the RM groups would pool their clues and 
+compare them to the traits listed in a series of “suspect rap sheets.” Suspects included RMs, 
+librarians, library staff and students, all of whom played slightly embellished versions of them- 
+selves, and were encouraged to act as a real suspect might when confronted with ambiguous 
+evidence of their guilt. 
+Once the RM group had identified a prime suspect, they were guided by a library staff 
+person to the computers in the Information Commons, where they discovered an online tutorial 
+built into the library’s homepage. Six different versions of the ten-minute tutorial each posed 
+a game-related question which could be answered by using online databases and the library 
+catalog to find information. The tutorial concluded with the requirement that players print out 
+their result, in keeping with responses from focus group participants that the printing system 
+in the library was a source of significant confusion and intimidation. 
+RM groups were then invited to finish the game by answering a set of bonus questions which 
+required them to use their new awareness of library resources, including helpful staff, and which 
+emphasized library services—such as laptops and study room keys for checkout—as much as 
+specific information sources. Once finished, RM groups headed to the front of the building to 
+have points awarded based on their success with the mystery clues and the bonus questions, and 
+collect door prizes. Each group’s points were tallied on a giant scorecard, and groups were asked 
+to write comments on the blank spaces. Since final scores were too close to establish a clear win- 
+ner—nearly every group answered all of the bonus questions—a second bonus question was posted 
+on the Web site, and scores were re-tallied the day after the in-house orientation concluded. Two 
+winning groups received top prizes of catered study breaks during mid-term exams and had their 
+pictures taken and published in an announcement in the campus newspaper. 
+Outcomes 
+A satisfaction survey, combined with a survey of opinions about the library, was chosen to assess 
+BOTS." Surveys were sent by e-mail to first-year students and to Resident Mentors in the second 
+
+
+The ‘Blood on the Stacks’ ARG 199 
+half of the first semester, approximately two months after the event. Estimates of participation 
+based on door counts indicated that roughly 500 out of 660 new students had participated in 
+BOTS, and all but two of the forty RM groups reported as present. In both cases, the sample 
+sizes from the surveys (forty first-years; fourteen Resident Mentors) were small, though open- 
+ended responses yielded helpful feedback. 
+Because of the lack of a control group of suitable size, responses to the survey questions 
+are unable to indicate to what extent BOTS improved students’ comfort level with the library 
+and its staff in comparison either with a different kind of orientation or with no orientation 
+at all. Responses from new students indicated a favorable appraisal of BOTS as an orientation 
+Figure 1. Effectiveness of BOTS Survey Results 
+How effective was BOTS in introducing How effective was BOTS in introducing 
+you to service points like the Help to the library's website and online 
+Highly Effective © Somewhat Effective Minimally Effective Not Effective 
+Highly Effective | Somewhat Effective Minimally Effective Not Effective 
+h, 8.3% 
+nee Mii a 16.7% 44.4% 33.3% 5.6% 
+How effective was BOTS in 
+introducing you to other library 
+resources (e.g. laptops, study rooms) 
+How effective was BOTS in introducing 
+you to the library staff? 
+Highly Effective | Somewhat Effective Minimally Effective Not Effective Le ; ; 
+Highly Effective | Somewhat Effective Minimally Effective Not Effective 
+16.7% 50% 19.4% 13.9% 45.7% 37.1% 22.9% 14.3% 
+
+
+200 Gaming in Academic Libraries 
+Figure 2. Library Survey Results 
+The Library is a place where | feel 
+comfortable asking for help... 
+® Strongly Agree 20% 
+™ Agree 47.5% 
+Neutral 22.5% 
+™ Disagree 10% 
+™ Agree 23% 
+® Neutral 30% 
+Disagree 31% 
+® Strongly Disagree 12.5% 
+"The Library is an intimidating 
+place..." 
+™ Agree 7.5% 
+® Neutral 27.5% 
+Disagree 35% 
+® Strongly Disagree 27.5% 
+model, and participants indicated positive 
+opinions toward the library’s resources and 
+staff. Most (67.5%) agreed that they felt 
+comfortable asking for help in the library, 
+and most (62.5%) disagreed that the 
+library was an intimidating place. Nearly 
+as many respondents found the library 
+confusing as not. 
+First-Year Students 
+The majority of students found BOTS 
+to be effective in familiarizing them with 
+library service points, the library Web site, 
+the library staff, and other library resources. 
+The highest number of strongly negative 
+responses was in response to a question 
+on the effectiveness of BOTS in orienting 
+students to other library resources such as 
+laptops and study rooms. A large percent- 
+age of students also found the orientation 
+to library staff lacking. (See Figure 1.) 
+When asked their opinion of the 
+library, nearly seventy percent said that 
+they felt comfortable asking for help there. 
+A sizeable percentage still saw the library 
+as a confusing place, though only a small 
+number (7.5%) thought the library was 
+intimidating. (See Figure 2.) 
+Open-ended responses to a question 
+about how to improve the event in the 
+future included: requests for clearer in- 
+
+
+structions, complaints about the state of the 
+building (vendors were still in the process 
+of completing a shifting of the collection 
+at the time of the in-house event), and two 
+requests to more meaningfully connect 
+game locations in the library with collec- 
+tion content. One student asked that maps 
+of the building be included, and another 
+thought serving food would be a good idea, 
+echoing the recommendations of many of 
+the respondents cited above. 
+Organizers used the bonus questions 
+to gauge the extent to which each RM 
+group engaged with the various activities 
+within the orientation, especially the on- 
+line tutorials which focused on the library 
+webpage and scholarly databases. Thirty- 
+one out of thirty-nine RM groups stayed to 
+complete the ten printed bonus questions, 
+and forty-nine students submitted e-mail 
+responses to the online bonus question. 
+Regarding the low number of positive sat- 
+isfaction responses to the survey question 
+about the effectiveness of the orientation 
+to the library Web site and online tools, 
+library staff and RMs both reported that 
+RM groups preferred to delegate two or 
+three members to sit before the computer 
+and interact with the online tutorials, re- 
+sulting in decreased participation for other 
+group members. 
+90.0% 
+80.0% 
+70,0% 
+60.0% 
+50.0% 
+40.0% 
+30.0% 
+20.0% 
+10.0% 
+0.0% 
+The ‘Blood on the Stacks’ ARG 
+Figure 3. Effectiveness of BOTS Survey 
+How effective was BOTS in introducing 
+you to the library staff? 
+i | ay 
+highly effective Somewhat Effective minimally effective not effective 
+78.6% 7.1% 7.1% 7.1% 
+How effective was BOTS in introducing 
+to the library's website? 
+highly effective 
+28.6% 
+Somewhat Effective 
+50.0% 
+minimally effective 
+21.4% 
+How effective was BOTS in introducing 
+you to other library resources (e.g. 
+laptops, study rooms) 
+highly effective 
+14.3% 
+Somewhat Effective 
+57.1% 
+minimally effective 
+28.6% 
+201 
+
+
+202 Gaming in Academic Libraries 
+Figure 4. Library Promotion 
+Do you promote the library to your 
+RM group throughout the year? 
+@ Yes: 92.9% 
+@ No: 7.1% 
+Did BOTS help you promote the 
+library to your new students? 
+Yes: 85.6%| 
+B No: 14.3% | 
+Did BOTS fulfill its goal of making 
+new students more comfortable with 
+the library, its staff, and its resources? 
+* Yes: 64.4% 
+| BNo: 14.3% 
+Maybe; 21.4% | 
+Resident Life Staff 
+Survey responses from RMs indicated some dif- 
+ferences in appraisal from the first-years. RMs 
+found the orientation to library staff highly ef- 
+fective, and gave their lowest satisfaction ratings 
+to the orientations to the library Web site and 
+to library resources such as laptops and study 
+rooms. (See Figure 3.) 
+When asked about their own efforts to 
+promote the library to new students, nearly all 
+said they promoted the library to the students 
+in their group throughout the year. Eighty-six 
+percent said BOTS helped them promote the 
+library to their students. When asked how the 
+event changed their opinion of the library, most 
+said BOTS made them more enthusiastic about 
+introducing their RM group to the library, 
+while roughly one quarter said BOTS did not 
+change their opinion of the library and its staff. 
+A majority agreed that BOTS fulfilled its goal 
+of making new students more comfortable 
+with the library, its staff and its resources. (See 
+Figure 4.) 
+Some of the most positive feedback came 
+from residential life staff and student Residen- 
+tial Mentors, who appreciated both the energy 
+and the improved focus of the orientation on 
+student-chosen services and resources. One RM 
+wrote to say that BOTS “was a great success, 
+and it really engaged all of my residents.”'® 
+Negative responses dwelt on the time of day 
+
+
+The ‘Blood on the Stacks’ ARG 203 
+(too early) for several of the RMs’ scheduled slots to attend BOTS. Others echoed the students’ 
+survey responses regarding the amount of contact with library staff, and about the clarity of the 
+instructions given for the time spent in the library. 
+Conclusions and Implications for Practice 
+BOTS was a singular success in recruiting residential life staff as library champions and in 
+creating goodwill among the planners of the campus-wide New Student Orientation program 
+of which BOTS is a part. The ARG model as applied to a library orientation for new students 
+presents numerous opportunities for encouraging collaboration between campus residential life 
+staff and librarians, and for capitalizing on the influence Resident Mentors have as role models 
+of student attitudes toward and opinions of the library. The element of immersion—when the 
+game makes use of real world devices and people—central to ARGs is well-suited as a means 
+of including campus role models as active participants in the library’s orientation. The ARG 
+model also provides planners of library orientations with a template for combining the most 
+effective elements of the range of library orientation and promotion techniques discussed in 
+the literature, especially mystery tours, scavenger hunts, themed orientations with prizes, and 
+online multimedia games. 
+A library orientation based on an ARG is what organizers make of it: care must be taken 
+to balance the marketing and outreach potential of the ‘virtual’ aspects of the ARG model with 
+the execution of the in-house activities, whether self-guided or mediated by library staff. The 
+motivational and social advantages of groups in competition with each other had a negative 
+effect on the rate at which individual students directly engaged with online tutorials, and this 
+undermined the emphasis organizers had hoped to place on the library’s Web site and databases. 
+However, survey responses from Resident Mentors indicated that they play an active role in 
+promoting the library to their new student groups throughout the year, and it is the organizers’ 
+belief that this influence can continue to be exploited in future—and improved—versions of 
+the ARG-based library orientation. 
+Positive changes could be made to several aspects of BOTS to address the problems identified 
+by student surveys and librarian observations. Asking students to complete the online tutorials 
+in small groups before rejoining with their RM group to collaborate on the more challenging 
+bonus questions would give each student more familiarity and comfort with the library's online 
+
+
+204 Gaming in Academic Libraries 
+resources. Finding a practical way to tie the content of library materials to the clues—and thereby 
+to the game’s solution—would add to the element of immersion and intensity ARGs are known 
+for. Lastly, library staff training and scheduling during the in-house portion of the game should 
+be thorough to the point of redundancy in order to avoid the confusion arising from insufficient 
+support of new students’ efforts to complete game tasks and navigate the building. 
+Notes 
+a John Borland. “Blurring the Line between Games and Life.” CNET Networks, Inc. http://www. 
+news.com/Blurring-the-line-between-games-and-life/2 100-1024 _3-5590956.html (accessed July 
+ah, ZOO). 
+2. IGDA Alternate Reality Games SIG, “2006 Alternate Reality Games White Paper,” (International 
+Game Developers Association 2006): 56 http://www.igda.org/arg/resources/IGDA-AlternateReali- 
+tyGames-Whitepaper-2006.pdf 
+3. Sandra Marcus and Sheila Beck, “A Library Adventure: Comparing a Treasure Hunt with a Traditional 
+Freshman Orientation Tour,” College and Research Libraries 64 (January 2003): 25. 
+4. Ibid, 26. 
+5. Ibid, 25: 
+6. Ellysa Cahoy and Rebecca Bichel, “A Luau in the Library? A New Model of Library Orientation,” 
+1 
+1 
+College & Undergraduate Libraries, 11 (2004): 50 
+Kristine Kasbohm, David Shoen, and Michelle Dubaj, “Launching the Library Mystery Tour: A 
+Library Component for the First-Year Experience,” College & Undergraduate Libraries, 13 (2006): 
+38 
+Eric Resnis, Betsy Butler, and Jennifer Barth, “Follow the Silk Road to Orientation Success: Pro- 
+moting Miami University’s Brill Science Library,” Issues in Science and Technology Librarianship, 51 
+(Summer 2007) :11-12. 
+Nancy O’Hanlon, Karen Diaz, and Fred Roecker, “A Game-Based Multimedia Approach to Library 
+Orientation,” LOEX Conference, May 2007. 
+. John Farquhar, e-mail message to ILI-L listserv, May 13, 2007. http://lists.ala.org/wws/arc/ili-l/2007- 
+05/msg00103.html 
+Office of Residential Life. “Residential Life—First Year Area.” Trinity University. http://www.trinity. 
+edu/departments/res_life/fy_area.htm (accessed July 11, 2007). 
+Mimi Benjamin, “Satisfaction of Learning Community Participants with Residentially-Based and 
+
+
+Ee 
+14. 
+13. 
+16. 
+7. 
+18. 
+The ‘Blood on the Stacks’ ARG 205 
+Residentially-and-Course-Based Learning Community Peer Mentors,” http://www.lc.iastate.edu/ 
+Satisfaction WithPeerMentors.pdf (accessed July 11, 2007) 
+Candyce Reynolds, “Undergraduate Students as Collaborators in Building Student Learning Com- 
+munities,’ in 7o Improve the Academy V. 22, eds. Catharine Wehlburg and Sandra Chadwick-Blossey 
+(Bolton, MA: Anker Publishing Company 2004), 233 
+Newhouse, Ben. “What is Orientation?” Trinity University. http://www.trinity.edu/departments/ 
+student_activities/firstyear/What%20is%20Orientation.htm (accessed July 2, 2007). 
+George Kuh and Robert Gonyea, “The Role of the Academic Library in Promoting Student Engage- 
+ment in Learning,” College & Research Libraries, 64 (July 2003) : 268 
+Wendy Holliday and Cynthia Nordgren, “Extending the reach of librarians: Library peer mentor 
+program at Utah State University,” Ce*RL News (April 2005): 284 
+The author used parts of survey instrument created by Marcus & Beck, with permission. 
+Kevin Eaton, e-mail message to author, August 27, 2007. 
+
+
+206 Gaming in Academic Libraries 
+Appendix A 
+Focus Group Questions 
+Moderator agenda for Blood on the Stacks focus groups: 
+Greet & serve food and drinks. 
+When everyone has arrived: 
+Have everyone introduce themselves. 
+Briefly discuss the purpose of the group and the aspirations for the event. 
+“We'd like to accomplish the following with the library orientation: 
+Show them a good time. 
+Brand the library as a positive place. 
+Familiarize FYs with the library staff. 
+Let FYs know we're here to provide personalized help and service. 
+Dial down the intimidation factor for the library. 
+Get people used to the homepage and basic functions, like article searching. 
+Teach them how to print.” 
+Talk about confidentiality, tape recorder, etc. 
+Turn on tape recorder/start note-taking. 
+
+
+The ‘Blood on the Stacks’ ARG 207 
+Questions: 
+A) For you returning RMs, what are some of your impressions of last summer's 
+Library NSO, Blood on the Stacks? 
+What was successful? 
+What needed improving? 
+B) Specifics regarding the game activities: 
+Winning 
+Incentives 
+Accomplishments 
+Exporting library message 
+Importing Campus & Community Involvement NSO message 
+
+
+208 Gaming in Academic Libraries 
+Appendix B 
+Additional Marketing Materials 
+In our attempt to reach new students in as many ways as possible, we deployed social networking 
+sites, interactive tutorials, library signage, and an ARG ‘rabbit hole’as points of communication 
+for the game with various amounts of game-relevant content. 
+Blood on the Stacks - Micro File Edit View Favorites Tools Help 
+\ . Back + 7) al ee wy Search %\ Favorites &4 
+Address |) http: //ww.trinity .edufjdonald/bloodonthestacks, html v >} Go Links  ~Gor agile |Giv v «>? ©) Settings 
+“ 
+ame pene Blood on the Stacks 
+isa mystery game 
+centered on 
+Trinity University's Coates Library. 
+It's part game, part 
+real-life treasure hunt, and part 
+library experience, 
+Getting 
+Started 
+How to Win 
+Coates Library 
+® Internet 
+Figure 1. “Blood on the Stacks” Web Site 
+
+
+iy Back 4 
+A scholarly article on 
+Egyptian mummification. 
+is Getting Rerted G. Latest Headines 
+Find: egyo 
+and ¥. mummification 
+Limit your results: 
+f 
+| | a References YC ale 4 } Scholarly (Peer Reviewed) Journa 
+Search Favorites 
+Full Text © 
+£2) 
+] http: Hilo aay eseiesemtDy VL ene oaut ) rientation2. htm 
+Help 
+1t6.epnet.com 
+Enter your search terms in the text boxes. | 
+“Egypt” and "mummification” wiil work. 
+The ‘Blood on the Stacks’ ARG 
+search.aspttb=1&_ugesid+6AAF 
+Check the Scholarly (Peer Reviewed) 
+Then click searc 
+Figure 2. “Blood on the Stacks” Tutorial 
+efault Fields ~ |} Search 
+h. ee : 
+209 
+
+
+210 Gaming in Academic Libraries 
+Egyptophile 
+"The One You Least Egyptophile is in your extended network Suspect” 
+Male 
+100 years old 
+SAN ANTONTO Egyptophile's Latest Bldg Entry [Subscribe to this Blog] 
+Texas 
+United States mummy of Hapshetsut found (view more) 
+Inline Now? In my possession at last! Ha ha ha ha ha! (view more) 
+—=_; - 
+: Last Login: {¥iew All Blog Entries} 
+Coates Library 10/23/2007 
+View My: Pics | Videos 
+ni SOUT \ 
+I work in Coates Library. But you already knew that, right? Follow the 
+clues you find here and throughout your library adventure and try to Send Message fy Forward to Friend 
+a discover my true identity! But even if you do, you'll never catch me, ha i ra i ; , . pis Add to Friends “Add to Favorites ha! I'll be long gone with the money I made from the sale of the canopic 
+* Instant Message o, Block User Jay ax, 
+5 : 
+Add to Group 0 Rank User | 
+‘MySpace URL: 
+http://www .myspace.com/egyptophile07 
+| >) Song has been by deleted by the srlist 
+4 HUANTTNETTEOEEHTHE 4) 00:00 FRE ‘) 
+Figure 3. “Blood on the Stacks” Myspace Page 
+
+
+The ‘Blood on the Stacks’ ARG 211 
+Figure 4. “Blood on the Stacks” Welcome Banner 

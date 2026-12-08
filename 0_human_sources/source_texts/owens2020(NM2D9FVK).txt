@@ -1,0 +1,337 @@
+Although some other chapters make mention of information literacy in
+broader contexts, the ﬁve chapters in section three of this book are focused
+speciﬁcally on games and gamiﬁcation in information literacy instruction. In
+chapter 8, “Play’s the Thing: Using Games to Create Authentic Learning
+Experiences in the One-Shot Workshop,” Christina Dent and Cate
+Schneiderman explore the ways in which Emerson College librarians have
+gamiﬁed their one-shot information literacy instruction program for ﬁrst-
+year students, transforming it over the course of several years into an
+experience that students engage with on a more intensive and enjoyable
+level. The authors discuss how gaming principles can help students engage
+with troublesome threshold concepts because of the built-in expectation of
+possible failure: engaging with the unknown can be less frightening in the
+context of a game.
+viii Games and Gamiﬁcation in Academic Libraries
+ 
+
+Chapter 9, “Trial by FIRE: Gaming and
+Badging in a FYE Program,” also
+concentrates
+on information literacy in the ﬁrst-year experience, but its focus is on the
+authors’ devel-opment and implementation of an online game, meant to
+teach the principles of infor-mation literacy to ﬁrst-year business and
+economics students, that is embedded into a larger online experience. The
+authors emphasize the value of close collaboration with an academic
+program and explore the various iterations of their game, analyzing why
+some aspects were more successful than others.
+In chapter 10, “Saving the World with Information Literacy: Playing with
+Information
+in a For-Credit Class,” the authors describe their experiences with game-
+based learning in a semester-long, credit-bearing class focused on
+information, misinformation, and disinformation. The authors based the
+class around a commercially available cooperative board game, using this
+game as a basis for their students’ exploration of information literacy
+concepts. Finally, chapters 11 and 12 both explore escape rooms and
+breakouts for information literacy instruction. In chapter 11, “Breaking Out
+of the Ordinary: Using BreakoutEDU and Escape Rooms in the Academic
+Library,” Lara Fountaine describes how she integrated breakout games into
+course-integrated information literacy instruction. She provides practical
+suggestions for creating breakout games and an overview of the way she
+connected her game’s learning outcomes to aspects of the Framework for
+Infor-mation Literacy for Higher Education. Chapter 12 also describes the
+authors’ creation of an escape room that they were able to connect with the
+Framework, but in this case, not in a course-integrated setting. Rather, the
+authors designed an escape room to correspond with Open Access Week,
+hoping that students would gain awareness of freely available resources that
+they could use after graduating.
+
+ix
+Games of all kinds, from breakouts and escape rooms to traditional board
+game collec-
+tions, are consistently featured in academic library programming and
+outreach initiatives, where their natural ability to foster interaction and
+communication is especially valuable. In the fourth and ﬁnal section, ﬁve
+chapters explore many different facets of programming and outreach through
+games, though their initiatives also often combined instruction with
+outreach. Chapters 13, 14, and 15, for instance, all explore various aspects of
+gaming events in academic libraries. In “So Overt It’s Covert: Learning via
+Games in the Library,” librarians at Texas Tech University describe how they
+replaced a struggling library services fair with a mystery game that taught
+students about the library and its resources while entertaining them and
+welcoming into the library space. “Where Do We Go From Here?” presents
+a different angle of fostering student-library connection through games, with
+libraries from several different institutions presenting a selection of case
+studies exploring their experiences in planning game nights and gaming
+events. “Out of the Class and Onto the Board” shares this emphasis on
+gaming events as a relationship-building activity, focus-ing in particular on
+the library’s role in developing positive connections between students and
+faculty. Two librarians at the John M. Lilley Library at Penn State Behrend
+focused on library anxiety and the social beneﬁts of gaming in their plan,
+creating a series of board game nights that allowed faculty and students to
+intermingle and form the supportive bonds that have been shown to improve
+student success in college.
+Introduction
+ 
+Where many authors used traditional board games and gaming events as
+part of their outreach initiatives, others used the immersive experience
+techniques explored in some of the earlier escape room and breakout
+chapters to the same end. In “Dewey Decimated!: Creating an Immersive
+Escape Room from Beginning to End,” a group of librarians at UNC
+Wilmington describe how they eschewed pre-made breakouts for a custom
+escape room experience. Primarily targeting ﬁrst-year students, they
+developed and ran an escape room that introduced students to new library
+
+spaces, encouraged positive associations with the library, and covertly taught
+students how to use library tools and resources.
+Finally, in chapter 17, “Old Building, New Experience: Gamifying Special
+Collections Orientation,” library workers at UNC Chapel Hill demonstrate a
+truly unique immersive game experience designed to break down barriers to
+student use of their imposing library space. By staging an elaborate live
+game of Clue in which library employees acted in the roles of characters and
+students competed in teams in real time to solve the mystery, they were able
+to signiﬁcantly improve student perception of the Wilson Special Collections
+Library.
+As they did between 2008 and today, game-related technology and
+practices will undoubtedly continue changing, opening new avenues for
+future research. Academic libraries, for instance, have already begun
+implementing augmented reality and virtual reality for use in instruction and
+outreach. These tools could both become fruitful topics for examination. We
+also see value in further exploration of issues of diversity, inclu-sion, and
+accessibility in games and gamiﬁcation. Though accessibility is
+acknowledged in several chapters and is the topic of chapter 4 of this book,
+by and large, discussions of diversity and accessibility in gamiﬁcation exist
+primarily in the margins of existing scholarship. It is important that these
+practices become fully embedded in standard gami-ﬁcation planning.
+Finally, library workers interested in the subject of games in academic
+libraries may wish to continue experimenting with the role and function of
+games in library collections, especially collaborating with other library
+stakeholders such as faculty and student organizations.
+In general, over the course of our experience editing this volume, it
+became clear to us that games and gamiﬁcation function best not as
+something separate, but as one tool in academic libraries’ approaches to their
+goals and initiatives. As in the instructional practice of backward design,
+gamiﬁcation is most effective when it is selected because it is the most
+appropriate solution for the task at hand and when the game experience itself
+is designed to meet the desired project outcomes. We hope that this book
+will encourage readers in their exploration and development of accessible,
+welcoming gamiﬁcation as a ﬂexible tool to meet their institutions’ missions.
+
+ 
+Endnotes
+1. Jaakko Stenros, “The Game Deﬁnition Game: A Review,” Games and Culture 12, no. 6
+(September 1,
+2017): 499–520, https://doi.org/10.1177/1555412016655679.
+2. J. Dale Prince, “Gamiﬁcation,” Journal of Electronic Resources in Medical Libraries 10,
+no. 3 (July 1,
+2013): 162–69, https://doi.org/10.1080/15424065.2013.820539.
+x Games and Gamiﬁcation in Academic Libraries
+3. Amy Harris and Scott E. Rice, Gaming in Academic Libraries: Collections, Marketing,
+and Information
+Literacy (Chicago: ACRL, 2008).
+4. The search was for (games OR gaming) AND “academic libraries.” 5. For examples, see
+David Baker et al., “Lessons Learned from Starting a Videogame Collection at an
+Academic Library,” in Gaming in Academic Libraries: Collections, Marketing, and
+Information Literacy, eds. Amy Harris and Scott E. Rice (Chicago: ACRL, 2008), 26–38;
+Danielle Kane, Catherine Soehner, and Wei Wei, “Building a Collection of Video Games in
+Support of a Newly Created Degree Program at the University of California, Santa Cruz,”
+Science & Technology Libraries 27, no. 4 (2007): 77–87.
+6. For examples, see Annie Armstrong and Helen Georgas, “Using Interactive Technology
+to Teach
+Information Literacy Concepts to Undergraduate Students,” Reference Services
+Review 34, no. 4 (2006): 491–97; Guy J. Leach and Tammy S. Sugarman, “Play to
+Win! Using Games in Library Instruction to Enhance Student Learning,” Research
+Strategies 20 (2006): 191–203; Scott Rice, “Educa-tion on a Shoestring: Creating an
+Online Information Literacy Game,” in Gaming in Academic Librar-ies: Collections,
+
+Marketing, and Information Literacy, eds. Amy Harris and Scott E. Rice (Chicago:
+ACRL, 2008), 175–88; Paul Waelchli, “Leveling Up: Increasing Information Literacy
+through Videog-ame Strategies,” in Gaming in Academic Libraries: Collections,
+Marketing, and Information Literacy, eds. Amy Harris and Scott E. Rice (Chicago:
+ACRL, 2008), 212–28.
+7. For examples, see Jeremy Donald, “The ‘Blood on the Stacks’ ARG: Immersive
+Marketing Meets
+Library New Student Orientation,” in Gaming in Academic Libraries: Collections,
+Marketing, and Information Literacy, eds. Amy Harris and Scott E. Rice (Chicago: ACRL,
+2008), 189–211; Sheree Fu, “Hosting Game Events in a Small, Liberal Arts Academic
+Library,” in Gaming in Academic Libraries: Collections, Marketing, and Information
+Literacy, eds. Amy Harris and Scott E. Rice (Chicago: ACRL, 2008), 88–107; Esther
+Grassian and Rhonda B. Trueman, “Stumbling, Bumbling, Teleporting and Flying …
+Librarian Avatars in Second Life,” Reference Services Review 35, no. 1 (2007): 84–89.
+8. See, for example, Emma Cross, David Mould, and Robert Smith, “The Protean Challenge
+of Game
+Collections at Academic Libraries,” New Review of Academic Librarianship 21, no. 2
+(2015): 129–45; Teresa Slobuski, Diane Robson, and PJ Bentley, “Arranging the
+Pieces: A Survey of Library Practices Related to a Tabletop Game Collection,”
+Evidence Based Library and Information Science Practice 12, no. 1 (2017): 2–17.
+9. See, for example, Maura A. Smale, “Learning Through Quests and Contests: Games in
+Information
+Literacy Instruction,” Journal of Library Innovation 2, no. 2 (2011): 36–55; Nicole
+Tekulve, Chapel Cowden, and Jaime Myers, “The Game of Research: [Board]
+Gamiﬁcation of Library Instruction,”
+The Journal of Creative Library Practice (2015),
+http://creativelibrarypractice.org/2015/09/23/
+the-game-of-research/.
+10. See, for example, Anna-Lise Smith and Lesli Baker, “Getting a Clue: Creating Student
+Detectives and
+
+Dragon Slayers in Your Library,” Reference Services Review 39, no. 4 (2011): 628–42;
+Andrew Walsh, “The Potential for Using Gamiﬁcation in Academic Libraries in Order
+to Increase Student Engage-ment and Achievement,” Nordic Journal of Information
+Literacy in Higher Education 6, no. 1 (2014), 39–51.
+11. For example, Megan Margino, “Revitalizing Traditional Information Literacy
+Instruction: Exploring
+Games in Academic Libraries,” Public Services Quarterly 9 (2013): 333–41.
+ 
+Bibliography
+Armstrong, Annie, and Helen Georgas. “Using Interactive Technology to Teach Information
+Literacy
+Concepts to Undergraduate Students.” Reference Services Review 34, no. 4 (2006): 491–
+97. Baker, David, et al. “Lessons Learned from Starting a Videogame Collection at an
+Academic Library.” In
+Gaming in Academic Libraries: Collections, Marketing, and Information Literacy, edited
+by Amy Harris
+and Scott E. Rice, 26–38. Chicago: ACRL, 2008.
+Cross, Emma, David Mould, and Robert Smith. “The Protean Challenge of Game
+Collections at Academic
+Libraries.” New Review of Academic Librarianship 21, no. 2 (2015): 129–45. Donald,
+Jeremy. “The ‘Blood on the Stacks’ ARG: Immersive Marketing Meets Library New
+Student Orien-
+tation.” In Gaming in Academic Libraries: Collections, Marketing, and Information
+Literacy, edited by
+Amy Harris and Scott E. Rice, 189–211. Chicago: ACRL, 2008.
+
+xiIntroduction
+Fu, Sheree. “Hosting Game Events in a Small, Liberal Arts Academic Library.” In Gaming
+in Academic
+Libraries: Collections, Marketing, and Information Literacy, edited by Amy Harris and
+Scott E. Rice,
+88–107. Chicago: ACRL, 2008.
+Grassian, Esther, and Rhonda B. Trueman. “Stumbling, Bumbling, Teleporting and Flying
+…Librarian
+Avatars in Second Life.” Reference Services Review 35, no. 1 (2007): 84–89. Harris,
+Amy, and Scott E. Rice. Gaming in Academic Libraries: Collections, Marketing, and
+Information
+Literacy (Chicago: ACRL, 2008).
+Kane, Danielle, Catherine Soehner, and Wei Wei. “Building a Collection of Video Games in
+Support of
+a Newly Created Degree Program at the University of California, Santa Cruz.” Science &
+Technology
+Libraries 27, no. 4 (2007): 77–87.
+Leach, Guy J., and Tammy S. Sugarman. “Play to Win! Using Games in Library Instruction
+to Enhance
+Student Learning.” Research Strategies 20 (2006): 191–203. Margino, Megan.
+“Revitalizing Traditional Information Literacy Instruction: Exploring Games in
+Academic Libraries.” Public Services Quarterly 9 (2013): 333–41. Prince, J. Dale.
+“Gamiﬁcation.” Journal of Electronic Resources in Medical Libraries 10, no. 3 (July 1,
+2013):
+162–69. https://doi.org/10.1080/15424065.2013.820539.
+
+Rice, Scott. “Education on a Shoestring: Creating an Online Information Literacy Game.” In
+Gaming in
+Academic Libraries: Collections, Marketing, and Information Literacy, edited by Amy
+Harris and Scott E.
+Rice, 175–88. Chicago: ACRL, 2008.
+Slobuski, Teresa, Diane Robson, and PJ Bentley. “Arranging the Pieces: A Survey of
+Library Practices
+Related to a Tabletop Game Collection.” Evidence Based Library and Information
+Science Practice 12, no.
+1 (2017): 2–17.
+Smale, Maura A. “Learning Through Quests and Contests: Games in Information Literacy
+Instruction.”
+Journal of Library Innovation 2, no. 2 (2011): 36–55. Smith, Anna-Lise, and Lesli Baker.
+“Getting a Clue: Creating Student Detectives and Dragon Slayers in
+Your Library.” Reference Services Review 39, no. 4 (2011): 628–42. Stenros, Jaakko.
+“The Game Deﬁnition Game: A Review.” Games and Culture 12, no. 6 (September 1,
+2017):
+499–520. https://doi.org/10.1177/1555412016655679.
+Tekulve, Nicole, Chapel Cowden, and Jaime Myers. “The Game of Research: [Board]
+Gamiﬁcation of
+Library Instruction.” The Journal of Creative Library Practice (2015).
+http://creativelibrarypractice.
+org/2015/09/23/the-game-of-research/.
+Waelchli, Paul. “Leveling Up: Increasing Information Literacy through Videogame
+Strategies.” In Gaming
+
+in Academic Libraries: Collections, Marketing, and Information Literacy, edited by Amy
+Harris and Scott
+E. Rice, 212–28. Chicago: ACRL, 2008.
+Walsh, Andrew. “The Potential for Using Gamiﬁcation in Academic Libraries in Order to
+Increase Student
+Engagement and Achievement.” Nordic Journal of Information Literacy in Higher
+Education 6, no. 1
+(2014), 39–51.
+
+
+
+SECTION I
+ 
+An Overview
+ 
+of Games and
+ 
+Gamiﬁcation
+ 
+1
+1
+ 
+The Gaming Program
+ 
+at Oxford College
+ 
+
+Library
+ 
+Courtney Baron
+ 
+A review of the literature shows that, while much has been written about
+using games or gamiﬁcation techniques in the library instruction classroom,
+there are fewer published sources on events and outreach initiatives or
+circulating game collections in academic libraries. Missing is a holistic view
+of games across all areas of library resources and services within a single
+academic library. This chapter seeks to ﬁll that gap by providing a case study
+of the gaming program at Emory University’s Oxford College Library across
+three areas: events and outreach initiatives, a circulating game collection,
+and teaching with games.
+ 
+Oxford College of Emory
+University
+Oxford College, located thirty-eight miles east of Atlanta on Emory
+University’s original 1836 campus, is uniquely focused on teaching and
+learning excellence and undergraduate student leadership. Oxford College
+Library serves students in a liberal arts-intensive envi-ronment for the ﬁrst
+two years of the baccalaureate degree. Since most Oxford students live on
+campus, the library’s services, resources, and spaces are in high demand.
+The library functions as an academic resource with classrooms, study space,
+and rich collections to support teaching, learning, and faculty and student
+research. The campus currently does not have a student center, and the
+library is used frequently as a meeting space for student organizations,
+
+including weekly Student Government Association meetings, and features
+student-focused events throughout the academic year.
+The tight-knit community at Oxford College provides several
+opportunities for innova-tion with the library’s outreach initiatives,
+collections, and information literacy instruction program. The opportunity to
+host a game night for students at the library in fall 2015 grad-ually grew to a
+fully established gaming program that spans areas of library services and
+3
+4 Games and Gamiﬁcation in Academic Libraries
+ 
+resources. The library hosts Game Night events each semester, circulates a
+collection of more than 100 tabletop and card games, and supports faculty
+and librarian initiatives to incor-porate games into the classroom. This
+chapter is structured as a case study to demonstrate how Oxford College
+Library is using games and gamiﬁcation in our collections, outreach, and
+teaching and highlights best practices and practical guidance for how other
+libraries can implement these initiatives to build a gaming program at their
+own institutions.
+ 
+Events and Outreach Initiatives
+Games and gaming are a major trend in academic libraries, and their
+popularity seems to be growing. The American Library Association
+established National Games Day in 2007, which became International
+Games Day in 2012 and expanded to International Games Week in 2017.1
+For the past three years, Oxford College Library has hosted an after-hours
+Game Night in the library for students. Game Night has developed
+signiﬁcantly. Our aver-age attendance has grown from roughly sixty-ﬁve
+attendees during spring 2016 to nearly 150 attendees, or 15 percent of the
+student population, during spring 2018. Library staff work together with a

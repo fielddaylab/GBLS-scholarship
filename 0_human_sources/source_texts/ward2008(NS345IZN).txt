@@ -1,0 +1,451 @@
+e 
+o 
+Gaming in the Classroom: A Model for Support in 
+an Academic Library 
+David Ward, Mary Laskowski, and Christian Sandvig 
+Introduction 
+The explosive worldwide impact of videogames in the past decade (with yearly sales reaching 
+$12.5 billion in 2006!) has begun to reverberate in the collections and programming of librar- 
+ies. But while a spring 2007 study found that over 70% of public libraries supported gaming in 
+some way’, evidence of academic library participation (such as a strong presence in the scholarly 
+literature* or the LibSuccess Wiki section on gaming‘) has so far been scant. Fortunately, inter- 
+disciplinary scholarly interest in gaming research and classroom integration, fueled by positive 
+reports from scholars and entities such as the Federation of American Scientists’, grant oppor- 
+tunities from notables such as the MacArthur Foundation grant for Digital Media, Learning 
+and Education® and the Library of Congress National Digital Information Infrastructure and 
+Preservation Program (NDUPP) Digital Preservation Program grant’, and events such as the 
+ALA TechSource Gaming, Learning, and Libraries Symposium’, have created many opportuni- 
+ties for libraries to position themselves as centers for scholarly research and classroom support 
+of gaming. This chapter details an investigation into specific roles the academic library can play 
+in support of scholarly teaching activities related to gaming, and investigates the opportunities, 
+advantages, and overall viability of positioning academic libraries as a physical and virtual hub 
+for pedagogical gaming support. 
+Library Environment 
+The Undergraduate Library at the University of Illinois at Urbana-Champaign began its in- 
+volvement in campus gaming activities in the Spring of 2006, with an initial purchase of one 
+hundred games (the top twenty-five best sellers for Xbox, Xbox 360, Nintendo GameCube, and 
+the PlayStation 2 (PS2)) and related hardware to form its research and teaching collection. The 
+collection has since grown to approximately 250 games in the Fall of 2007, and now includes 
+portable games (PlayStation Portable (PSP) and Nintendo DS) as well as PC/Mac games. The 
+Sy! 
+
+
+Gaming in the Classroom 53 
+impetus for the collection was the formation of a campus mailing list for gaming researchers, 
+begun in the Fall of 2005, as well as patron demand and interest in gaming. Gaming nights, 
+featuring competitions, prizes, and speakers from the campus gaming research group, were held 
+in the Spring and Fall semesters of 2006 and Fall 2007, following the examples of public and 
+academic libraries such as the Ann Arbor District Library (http:/ /www.aadl.org/aadlgt/) and 
+Wake Forest University.’ Finally, the library established a gaming Web site! in Spring 2006 to 
+chronicle library and campus collections, research, and teaching activities related to gaming. 
+Project Background 
+“Communication Technology and Society” is an undergraduate general education course (SPCM 
+280). It enrolls a maximum of one hundred students, is taught yearly, and employs one instruc- 
+tor, two to four graduate teaching assistants, and one to two undergraduate teaching interns. 
+Students meet weekly in two plenary weekly large lectures and one smaller discussion section. 
+The course is organized around an introductory survey of the implications of various histori- 
+cal and modern communication technologies from stone tablets to videogames. In topic and 
+structure, it is similar to courses offered by most Departments of Communication and some 
+Departments of Library and Information Science at many universities.'' In the course, students 
+are frequently required to learn about newer information technologies by using them. These 
+include Web page design, blogs, wikis, and various search engines. 
+After teaching the course twice, the instructor wanted to add a unit that would include 
+videogames as a topic of study but also potentially use videogames as a way to teach other course 
+material. This opportunity came about because the 2005 bestselling PC/Mac multiplayer game 
+Civilization IV (hereafter CIV IV) included a simulation of communication technology and 
+society. In the game, players can make decisions about investing in the development of writing, 
+libraries, mass media, or the Internet. They can construct cultural projects like stone monu- 
+ments and networks of broadcasting stations. These features exist in the commercial version of 
+the game available in stores. Pedagogically, this technology was intended by the instructor as 
+a simulation that would support the goal of making students more responsible for their own 
+learning (often called “active learning”) and develop critical thinking about new media.'* It 
+should be noted that this is an unusual and difficult ambition. Most university courses that 
+experiment with digital media are small seminars, not large lectures. 
+
+
+54 Gaming in Academic Libraries 
+The collaboration between the instructor and the library came from a humble beginning: 
+every other place the instructor had asked for support had turned him down. Specifically, the 
+class unit on gaming required student participation in a collaborative gaming environment, 
+necessitating a gaming lab to be established where the modified version of CIV IV could be 
+loaded on multiple PCs and LAN gaming supported. The class objectives also required an en- 
+vironment where students could access the game during a wide variety of hours and have access 
+to basic technical support for getting it up and running. 
+The class needs were a perfect match for pre-existing services and recent improvements 
+in the technological infrastructure of the Undergraduate Library. Specifically, the library 
+processes and houses a large centralized reserve collection, which included multimedia items 
+such as videos. Additionally, a forty-computer library classroom was completed in early Fall 
+2006, and the video cards had been upgraded in late 2006 to run Second Life, and their specs 
+allowed them to handle C/V ZV as well. The library also had a small gift fund specifically 
+for gaming activities that could be used to develop any needed infrastructure for the course. 
+Finally, as home to the gaming collection for the university, the librarians and staff were 
+familiar with many of the technical and functional needs required to circulate and provide 
+access to videogames. 
+In a 2006 meeting, the authors outlined a plan to provide access to C/V /V in a variety 
+of formats, including placing the game on course reserve and utilizing the library classroom 
+as part of the lab sections of the course. Library Information Technology (IT) was brought in 
+to discuss support and troubleshooting needs, and part of a student worker's time in the IT 
+department was allocated to support the project. Meetings continued throughout the Spring 
+2007 semester to make sure the access mechanisms devised kept up with the evolving needs of 
+the course, as more details about how C/V IV was to be used pedagogically and technologically 
+in the course were fleshed out. 
+Methodology 
+Initial Setup 
+Implementation began with an assessment of which existing library services and facilities would 
+work for the class, and which new services and facilities would have to be created. The initial 
+plan was for the library to purchase multiple copies of the game for reserve (a total of four were 
+
+
+Gaming in the Classroom 55 
+purchased), and to equip a stand-alone library PC (the beginnings of a library “gaming cluster”) 
+to dual boot with both standard and gaming capabilities. In early Spring 2007 a conference 
+call was arranged with representatives of Firaxis (the game's creator) and 2K Games (the dis- 
+tributor). The representatives were enthusiastic about the game being used in a university-level 
+environment (the previous version of the franchise, Civilization III, was used in high school 
+classes'*), and agreed to send an additional thirty copies of the game for use in the class to be 
+used as needed. 
+These thirty copies were used to provide access to the game in multiple ways, and added 
+to the reserve collection for in-library use. Additionally, the library’s instructional classroom 
+was modified so that the profile for each of the forty computers in it was set up to include an 
+installation of C/V IV which, along with the “gaming cluster” PC, required an individual disc 
+to be loaded in order for the game to run. 
+The classroom space was used in two different ways. First, it served as a teaching lab for 
+each of the course sections, where the instructor and his teaching assistants introduced the 
+game to students, and walked them through playing it in group (LAN) based scenarios. Second, 
+during the Spring 2007 semester the library established lab hours specifically for the course 
+in the evenings after regular teaching activities in the room were done. The lab hours were 
+staffed by library graduate assistants, who effectively served as room monitors and did little to 
+no instruction on actual gameplay, outside of helping students load it initially. These evening 
+hours were offered Sunday, Monday, and Tuesday nights for the duration of the assignment. 
+The game was also available as an online download via Steam (http://www.steampowered. 
+com/v/index.php), which allowed for students to install it to their desktops directly from the 
+Internet. 
+The final option students had for playing the game was to purchase a copy for themselves 
+to load on their home computer. In sum, the options the students had for accessing the game 
+were: checking out a one-day overnight reserve copy (three PC and one Mac available); using 
+the gaming cluster PC in the library; coming to a class lab session in the library instruction 
+lab and using one of the donated copies processed for reserves; buying the game outright; or 
+downloading a copy via Steam. This resulted in two options for in-library use (gaming cluster, 
+lab hours), and three options for personal use (purchase a copy, use Steam, or check out a library 
+overnight reserve copy and use at home). 
+
+
+56 Gaming in Academic Libraries 
+Library Technical Services 
+Processing games for the library collection or for use as reserve materials involved implement- 
+ing a number of new procedures and enhanced training for processing staff. In most cases, the 
+games in the new gaming collection were ordered title by title through a local game store due to 
+problems identifying and ordering specific versions online or through traditional book vendors. 
+Additional issues resulted from the fact that games, even more than other media formats, quickly 
+go out of print, and there is a wider variety of playback equipment to maintain to provide in- 
+library support for the various gaming platforms. 
+The media catalogers had to develop procedures for cataloging games, many of which 
+required original rather than copy cataloging due to the lack of game title holdings in library 
+collections. Specific issues included standardization of new subject terminology for ease in 
+searching the library online catalog, assignment of new prefixes for call numbers, and creation 
+of appropriate public notes to designate which platform(s) a title is held for. 
+For this collaborative project, the library-owned copies of the game were rush ordered and 
+cataloged, repackaged for security, and given appropriate item types, statuses and locations in the 
+library online catalog as placed on reserve under the instructor’s name and course number. The 
+copies received from the distributor for the course were treated as though they were instructor 
+personal copies and were given brief “quickbib” bibliographic records in the online catalog. In 
+order to facilitate the use of these thirty copies both individually and for group lab use, the games 
+were cataloged both as a set with one barcode for speedy checkout to the instructor or teaching 
+assistant for the course, and as individual records with unique barcodes and copy numbers for 
+individual use by the students. They were given a checkout period of four hours, which is twice 
+the standard reserve loan of two hours, in order to facilitate class use without needing to renew 
+the items. As the project (and growth of the gaming collection in general) progressed, a number 
+of additional staff were trained in how to correctly identify, order, receive, catalog, mark, and 
+shelve games for the various platforms. 
+The primary pedagogical goal for the instructor in this project was to develop student fluency 
+in thinking critically about non-linear digital media, a large and increasing part of most students 
+lives. To that end, students spent three weeks with the game, writing one short paper each week 
+(each 250 words). ‘The assignments were designed to promote independent discovery of the way 
+the simulation worked, and then to encourage students to critique or commend the simulation 
+
+
+Gaming in the Classroom 57 
+by making reference to course lectures and readings. Students played a modified version of the 
+game designed to make gameplay faster and hence to fit in a fifty-minute class period." 
+Staff Training 
+All public services staff and several technical services staff required some degree of training prior to 
+the class coming in to use C/V IV. The public services staff training consisted of a description and 
+walkthrough of the various options for using the game, as well as encouragement to play the game 
+on the gaming cluster to become familiar with questions students might ask. One point that was 
+stressed during training was that library staff were expected to know all of the options for getting 
+the game into students’ hands, but that they were not responsible for providing assistance/advice 
+on actually playing the game once students successfully got it launched. Library graduate assistants 
+received additional training on using the game in the lab environment and were pointed to the 
+online class page with instructions for setting up games for the class to use with students. As much 
+as possible, the copies of the game on reserve were set up to mirror other media reserves the library 
+held, in terms of checkout periods, marking, and charging/discharging procedures. 
+Evaluation Plan 
+The project employed a mix of qualitative and quantitative methods for both formative and 
+summative assessments. In line with the project’s research goal of determining best practices for 
+collaborations with academic classroom use of gaming, measurements were developed jointly 
+during the implementation phase of the project to analyze student use of the library options for 
+gaming, track staff time allocated towards the class, monitor facilities and technology required, 
+and determine whether the library proved a suitable partner from the instructor's perspective. 
+Students in the class were given two web-based surveys of forty items each about gam- 
+ing and the assignment. The confidential surveys were administered during class time using 
+a pre-test/post-test design (given before and after the three weeks on gaming). There was no 
+incentive for participation. It included a demographics panel, questions about the game, ques- 
+tions about library use, and a panel on computing skill.'” The teaching staff were also debriefed 
+extensively after the project. Finally, one lecture period at the end of the semester was used to 
+host a university-wide forum on the effectiveness of the project in which students and teaching 
+staff participated with invited experts on digital media and learning." 
+
+
+58 Gaming in Academic Libraries 
+Findings 
+The collaboration between the instructor and the library worked well, and the results indicate 
+an important role for academic libraries in supporting this kind of coursework. The pedagogical 
+results of this project were mixed, but were promising enough to continue to develop the use 
+of CIV IV in subsequent offerings of the course. 
+There were ninety-two students enrolled in the course, and fifty-seven of these participated 
+in the CIV IV project.” A total of forty students completed the in-class survey (a response rate 
+of 70%). The class was not composed of experienced gamers. Half the class was self-reported 
+novices, with 20% of survey respondents indicating that they had never played any kind of 
+electronic or computer game, while the next 32% played any game at most “a few times a se- 
+mester” (7=39). Just three respondents had ever played any game in the multi-game Civilization 
+franchise (7=39). Even though half of the students were not regular gamers, all of them were 
+frequent computer users, with 100% reporting that they used a computer one or more times 
+per day on an average school day (7=39). 
+Total Time and Resource Investment 
+Four members of the teaching staff spent an additional forty-six hours in total (in addition to 
+normal duties) proctoring sessions in the game lab and attending meetings to coordinate and plan 
+the project. This is likely a recurring requirement. Development of the modified version of the 
+game for class use was the most time-consuming activity, accounting for about eighty hours of 
+development time by the instructor, and about twelve hours of time volunteered by six play testers. 
+However, this is a one-time investment that will not need to be repeated. Firaxis Games and 2K 
+Games donated games valued at $1470 for physical copies and $3600 in additional licenses. 
+The library's commitment to the project included a combination of staff time (through train- 
+ing, classroom setup and monitoring, and technical services work) and a monetary investment 
+for equipment and copies of the game. For staff time, Library IT contributed a total of five hours 
+from one of their student workers for setting up the gaming lab; purchasing and installing the 
+gaming cluster computer; and working with the instructor and his TAs on installing and testing 
+the game mod to ensure it worked properly. Library graduate assistants monitored the gaming 
+lab a total of six hours/week for three weeks. Public services staff training time was negligible, 
+as all training was conducted as part of existing regular weekly training. 
+
+
+Gaming in the Classroom 59 
+‘The library spent approximately $800 on the gaming cluster computer, which was essentially 
+a modified version of the standard public PC used by the library, and an additional $200 for five 
+copies of the game (three PC and two Mac). Total staff costs (for IT student worker and graduate 
+assistant time) are estimated at $130. Technical services staff, already developing new procedures 
+for support of games as a unique format, spent roughly thirty hours engaged in the acquisition, 
+cataloging, marking and processing of C/V /V as reserve materials. While this is several times as 
+long as would be needed to process a print or electronic reserve request of equal size, the hope 
+is that having invested the time and energy up front to develop the necessary procedures will 
+allow the library to mainstream processing of games as reserve materials in the future. 
+Student Preferences for Playing CIV IV 
+Table 1 summarizes student responses for how they accessed the game during the class, based 
+on the survey. Extrapolating from another survey question (7 = 26), we estimate that students 
+started new C/V /V games 213 times outside of class. They reported starting a mean of 5.3 
+games each (standard deviation 3.2 games). 
+Table 1: Student Self-reported Game Access Method (n = 40) 
+Question from Survey 
+I played the game for this class in the computer lab at the Undergraduate Library 83% 
+I played the game for this class during discussion section. 63% 
+I played the game for this class on my own computer 
+I played the game for this class at the designated computer in the Undergraduate ome 
+Library (not in a computer lab) 
+As Table 1 shows, it was a surprise to find that students preferred library gaming even though 
+they were offered a free copy of the game to permanently install at home (a $39 value)—only 
+nine students of the forty survey respondents accepted the free game. Only four students (10%) 
+reported checking out a copy of the game from the library. Anecdotal evidence suggested that 
+the installation requirements and lack of technical support discouraged students from trying 
+I played the game for this class on my friend’s computer. 
+
+
+60 Gaming in Academic Libraries 
+to play at home. In fact, students requested additional library lab hours after the project began. 
+Multiplayer lab play was preferred by many students even though they were not required by 
+the out-of-class part of the class assignments. 
+Finally, Table 2 shows the results of a survey question looking at future student preferences 
+for accessing games/software like C/V IV. The lab option rates highly here, as with Table 1, but 
+students also report a higher preference for using the reserve option for the game (32.5%) than 
+they did during the class (where only 10% of students indicated they checked out a reserve 
+copy of the game). 
+Table 2: Future Preference for Accessing Software Like CIV IV 
+Question: If you took another class that required software like Civilization IV, what would 
+be your preferred method to obtain it? (n=35) 
+Use a computer lab on campus that has the software already. 
+Use a library copy on reserve that I can check out. 
+Buy my own copy at the bookstore when I buy my books. 
+While we found that students preferred class and lab time because of the ready availability 
+of technical support and assistance with assignments, in fact the game was quite difficult for 
+the teaching and library staff to support, even after extensive training. The game was clearly not 
+designed for lab use. Collecting, tracking, and distributing DVD-ROMs was time-consuming, 
+while the startup menus for the game itself were confusing. This led many students to start 
+multiplayer games with different settings from other players, which caused the game to crash. 
+A typographical error in a shortcut to the game also closed the lab for one day, sending stu- 
+dents away frustrated. This sort of frustration with technical problems was widespread, leading 
+just 36% of students to agree in their final evaluation games like this should be used in future 
+courses, while an additional 35% were “neutral” (7=39). 
+Educationally, the game had a polarizing effect. Those students who were drawn into the 
+game performed exceptionally well. Their written work on the gaming assignments was far 
+more developed than other weekly assignments, and it was often over length. Writing by these 
+
+
+Gaming in the Classroom 61 
+successful, engaged students often included statements like, “After a lot of early confusion as 
+to what to do and when, I slowly began to understand a little more each time.” There was also 
+some anecdotal evidence that the game appealed to a few students that otherwise would not 
+have encountered this kind of digital media experience at all. As one student wrote, “I have to 
+say, | hated this game at first. I was impatient and did not understand all of the complex steps 
+that were involved. I was the girl who could never win a video game to save her life. UNTIL 
+NOW.” 
+An outside expert on digital media and learning who was invited to speak at our evaluation 
+forum, Karrie Karahalios, remarked “There is a very steep learning curve for this game,” but 
+despite the difficulties, “the [student] reflection is the most valuable deliverable you have in this 
+project.” The assignments asked students “to come up with a theory and try to test it, and that 
+is a very valuable experience.” “You have students writing amazing narratives.” “You are using... 
+this technology as a social catalyst in the class,” and it is very important “that [students] have 
+both face-to-face time and ‘virtual’ [interaction] time playing this game.” 
+Analysis & Conclusion 
+One of the key goals of the project was to determine the viability of both including games as a 
+long-term reserve item for the library, as well as determining and assessing the most appropri- 
+ate ways that libraries can partner with instructors to provide gaming support. A key finding is 
+that the increasingly social nature of new videogame platforms suggests an important role for 
+libraries. Even games (like this one) that provide computer-mediated gameplay are tools that, 
+according to our experience, are often best used by groups in public labs, not at home alone. 
+There are many important questions for libraries to consider when entering gaming partner- 
+ships with instructors, including: Can the game be played in a stand-alone environment, or 
+is multiplayer interaction desired? Can the game be played out of-the-box, or is modification 
+required? How many copies of a game will need to be accessed simultaneously? Is a monitored 
+lab environment pedagogically desirable? What system requirements does the game have? Are 
+there licensing restrictions on how the game can be accessed? 
+Relative to processing traditional print and electronic reserves for classes, the model devel- 
+oped for supporting one game for one class involved a significantly higher upfront investment 
+of time and resources for the library. However, a lot of this took the form of one-time, start-up 
+
+
+62 Gaming in Academic Libraries 
+efforts—determining how to set up a LAN in the library lab for gaming, devising and training 
+staff on new methods for accessing games that were different from print and e-reserve meth- 
+ods, and purchasing and setting up a gaming cluster computer to access the game. Now that 
+this work has been done, adding different games for other classes in the future should require 
+significantly less time and resources—primarily, staff contributions from IT to set up the game 
+in a lab environment and/or on the gaming cluster computer. As games evolve (in terms of 
+system/graphics requirements), additional hardware may also be needed to meet the demands 
+of games other instructors may want to place on reserve. 
+Maintaining hardware and providing a classroom environment for gaming are the biggest 
+concerns that developed out of this collaboration. C7V /V fortunately had very low system re- 
+quirements which the existing library lab computers were able to meet, but instructors wanting 
+to use more graphic- and processor-intensive games, or games that have an audio communication 
+component (such as World of Warcraft), would require significant upgrades to existing computers, 
+at a significant cost for a lab environment of forty PCs. Additionally, the library teaching lab 
+is primarily intended for library instruction classes and was used for this class only on a pilot 
+basis. Long term, the ever-increasing time demands for regular library classroom instruction 
+make this particular room a bad match for ongoing support of classroom gaming. 
+Possible alternatives for a lab environment include expanding the gaming cluster (including 
+investigating options for making all library PCs dual boot), and/or partnering with campus IT in 
+developing a classroom space that could be used specifically for gaming. This space would include 
+computers that would function as regular PCs in an open environment when not in use (the 
+library lab is locked when not used for teaching), and also be set up to use whatever games from 
+the library's collection that instructors put on reserve for a given semester. CIV IV, like many PC 
+games, requires that an individual, physical copy (disc) be used with each computer the game is 
+running on, making the library an ideal environment to develop a gaming lab in, since it houses the 
+gaming collection, and an ideal place to develop a campus center for classroom gaming support. 
+But even for libraries without a classroom environment, student interest in using gam- 
+ing/software reserves for future classes (from Table 2) suggests that the library would remain a 
+good partner for classroom game reserves. As with traditional reserve services, gaming reserves 
+allow an economical way for students to access required course content. In particular with gam- 
+ing reserves, however, the social nature of gaming and the inherent collaboration/competition 
+
+
+Gaming in the Classroom 63 
+embedded in the gameplay of many titles suggests that a group environment to play the game 
+in is an extra value-added element for gaming reserves. 
+Future Directions 
+As noted above, one of the primary findings to emerge from this collaboration was the need for 
+a long-term classroom facility to support instructor use of gaming technology on a campus-wide 
+level. The library's gaming collection and experiences with reserves position it as the ideal partner 
+to take on this role, and one of the next steps the library is investigating is how to partner at 
+the campus IT level in order to develop a facility for gaming support that will take advantage 
+of the availability of the library’s existing gaming resources. 
+But even this solution is a step towards a larger goal. As with other electronic resources the 
+library purchases (such as online article databases, e-books, digital audio and film content, etc.), 
+libraries in general need to negotiate with game creators and vendors to develop a purchasing 
+model which will allow for simultaneous use of preloaded or remotely stored copies of games, 
+without requiring that a physical disc be present in each individual PC. This would allow for 
+a gaming lab to be set up anywhere, or even for regular library PCs (or campus computer lab 
+PCs) to be used to access games as electronic resources in a similar manner that other library 
+online research resources are accessed. The Steam multi-game platform (on which CIV JV is 
+available) may be a step in this direction, and we will watch the development of multi-game 
+platforms closely. The biggest hurdle to this kind of purchasing/content licensing arrangement 
+is that present generation gaming software uses a combination of physically requiring discs in 
+machines, along with entering multiple serial number/access codes tied to individual physi- 
+cal copies of games, as means of copy protection and requiring purchase of copies of a game 
+by everyone that wants to use it. The library’s experience with negotiating contracts for access 
+to online content for multiple users makes it an ideal campus partner for providing support 
+acquisition and access to games for classroom use. 
+The educational results of this project were promising enough that it will be continued in 
+the course. The library will again provide support for the next iteration of this assignment. The 
+key goals for further research and improvement will be to better structure training about the 
+game in class settings in order to address the steep learning curve, to conduct more extensive 
+“preflight” computer testing to reduce technical problems in our lab, and to work to eliminate 
+
+
+64 Gaming in Academic Libraries 
+the requirement that students must use physical DVD-ROMs. ‘These last points lead to what 
+is ultimately the largest question for this kind of project in the future. That is: if it is hoped 
+that there is promise in using commercial digital media for education, how can the producers 
+of digital media be convinced that the educational market is an important destination for their 
+products? For efforts like this one to succeed on a larger scale, we need to design both licensing 
+arrangements and software that meet the needs of academic clients like libraries. 
+Notes 
+Le 
+10. 
+“Video Game Sales Post a Record,” MSNBC, http://www.msnbc.msn.com/id/16597649/ (accessed 
+December 14, 2007). 
+. Scott Nicholson. “The Role of Gaming in the Library: Taking the Pulse,” http://boardgameswithscott. 
+com/pulse2007.pdf (accessed December 14, 2007). 
+Danielle Kane, Catherine Soehner, and Wei Wei, ,,Building a Collection of Video Games in Sup- 
+port of a Newly Created Degree Program at the University of California, Santa Cruz,“ Science & 
+Technology Libraries 27, no. 4 (2007): 77-87. 
+. “Gaming,” Library Success: A Best Practices Wiki, http://www.libsuccess.org/index.php?title=Gaming 
+(Accessed December 14, 2007). 
+Federation of American Scientists, “Harnessing the power of video games for learning,” Summit on 
+Educational Games, http://www.fas.org/gamesummit/Resources/Summit%200n%20Educational 
+%20Games. pdf. 
+. MacArthur Foundation. Digital Media, Learning, and Education. hetp://www.macfound.org/site/ 
+c.lkLXJ8MQkrH/b.946881/k.380D/Domestic_Grantmaking _ Education. htm (accessed December 
+14, 2007). 
+Library of Congress, “ Digital Preservation Program Makes Awards to Preserve American Creative 
+Works,” http://www.loc.gov/today/pr/2007/07-156.html (accessed December 14, 2007). 
+ALA Techsource, “ALA TechSource Gaming, Learning, and Libraries Symposium,” American Li- 
+brary Association, http://gaming.techsource.ala.org/index.php/Main_Page (accessed December 14, 
+2007). 
+Lynn Sutton and H. David Womack, “Got Game? Hosting Game Night in an Academic Library,” 
+CerRL News 67, no. 3 (2006): 173-6. 
+University Library, “Gaming Collection,” University of Illinois at Urbana-Champaign, http://www. 
+library.uiuc.edu/gaming/ (accessed December 14, 2007). 
+
+
+as 
+12. 
+ies 
+14. 
+1. 
+16. 
+17. 
+Gaming in the Classroom 65 
+Alternate titles at other universities include “Information Technology and Society,” “Media, Technol- 
+ogy, and Society,” and “Information Systems and Society.” 
+In the literature on active learning there is a longstanding interest in simulations dating to paper-and- 
+pencil roleplaying. See: John P. Hertel and Barbara J. Millis, Using Simulations to Promote Learning 
+in Higher Education. (Sterling, Va.: Stylus Publishing, 2002); Chet Meyers and Thomas B. Jones, 
+Promoting Active Learning: Strategies for the College Classroom, (San Francisco: Jossey-Bass, 1993). 
+Jenn Shreve, “Let the Games Begin: Entertainment Meets Education,” Edutopia Magazine, April 
+2005, http://www.edutopia.org/let-games-begin (accessed December 14, 2007). 
+For details of the modifications, see http://pact.uiuc.edu/innismod/ . The mod (called “InnisMod”) is 
+freely available for download, however it requires a commercial copy of the game in order to run. 
+Eszter Hargittai, “Survey Measures of Web-Oriented Digital Literacy,” Social Science Computer Review 
+Daen05 3 (2005). 57 1-9: 
+A streaming video of this fifty minute forum, called “Serious Games: Video Games in Undergraduate 
+Education,” is archived at http://pact.uiuc.edu/innismod (under “Dissemination’). 
+An elective system allowed students to choose to perform a subset of the class assignments. All 
+students participated in the in-class sessions, however. 

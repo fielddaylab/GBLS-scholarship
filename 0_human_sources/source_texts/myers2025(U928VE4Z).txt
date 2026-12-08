@@ -1,0 +1,2460 @@
+Cataloging & Classiﬁcation Quarterly
+ISSN: 0163-9374 (Print) 1544-4554 (Online) Journal homepage: www.tandfonline.com/journals/wccq20
+Developing a Video Game Metadata Schema and
+Fillable Form Template for Accessible Interactive
+Media Cataloging in Public Libraries
+Jason Myers
+To cite this article: Jason Myers (2025) Developing a Video Game Metadata Schema and
+Fillable Form Template for Accessible Interactive Media Cataloging in Public Libraries,
+Cataloging & Classiﬁcation Quarterly, 63:2-3, 106-186, DOI: 10.1080/01639374.2025.2469131
+To link to this article:  https://doi.org/10.1080/01639374.2025.2469131
+Published online: 23 Mar 2025.
+Submit your article to this journal 
+Article views: 648
+View related articles 
+View Crossmark data
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=wccq20
+
+Cataloging & ClassifiC ation Quarterly
+2025, Vol. 63, nos. 2–3, 106–186
+Developing a Video Game Metadata Schema and 
+Fillable Form Template for Accessible Interactive 
+Media Cataloging in Public Libraries
+Jason Myers
+Department of i nformation and library s cience, s outhern Connecticut s tate university, new Haven, 
+Connecticut, usa
+ABSTRACT
+This study outlines the development of a unique and user-
+friendly video game metadata schema and a catalog entry 
+template optimized for public library use. Research strategies 
+include analyzing and synthesizing data from authorities on 
+game cataloging into a draft template, testing this template 
+against real game metadata, and collecting opinions from 
+library patrons and staff on the template through focus groups 
+and interviews. The resulting metadata schema and fillable 
+form template offer an intuitive and accessible interface for cat -
+aloging game metadata favored by library patrons. This indi -
+cates the template’s proficiency in advancing video game 
+collection development and cataloging practices in public 
+libraries.
+Introduction
+The cultural worth of video games is gaining acceptance across the United 
+States.1 While the concept of a public video game library is gaining trac -
+tion, the organizational structure necessary to standardize and realize 
+public video game collections is largely absent. United States libraries, 
+the only national institutions solely capable of providing broad access to 
+video games, have no standardized means of organizing video game 
+metadata in a consistent and effective capacity. The current data encoding 
+standard for library cataloging, the Library of Congress’ MARC format, 2 
+is a late 1960s technology intended for encoding catalog cards into a 
+digital language. 3 Electronic software was not a subject for library cata -
+loging during MARC’s initial development, and MARC catalog fields 
+cannot accurately accommodate video game metadata without making 
+compromises. Furthermore, the MARC language is intentionally abstract 
+and procedurally granular to communicate with computers of the 
+https://doi.org/10.1080/01639374.2025.2469131
+© 2025 the a uthor(s). Published with license by taylor & f rancis group, ll C
+CONTACT Jason Myers  jasonmmyers86@gmail.com   Department of i nformation and library s cience, 
+southern Connecticut s tate university, new Haven, C t, usa.
+ARTICLE HISTORY
+Received July 2024
+Revised January 2025
+Accepted February 2025
+KEYWORDS
+video games; metadata 
+schema; fillable forms; 
+cataloging interactive 
+media; public libraries
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 107
+mid-twentieth century, making it visually complex and confusing to the 
+untrained eye. 4
+These combined factors prompt a dire need for a new system for cat -
+aloging and displaying video game metadata in public libraries. It must 
+be accessible and intuitive for both patron and professional use, and its 
+design must accommodate video games’ unique attributes and functional 
+intricacies. This new system, structured specifically for video games and 
+related media, would ideally take the form of a supplemental metadata 
+schema and fillable form-based data entry interface meant for use alongside 
+predominant interfaces including MARC. Its adoption could accelerate and 
+legitimize the presence of video games in libraries and ensure that an 
+intuitive and accessible organizational system is ready for every librarian 
+who chooses to introduce video game collections to their library.
+To ultimately craft a suitable video game metadata schema and fillable 
+form catalog entry template for public library use, the following four 
+objectives guided this study:
+1. Determine a clear set of essential categories (e.g., system require -
+ments, contributors’ credits, etc.) for organizing video game-related 
+metadata on a macro scale.
+2. Create a versatile series of fillable fields within these categories to 
+accurately represent video game metadata relevant for both librarians 
+and patrons using a variety of intuitive input methods.
+3. Using real games as examples, populate a series of catalog entries to 
+test the practical and visual effectiveness of the template at any given 
+stage of completion.
+4. Share the template in its latest working iteration with both library 
+patrons and librarians to determine how user-friendly the latest tem -
+plate revision is for each subject group.
+This article begins with a literature review meant to explain the history 
+of video game cataloging, past efforts to create video game metadata 
+schemas, and existing examples of cataloged video games and game meta -
+data databases. Next follows an in-depth description and overview of the 
+three-phase research plan, complete with a qualitative and quantitative 
+analysis of Phase Three human subject research. A results section provides 
+a tour of highlights from the proposed cataloging template before a dis -
+cussion ties together the study’s more immediate results with its more 
+generalized findings and identifies areas of further research including 
+interface design and programming-oriented efforts to seamlessly integrate 
+the schema and template with common Integrated Library Systems (ILSs)
+and Online Public Access Catalogs (OPACs).
+
+108 J. MyeRs
+Literature review
+A requisite piece of literature to cover related to video game cataloging 
+is “ A History Of Video Game Cataloging in US Libraries” which provides 
+a detailed overview of the changes and challenges characterizing video 
+game cataloging in libraries over the past fifty years. 5 Greta de Groat 
+explains how MARC 21 is not optimized for non-print materials and was 
+first produced as a means of digitizing catalog cards with machine 
+encoding.6 
+She also summarizes several cataloging accommodations made for video 
+games over previous decades by adding standardized cataloging practices 
+for games in Chapters 9 and 10 of the Anglo-American Cataloguing Rules, 
+Second Edition  (AACR2), and later through RDA: Resource Description and 
+Access.7 Adjustments historically became outdated quickly or were not 
+specific enough to adequately meet cataloging needs, often representing 
+patchwork attempts to create a suitable environment for video game cat -
+aloging in MARC. 8 Similar research pertains to specific aspects of con -
+temporary video game cataloging, including the complicated matters of 
+assigning video game genres and subject headings and recognizing game 
+contributors’ credits in a catalog. 9
+The existing primary authority for describing and organizing video game 
+metadata is research published by Professor Jin Ha Lee and various stu -
+dents forming the University of Washington’s Game Research Group 
+(GAMER). Their game cataloging discoveries stem from an interview-based 
+research session featuring two dozen members of the gaming community, 
+each of whose comments contributed to the GAMER group’s creation of 
+the CORE16 metadata element table along with 46 metadata subgroups 
+for video game cataloging. 10 The group’s work introduces and implements 
+the entity-relationship model for organizing its video game metadata, an 
+abstract construct linking video game metadata together across different 
+versions or releases of the same game. 11
+The GAMER Group’s only contemporary in the field of video game 
+cataloging taxonomy is the Game Metadata and Citation Project 
+(GAMECIP).12 This group no longer researches video game cataloging and 
+metadata, but it published its own metadata organization schema in 2015. 13 
+“Best Practices for Cataloging Video Games Using RDA and MARC21 
+Version 1.1” from On-line Audiovisual Catalogers, Inc. (OLAC) is an 
+official guide to cataloging video game metadata following MARC 21 
+encoding standards born of a collaborative effort between almost all major 
+parties engaging in video game cataloging research thus far, including 
+representatives from Stanford University, University of Washington (GAMER 
+Group), University of Illinois at Chicago, University of Michigan, Carleton 
+University, and the Library of Congress. 14 While OLAC offers an impressive 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 109
+guide that helps move video game cataloging forward, there are several 
+practices suggested for MARC-based game cataloging, namely those involv -
+ing high levels of repetition and the use of abstract or awkward language, 
+which further support the need for a new cataloging system. A compre -
+hensive summary and comparison of contemporary video game cataloging 
+is available in “Trials of Metadata: Emerging Schemas for Videogame 
+Cataloguing. ”15
+Most of the public video game history to the present day has been 
+discovered, organized, and maintained through informal means. As such, 
+some of the most complete and perceived-to-be-accurate video game meta -
+data collections come from online wiki-based databases and fan sites. One 
+can estimate that there are hundreds of sites with resources of varying 
+quality that fall into such a category, and the contents they cover can be 
+as broad (e.g., MobyGames) or as concentrated (e.g., Atari Lynx Vault) as 
+their respective creators see fit. 16 Each available webpage is an example 
+fit to inform the design of the video game catalog entry template, as many 
+of the most prominent databases have already addressed some of the 
+nuances of organizing game metadata which traditional libraries have yet 
+to tackle. 17
+Research methods
+This research, spanning from December 2023 through March 2024, took 
+place over three linear phases respectively focused on template construc -
+tion, template population and refinement, and collecting public and pro -
+fessional opinions on an advanced template draft. Note that due to the 
+chronic disadvantages of digitally distributed video games including their 
+low resale and transferable value, their strict End-User License Agreements 
+(EULA), and their exclusivity to online marketplaces subject to permanent 
+shutdowns, the resulting metadata schema and template accommodates 
+for video games distributed on physical media only. 18
+Phase One: Template construction
+Research Phase One, spanning from December 14, 2023 to January 8, 
+2024, consisted of developing a draft catalog entry template structured 
+around a taxonomy-based fillable form with metadata elements influenced 
+by prior researchers’ and catalogers’ video game metadata schemas. 
+Additionally, I implemented my own evidence-substantiated recommenda -
+tions when appropriate. I reviewed five varieties of existing video game 
+organization and cataloging examples, including:
+
+110 J. MyeRs
+1. Formally published video game metadata schemas, including the 
+“Video Game Metadata Schema” (VGMS) from the University of 
+Washington’s Game Research (GAMER) Group, and the “Core 
+Metadata Schema for Cataloging Video Games” from the University 
+of California, Santa Cruz and Stanford University’s now defunct 
+Game Metadata and Citation Project (GAMECIP). 19
+2. “Best Practices for Video Game Cataloging Using RDA and MARC21” 
+from OLAC. 20
+3. Real examples of video game catalog entries from the Library of 
+Congress,21 including pages for: a) 007: Nightfire, b) Problem Solving 
+With Nim, and c) Red Dead Redemption .
+4. Informally maintained, general-topic video game metadata databases 
+online ( Table 1).
+5. Informally maintained, topic-oriented video game metadata databases 
+online ( Table 2).
+During the beginning of Phase One research, I quickly gravitated toward 
+Jotform, a free online form-building service, as a tool for building and 
+Table 1.  Pages sampled from general-topic video game metadata databases. a
+Mobygames igDB launchBox g ames Database
+1. King of f ighters ‘95
+2. super Mario World 2: yoshi’s 
+island
+3. Defender of the Crown
+4. Bionic Commando
+5. Harvey Birdman: a ttorney at 
+law
+1. Mole Mania (1996)
+2. ultima iV: Quest of the a vatar
+3. Blackthorne (1994)
+4. the e lder s crolls V: skyrim-
+anniversary e dition
+5. Metal g ear s olid
+1. alien Vs. Predator
+2. final f antasy X o nline: ultimate 
+edition
+3. Minecraft: Plays tation 3 e dition
+a“[Home Page], ” Mobyg ames, a tari, last modified May 24, 2024, https://www.mobygames.com/ ; “[Home Page], ” 
+igDB, t witch, https://www.igdb.com/  (accessed July 2, 2024); “Welcome to the launchBox g ames Database, ” 
+launchBox g ames Database, unbroken s oftware, https://gamesdb.launchbox-app.com/  (accessed July 2, 2024).
+Table 2.  Pages sampled from topic-oriented video game metadata databases. a
+sega r etro atariage atarimania nintendo Wiki PC gaming Wiki
+1. Pac-attack ( game 
+gear)
+2. the House of the 
+Dead (s aturn)
+3. Clayfighter 
+(genesis)
+4. altered Beast 
+(genesis)
+5. Phantasy s tar 
+online (Dreamcast)
+1. Centipede 
+(2600)
+2. outlaw (2600)
+3. enduro (2600)
+4. Q*Bert (5200)
+5. Pole Position ii  
+(7800)
+1. Mario Bros. 
+(2600)
+2. super t ennis 
+(2600)
+3. trick shot 
+(2600)
+1. stack up
+2. Mario t ennis
+3. Brain a ge 
+express: a rts 
+and l etters
+4. Kirby’s Dream 
+Course
+5. Wii f it u
+1. arc surfer
+2. Bleak f aith: f orsaken
+3. abrakadaboom
+4. Cartesian
+5. 3 skulls of the 
+toltecs
+a“atari 2600 r arity guide s earch, ” atariage, a tariage, https://atariage.com/software_search.php?s ystemiD=2600 
+(accessed May 29, 2024); “ atari 2600 VCs top 100 g ames Hits (Past Week), ” a tarimania, a tarimania, http://
+www.atarimania.com/top-atari-atari-2600-vcs-_g_2_7.html  (accessed May 29, 2024); “list of n intendo g ames, ” 
+nintendo Wiki, f andom, last modified May 14, 2024, from https://nintendo.fandom.com/wiki/list_of_n intendo_
+games ; “Category:g ames, ” PCgamingWiki, PC gamingWiki, last modified october 12, 2018, https://www.
+pcgamingwiki.com/wiki/Category:g ames; “Main Page, ” sega retro, sega network, last modified May 15, 2024, 
+https://segaretro.org/ .
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 111
+visualizing the template. 22 The website allowed me to visually sort elements 
+into collapsable categories, create easily discernable nested subfields for 
+elements, and add descriptive labels under each element’s field for instruc -
+tional purposes. Other preliminary actions taken before delving into the 
+VGMS’ metadata elements were the definition of the VGMS’ Chief Sources 
+of Information (CSI) taxonomy as applicable to the final template in a 
+relatively unaltered form, and a comparison of the VGMS’ broad metadata 
+categories and my own conceptualized categories envisioned before research 
+(Table 3). In this research, the term “metadata category” refers to content 
+groupings of metadata elements within the overall metadata schema.
+The VGMS’ metadata categories were based on abstract relationships 
+between the various versions and releases of a single game “entity, ” whereas 
+my own set of categories reflected a more subject-oriented approach meant 
+to describe the various facets of a single version of a game. My approach 
+to categorization prioritized the discrete separations of data inside of 
+gameplay (Gameplay Details and Online Features), data tied to physical 
+components of a game (Physical Properties), and data specifically for 
+processing a game in a library (Administrative Data). This research favors 
+a subject-oriented structure over an “entity” structure to remove ambigu -
+ities around properly assigning and displaying relationships between ver -
+sions of the same game on different platforms. Furthermore, the final 
+template makes no attempts to link different versions of the same game 
+into a dedicated organizational structure as envisioned through the GAMER 
+Group’s research. 23 “Linking” data was originally reserved for a supple -
+mental table to the main template derivative of the GAMER Group’s 
+Publication History Table, but this table was ultimately cut from the 
+template before the end of the research. 24
+I reviewed each element outlined in the VGMS linearly, gauging their 
+usefulness within the context of both serving library patrons and orga -
+nizing games for cataloging and retrieval purposes. If I determined a 
+VGMS element was unnecessary for practical library-related purposes, the 
+VGMS’ Price/MSRP element for example, I omitted it from the template. 
+Sometimes an element’s structure as defined in the VGMS was in question 
+rather than its importance, and a substantial portion of Phase One involved 
+Table 3.  i nitial comparison of broad metadata categories.
+gaMer group entities (VgMs) initial Baseline template Categories ( author)
+game entity
+Platform e dition entity
+local r elease entity
+Distribution Package entity
+franchise entity
+series entity
+additional Content entity
+Collection entity
+agent entity
+game t itle
+Descriptive Data
+Physical Properties
+Hardware r equirements
+gameplay Details
+online f eatures
+administrative Data
+
+112 J. MyeRs
+shifting around, adding to, or otherwise manipulating existing element 
+fields to better represent their contents. Some elements required no adjust -
+ments to qualify for inclusion at this stage of research, while other elements 
+saw changes as cosmetic as a name change or as fundamental as a new 
+organizational structure.
+Some observations prompted the need to create entirely new elements 
+or address elements earlier than their appearance in the VGMS, such as 
+when assessing the VGMS’ “Number of Players” element sparked the 
+development of a series of game mode-related elements. I rationalized 
+additions and changes made to the template’s elements by either identifying 
+scenarios where patrons or librarians would find the metadata useful or 
+by using real examples of video games to justify or test the importance 
+of certain elements’ inclusion. For example, I tested the Storage Requirements 
+element field with data from a dozen games on real hardware to under -
+stand how difficult it is to retrieve official values for games’ required 
+memory storage across platforms ( Tables 4  and 5).
+The VGMS review comprised more than half of Phase One research 
+measured by days and produced a draft template containing nine major 
+metadata categories and about ninety metadata elements and subfields, 
+eleven of which required controlled vocabularies. As Phase One progressed, 
+I spent less time on average reviewing each subsequent document as the 
+template grew more comprehensive in scope. I was no longer developing 
+Table 4.  t esting ease of retrieval for required game storage on Wii u .
+game
+notices on 
+case latest update: Data types file size
+super smash Bros. for Wii u none Ver 1.1.7 1. user s ave Data
+2. shared s ave Data
+3. update Data
+1. 101MB
+2. 122MB
+3. 2270MB
+Mario Kart 8 none Ver 4.2.0 1. user s ave Data
+2. shared s ave Data
+3. update Data
+1. 64MB
+2. 84MB
+3. 443MB
+new super Mario Bros. u + new 
+super l uigi u
+none release e dition 1. user s ave Data
+2. shared s ave Data
+1. 1536KB
+2. 12MB
+skylanders: s wap f orce none unknown 1. user s ave Data
+2. shared s ave Data
+3. update Data
+1. 4096KB
+2. 4096KB
+3. 31MB
+splatoon none Ver 2.12.1 1. user s ave Data
+2. shared s ave Data
+3. update Data
+1. 5632KB
+2. 26MB
+3. 609MB
+Table 5.  t esting ease of retrieval for required game storage on Plays tation 4.
+game notices on case latest update Data types file size
+the Witcher 3: Wild Hunt 
+Complete e dition
+50gB Minimum Ver 4.06 game Data with updates 52.47gB
+uncharted: t he nathan 
+Drake Collection
+50gB Minimum Ver 1.02 game Data with updates 44.52gB
+Destiny 60gB Minimum Ver 1.33 game Data with updates 54.02gB
+Madden nfl 17 24gB Minimum Ver 1.11 game Data with updates 34.6gB
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 113
+a template from scratch, but adding to and revising a structure crafted 
+during the initial VGMS analysis; rather than contributing entirely original 
+categories of metadata and structural realignments to the template, 
+reviewed documents would increasingly retread the ground of past 
+resources and only occasionally yield novel additions to the template 
+structure.
+After the conclusion of Phase One research, I developed a taxonomy 
+visualizing the current metadata schema and template structure referred 
+to as a Text Map ( Appendix A ). This document identifies all the metadata 
+element fields and subfields included on the template at the time of Phase 
+One’s completion accompanied by a key to identify each field’s fillable 
+form characteristics. The metadata schema and accompanying template 
+follow a three-level hierarchy of Metadata Categories, Metadata Element 
+Fields, and Element Subfields from top to bottom.
+Phase Two: Template population and refinement
+Whereas Phase One of the research was characterized by adding to the 
+template to establish a comprehensive set of video game metadata, Phase 
+Two refined the template to establish a shorter and simpler metadata set. 
+Certain template structures and elements that seemed important in a 
+hypothetical vacuum exhibited redundancy, complicated data input pro -
+cesses, or insufficient practical return on the effort expended to gather 
+data in practice. Populating sample catalog entries using real video game 
+metadata revealed any weaknesses or extraneous additions to the template 
+which I had overlooked in Phase One. I tested metadata from the following 
+five games in the template between January 10, 2024, and February 9, 2024:
+1. Mario Kart Wii  (Nintendo Wii) – Chosen as a well-known multi -
+player title with a physical manual and plenty of accessible and reli -
+able metadata, Mario Kart Wii  seemed like an appropriate game to 
+test the template against first.
+2. Star Wars: Yoda Stories  (Game Boy Color (GBC)) – While initially 
+selected at random from my game collection, Star Wars: Yoda Stories  
+contrasts well with Mario Kart Wii  as a relatively obscure sin -
+gle-player game on a handheld device. Metadata describing Star 
+Wars: Yoda Stories  is more difficult to locate, and this title has a 
+peculiar, dual-platform identity which made cataloging it a challenge 
+all its own.
+3. Paperboy/Rampage (Game Boy Advance) – I chose this specific ver -
+sion of Paperboy and Rampage to test how a compilation title would 
+fit into the template and explore the true potential of Release History 
+Tables as a supplement to the main template.
+
+114 J. MyeRs
+4. Call of Duty: Modern Warfare 2  (Xbox 360) – I selected this game 
+to contrast with the prior two titles tested in the template, both of 
+which were offline, single-player handheld titles. This online multi -
+player-enabled title allowed for the testing of gameplay mode and 
+online feature-related metadata elements as well as the refinement of 
+narrative-related elements. As a notable title among games with 
+mature content, this game also tested the functionality of content 
+rating-related metadata in the template.
+5. Mario Kart 8 Deluxe  (Nintendo Switch) – I populated the catalog 
+with this game’s metadata in preparation for focus groups and staff  
+interviews during Phase Three of research. Mario Kart 8 Deluxe  is 
+one of the best-selling games ever created, thus making it a good 
+title to contextualize the template’s elements for patrons and librari -
+ans to understand. 25
+The data input process for the first tested set of game metadata, Mario 
+Kart Wii , moved at a crawl as I assessed the ease with which I could 
+locate and verify data, whether it was difficult to format data across ele -
+ment fields in a uniform manner, and whether individual elements con -
+tributed unique data to the template with high objectivity and low overlap 
+between other elements. Although analyzing Mario Kart Wii  proved a 
+relatively straightforward experience in terms of identifying metadata, 
+certain fields, such as the Languages field in the template, required rigorous 
+research and perusal of datamined game files posted on online fan forums 
+to efficiently validate. 26 The game’s supported languages, English, Spanish, 
+and French, would otherwise have had to be tested by booting up the 
+game under different system language settings since the game has no 
+independently manipulable language settings.
+The most time-consuming activity during Phase Two was the development 
+of controlled vocabularies when necessary, whether by discovering and 
+synthesizing vocabularies from existing literature and websites or by crafting 
+original vocabularies informed by literature on my own ( Appendix  B). Some 
+vocabularies, such as those for the Platform and Narrative Genre elements, 
+were merely adapted from online lists deemed satisfactorily comprehensive. 
+Other lists required analyzing terms across multiple sources which then got 
+combined into an authoritative list, such as a Themes vocabulary which did 
+not make it to the final template. The Gameplay Genres and Subgenres  
+vocabulary was a novel creation of my own, created over multiple days, 
+and was informed by vocabularies from the VGMS, MobyGames, IGDB, 
+and LaunchBox Games Database as well as my contributions. 27
+A considerable portion of metadata elements were removed from the 
+template during this initial metadata population alone, and I eventually 
+removed two categories, “Narrative and Atmosphere” and “Credits, ” from 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 115
+the template. The remaining elements from these eliminated categories, 
+such as Narrative Genre  and Number of Individual Contributors , migrated 
+to more appropriate categories in the template thereafter. I assessed each 
+element removed from the template for both its practicality to librarians 
+and users and its ease of metadata retrieval. Cultivating a delicate balance 
+between user utility and efficient data input was the top priority in refining 
+the template toward a more simple and user-friendly format during Phase 
+Two research. Comparing the Phase One and Phase Two text maps in 
+Appendix A  reveals in detail which metadata elements were removed from 
+the template during Phase Two.
+While working with subsequent game metadata after Mario Kart Wii,  
+I would still occasionally remove elements from the template, but sub -
+stantially more focus went toward navigating and assessing particularly 
+difficult metadata to populate which was too essential at the time to 
+discard. For obscure releases such as Star Wars: Yoda Stories  and the 
+compilation title Paperboy/Rampage, discovering descriptive metadata con -
+textualizing developers and publishers was a lengthy and sometimes unre -
+liable process. Paperboy/Rampage  in particular was developed by two 
+little-known and largely inactive studios and published by an equally 
+obscure and defunct publisher, making public information on these cor -
+porate entities scarce at best. 28 The release history tables for both Paperboy 
+and Rampage also took many hours of research and cross-checking of 
+sources to complete, demonstrating the potential complexity of creating a 
+comprehensive release history authority for individual titles ( Table 6 ).
+By the final few sets of game metadata tested during Phase Two, I had 
+refined the template down to a stable format. Call of Duty: Modern Warfare 
+2 followed a fairly standard template population procedure despite yielding 
+a few key additions, and Mario Kart 8 Deluxe  served as a final proof-of-
+concept of the template for use during Phase Three. I would estimate that 
+Mario Kart 8 Deluxe  took no more than two hours to catalog from scratch, 
+even as I still made minor adjustments to the template while populating 
+it, which supports the effectiveness of Phase Two’s efforts to make template 
+population a streamlined experience.
+Phase Three: Patron focus groups and librarian interviews
+This phase of research was approved by Southern Connecticut State 
+University’s Institutional Review Board #988. Libraries that volunteered to 
+host patron focus groups and librarian interviews are the Blackstone 
+Memorial Library in Branford, Connecticut, and the Hamden Public 
+Library in Hamden, Connecticut. Each library’s director approved and 
+formally acknowledged the proposed research activity in their facilities in 
+early December 2023, and data collection from consenting patrons and 
+
+116 J. MyeRs
+Table 6.  r elease history of Paperboy and table citations (shared during Phase three focus 
+groups and interviews).
+Paperboy north a merican release history
+game Platform and version (Variation of title) release year Distribution package
+Paperboy arcade 1985 n/a
+Commodore 64 1986 Cassette t ape
+apple ii 1988 floppy Diskette
+PC-Dos/Ms-Dos/iBM PC & Compatibles 1988 floppy Diskette
+nintendo entertainment s ystem (nes) 1988 Cartridge
+atari l ynx 1990 Cartridge
+game Boy 1990 Cartridge
+sega Master s ystem 1990 Cartridge
+sega g enesis 1992 Cartridge
+sega g ame g ear 1992 Cartridge
+Playstation ( arcade’s greatest Hits: the a tari 
+Collection 2)
+1998 Disk
+Windows ( arcade’s greatest Hits: the a tari 
+Collection 2)
+1998 Disk
+game Boy Color 1999 Cartridge
+sega Dreamcast (Midway’s greatest a rcade 
+Hits Volume 2)
+2001 Disk
+gameCube (Midway a rcade treasures) 2003 Disk
+Playstation 2 (Midway a rcade treasures) 2003 Disk
+Xbox (Midway a rcade treasures) 2003 Disk
+Windows (Midway a rcade treasures) 2004 Disk
+Java 2 Platform, Micro e dition (J2Me) 2005 Digital
+Playstation Portable (Midway a rcade 
+treasures: extended Play)
+2005 Disk, Digital a
+game Boy a dvance (Paperboy/r ampage) 2005 Cartridge
+game Boy a dvance (Paperboy/r ampage/
+Marble Madness/Klax)
+2005 Cartridge
+Xbox 360 2007 Digitala
+BlackBerry 2009 Digitala
+ios 2009 Digitala
+ios (special Delivery) 2010 Digitala
+lego Dimensions (Midway a rcade l evel 
+Pack)
+2016 toys-to-life
+ano longer commercially available.
+References: a rcade Database: g eneral http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=paperboy ; 
+Cheapassgamer: Proof of non- availability through PsP Classics on Vita https://www.cheapassgamer.com/
+threads/complete-list-of-psp-minis-psone-games-playable-on-vita.281768/ ; Crackberry: Proof of Blackberry 
+Version https://crackberry.com/classic-paperboy-game-hits-blackberry-app-world ; e bay-Proof of Commodore 
+64 Version https://www.ebay.co.uk/p/1504972299 ; g amia-archive: g eneral https://gamia-archive.fandom.com/
+wiki/Paperboy ; Medium: l earning a bout J2M e https://medium.com/@etherservices.vimalraj/is-java-me-still-
+relevant-exploring-the-continued-significance-of-java-micro-edition-c1a0ff297b1b#: ∼:text=While%20modern%20
+mobile%20platforms%20thrive,%2C%20logistics%2C%20and%20industrial%20automation; Mobyg ames: g eneral 
+https://www.mobygames.com/game/4577/paperboy/releases/; o fferup: Proof of iBM Dos & Compatibles Version 
+https://offerup.com/item/detail/36583761 ; Paperboy: Proof of a pple ii Version https://ia804605.us.archive.org/1/
+items/mindscape-paperboy-a2-ph/software/paperboy%20disk.pdf ; Pixelated arcade: general https://www.
+pixelatedarcade.com/games/paperboy/releases ; PriceCharting: g ame Boy a dvance 4-Pack https://www.
+pricecharting.com/game/gameboy-advance/paperboy-rampage-marble-madness-klax ; PsDeals: Proof of PsP 
+Digital r elease https://psdeals.net/us-store/game/2989/midway-arcade-treasures-extended-play ; r eddit: Proof 
+J2Me May s till Be a vailable https://www.reddit.com/r/vintagemobilephones/comments/16m1xj1/there_are_
+any_j2me_app_store_working_today/; s ega r etro: general https://segaretro.org/Paperboy; s ega r etro: Midway’s 
+greatest a rcade Hits Volume 2 https://segaretro.org/Midway%27s_greatest_a rcade_Hits_Volume_2 ; t win 
+galaxies: g eneral https://www.twingalaxies.com/showthread.php/172985 -arcade-Paperboy-Points-easy-s treet-
+176-020-edward-owen; Wikipedia: a rcade’s greatest Hits https://en.wikipedia.org/wiki/a rcade%27s_greatest_
+Hits:_t he_a tari_Collection_2 ; Wikipedia: Blackberry a pp s tore Closed https://en.wikipedia.org/wiki/
+BlackBerry_World#:∼:text=BlackBerry%20devices%20after%202015%20(with,shut%20down%20in%20January%20
+2022; Wikipedia: exlaining Dos https://en.wikipedia.org/wiki/Dos ; Wikipedia: general https://en.wikipedia.org/
+wiki/Paperboy_(video_game) ; Wikipedia: Midway a rcade treasures https://en.wikipedia.org/wiki/Midway_
+arcade_treasures; Xbox 360: r emoval of Paperboy https://www.xboxachievements.com/forum/topic/365475-
+the-new-unachievable-achievement-thread/ ; youtube: ios Proof of Version 1 1 https://www.youtube.com/
+watch?v=_nuidy5y sWu; youtube: ios Proof of Version 2 https://www.youtube.com/watch?v=ikey4sDB4b0 ; 
+youtube: Proof of l ego Dimensions Version https://www.youtube.com/watch?v=2Dpi5s8e1ng ; youtube: Proofe 
+of J2Me Version https://www.youtube.com/watch?v=ey qqkQHMleQ.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 117
+librarians occurred between February 24, 2024 and March 2, 2024. Roughly 
+one month before the data collection period, participating libraries and I 
+disseminated an approved flier through each of the library’s newsletters 
+and posted physical copies to bulletins in each of the library’s facilities 
+(Appendix C). Interested patrons filled out a linked Google Form initiating 
+the informed consent process and asking for their patron demographic 
+(teen or adult); email address; weekly availability in terms of mornings, 
+afternoons, and evenings; age; and gender ( Appendix C ).
+By the formal end of patron recruitment on February 16, 2024, the 
+interest form amassed seventeen total responses: fourteen from Blackstone 
+Public Library and three from Hamden Public Library. Note that one of 
+the respondents from Blackstone was automatically ineligible to participate 
+in focus groups since they were a librarian at the facility, but they later 
+participated in a librarian interview instead. After individually contacting 
+each interested patron, ten respondents ultimately completed the consent 
+process and attended one of four focus groups. The three focus groups 
+at Blackstone contained one, three, and four participants each, and the 
+last group in Hamden consisted of only two participants. All sessions 
+adhered to the following order of events and did not exceed two hours:
+1. A briefing and overview of the study, its purpose, and matters of 
+privacy and confidentiality (5–10 minutes).
+2. A period for each participant to review and understand a sample 
+catalog template filled with Mario Kart 8 Deluxe  metadata ( Appendix 
+D) and supplementary release history tables, of which each partici -
+pant received their own paper copy to mark up and return at the 
+end of the session (10–15 minutes).
+3. An open forum for general discussion and initial thoughts and opin -
+ions on the template (15–25 minutes).
+4. A period dedicated to answering prepared questions ( Appendix D ) 
+focused on specific aspects of participants’ interactions with the tem -
+plate (30–60 minutes).
+5. Collection of participants’ final thoughts, completion of the “Bonus 
+Question, ” and debriefing (5–10 minutes).
+The Blackstone session containing four participants ran all the way to 
+its two-hour time limit and failed to collect patron data for prepared 
+questions 4 and 5, although patrons did complete the Bonus Question 
+(question 6) and receive a short debriefing. General demographics collected 
+from participating patrons in their interest forms and consensually pro -
+vided for statistical purposes reveal that of the ten participants, six were 
+women, four were men, and all were adults with an average age of about 
+42 years old. Removing the outlying ages of two participants identifiable 
+
+118 J. MyeRs
+as elderly (60 and older), the average age of the eight remaining partici -
+pants between 25 and 47 years of age was about 35 years.
+The same library directors who consented to hosting focus groups also 
+agreed to gauge interest among staff members for involvement in one-on-
+one individual interviews. Blackstone Library’s Head of Y outh & Teen 
+Services, Cataloging Librarian, and Reference Librarian each completed the 
+consent process and agreed to disclose their names and roles within the 
+library; unfortunately, due to scheduling difficulties and time constraints 
+related to the research timeline, none of the Hamden librarians contacted 
+participated in an interview before the suspension of the data collection 
+period on March 2, 2024. Librarian interviews ran no longer than an hour 
+and a half, and their structure tightly resembled that of patron focus groups 
+apart from shorter projected question-answer periods. Librarians also received 
+an alternate set of prepared questions intended to gauge their opinions from 
+a professional perspective in addition to a patron’s perspective.
+Phase Three: Data analysis
+The following is a summary of broad discoveries and patterns identified 
+while reviewing data from Phase Three focus groups and interviews:
+Broad discoveries and patterns (patrons)
+(1) Passionate support for Content Rating, Microtransaction, and 
+Accessibility Data:  Whether as parents concerned about their children’s 
+digital interactions or as patrons sensitive to intense content and financial 
+exploitation in games, participants regarded the Rating element and related 
+fields alongside the Microtransactions element, which discloses real-world 
+financial transactions embedded into gameplay, as essential. Patrons valued 
+a robust content rating description and were relieved to learn about the 
+function of the Ratings Notes  field as a solution for describing content 
+beyond the ESRB’s baseline rating and descriptors. Discussion of the 
+Difficulty Options  field in the “Gameplay Details” category of the template 
+consistently cultivated support for better disclosure of games’ accessibility 
+options (e.g., colorblind modes, button-mapping options, sensory warnings 
+such as seizure warnings, etc.) to expand upon the existing “ Accessibility 
+Mode” option in the Difficulty Options  field.
+(2) The Release History Table is Interesting but Ultimately Non-
+Essential : When prompted to review Release History Tables, of which 
+patrons saw both Mario Kart 8 Deluxe ’s and Paperboy’s, most expressed 
+approval and considered them a quality resource for researching and 
+identifying versions of games released on platforms they own. However, 
+not a single focus group participant circled the associated Historical Release 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 119
+and Versions element in the template while completing the Bonus Question. 
+The table thus appears as a novelty rather than a valued tool when con -
+sidered within the context of the template at large.
+(3) Element Comprehension and Clarity:  The general patron consensus 
+was that the template is well-constructed and easy to read, but some 
+participants less familiar with video games said that certain vocabulary 
+terms and element names required a level of requisite knowledge, albeit 
+minimal, to understand. Patrons less savvy with video game terminology 
+recommended that a brief explanation of each data element in the template 
+be available on a separate document for free patron viewing. Additionally, 
+a few elements routinely elicited confusion from patrons including Modality 
+in the “General Data” category; Server Status  in “Hardware, Controllers, 
+and Peripherals;” and Interactive Elements  in “General Data. ”
+(4) Data Visibility and Spoilers:  Patrons wanted some elements, par -
+ticularly those in the “Gameplay Details” and “Modes and Features” cat -
+egories, moved up in the template to make them easier for patrons to 
+locate at a glance. They commented specifically on the placement of 
+Microtransactions and thought that it was impractical to hide a field so 
+important to patrons so deep in the template. Conversely, other elements 
+in the “Gameplay Details” category of the template, most notably Endings, 
+Setting, Locale,  and Protagonist, were cited by several patrons as narrative 
+or gameplay spoilers. Sharing their views on game endings, some patrons 
+seemed to enjoy the surprise factor of a game having extra content or 
+multiple endings, and knowing this ahead of time could temper their 
+gameplay experience.
+(5) Concerns Over Template Maintenance:  Such concerns were usually 
+directed toward handling potential disappearances of URL link destinations 
+or embedded gameplay footage videos from their original locations on 
+the internet, thus rendering embedded web links and videos on the tem -
+plate potentially unusable. Patrons suggested making sure gameplay footage 
+came from official sources as often as possible to minimize the chances 
+of losing data. The two web links on the template, one for MobyGames’ 
+list of full game credits and another for HowLongToBeat’s Mario Kart 8 
+Deluxe page, were both objects of concern over URL stability. 29
+(6) This Template Increases Patron Interest in and Knowledge of 
+Video Game Library Collections:  Patrons generally agreed that the tem -
+plate lowered barriers to entry for patrons looking to explore video games 
+or borrow games from a collection. The template often received positive 
+comments surrounding its comprehensiveness and the wealth of relevant 
+data included in a navigable format. Some patrons also predicted that the 
+template’s implementation would increase game circulation in libraries 
+since patrons could make more confident and informed decisions on which 
+games to try out using the catalog’s data.
+
+120 J. MyeRs
+Broad discoveries and patterns (librarians)
+(1) Overwhelming Data and Most Difficult Sections to Populate:  While 
+not always expressed negatively, librarians’ first comments on the template 
+usually amounted to some variation of “This is a lot of information. ” Some 
+librarians thought that the template’s structure favored the cataloging needs 
+of patrons over that of librarians and catalogers themselves, which would 
+require a much smaller amount of data than the template currently 
+included. This template strives for both patrons’ and librarians’ ease of 
+use, so a reassessment of the importance of certain details in the template 
+was necessary. Librarians agreed that the “Gameplay Details” category 
+contained the most difficult and tedious data to collect, apart from more 
+popular elements in the category including Gameplay Genre , Narrative 
+Genre, Estimated Time of Completion , and Point of View .
+(2) Release History Table in Current Form is Unrealistic:  The Release 
+History Table received mixed comments from librarians; some praised it 
+for reasons similar to those given by patrons in focus groups, and others 
+rejected it for its limited usefulness as compared with the effort required 
+to create a quality table. Librarians collectively advocated to forgo the table’s 
+inclusion or to truncate its data to display only the most relevant releases 
+(such as games’ initial releases and releases on contemporary platforms).
+(3) The Template’s Effectiveness Positively Correlates with the Size 
+of a Library’s Game Collection:  When asked how this template would 
+influence the library’s handling of its game library, librarians mention that 
+Blackstone’s current game collection is quite small and that this kind of 
+template would be more useful for a larger collection of video games. The 
+Y outh and Teen Services Librarian at Blackstone, who catalogs the library’s 
+video games since they are kept in the teen department, mentioned that 
+the template in its current form would be a more practical tool for ded -
+icated catalogers rather than a reference librarian, such as themselves, who 
+only catalogs items intermittently.
+Analyzing the Bonus Question
+The “Bonus Question” requested the following from focus group and 
+interview participants:
+• Patron Focus Groups: “Please circle the data fields on the template 
+which you personally consider important to you for deciding whether 
+to play a game or not. ”
+• Staff Interviews: “Please circle the data fields in the template which 
+you personally consider important to include in a video game catalog 
+entry for the aid of both patrons and librarians. ”
+After completing this task at the end of each focus group and interview, 
+participants handed back their packets and departed their sessions. To 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 121
+quantify the popularity of each element in the template, I printed out text 
+maps representing the template at the end of Phase Two and tallied patrons’ 
+and staff ’s circled elements on separate copies of the map. After collating 
+the data from all thirteen packets – ten patron packets and three librarian 
+packets – I determined a cutoff number of tallies for each set of data which 
+would exempt an element from being removed from the template. For 
+example, the Single Player  element field in the “Modes and Features” cat -
+egory of the template received ten patron tallies total, indicating a positive 
+response from patrons and certifying the element’s inclusion in the template.
+Only one group, either patrons or librarians, needed to meet the cutoff 
+tally count to grant an element protection from removal. The cutoff for 
+collated focus group data was five out of ten possible tallies, meaning I 
+recommended elements garnering four tallies or fewer for a second review 
+and potential exclusion from the final template. For collated staff inter -
+view data, the cutoff was two out of three possible tallies. I aggregated 
+data from the patron and librarian text maps onto a single text map 
+illustrating which elements met the tally threshold for automatic template 
+inclusion as satisfied by either patron popularity, staff popularity, or both, 
+and these results were compiled into a codebook for efficient viewing 
+and identification of patterns ( Table 7 ). Notably, only one new element 
+was added to the template because of Phase Three, this being the Keywords 
+element in the “ Administrative Data” category. This element field was 
+originally removed from the template during Phase Two since its contents 
+were non-descript and difficult to conceptualize in a standardized manner, 
+but I reintroduced the element at the suggestion of a patron for purposes 
+of strengthening general keyword searches in a library catalog search engine.
+In broad terms, those fourteen metadata fields marked as popular with 
+both patrons and librarians could be “core” metadata elements, such as 
+those outlined in the VGMS or GAMECIP metadata schemas. 30 However, 
+I refrain from designating some elements as more important than others, 
+in other words, designating “required” and “optional” fields, so that cat -
+alogers using this template in the future face no encouragement to sys -
+tematically ignore less important fields for the sake of saving time. A 
+potential limitation of the collected data is the small sample size of pro -
+fessional librarians interviewed, which influenced the tally threshold deter -
+mined to filter their Bonus Question data. Following the current threshold 
+for librarian popularity at two out of three possible tallies, only two of 
+the librarians interviewed needed to agree on a field’s importance to con -
+sider the field popular. A threshold of one out of three tallies was too 
+lenient, and a threshold of all three possible tallies was too strict; a larger 
+sample size would have been beneficial to determine elements popular 
+with librarians, but two out of three tallies was the only suitable threshold 
+for the current sample size’s Bonus Question results.
+
+122 J. MyeRs
+Table 7.  Phase three focus groups and interviews “bonus question” results codebook.
+Phase three focus groups 
+and interviews "bonus 
+question" results 
+codebook tallies effects
+element fields Patron staff Protection? removed altered/Moved
+Title Information – – – – –
+Main t itle 7a 3 y ( yes) – –
+ a lternative t itle 3 2 y – –
+ english t ranslation 2 3 y – –
+front and Back Cover 4 3 y – –
+title notes 1 1 notes – –
+General Data – – – – –
+Platform 9 3 y – –
+Modality 2 1 – r (r emoved)
+release y ear 1 3 y – a ( altered)
+Developer 2 3 y – –
+ l ocation (Country) 0 2 y – –
+ y ears a ctive 2 0 – r
+ f ormer and Proceeding 
+aliases
+0 1 – r
+Publisher 4 3 y – –
+ l ocation (Country) 0 2 y – –
+ y ears a ctive 0 0 – r
+ f ormer and Proceeding 
+aliases
+0 1 – r
+full Credits 0 2 y – –
+ number of i ndividual 
+Contributors
+0 0 – r
+game Director 2 3 y – –
+number of Players (l ocal) 7 3 y – –
+languages 5 3 y – –
+series 6 3 y – –
+franchise 4 3 y – –
+Content r ating 6 3 y – M (Moved)
+ Content Descriptors 3 3 y – M
+ i nteractive e lements 3 1 – r
+ r ating notes 2 0 – – M
+summary 3 3 y – M
+gameplay f ootage 3 1 – – M
+Historical r eleases and 
+Versions
+0 0 – r
+ i ndividual t itle History 
+(for nested g ames)
+0 0 – r
+general Data notes 4 0 notes – –
+Gameplay and Narrative 
+Details
+– – – – –
+Primary g ameplay g enre 
+and subgenre
+9 3 y – M
+secondary g ameplay 
+genre and subgenre
+7 1 y – M
+level Design 3 0 – r
+ending 3 0 – r
+estimated t ime of 
+Completion
+6 2 y – M
+Point of View 5 1 y – M
+Difficulty o ptions 4 2 y – a, M
+in-game s aving Methods 1 1 – r
+narrative g enre 5 3 y – M
+setting 3 1 – r
+locale 3 0 – r
+Protagonist 3 0 – r
+gameplay Details notes 2 0 notes – –
+Modes and Features – – – – –
+single Player 10 2 y – M
+(Continued)
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 123
+Phase three focus groups 
+and interviews "bonus 
+question" results 
+codebook tallies effects
+element fields Patron staff Protection? removed altered/Moved
+local Multiplayer 8 2 y – M
+online Play 6 2 y – M
+Multiplayer Connectivity 
+features (Consoles)
+not shown to Patrons/s taff r
+Multiplayer Connectivity 
+features (Handhelds)
+not shown to Patrons/s taff r
+networked f eatures 2 1 – r
+network a ccess 5 1 y – M
+ s erver s tatus 1 0 – – M
+ network t ype 1 0 – r
+Downloadable Content 
+(DlC)
+2 2 y – M
+ Microtransactions 7 2 y – M
+Modes and f eatures 
+notes
+1 0 notes – –
+Hardware, Controllers, 
+and Peripherals
+– – – – –
+Media t ype∼ 4 3 y – –
+ Quantity 0 1 – – –
+Primary Hardware 5 3 y – –
+Hardware specifications 
+(Minimum)
+3 2 y – M
+Hardware specifications 
+(recommended)
+2 2 y – M
+required Peripheral 
+Hardware
+3 3 y – –
+ i nterchangeable i tems 2 0 – – –
+optional Peripheral 
+Hardware
+1 1 – – –
+Data-saving Methods 
+(save Data)
+3 1 – – –
+ r equired Memory Card 
+spaceb
+Mentioned to few patrons/staff; one (1) 
+patron tally collected
+r
+ Data-saving notes 2 0 – – –
+storage r equirements 
+(excluding s ave Data)
+2 3 y – a
+special a udio f eatures 2 1 – – a
+special Video features 2 1 – – a
+special Hardware f eatures 2 2 y – –
+Hardware, Controllers, and 
+Peripherals notes
+1 0 notes – –
+Copy Information 
+ (Complete one whole 
+section for each 
+copy held)
+– – – – –
+edition 0 3 y – –
+library Barcode number 0 3 y – –
+number of Pieces 0 3 y – –
+ i tem #“n” 0 1 – – –
+estimated Value 
+(librarians’ view only; 
+for theft and damage 
+protection)
+0 3 y – –
+Copy i nformation and 
+Physical Properties 
+notes
+0 1 notes – –
+Administrative Data – – – – –
+Baseline identification 
+(BiD) number
+0 2 y – –
+ BiD Variants 0 1 – – –
+Table 7. Continued.
+(Continued)
+
+124 J. MyeRs
+Results
+The following is a brief overview of the final template’s six broad metadata 
+categories and a sample of highlights from the template’s forty-two meta -
+data elements ( Figure 1 ; Appendix E ). All six categories in the template 
+have a dedicated Notes field, none of which are counted as part of the 
+forty-two total elements. Every metadata element title is followed by a set 
+of parentheses indicating the type of data input each field requires (e.g., 
+short text, multiple choice, dropdown, etc.) and any special characteristics 
+of the field (i.e., controlled vocabulary or repeatable). Controlled vocab -
+ularies, while also officially part of the template and its results, do not 
+appear in this section and are available to view in Appendix B .
+Metadata Category 1: Title information
+This section is not only home to a cataloged game’s title proper, but also 
+those pieces of metadata which provide grand overviews of a game and 
+its contents. The “Title Information” category contains four metadata 
+elements and two subfields.
+Highlights
+Gameplay Footage (Video): This field contains an embedded video from 
+Y ouTube, preferably of non-commentated, unedited gameplay related to 
+the cataloged version of the game between five to fifteen minutes in length. 
+Catalogers should include gameplay footage originating from the proper 
+hardware platform and should also remember to keep this field updated 
+in case the original embedded video gets delisted from Y ouTube. 
+Accompanying this field is a content disclaimer warning patrons to exercise 
+discretion when viewing gameplay footage, which may contain gameplay 
+spoilers, narrative spoilers, or sensitive content.
+Phase three focus groups 
+and interviews "bonus 
+question" results 
+codebook tallies effects
+element fields Patron staff Protection? removed altered/Moved
+authorized a ccess Point 
+(aaP)
+0 2 y – –
+Call number 0 3 y – –
+Digital r ights 
+Management
+0 1 – r
+administrative Data notes 0 1 notes – –
+aBolded tally values indicate participant responses which meet the protection threshold for including their 
+corresponding metadata elements in the template.
+bthis metadata element did not appear on patron and staff samples of the template during focus groups 
+and interviews; however, one focus group out of four received information that this element appears in 
+working copies of the template and their reactions to the element were recorded. this element appears 
+in table 7 for purposes of transparency and thoroughness in reviewing collected patron and staff data.
+Table 7. Continued.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 125
+Figure 1.  final text map.
+
+126 J. MyeRs
+Metadata Category 2: General data
+This section hosts basic metadata describing the most essential pieces of 
+information related to a game along with fields which do not fit comfort -
+ably into the “Content Advisory and Accessibility” or “Hardware, Controllers, 
+and Peripherals” sections. The category contains fourteen metadata 
+Figure 1.  Continued.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 127
+elements with five subfields, and nine of the fourteen fields are those 
+marked as essential by both patrons and librarians.
+Highlights
+Platform (Short Text, Repeatable, Controlled Vocabulary): A Platform is 
+the specific ecosystem of hardware for which a piece of software is 
+designed; versions of the same game on different platforms receive their 
+own catalog entries, although some individual titles, such as Star Wars: 
+Yoda Stories  from Phase Two research, market themselves as being for 
+multiple platforms (in this case, the Game Boy and Game Boy Color). To 
+aid with ambiguities regarding game platform names, the Platform element 
+has its own dedicated controlled vocabulary ( Appendix B ).
+Game Director (Short Text, Repeatable): Development roles across titles 
+are inconsistent, and choosing which roles are most important to name 
+on the template would be an unfair method of accreditation. I ultimately 
+chose just one individual role to consistently credit separately from the 
+Full Credits  element field, this being the Game Director  or overall project 
+manager. Similar to how people credit movies to their directors despite 
+cinematic projects being a group effort, so too may catalogers identify a 
+game by its primary project visionary or manager. Not all games have an 
+explicit director, so a game’s lead programmer, creative director, or sole 
+developer may also populate this field under appropriate circumstances.
+Primary Gameplay Genre and Subgenre (Short Text, Controlled 
+Vocabulary): Whereas people usually describe literature or film by their 
+narrative genre or subject matter as non-interactive media, it is appropriate 
+to describe video games as interactive media by the experiences they offer, 
+and henceforth their style of gameplay or Gameplay Genre.  This field has 
+controlled vocabulary informed by current authorities in gameplay genre 
+terminology to add consistency to the metadata as a searchable element 
+(Appendix B ).
+Languages (Table): This field is a three-column table inspired by the 
+PCGamingWiki where each column indicates a type of language support 
+the cataloged game offers. 31 The language support types are in-game audio, 
+Figure 2.  Languages table in “general data” category.
+
+128 J. MyeRs
+voice-acting, or narration; subtitles for voiced audio; and a game’s user 
+interface or text prompts. The number of rows in the table across every 
+catalog entry is variable, and each row represents a language the cataloged 
+game supports. If a game does not support a given language in any capac -
+ity, a row for that language should not appear in that game’s Languages 
+table ( Figure 2 ).
+Metadata Category 3: Content advisory and accessibility
+This section, developed as a direct result of the research findings in Phase 
+Three, contains those fields related to the comfort of patrons, identification 
+of potentially sensitive content, and disclosure of games’ online function -
+alities including real-world financial transactions. It contains six metadata 
+elements and three subfields. Please note that the following metadata 
+elements are meant to improve the knowledge of patrons about games’ 
+contents rather than act as the basis for censorship or selective access, 
+which is discouraged in compliance with the American Library Association’s 
+Library Bill of Rights. 32
+Highlights
+Content Rating (Short Text, Repeatable): This field most often contains 
+the ESRB Rating for the cataloged game. 33 Some games, typically older 
+ones, use a different rating scale such as Sega’s short-lived Videogame 
+Ratings Council (VRC) or have no rating at all, in which cases that alter -
+native system’s rating or an “N/A ” should appear in the Content Ratings  
+field, respectively. 34 If a game has multiple historical ratings, give each 
+rating its own field and add either “(Old)” next to former content ratings 
+or “(Current)” next to the most recent rating.
+Accessibility Options (Short Text, Repeatable): This field allows disclo -
+sure of the broad spectrum of services offered by games to accommodate 
+players’ preferences and disabilities. Such features can range from classic 
+difficulty selection to color blindness modes or customizable button map -
+ping. If a cataloger cannot discern what accessibility options a game offers, 
+I recommend browsing the game’s manual or options menus for accessi -
+bility features.
+Microtransactions (Multiple Choice): Microtransactions are a more devi -
+ous and predatory offshoot of Downloadable Content, and while their 
+influence was once limited to free-to-play games, developers in recent 
+years have sprinkled microtransactions into paid experiences. 35 These are 
+small, usually temporary purchases players can make spontaneously during 
+gameplay, typically to extend their health or improve their chances of 
+winning. Some microtransactions consist of random items in “Loot Box” 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 129
+purchases and bear a stark resemblance to gambling, making their full 
+disclosure essential to creating a comfortable environment for players and 
+library patrons.
+Metadata Category 4: Hardware, controllers, and peripherals
+The metadata categories covered thus far pertain to the internal qualities 
+of cataloged software; that is, they explain information about the gameplay 
+and digital contents of games. The “Hardware, Controllers, and Peripherals” 
+category instead focuses on external qualities of games, namely their hard -
+ware requirements, controller options, and peripheral items. This section 
+of the template contains ten metadata elements and three subfields.
+Highlights
+Media Type (Short Text, Controlled Vocabulary): This element describes 
+the physical manifestation of a piece of software such as a disk or car -
+tridge, and it is governed by a controlled vocabulary ( Appendix B ) to 
+eliminate the use of vague terminology in cataloging records, such as 
+RDA ’s awkward “Computer Chip Cartridge” term often used to describe 
+games on cartridges in MARC. 36 A Media Type term most usually consists 
+of two components: an identification of the media type’s platform and 
+platform manufacturer (e.g., Nintendo Game Boy, Sony PlayStation), and 
+a proper labeling of the media format using official terminology if a 
+proprietary format (e.g., Game Pak, CD-ROM disk).
+Required Peripheral Hardware (Short Text, Repeatable): This element 
+supplements the Primary Hardware  field to identify all physical hardware 
+required beyond the primary hardware component for a cataloged game 
+to run properly. Taking the Sega CD add-on system to the Sega Genesis 
+console as an example, all Sega CD games require both a Sega CD and 
+Genesis hardware unit to run. When cataloging a Sega CD game, a “Sega 
+CD console” would be the Primary Hardware  for that game while a “Sega 
+Genesis console” would serve as Required Peripheral Hardware. 37 This 
+element is also useful for identifying less perplexing peripheral require -
+ments, such as the NES Zapper peripheral required for NES games like 
+Duck Hunt .38
+Interchangeable Items (Short Text, Repeatable): This element subfield is an extension 
+of Required Peripheral Hardware  devised primarily to resolve the complexity of dis -
+closing multiple controller options for a game, although the field is applicable to 
+peripherals besides controllers. Consider that Mario Kart 8 Deluxe  allows one person 
+to play with either a single Joy-Con controller, dual Joy-Con controllers, or a 
+Nintendo Switch Pro Controller. To portray any one of these items as required over 
+the other would be misleading, but at least one of these controller options is 
+
+130 J. MyeRs
+necessary for play; therefore, they are all interchangeable yet required peripheral 
+hardware.
+Storage Requirements (Short Text): This element tracks the amount of 
+memory storage necessary for a game to run at its latest version. Catalogers 
+should reference a game’s required storage amount directly from its plat -
+form’s settings or file explorer, as data requirements on the back of game 
+packaging tend to become outdated over time. If a game uses a proprietary 
+memory card for saving data, this field may also contain that game’s 
+required memory card space for saving a game.
+Metadata Category 5: Copy information
+This category of metadata is meant solely for tracking copies of a game 
+and their circulation in individual library facilities. As such, every copy 
+of a cataloged game receives its own set of the following element fields 
+populated with its unique data. This category has four metadata elements 
+and one subfield.
+Highlights
+Edition (Short Text): This field clarifies what version of the cataloged 
+game (e.g., Standard, Greatest Hits, Game of the Y ear, etc.) a particular 
+copy of a game is. Multiple versions of the same game, as determined by 
+the Baseline Identification (BID) Number explained in Metadata Category 
+6, may share the same catalog entry, making the copy-level distinction of 
+a game’s edition important to record.
+Metadata Category 6: Administrative data
+This final category of metadata, intended primarily for librarians’ use, 
+contains a comparatively more abstract assortment of identification infor -
+mation than the rest of the template. This field contains four elements 
+and one subfield.
+Highlights
+Baseline Identification (BID) Number (Short Text): The BID Number as a 
+term is a unique product of this study meant to directly correlate with an 
+identification number or code on a game’s physical media (e.g., cartridge, 
+disk, cassette, etc.). One of the greatest difficulties with cataloging games 
+is defining the relationship between similar versions or different editions 
+of the same game, which complicates whether different editions of a game 
+should share a catalog entry or receive entries of their own. The BID 
+Number offers an objective solution based on observations that games with 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 131
+comparable or identical content between editions often share similar iden -
+tification numbers printed on their physical media ( Appendix F ). Whereas 
+Universal Product Codes and serial numbers on game packaging are incon -
+sistent between releases and editions of games, BID Numbers either unite 
+or distinguish these copies in a clean and objective manner. Examples 
+supporting the practicality of BID Numbers are available in Appendix F.
+Authorized Access Point (AAP) (Short Text, Controlled Vocabulary): 
+While librarians refer to certain types of metadata as “ Authorized Access 
+Points” (AAP) in a catalog entry such as data related to works’ titles or 
+publishers, this template’s version of an AAP exists to address a limitation 
+of the BID Number. The strength of the BID Number is that it identifies 
+relationships between editions of a game on the same platform , but not 
+all games have a BID number, and some particularly simple BID Numbers 
+may recur across different platforms. To create a more unique and objec -
+tive identification number for video games relative to their catalog entries, 
+I created this template’s AAP code system, which I explain how to craft 
+in the corresponding AAP element field in Appendix E .
+Discussion
+The overarching goal of this research was to create a new video game 
+metadata schema and fillable form cataloging interface for use by public 
+libraries, and although the final template and its utilities are the apparent 
+product of this research, two generalizable contributions to library science 
+outside of the creation of the template sprouted from this work. Firstly, 
+this research developed and disambiguated a set of video game metadata 
+important to both library patrons and librarians. Previous attempts at 
+creating a definitive set of video game metadata elements were either too 
+awkward, too abstract, incapable of addressing the complex relationships 
+between versions of the same game on a platform, or developed outside 
+of the context of public library use and therefore did not reflect the 
+metadata needs of patrons or librarians. This study’s forty-two metadata 
+elements with accompanying subfields across six subject-based categories 
+were tested with real video game metadata for accurate and efficient data 
+population, and received critical input and approval from library patrons 
+and staff. As an answer to the inconsistent and occasionally irrelevant sets 
+of metadata found within video game catalog entries today, this set of 
+metadata elements is an effective and optimized framework for public 
+library users and catalogers to conceptualize video game metadata.
+Another product of this research is its proof-of-concept for the effec -
+tiveness of fillable form fields as an alternative encoding structure to 
+MARC data fields for populating video game metadata in library catalogs. 
+The standardized layout of the proposed fillable form template is visually 
+
+132 J. MyeRs
+appealing and easy to navigate for both library patrons and staff, and 
+fillable forms provide a level of accessibility to cataloging intimidating 
+video game metadata requiring substantial subject knowledge to populate 
+and review. The ease with which fillable fields seamlessly accommodate 
+embedded multimedia, provide alternative metadata population structures 
+such as dropdown fields and data tables, and allow for integrated assistance 
+and guidance prompts improves the patron browsing experience and 
+addresses the difficulties associated with traditional video game cataloging.
+The video game catalog entry template as it exists today is a practical 
+manifestation of these discoveries meant to add context to the knowledge’s 
+significance and applications. Without the template to guide the research 
+process, the proposed advancements in video game metadata structures 
+and the effectiveness of fillable forms would remain abstract suggestions. 
+Successfully crafting this template model validated the metadata categories 
+and schemas contained within the model. While the present iteration of 
+the template performed strongly during initial human subjects testing and 
+is relatively mature conceptually, further usability testing with diverse sets 
+of video game metadata will strengthen the template’s structure and ele -
+ment contents. In particular, further input from library professionals would 
+benefit the template since librarians contributed a smaller sample size than 
+desired during Phase Three.
+Future initiatives centered around substantial interface design and high-
+level programming are necessary to make the metadata schema and tem -
+plate suitable for integration with public library cataloging ecosystems. 
+Since the resulting schema and template are meant to supplement encoding 
+systems such as MARC as a functional add-on to existing ILS and OPAC 
+interfaces, further research should focus on adapting these tools to interact 
+with and mimic the design cues of the most common ILS and OPAC 
+systems while retaining the design benefits of fillable forms. Areas to focus 
+on integration include advanced search engines, catalog search results 
+pages and search filters, and ILS’s copy information/inventory management 
+systems. ILSs and the template must be made interoperable at the software 
+level, as well, linked by a custom program independent from private design 
+solutions such as Jotform, which served as the finished interface for the 
+working template during this study. Future efforts to implement the tem -
+plate within public libraries should ideally be crafted through open-source 
+development and data-sharing so that this cataloging tool may benefit as 
+many libraries and communities as possible with minimal barriers to use.
+Notes
+ 1. Phil Salvador, “Survey of the Video Game Reissue Market in the United States” (Ver -
+sion 1.1), (Video Game History Foundation and Software Preservation Network, 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 133
+2023), 4, doi: https://doi.org/10.5281/zenodo.8161056 .
+ 2. Library of Congress Network Development and MARC Standards Office, “MARC 21 
+Format for Bibliographic Data, ” Library of Congress, last modified December 7, 2023, 
+https://www.loc.gov/marc/bibliographic/ .
+ 3. Greta de Groat, “ A History of Video Game Cataloging in U.S. Libraries, ” Cataloging & 
+Classification Quarterly  53, no. 2 (2014): 135–56, doi: 10.1080/01639374.2014.954297.
+ 4. Martha M. Y ee, “Can Bibliographic Data Be Put Directly onto the Semantic Web?, ” 
+Information Technology and Libraries  28, no. 2 (2009): 59–61, https://escholarship.
+org/uc/item/91b1830k .
+ 5. Ibid.
+ 6. Ibid., 136.
+ 7. Ibid., 137.
+ 8. Ibid., 143.
+ 9. Hyerim Cho, Chris Hubbles, and Heather Moulaison-Sandy, “Individuals Responsible 
+for Video Games: An Exploration of Cataloging Practice, User Need and Authorship 
+Th e o r y,”  Journal of Documentation  78, no. 6 (2022): 1420–36, doi: 10.1108/JD-10-
+2021-0198; Ellen Brigham, Thomas Disher, Hitomi Bloom, and Jin Ha Lee, “Multi -
+lingual Video Game Genre Taxonomy” (Version 1.0) (Game Research Group, Seattle, 
+W A, 2021), https://bpb-us-e1.wpmucdn.com/sites.uw.edu/dist/2/3760/files/2019/09/
+MultilingualThesaurusV1.pdf ; Rosemary Groenwald, Jay L. Colbert, Eduardo Fojo, 
+Julia Frankosky, Netanel Ganin, Rachel Jaffe, Charles Lemme, Neil Robinson, and 
+George Wrenn, “OLAC Video Game Genre Vocabulary” (On-line Audiovisual Cat -
+alogers, 2021), https://cornerstone.lib.mnsu.edu/olac-publications/21/ ; University of 
+Baltimore Langsdale Library, “Langsdale Game Genre Headings, ” Open Metadata 
+Registry, last modified October 2, 2015, http://metadataregistry.org/vocabulary/show/
+id/375.html ; Colin Post, Tiffany Henry, Katherine Nunnally, and Chloe Lanham, “ A 
+Colossal Catalog Adventure: Representing Indie Video Games and Game Creators 
+in Library Catalogs, ” Cataloging & Classification Quarterly  61, nos. 7–8 (2023): 
+792–814, doi: 10.1080/01639374.2023.2280207.
+ 10. Jin Ha Lee, Hyerim Cho, Violet Fox, and Andrew Perti, “User-Centered Approach 
+in Creating a Metadata Schema for Video Games and Interactive Media, ” in JCDL 
+‘13: Proceedings of the 13th Annual ACM/IEEE-CS Joint Conference on Digital Li -
+braries, ed. John Stephen Downie, Robert H. McDonald, Timothy W . Cole, Robert 
+Sanderson, and Frank Shipman (New Y ork, NY: ACM Press, 2013), 229–38.
+ 11. Jacob Jett, Simone Sacchi, Jin Ha Lee, and Rachel Ivy Clarke, “ A Conceptual Mod -
+el for Video Games and Interactive Media, ” Journal of the Association for Information 
+Science and Technology  67, no. 3, (2015): 505–17, doi: 10.1002/asi.23409.
+ 12. University of California Santa Cruz, “[Home Page], ” The Game Metadata and Cita -
+tion Project, last modified February 2021, https://gamecip.soe.ucsc.edu/ .
+ 13. Greta de Groat, Eric Kaltman, Marcia Barrett, Christine Caldwell, Glynn Edwards, 
+Henry Lowood, and Noah Wardrip-Fruin, “Core Metadata Schema for Cataloging 
+Video Games Version 1” (Washington, DC: Institute of Museum and Library Services, 
+2015), https://gamecip.soe.ucsc.edu/sites/default/files/GAMECIP-Tech-Report-1_0.pdf .
+ 14. Greta de Groat, Marcia Barrett, Julie Renee Moore, Robert B. Freeborn, Emma Cross, 
+Junghae Lee, Jared Cowing, Violet Fox, and Neil Robinson, “Best Practices for Cat -
+aloging Video Games Using RDA and MARC21” (Version 1.1), Online Audiovisual 
+Catalogers, April 2018, https://cornerstone.lib.mnsu.edu/olac-publications/18/ .
+ 15. Abigail Chapman, “Trials of Metadata: Emerging Schemas for Videogame Catalogu -
+ing, ” Journal of Library Metadata  21, nos. 3–4 (2021): 63–103, doi: 
+10.1080/19386389.2021.2007729.
+
+134 J. MyeRs
+ 16. “[Home Page], ” MobyGames, Atari, last modified May 24, 2024, https://www.
+mobygames.com/; “Home, ” Atari Lynx Vault, Atari Lynx Vault, last modified No -
+vember 24, 2023, https://atarilynxvault.com/ .
+ 17. “Primal Rage, ” Sega Retro, Sega Network, last modified March 19, 2024, https://
+segaretro.org/Primal_Rage ; “Monopoly (1995), ” PCGamingWiki, PCGamingWiki, last 
+modified April 19, 2024, https://www.pcgamingwiki.com/wiki/Monopoly_(1995) .
+ 18. Ethan Gach, “ All-Digital Xbox Leak Reignites Game Preservation Fears, ” Kotaku, 
+September 20, 2023, https://kotaku.com/xbox-series-x-all-digital-disc-drive-leak-game-
+pass-1850857060 ; “PlayStation Network Terms of Service and User Agreement, ” 
+Playstation, Sony Interactive Entertainment LLC, last modified August 2023, https://
+www.playstation.com/en-us/legal/psn-terms-of-service/ ; Jamal Michel, “Nintendo’s Wii 
+U and 3DS Stores Closing Means Game Over for Digital Archives, ” NPR, March 24, 
+2023, https://www.npr.org/2023/03/24/1165711510/nintendo-wiiu-3ds-eshops-closing-
+digital-archives .
+ 19. Jin Ha Lee, Andrew Perti, Rachel Ivy Clarke, Travis W . Windleharth, and Marc 
+Schmalz, “Video Game Metadata Schema” (Version 4.1) (Seattle, W A: University of 
+Washington Information School Game Research (GAMER) Group and Seattle Inter -
+active Media Museum, 2020), https://bpb-us-e1.wpmucdn.com/sites.uw.edu/dist/2/3760/
+files/2019/09/VGMS_Version4.1_20201009.pdf ; de Groat et  al., “Core Metadata Sche -
+ma for Cataloging Video Games Version 1. ”
+ 20. de Groat et al., “Best Practices for Cataloging Video Games Using RDA and MARC21. ”
+ 21. “[Home Page], ” Library of Congress Catalog, Library of Congress, https://catalog.loc.
+gov/ (accessed May 28, 2024).
+ 22. “[Home Page], ” Jotform, Jotform Inc., https://www.jotform.com/  (accessed May 29, 
+2024).
+ 23. Jett et  al., “ A Conceptual Model for Video Games and Interactive Media, ” 505–17.
+ 24. Ibid.
+ 25. Jordan Sirani, “The 10 Best-Selling Video Games of All Time, ” IGN, May 16, 2024, 
+https://www.ign.com/articles/best-selling-video-games-of-all-time-grand-theft-auto-
+minecraft-tetris .
+ 26. Star and Vega, “ All Mario Kart Wii File Names, ” MarioKartWii.com, June 21, 2019, 
+https://mariokartwii.com/showthread.php?tid=275 .
+ 27. Jin Ha Lee, Andrew Perti, Andrew Weaver, and Travis Windleharth, “Video Game 
+Metadata Schema: Controlled Vocabulary for GAMEPLAY GENRE” (Version 1.1) 
+(Seattle, W A: University of Washington Information School Game Research (GAM -
+ER) Group and Seattle Interactive Media Museum, 2015), https://bpb-us-e1.wpmucdn.
+com/sites.uw.edu/dist/2/3760/files/2019/09/VGMS_CV_Genre_v.1.1_20150622.pdf ; 
+“Genre, ” MobyGames, Atari, last modified May 24, 2024, https://www.mobygames.
+com/genre/; “ Advanced Search, ” IGDB, Twitch, https://www.igdb.com/advanced_search 
+(accessed May 29, 2024); “Genres, ” LaunchBox Games Database, Unbroken Software, 
+https://gamesdb.launchbox-app.com/genres  (accessed May 29, 2024).
+ 28. “Destination Software, ” Wikipedia, Wikimedia Foundation, Inc., last modified August 
+8, 2023, https://en.wikipedia.org/wiki/Destination_Software ; “7th Sense s.r.l., ” MobyG -
+ames, Atari, https://www.mobygames.com/company/3659/7th-sense-srl/ (accessed May 
+29, 2024); “Frame Studios s.r.l., ” MobyGames, Atari, https://www.mobygames.com/
+company/6792/frame-studios-srl/  (accessed May 29, 2024).
+ 29. Rik Hideto, “Mario Kart 8 Deluxe: Nintendo Switch Credits (2017), ” MobyGames, 
+Atari, https://www.mobygames.com/game/87551/mario-kart-8-deluxe/credits/
+switch/?autoplatform=true  (accessed May 29, 2024); “Mario Kart 8 Deluxe, ” How -
+LongToBeat, Ziff Davis, LLC, last modified May 29, 2024, https://howlongtobeat.
+com/game/43480 .
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 135
+ 30. Lee et  al., “Video Game Metadata Schema”; de Groat et  al., “Core Metadata Schema 
+for Cataloging Video Games Version 1. ”
+ 31. “Monopoly (1995), ” PCGamingWiki.
+ 32. “Library Bill of Rights, ” American Library Association, last modified January 29, 
+2019, https://www.ala.org/advocacy/intfreedom/librarybill .
+ 33. “Ratings Guide, ” Entertainment Software Ratings Board, Entertainment Software 
+Association, https://www.esrb.org/ratings-guide/  (accessed May 29, 2024).
+ 34. “Videogame Rating Council, ” Sega Retro, Sega Network, last modified August 28, 
+2019, https://segaretro.org/Videogame_Rating_Council .
+ 35. Keller Gordon, “Microtransactions Are Great for Game Companies, Less So for 
+Players, ” NPR, March 11, 2021, https://www.npr.org/2021/03/11/975765363/
+microtransactions-are-great-for-game-companies-less-fun-for-players .
+ 36. “RDA Value Vocabularies: RDA Carrier Type, ” RDA Registry, American Library 
+Association, Canadian Confederation of Library Associations, and Chartered Institute 
+of Library and Information Professionals, last modified March 13, 2024, https://www.
+rdaregistry.info/termList/RDACarrierType/ .
+ 37. “Sega Mega-CD, ” Sega Retro, Sega Network, last modified February 25, 2017, https://
+segaretro.org/Category:Sega_Mega-CD .
+ 38. Servo, Michael Cassidy, Apogee IV , Alaka, Pseudo_Intellectual, LepricahnsGold, 
+Patrick Bregger, and Grandy02, “VS. Duck Hunt, ” MobyGames, Atari, last modified 
+February 18, 2024, https://www.mobygames.com/game/7312/vs-duck-hunt/ .
+Acknowledgments
+Thank you to Katy McNicol and Melissa Canhamclyne, the directors of the Blackstone 
+Memorial Library and Hamden Public Library respectively, for supporting this study’s 
+human subject research along with all participating library patrons and staff. Thank you 
+also to Dr. Hak Joon Kim, Dr. David Petroski, Dr. Christine Petto, and another professor 
+who prefers to remain anonymous from Southern Connecticut State University for their 
+input during the planning, revision, and university approval stages of this study. This work 
+was conducted with the support of my advisor, who prefers to remain anonymous, and 
+whom I thank for their guidance throughout the planning, execution, and publishing stages 
+of this research.
+Disclosure statement
+No potential conflict of interest was reported by the author(s).
+Appendix A:   Phase One and Phase Two template text maps
+The following taxonomies are text visualizations of the video game catalog entry template 
+at the end of Phase One and Two research.
+Phase One Text Map
+All Fields are viewable by patrons unless explicitly specified.
+“*” = Repeatable Field
+“+” = Conditional Field
+“∼” = Controlled Vocabulary
+
+136 J. MyeRs
+st = short text field ta = table field
+lt = long text field nu = number field
+Mi = Multi-image field MC = Multiple Choice field
+Vo = Video field sC = single Choice field
+Dr = Dropdown field
+1. Title Information
+a. Full Title (ST)
+i. Alternative Title* (ST)
+ii. Stylized As (ST)
+iii. Colloquial Title* (ST)
+iv. English Translation (ST)
+b. Front and Back Cover (MI)
+c. Title Notes (LT)
+2. General Data
+a. Platform*∼ (ST)
+b. Modality (DR)
+c. Publishing/Release Y ear (ST)
+i. Copyright Y ear (ST)
+d. Developer* (ST)
+i. Location (ST)
+ii. Y ears Active (ST)
+iii. Former and Proceeding Aliases (ST)
+e. Publisher* (ST)
+i. Location (ST)
+ii. Y ears Active (ST)
+iii. Former and Proceeding Aliases (ST)
+f. Number of Players (ST)
+g. Languages (TA)
+h. Series* (ST)
+i. Number in Series (NU)
+i. Franchise* (ST)
+j. Content Rating* ∼ (ST)
+i. Content Descriptors* ∼(ST)
+ii. Interactive Elements* ∼(ST)
+iii. Rating Notes (LT)
+k. Summary (LT)
+l. Official Trailer (VO)
+m. Screenshots (MI)
+n. Gameplay Footage (VO)
+o. Historical Releases and Versions (ST)
+i. Individual Title History (For Nested Games)* (ST)
+p. General Data Notes (LT)
+3. Narrative and Atmosphere
+a. Narrative Genre* ∼ (ST)
+b. Theme*∼ (ST)
+c. Setting: Time* ∼ (ST)
+d. Setting: Location* ∼ (ST)
+e. Mood*∼ (ST)
+f. Protagonist (DR)
+g. Visual Style* ∼ (ST)
+h. Color Scheme (DR)
+i. Music Genre* ∼ (ST)
+j. Narrative and Atmosphere Notes (LT)
+4. Gameplay Details
+a. Primary Genre ∼ (ST)
+i. Subgenre*∼ (ST)
+b. Secondary Genre* ∼ (ST)
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 137
+i. Subgenre*∼ (ST)
+b. Mechanics*∼ (ST)
+c. Level Design* (DR)
+i. Subdesign 1+ (DR)
+ii. Subdesign 2+ (DR)
+iii. Subdesign 3+ (DR)
+iv. Subdesign 4+ (DR)
+v. Subdesign 5+ (DR)
+e. Ending (MC)
+f. Estimated Time of Completion (ST)
+g. Point of View (DR)
+h. Difficulty Options (DR)
+i. In-Game Saving Methods (MC)
+j. Gameplay Details Notes (LT)
+5. Modes and Features
+a. Single Player (MC)
+b. Local Multiplayer (MC)
+c. Online Play (MC)
+d. Multiplayer Connectivity Features (Consoles)+ (MC)
+e. Multiplayer Connectivity Features (Handhelds)+ (MC)
+f. Networked Features*∼ (ST)
+g. Network Access (MC)
+i. Server Status (DR)
+ii. Network Type (DR)
+iii. Recommended Bandwidth (ST)
+d. Downloadable Content (DLC) (MC)
+i. Microtransactions+ (MC)
+b. Modes and Features Notes (LT)
+6. Hardware, Controllers, and Peripherals
+a. Media Type∼ (ST)
+i. Quantity (NU)
+b. Region Code ∼ (ST)
+i. Region Lock (SC)
+c. Primary Hardware ∼ (ST)
+d. Hardware Specifications (Minimum) (LT)
+e. Hardware Specifications (Recommended) (LT)
+f. Required Peripheral Hardware* (ST)
+i. Interchangeable Items* (ST; only repeatable under first element occurrence)
+g. Optional Peripheral Hardware* (ST)
+h. Data-Saving Methods (MC)
+i. Required Memory Card Space+ (ST)
+ii. Data-Saving Notes (LT)
+i. Storage Requirements (Excluding Save Data) (ST)
+j. Audio Channels (MC)
+k. Special Audio Features* (ST)
+l. Special Video Features* (ST)
+m. Special Hardware Features (ST)
+n. Hardware, Controllers, and Peripherals Notes (LT)
+7. Copy Information and Physical Properties (Complete one whole section for each 
+copy held)
+a. Edition (ST)
+b. Library Barcode Number (ST)
+c. Number of Pieces (NU)
+i. Item #’n’* (ST)
+b. Estimated Value (librarians’ view only; for Theft and Damage Protection) (ST)
+c. Copy Information and Physical Properties Notes (LT)
+8. Credits
+a. Number of Contributors (NU)
+
+138 J. MyeRs
+b. Development Credits [Enter a development role from the Controlled Vocabulary 
+here]* (ST)
+c. Performance Credits [Enter a performance role here]* (ST)
+d. Credits Notes (LT)
+9. Administrative Data
+a. BID Number (ST)
+i. BID Variants* (ST)
+b. Authorized Access Point ∼ (ST)
+c. Call Number (ST)
+d. Keywords (LT)
+e. Digital Rights Management (MC)
+f. Administrative Data Notes (LC)
+Phase Two Text Map
+All Fields are viewable by patrons unless explicitly specified.
+“*” = Repeatable Field
+“∼” = Controlled Vocabulary
+st = short text field Dr = Dropdown field
+lt = long text field ta = table field
+Mi = Multi-image field nu = number field
+Vo = Video field MC = Multiple Choice field
+1. Title Information
+a. Main Title (ST)
+i. Alternative Title* (ST)
+ii. English Translation (ST)
+b. Front and Back Cover (MI)
+c. Title Notes (LT)
+2. General Data
+a. Platform*∼ (ST)
+b. Modality (DR)
+c. Release Y ear (ST)
+d. Developer* (ST)
+i. Location (Country) (ST)
+ii. Y ears Active (ST)
+iii. Former and Proceeding Aliases (ST)
+e. Publisher* (ST)
+i. Location (Country) (ST)
+ii. Y ears Active (ST)
+iii. Former and Proceeding Aliases (ST)
+f. Full Credits (ST)
+i. Number of Individual Contributors (NU)
+g. Game Director*(ST)
+h. Number of Players (Local) (ST)
+i. Languages (TA)
+j. Series* (ST)
+k. Franchise* (ST)
+l. Content Rating* ∼ (ST)
+i. Content Descriptors* ∼(ST)
+ii. Interactive Elements* ∼(ST)
+iii. Rating Notes (LT)
+m. Summary (LT)
+n. Gameplay Footage (VO)
+o. Historical Releases and Versions (ST)
+i. Individual Title History (For Nested Games)* (ST)
+p. General Data Notes (LT)
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 139
+3. Gameplay and Narrative Details
+a. Primary Gameplay Genre and Subgenre ∼ (ST)
+b. Secondary Gameplay Genre and Subgenre* ∼ (ST)
+c. Level Design* ∼ (ST)
+d. Ending (MC)
+e. Estimated Time of Completion (ST)
+f. Point of View* (DR)
+g. Difficulty Options (MC)
+h. In-Game Saving Methods (MC)
+i. Narrative Genre* ∼ (ST)
+j. Setting*∼ (ST)
+k. Locale*∼ (ST)
+l. Protagonist* (DR)
+m. Gameplay Details Notes (LT)
+4. Modes and Features
+a. Single Player (MC)
+b. Local Multiplayer (MC)
+c. Online Play (MC)
+d. Multiplayer Connectivity Features (Consoles) (MC)
+e. Multiplayer Connectivity Features (Handhelds) (MC)
+f. Networked Features* (ST)
+g. Network Access (MC)
+i. Server Status (DR)
+ii. Network Type (DR)
+h. Downloadable Content (DLC) (MC)
+i. Microtransactions (MC)
+b. Modes and Features Notes (LT)
+5. Hardware, Controllers, and Peripherals
+a. Media Type∼ (ST)
+i. Quantity (NU)
+b. Primary Hardware (ST)
+c. Hardware Specifications (Minimum) (LT)
+d. Hardware Specifications (Recommended) (LT)
+e. Required Peripheral Hardware* (ST)
+i. Interchangeable Items* (ST)
+b. Optional Peripheral Hardware* (ST)
+c. Data-Saving Methods (Save Data) (MC)
+i. Required Memory Card Space (ST)
+ii. Data-Saving Notes (LT)
+h. Storage Requirements (Excluding Save Data) (ST)
+i. Special Audio Features* (ST)
+j. Special Video Features* (ST)
+k. Special Hardware Features* (ST)
+l. Hardware, Controllers, and Peripherals Notes (LT)
+6. Copy Information (Complete one whole section for each copy held)
+a. Edition (ST)
+b. Library Barcode Number (ST)
+c. Number of Pieces (NU)
+i. Item #’n’* (ST)
+d. Estimated Value (librarians’ view only; for theft and damage protection) (ST)
+e. Copy Information and Physical Properties Notes (LT)
+7. Administrative Data
+a. Baseline Identification (BID) Number (ST)
+i. BID Variants* (ST)
+b. Authorized Access Point (AAP) ∼ (ST)
+c. Call Number ∼ (ST)
+d. Digital Rights Management (MC)
+e. Administrative Data Notes (LC)
+
+140 J. MyeRs
+Appendix B:   Controlled vocabularies
+Platform
+This is a comprehensive list of video game platforms originally sourced from MobyGames’ 
+Platforms vocabulary and independently filtered for redundancy and irrelevant entries. 1 I 
+grouped the terms which remained after this filtering process into three categories: 
+“Standard, ” “Extended, ” and “International. ” A “Standard” platform is any platform released 
+in North America developed by whom I call the “Big 5” hardware manufacturers over 
+gaming history: Atari, Nintendo, Sega, Sony, and Microsoft. I chose to isolate these plat -
+forms from others since they are what catalogers filling out a catalog entry would most 
+commonly need to reference, and the “Standard” category makes these terms easy to locate 
+and use.
+The “Extended” category includes the remaining platforms released in North America 
+which are less common than those produced by the Big 5. Since the catalog was built with 
+United States libraries and game collections in mind, I separated more niche, domestical -
+ly-released platforms from those internationally released platforms which librarians are 
+highly unlikely to cross paths with in the United States. I also included the “International” 
+category of terms containing those remaining platforms which never saw a North American 
+release so that this list could easily adapt to any situation or country’s use. I removed two 
+large sets of terms from MobyGames’ original list of platforms, including all-digital inter -
+faces such as iOS or Steam alongside miscellaneous terms, most of which were standard 
+microprocessor chips used in a variety of computers in the 1970s and 1980s.
+standard extended international
+atari 2600 3Do 1992 a dvanced Programmable Video 
+system
+atari 5200 altair 680 acorn 32-Bit
+atari 7800 altair 8800 acorn a tom
+atari Jaguar aPf MP1000 /i magination Machine acorn e lectron
+atari l ynx apple i amstrad CPC
+Microsoft Xbox apple ii amstrad CPCW
+Microsoft Xbox 360 apple iigs applied t echnology MicroBee
+Microsoft Xbox o ne apple Mac os Bandai Playdia
+Microsoft Xbox s eries X apple Mac os X/os X/macos Bandai super Vision 8000
+new n intendo 3Ds apple newton Bright t hings Bubble
+nintendo 3Ds ari CyberVision 2001/3001 Camputers l ynx
+nintendo 64 atari 8-bit Casio l oopy
+nintendo Ds atari st Casio PV-1000
+nintendo Dsi Bally a strocade Dataindustrier aBC 80
+nintendo entertainment s ystem BBC Micro eaCa Color g enie
+nintendo g ame Boy Beos enterprise 64/128
+nintendo g ame Boy a dvance Blaze e vercade epoch Cassette Vision
+nintendo g ame Boy Color Blu-ray Disk Player epoch g ame Pocket Computer
+nintendo g ameCube CD-i epoch super Cassette Vision
+nintendo Pokemon Mini Coleco a dam exelvision eXl 100
+nintendo s witch Coleco t elstar arcade fujitsu fM towns
+nintendo Virtual Boy ColecoVision fujitsu f M-7
+nintendo Wii Commodore 128 galaksija
+nintendo Wii u Commodore 16/Plus/4 gamePark gP32
+sony Plays tation Commodore 64 grundy newBrain
+sony Plays tation 2 Commodore a miga Hitachi s1
+sony Plays tation 3 Commodore a miga CD 32 (Canada 
+only)
+ideal-Computer t elematch series
+sony Plays tation 4 Commodore CD tV interton Video 2000
+sony Plays tation 5 Commodore Pet/CBM Jupiter a ce
+sony Plays tation Portable Commodore ViC-20 Matra & Hachette a lice 32/90
+sony Plays tation Vita Compal 80 Memotech M tX
+sega 32X Compucolor i Mera-elzab Meritum
+(Continued)
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 141
+standard extended international
+sega CD Compucolor ii nasCoM
+sega Dreamcast Compucorp Programmable 
+Calculator
+neC PC-fX
+sega g ame g ear CP/M os neC supergrafx
+sega g enesis Dedicated Console nikko digiBlast
+sega Master s ystem Dedicated Handheld Pel o rao
+sega Pico DVD Player Philips t ele-game/tele-spiel
+sega s aturn eCD Micromind Philips Vg5000
+super n intendo entertainment 
+system
+emerson a rcadia 2001 Philips Videopac + g7400
+entex adventure Vision research Machines 380Z
+exidy s orcerer sam Coupé
+fairchild Channel f sD-200/270/290
+gamePark gP2X sega sg-1000
+gamePark gP2X Wiz sharp MZ s eries
+ge/Milton-Bradley Vectrex sharp X1
+giMini 8600 sharp X68000
+HD DVD Player sinclair Ql
+Heath H8/H89, Zenith Z-89 sony sMC-777
+Heathkit H11 sord M5
+HP 9800 super a ’Can
+iBM 5100 taito X-55
+interact Model o ne tangerine Microtan 65
+leapfrog Clicks tart tangerine o ric
+leapfrog Didj tatung einstein
+leapfrog l eapster thomson Mo
+leapfrog l eapster explorer thomson to
+leaptV tiki 100
+linux transam t riton
+Magnavox o dyssey Vtech CreatiVision
+Mainframe Wonderswan
+Manavox o dyssey 2 Wonderswan Color
+Mattel a quarius ZX80
+Mattel Hypers can
+Mattel i ntellivision
+Microsoft Windows
+Milton-Bradley Microvision
+Mos KiM-1
+MsX
+neC a dvanced Personal Computer 
+(aPC)
+neC PC-8001a
+neC PC-8800
+neC treK/PC-6001a
+neC t urbografx CD
+neC t urbografx-16
+nokia n- gage
+north s tar Computer line
+noval 760
+nuon
+ohio s cientific Computer line
+os/2
+Palm os
+Pansonic Jr-200u
+PC Booter f loppy Diskette
+PC-Dos/Ms-Dos/iBM PC and 
+Compatibles
+Photo CD Player
+Pioneer lasera ctive/neC lD-roM^2 
+system
+Pippin
+PolyMorphic s ystems Poly-88
+Processor t echnology sol-20
+rCa C osMaC
+rCa s tudio ii
+(Continued)
+
+142 J. MyeRs
+standard extended international
+sinclair ZX spectrum
+snK neo g eo
+snK neo g eo CD
+snK neo g eo Pocket/neo g eo 
+Pocket Color
+snK/tommo neo g eo X
+specnext ZX spectrum next
+spectravideo sV/sVi s eries
+ssD XaviXPort
+sWtPC 6800
+systems r esearch sri 500/1000
+tandy/Kyocera trs-80 Model 100
+tandy/radioshack trs -80 Color 
+Computer
+tandy Memorex Video i nformation 
+system (Vis)
+tandy trs -80
+tandy trs -80 MC-10
+tano Dragon/Dragon 32/64
+tapwave Zodiac
+tektronix 4050
+ti-99/4a
+tiger e lectronics g ame.Com
+tiger t elematics gizmondo
+timex sinclair 2068
+timex sinclair ZX81/1000/1500
+tomy t utor
+umtech VideoBrain family 
+Computer
+unisonic Champion 2711
+Vtech s ocrates
+Vtech V.f lash Home e dutainment 
+system
+Vtech V.smile Home l earning 
+system
+Vtech VZ 200/smart- alec Jr.
+Wang 2200
+Watara supervision
+Xerox a lto
+ZaPit game Wave
+Gameplay Genres and Subgenres
+The goal of this study’s Gameplay Genre Vocabulary development was to define a 
+two-level hierarchy of main gameplay genres and subgenres, with main genres comprising 
+a concise yet comprehensive set of twelve to eighteen terms. In defining main gameplay 
+genres informed by existing vocabularies, the research goal was not to determine at large 
+which terms were the most commonly used, but rather which terms were the most uni -
+versal given brevity as a vocabulary constraint. With these parameters in mind, the follow -
+ing five lists of video game genres informed my analysis:
+1. The VGMS Controlled Vocabulary for Gameplay Genre. 2
+2. MobyGames’ Genres page. 3
+3. IGDB’s list of genres from its search engine filters. 4
+4. LaunchBox Games Database’s Genres list. 5
+5. My own brainstormed list of video game genres and subgenres.
+I cross-compared main genres from each of the five lists, and those terms appearing on 
+at least three out of five lists were automatically included as main gameplay genres in the 
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 143
+final vocabulary. I then individually assessed the remaining terms in each list to identify 
+which should become a main genre, a subgenre, or get removed from the vocabulary en -
+tirely. I eventually identified fifteen main genres and afterwards assigned subgenres based 
+on what terms remained from each list. Note that most of the subgenres for the far-en -
+compassing “Education, ” “Vehicles, ” and “Sports” genres come from MobyGames’ lists of 
+each respective genre’s gameplay style on their site. 6
+Certain prominent gameplay genre vocabularies in the video game cataloging commu -
+nity, such as OLAC’s “Videogame Genre Form Terms” 7 and the “Langsdale Game Genre 
+Headings, ”8 were not selected as data samples for the main gameplay genre comparison. 
+Attributes of these vocabularies including their excessive number of terms, the specificity 
+of these terms, and their lack of hierarchy separating main genre terms from more specif -
+ic subgenres indicated that they would be nonoptimal data samples for discovering the 
+most prevalent main gameplay genres across the medium. Their inclusion would result in 
+the increased frequency of niche terms which would otherwise become subgenres or be 
+omitted from the new vocabulary entirely, thus skewing the effective selection of a concise 
+set of primary gameplay genres.
+My Brainstormed Gameplay Genres and Subgenres Vocabulary  (Reference Source #5)
+1. Platformer
+a. 2D Platformer
+b. 3D Platformer
+c. “Collectathon” 3D Platformer
+2. Action
+a. Beat-em up
+b. Run-and-gun
+c. Stealth
+d. Hack-and-slash
+3. Adventure
+a. Walking Simulator
+b. Point-and-click
+4. Action/Adventure
+a. Metroidvania
+5. Racing
+a. Arcade
+b. Kart Racing
+c. Futuristic
+d. Scenic
+6. Survival-Horror
+7. Fighting
+a. 3D Fighting
+b. Platform Fighting
+c. 2D Fighting
+8. Puzzle
+a. Puzzle Platformer
+b. Tetris-like
+9. Shooting
+a. First Person Shooter
+b. Third Person Shooter
+c. Shooting Gallery
+d. Rail Shooter
+10. RPG
+a. Japanese RPG (Turn-based)
+b. Tactical RPG (TRPG)
+c. Action RPG (ARPG)
+
+144 J. MyeRs
+d. Massive Multiplayer Online RPG (MMORPG)
+e. Roguelike
+11. Turn-Based Strategy
+12. Simulation
+a. Pets
+b. Flight
+c. Submarine
+d. Lifestyle
+e. Management
+f. Cooking
+13. Art/Creation
+14. Party
+a. Board games
+b. Table Games
+c. Game Show
+d. Minigames
+15. Educational
+16. Compilation
+Gameplay Genre Comparison Document
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 145
+Gameplay Genre and Subgenre Controlled Vocabulary Parts 1 & 2
+Narrative Genre
+This vocabulary has simple origins as a transcript of WorldCat’s Narrative Genre vocab -
+ulary filtered to remove redundant terms and terms not app licable to multimedia. 9 The 
+resulting vocabulary is compact and manageable at sixty-four terms total, including a place -
+holder term reading “No Traditional Narrative. ”
+
+146 J. MyeRs
+action farce Comedy-Drama Pastoral f iction
+adventure female-Driven narrative Picaresque
+allegories folklore Police s tories
+alternative Histories (f iction) gangster Political f iction
+american Western ghost s tories Psychological f iction
+autobiographical f iction gothic/Medieval f iction road f iction
+Biblical/Christian High f antasy science f iction
+Bildungsromans Historical f iction sea s tories
+Biographical Horror short s tories
+Classical r omance Humor sports
+Comedy legal Drama spy s tories
+Contemporary r omance legal s tories steampunk f iction
+Cyberpunk Martial a rts superheroes
+Dark f antasy Medical suspense/thriller
+Didactic f iction Medical Drama time t ravel fiction
+Domestic f iction Military s cience f iction tragedies
+Dystopias Monster f ilms urban f iction
+epic f iction Mystery utopian f iction
+existential Humor noir Voyages, i maginary
+fairy t ales occultism War s tories
+fantasy Parables War/Military
+no t raditional narrative
+Media Type
+This vocabulary, derived from the GAMECIP Media Vocabulary and MobyGames’ own list 
+of media types, utilizes the three-category structure from the Platform vocabulary.10 Notably, 
+this list’s “Standard” vocabulary also includes basic media terms such as “CD-ROM” or 
+“5.25 Inch Diskette. ” Entries in the list were distinguished by their various input compati -
+bilities rather than cosmetic differences; for example, Atari 2600 cartridges come in all 
+shapes and sizes, but their differences are purely cosmetic and negligible to the vocabulary. 
+As a counterexample, Game Boy Color Game Paks and Dual-Mode Game Boy Color Game 
+Paks have differences in compatibility between types of Game Boys and receive distinct 
+entries in the vocabulary. Note also that the “Extended” and “International” columns were 
+populated only with extraneous terms remaining from the GAMECIP and MobyGames 
+vocabularies after filling out the Standard column. As a result, their contents are incompre -
+hensive and require expansion.
+standard extended international
+Atari action f igure Bee Card
+atari 2600 Cartridge Built-in soft Card
+atari 2600 Double-ender Cartridge Coleco aD aM Digital Data Pack famicom Disk s ystem Diskette
+atari 5200 Cartridge Double-sided f loppy Disk nintendo f amicom g ame Pak
+atari 7800 Cartridge emerson a rcadia 2001 Cartridge nintendo super f amicom g ame 
+Pak
+atari l ynx Cartridge iBM PCjr Cartridge smartMedia Card
+atari Jaguar Cartridge lD-roM
+atari Jaguar CD-roM Disk lV-roM
+Nintendo Mega lD
+nintendo entertainment s ystem g ame 
+Pak
+neC lD-roM^2
+super n intendo entertainment s ystem 
+game Pak
+neC t urbografx HuCard
+nintendo 64 g ame Pak nokia n- game MMC Card
+nintendo g ameCube g ame Disk Photo CD-roM
+nintendo Wii o ptical Disk Quick Disk
+nintendo Wii u o ptical Disk sega Mega-lD
+nintendo g ame Boy g ame Pak springboard Module
+nintendo g ame Boy Color g ame Pak type-in
+nintendo g ame Boy Color Dual-Mode 
+game Pak
+VHD Disk
+(Continued)
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 147
+standard extended international
+nintendo g ame Boy a dvance g ame 
+Pak
+Vinyl r ecord
+nintendo Ds g ame Card
+nintendo Dsi g ame Card
+nintendo 3Ds g ame Card
+new n intendo 3Ds g ame Card
+nintendo s witch g ame Card
+nintendo Virtual Boy g ame Pak
+nintendo e-r eader Card
+nintendo Pokémon Mini g ame Pak
+Sega
+sega Master s ystem Mega Cartridge
+sega Master s ystem MyCard
+sega g enesis Cartridge
+sega g enesis l ock-on Cartridge
+sega g enesis J-Cart Cartridge
+sega CD CD-roM Disk
+sega 32X Cartridge
+sega CD 32X CD-roM Disk
+sega g ame g ear Cartridge
+sega s aturn CD-roM Disk
+sega Dreamcast gD-roM Disk
+sega Pico s toryware
+Sony
+sony Plays tation CD-roM Disk
+sony Plays tation 2 CD-roM Disk
+sony Plays tation 2 DVD-roM Disk
+sony Plays tation 3 BD-roM Disk
+sony Plays tation 4 BD-roM Disk
+sony Plays tation 5 ultra HD BD-roM 
+Disk
+sony Plays tation Portable universal 
+Media Disk
+sony Plays tation Vita g ame Card
+Microsoft
+Microsoft Xbox DVD-roM Disk
+Microsoft Xbox 360 DVD-roM Disk
+Microsoft Xbox o ne BD-roM Disk
+Microsoft Xbox s eries X BD-roM Disk* (not entirely sure of media format for Xbox series X)
+PC & Mac
+Windows CD-roM
+Windows DVD-roM
+Windows 5.25 ″ Diskette
+Windows 3.5 ″ Diskette
+Ms-Dos 5.25 ″ Diskette
+Ms-Dos 3.5 ″ Diskette
+apple 5.25 ″ Diskette
+apple 3.5 ″ Diskette
+Macintosh 5.25 ″ Diskette
+Macintosh 3.5 ″ Diskette
+Macintosh CD-roM
+Macintosh DVD-roM
+General Terms
+8″ Diskette
+5.25″ Diskette
+3.5″ Diskette
+3″ Diskette
+CD-roM
+DVD-roM
+BD-roM
+ultra HD BD-roM
+Cassette t ape
+
+148 J. MyeRs
+Platform Codes Vocabulary
+This vocabulary is a unique creation from this study meant for use with the Authorized 
+Access Point (AAP)  and Call Number elements in the “ Administrative Data” category. Every 
+code represents a game platform and is always exactly four characters long. There are 
+ thirty-seven possible characters available for use in these codes: English alphabet letters 
+A-Z (twenty-six characters), numbers 0–9 (ten characters), and a “^” character representing 
+a space when platform codes are only two or three characters long. The “^” is a suitable 
+filler character due to its noticeable appearance which is difficult to misconstrue as a letter 
+or number, and it cannot go before or in-between regular code characters-only after at the 
+end of a code. I chose a four-character standard so that there would be no chance for 
+catalogers in the distant future to run out of convenient character combinations for codes, 
+as the thirty-seven-character set offers over 1.6 million unique four-character combinations; 
+furthermore, a fair number of the platforms I assigned codes to required at least four 
+characters to have reasonably inferable identities based on their codes alone. Note that the 
+present vocabulary only contains codes for consoles produced by “Big 5” hardware manu -
+facturers, but the vocabulary is expandable to add codes for more niche consoles in the 
+future.
+Atari
+Platform Code
+atari 2600 2600
+atari 5200 5200
+atari 7800 7800
+atari l ynx lynX
+atari Jaguar Jag^
+Nintendo
+Platform Code
+nintendo entertainment s ystem nes^
+super n intendo entertainment s ystem snes
+nintendo 64 n64^
+nintendo g ameCube gCn^
+nintendo Wii Wii^
+nintendo Wii u Wiiu
+nintendo s witch ns^^
+nintendo g ame Boy gB^^
+nintendo g ame Boy Color gBC^
+nintendo g ame Boy a dvance gBa^
+nintendo Ds Ds^^
+nintendo Dsi Dsi^
+nintendo 3Ds 3Ds^
+new n intendo 3Ds nn3D
+nintendo Virtual Boy VB^^
+nintendo Pokémon Mini PoMi
+Sega
+Platform Code
+sega Master s ystem sMs^
+sega g enesis gen^
+sega CD sCD^
+sega 32X 32X^
+sega s aturn sat^
+sega Dreamcast DC^^
+sega g ame g ear gg^^
+sega Pico PiCo
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 149
+Sony
+Platform Code
+sony Plays tation Ps1^
+sony Plays tation 2 Ps2^
+sony Plays tation 3 Ps3^
+sony Plays tation 4 Ps4^
+sony Plays tation 5 Ps5^
+sony Plays tation Portable PsP^
+sony Plays tation Vita Vita
+Microsoft
+Platform Code
+Microsoft Xbox XBoX
+Microsoft Xbox 360 X360
+Microsoft Xbox o ne Xone
+Microsoft Xbox s eries X XsX^
+Gameplay Genre Codes Vocabulary
+While I created these codes in the same spirit as the Platform Codes vocabulary, the assort -
+ment of Gameplay Genre Codes is considerably simpler since it is a static set of fifteen 
+three-character codes using characters from the English alphabet and directly corresponding 
+with each of the main gameplay genres from the Gameplay Genres and Subgenres vocabulary. 
+I intended these codes for use exclusively with the Call Number element in the template.
+gameplay genre Code
+action aCt
+adventure aDV
+application aPP
+Compilation CoM
+education eDu
+fighting fig
+Puzzle PuZ
+Vehicle/racing VeH
+rhythm rHy
+role-Playing rPg
+shooter sHo
+simulation siM
+sports sPo
+strategy str
+traditional tra
+Notes
+1. “List of All Video Game Platforms, ” MobyGames, Atari, last modified May 29, 2024, 
+https://www.mobygames.com/platform/.
+2. Jin Ha Lee, Andrew Perti, Andrew Weaver, and Travis Windleharth, “Video Game 
+Metadata Schema: Controlled Vocabulary for GAMEPLAY GENRE” (Version 1.1), 
+(Seattle, W A: University of Washington Information School Game Research (GAMER) 
+Group and Seattle Interactive Media Museum, 2015), https://bpb-us-e1.wpmucdn.com/
+sites.uw.edu/dist/2/3760/files/2019/09/VGMS_CV_Genre_v.1.1_20150622.pdf.
+3. “Genre, ” MobyGames, Atari, last modified May 24, 2024, https://www.mobygames.com/
+genre/.
+4. “ Advanced Search, ” IGDB, Twitch, https://www.igdb.com/advanced_search (accessed 
+May 29, 2024).
+5. “Genres, ” LaunchBox Games Database, Unbroken Software, https://gamesdb.launchbox-
+app.com/genres (accessed May 29, 2024).
+
+150 J. MyeRs
+6. “Genre, ” Atari.
+7. Rosemary Groenwald, Jay L. Colbert, Eduardo Fojo, Julia Frankosky, Netanel Ganin, 
+Rachel Jaffe, Charles Lemme, Neil Robinson, and George Wrenn, “OLAC Video Game 
+Genre Vocabulary” (On-line Audiovisual Catalogers, 2021), https://cornerstone.lib.
+mnsu.edu/olac-publications/21/.
+8. University of Baltimore Langsdale Library, “Langsdale Game Genre Headings, ” Open 
+Metadata Registry, last modified October 2, 2015, http://metadataregistry.org/
+vocabulary/show/id/375.html.
+9. “WorldCat Genres, ” Worldcat Genres, OCLC, last modified March 20, 2018, https://eee.
+worldcat.org/genres/index.html.
+10. “GAMECIP-Media Formats, ” Open Metadata Registry, Game Metadata and Citation 
+Project, last modified December 8, 2021, http://metadataregistry.org/concept/list/vocabulary_
+id/356.html; “ Attribute Explorer (Tech-Specs > Media Type), ” MobyGames, Atari, last mod-
+ified May 29, 2024, https://www.mobygames.com/attributes/tech-specs/21/.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 151
+Appendix C:   Patron recruitment materials
+Focus Group Recruitment Flier (Produced Using Canva)
+
+
+152 J. MyeRs
+Patron Interest Form (Produced Using Google Forms)
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 153
+Appendix D:   Focus group and interview participant materials and 
+prepared questions
+Sample Video Game Catalog Entry Template (Mario Kart 8 Deluxe; Produced Using 
+Jotform)
+
+
+154 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 155
+
+
+156 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 157
+
+
+158 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 159
+
+
+160 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 161
+
+
+162 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 163
+
+
+164 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 165
+
+
+166 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 167
+
+
+168 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 169
+Mario Kart 8 North American Release History Table
+Note: The Paperboy Release History Table, also shown to patrons and librarians during 
+focus groups and interviews, is present in the main body of this article ( Table 6).
+
+
+170 J. MyeRs
+Focus Group and Interview Prepared Questions
+SAMPLE QUESTIONS FOR FOCUS GROUP AND INTERVIEW PARTICIPANTS IN 
+VIDEO GAME CATALOGING STUDY
+Adult Patron Questions
+1. What is your experience with technology and video games?
+2. What information do you find useful when identifying games to play? If you do 
+not play games, what would you like to know about a game before choosing to play 
+it? Are there any pieces of information on this template that seem particularly use -
+ful to you?
+3. Are there any pieces of information on this template which appear confusing or do 
+not seem useful to you when considering games to play?
+4. Look at the table accompanying this catalog template. It contains a release history 
+of the cataloged game, whether it was released on another platform, remade or 
+remastered, or otherwise rereleased in an important way. Do you find this page 
+confusing, and would it be helpful to you while browsing a video game catalog? 
+How important is knowing your full range of options for playing any given game 
+to you?
+5. How would the implementation of this cataloging format influence your use of a 
+video game collection in libraries? What certain advantages or disadvantages may 
+come with using this catalog in libraries? How might its implementation influence 
+your own use of such a collection?
+6. Bonus Question: Please circle the data fields on the template which you personally 
+consider important to you for deciding whether to play a game or not.
+Library Staff Questions
+1. What is your experience with technology, video games, and cataloging in the 
+library?
+2. Are there any pieces of information on this template that seem particularly useful 
+within the context of library cataloging? Is there any information which seems irrel -
+evant within this context?
+3. How helpful do you think this catalog format would be from a patron’s perspective? 
+Are there sections which you think are essential, nonessential, helpful, or confus -
+ing? Is there anything you would add or remove from this template which may 
+help patrons browse a game collection?
+4. As a library staff member, which parts of this template do you think would be most 
+difficult to fill out if you were tasked with it?
+5. How would the implementation of this cataloging format influence your current 
+video game collection, if your library has one? How might it influence your deci -
+sion to build a collection if your library does not already have one?
+6. Please take a look at some additional items including this game’s release history 
+table and controlled vocabularies prepared to accompany the catalog format. Do 
+you find them understandable and navigable? Are there any changes you would 
+make?
+7. Bonus Question: Please circle the data fields in the template which you personally 
+consider important to include in a video game catalog entry for the aid of both 
+patrons and librarians.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 171
+Appendix E:   Final template
+Final Template (Produced using Jotform)
+
+
+172 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 173
+
+
+174 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 175
+*Options under “Point of View” dropdown menu: Side View, Top-Down, Isometric, First-
+Person, Third-Person, General View, Text-Driven, Menu-Driven, Other, Various
+
+176 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 177
+*Options under “Server Status” dropdown menu: Active, Inactive, N/A
+
+178 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 179
+
+
+180 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 181
+
+
+182 J. MyeRs
+
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 183
+
+
+184 J. MyeRs
+Appendix F:   Examples supporting BID number element
+The code that is most important for identifying a version of a game is the serial code lo -
+cated on the disk or cartridge . Since the library is ultimately cataloging software rather than 
+manuals and game cases, the numbers differentiating the actual pieces of softw are them -
+selves are what matter for organizing games. The following are some examples informed by 
+assessing my own video game collection to demonstrate the importance of the software 
+serial code or Baseline Identification (BID) Number.
+Example 1: Mario Kart Wii -I have two copies of Mario Kart Wii . One could assume 
+they are the same, but the box art on each are slightly different: one cover has a Wii Wheel 
+peripheral superimposed on the background and a “Nintendo Wi-fi Connection” symbol in 
+the top-left corner, while the other case has neither of these things. Assessing the back 
+cover, there are multiple serial numbers: The UPC (slightly different on both) and two 
+other types of serial numbers, which I will call “white” and “grey. ” The “white” is different 
+between the two versions, and the “grey” is the same. Inside one case is a manual, and 
+inside the other is a pamphlet explaining how to access an online version of the manual. 
+Even the disks themselves have differently-textured art printed on the top of them. Finally, 
+I can identify the numbers on each: The disk with the Wi-Fi label on the box’s front cov -
+er is designated “RVL-RMCE-USA ” while the other disk is “RVL-RMCE-USA-BO. ” Some 
+time spent on the internet and rummaging through a few Wii games reveals that the “BO” 
+on the end of the second disk’s serial code is related to the flat texturing and fully-colored 
+art on top of the disk. 1 The games, despite their packaging differences and differing codes 
+on the game case, are bound by their disk’s code.
+
+CATAloging & ClAssiFiCATion Qu ARTeRly 185
+Example 2: Wii Fit – Similarly, I have two copies of Wii Fit. These, however, have the 
+same UPC code and different “grey” codes. There is only a “white” code on one of the two 
+copies. The manuals inside each copy are slightly different: one has a number on its back 
+relating to the case’s “grey” serial number, while the other has a number relating to the 
+game’s “white” serial number. Despite all of these differences, the two disks each share the 
+same serial number of “RVL-RFNE-USA. ” They are the same game.
+Example 3: Army of Two Greatest Hits  (PS3) – Although I do not own the standard 
+release of Army of Two  for the PS3, I do own a “Greatest Hits” version of the game. This 
+means it was a later production run of the game signifying the game as a best seller for 
+the system. Immediately skipping to the physical disk’s codes, there are three notable ones:
+1. The Sony DACD prefix code related to the type of disk the game is on. 2
+2. The part number that links the disk to the other parts of its package including the 
+manual and case (For example, this disk’s number is “1544027, ” the manual’s is 
+“1544025, ” and the case’s is “1544031”).
+3. The BLUS number (the “L ” is replaced with “C” for Sony-published games). 3
+All PS3 games have a BLUS number, and Army of Two’s number is “30057GH. ” A quick 
+search on the internet can prove that the BLUS number for the standard release of this 
+game is “30057, ” showing that the two versions of the game are linked. 4 The identification 
+numbers are the same, except the “Greatest Hits” release has a suffix of “GH” to indicate 
+its variant status. Since these two codes are derivatives of the same base code, these two 
+versions of the game will share a catalog entry.
+Note: Xbox serial codes are quite inconsistent, as publishers on the platform ecosystem 
+each have their own system for labeling games. To create meaningful examples demonstrat -
+ing the rules governing video game identification by software serial code, I will compare 
+versions of two Xbox 360 games both published by Warner Bros. Games, which should 
+each follow the same set of rules for labeling disks.
+Example 4: Batman: Arkham City  Standard vs. Game of the Y ear Edition (Xbox 360) 
+– I have both a standard release and a “Platinum Hits: Game of the Y ear Edition” version 
+of this game. “Platinum Hits” indicates a best seller status for Xbox games, while “Game 
+of the Y ear” typically indicates extra content compared with a game’s standard release. 
+Despite many of the boxes’ serial codes, box art, inserts, and even the game disk art them -
+selves being different across versions, the codes on each version’s pair of disks match up 
+exactly with one another. These codes are “5000165415” and “5000165416, ” thus proving 
+that these are the same game that will share a catalog entry.
+Example 5: Mortal Kombat  vs. Mortal Kombat: Komplete Edition  (Xbox 360) – This 
+time, I have the standard release of Mortal Kombat and a “Platinum Hits Komplete Edition” 
+version of the game, the latter of which contains DLC originally released for the standard 
+edition over time. This pair of game versions is a lot messier than the Batman Arkham City 
+example. The standard release of the game’s disk has a code of “5000093814” while the 
+Komplete Edition has the code “5000167959. ” For one reason or another, Warner Bros. 
+does not consider these two versions of Mortal Kombat to be the same, and so they will 
+be cataloged as separate games with distinct entries.
+Example 6: Destiny the Collection  vs. Destiny the Taken King: Legendary Edition  (PS4) 
+– These are both editions of the game Destiny with varying amounts of DLC packaged with 
+each copy. The editions differ by one content entity, this being the “Rise of Iron” DLC 
+included with Destiny: The Collection . If the game has not been purchased new, though, 
+
+186 J. MyeRs
+these copies of Destiny are the exact same thing. This is because inside all copies of Destiny 
+is an identical disk containing the standard release of the game, while any content differ -
+entiating editions of the game is accessed using a single-use download code included as 
+paper inserts. 5 It is practical from the perspective of a public library to assume the sin -
+gle-use code has been activated already, if the paper insert is still left in the case at all. 
+Focusing all attention on the actual software disk included in each edition of Destiny shows 
+that both disks are identical down to the serial numbers printed on top. These games are 
+thus the same for all practical cataloging purposes, and they shall share a single catalog 
+entry.
+Considering the six examples shared above, I identified a couple of critical rules for 
+grouping game editions by BID Number:
+1. If two editions of software share the same disk/cartridge code or derivatives of the 
+same code (e.g., largely similar codes with different suffixes), the software will share 
+a single catalog entry.
+2. If two editions of software do not share the same disk/cartridge code or derivatives 
+of the same code, the software will be split across catalog entries by instances of 
+software code. With Mortal Kombat for the Xbox 360, I learned that respect for 
+software codes must be kept to maintain the order of the catalog’s rules, even if 
+two editions are technically similar enough to be considered for a shared entry.
+Notes
+1. u/cooperS67, “Mario Kart Wii Variants?, ” Reddit, Reddit, Inc., last modified March 25, 2021, 
+https://www.reddit.com/r/wii/comments/mcy9lm/mario_kart_wii_variants/?utm_source= 
+share&utm_medium=ios_app&utm_name=iossmf.
+2. “Disc Identification/Serialization Data, ” PS3 Developer Wiki, PSDevWiki, last modified 
+April 20, 2022, https://www.psdevwiki.com/ps3/Disc_Identification/Serialization_Data.
+3. u/boris179, “Regional Game Codes (for anyone interested) 😎 , ” Reddit, Reddit, Inc., 
+last modified June 9, 2021, https://www.reddit.com/r/PS3/comments/nw4dl6/regional_ 
+game_codes_for_anyone_interested/.
+4. Kenkay2009, “ Army of Two (PS3, Sony PlayStation 3) Disc Only!!!” eBay, eBay Inc., 
+https://www.ebay.com/itm/134154643117 (accessed May 29, 2024).
+5. u/GreenLego, “Question about Destiny One Complete Edition Physical Copy, ” 
+Reddit, Reddit, Inc., last modified April 18, 2021, https://www.reddit.com/r/Destiny-
+TheGame/comments/mt7giq/question_about_destiny_one_complete_edition/.

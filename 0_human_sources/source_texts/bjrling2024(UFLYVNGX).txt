@@ -1,0 +1,1123 @@
+Contents lists available at ScienceDirect
+International Journal of Child-Computer Interaction
+journal homepage: www.elsevier.com/locate/ijcci
+Designing for Teen Mental Health: An exploration of the co-design of virtual
+reality in the public library setting
+Elin A. Björlinga,∗, Kung Jin Leec, Jin Ha Leeb, Ruican Zhang a, Sean Roth a, Juan Rubio d
+a Human Centered Design and Engineering, University of Washington, Seattle, 98195, WA, United States of America
+b School of Information, University of Washington, Seattle, 98195, WA, United States of America
+c Ewha Womans University 52, Ewhayeodae-gil, Seodaemun-gu, Soul, 03760, Republic of Korea
+d Seattle Public Library 1000 Fourth Ave., Seattle, 98104, WA, United States of America
+A R T I C L E I N F O
+Keywords:
+Mental health
+Virtual reality
+Public library
+A B S T R A C T
+Teen mental health is in a state of crisis in the United States. One in three adolescents is suffering from a
+mental health issue and suicide is the third leading cause of death for teens ages 15–24. The demand for
+mental health resources far outweighs the supply suggesting creative and accessible mental health resources
+are needed. The public library is a community resource available to all community members and is an ideal
+location for providing mental health supports. Therefore, in this project, we engaged three, diverse groups of
+teens (n = 30) in the design and development of a virtual reality environment intended to support teen mental
+health. Teens from two urban (Seattle and Washington, D.C.) and one rural setting (Texas) participated in a
+13-session, after school co-design program led by local library staff. Through these design sessions, we learned
+that (1) Teens are interested and engaged in talking about their mental health and find nature and animals
+relaxing and helpful. (2) Teens envision virtual reality (VR) as an environment to help them manage or avoid
+stress and feelings of overwhelm. (3) As designers, teens enjoy active interaction and the ability to iterate on
+their designs. (4) VR designs by teens often included being in nature and with animals. These data suggest
+that virtual reality may be a successful medium and public libraries an appropriate site in which to engage
+teens in co-design for mental health. More importantly, such programs may offer an invitation to encourage
+teens to think about and discuss their own mental health.
+1. Introduction
+Adolescence is a critical period in human development, marked by
+profound physical, emotional, and cognitive changes. Unfortunately,
+this transitional phase is often negatively affected by the vulnerability
+of young minds to stress and mental health issues. The emergence
+of the COVID-19 pandemic in recent years further exacerbated an
+already pressing concern — the teen mental health crisis in the United
+States. In 2021, statistics revealed that over 42% of teenagers felt
+persistently sad or hopeless, disrupting their daily lives. Approximately
+29% of adolescents experienced poor mental health (Centers for Disease
+Control and Prevention, 2021), emphasizing the dire need for effective
+support systems.
+In this context, it is not surprising that libraries, as accessible
+and inclusive community resources, are evolving into critical hubs for
+addressing the mental health needs (Stringer, 2020). Within library pro-
+gramming, Virtual reality (VR) has emerged as a promising technology
+to attract teens and young adults into the library. Its immersive and
+interactive nature makes it especially engaging for teenagers, providing
+∗ Corresponding author.
+E-mail address: bjorling@uw.edu (E.A. Björling).
+a novel means of exploring mental well-being. In addition, VR presents
+a potential technology to support co-design.
+Given the need to increase mental health support for teens and
+our previous success of both co-design and virtual reality projects
+with teens, we aimed to design an engaging co-design program to
+support teen mental health. It is important to note that unlike some
+previous work of project staff, this program was not intended to create
+a mental health intervention, but rather use the co-design activity as an
+educational opportunity to engage teens in discussion and expression
+of teen mental health needs while building their technology literacy.
+We approached this project with the following research questions.
+1. How do teens perceive their mental health and wellness?
+2. How do teens experience virtual reality as a medium?
+3. What do teens envision when tasked to design VR to improve or
+support mental health?
+4. How did teens experience the co-design program?
+https://doi.org/10.1016/j.ijcci.2024.100693
+Received 31 March 2023; Received in revised form 24 September 2024; Accepted 27 September 2024
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+Available online 30 October 2024 
+2212-8689/© 2024 Published by Elsevier B.V. 
+i An update to this article is included at the end
+
+E.A. Björling et al.
+2. Background
+This section introduces what is known about teen mental health,
+the potential for digital tools to support teen mental health, the value
+of participatory design with teens, and the importance of library locals
+to support teen mental health.
+2.1. Teen mental health
+Adolescents are a unique and vulnerable population, negatively
+affected by stress and mental health issues (American Psychological As-
+sociation, 2014; Eiland & Romeo, 2013; Hamilton, Stange, Abramson,
+& Alloy, 2015; Leonard et al., 2015). The fragility of the developing
+brain (Eiland & Romeo, 2013) as well as their developmental explo-
+ration of their identity (Leadbeater & Way, 1996; O’reilly, 2020) make
+adolescents especially vulnerable to mental health issues . The COVID-
+19 pandemic exacerbated a teen mental health crisis in the United
+States (Hossain et al., 2022). And although, mental health resources
+exist, they often remain inaccessible for many teens (Anon, 2023a).
+Given the poor state of mental health supports for teens in the U.S.,
+it is not surprising that libraries, an accessible, inclusive community
+resource, are quickly becoming mental health hubs (Stringer, 2020)
+with an interest in supporting the mental health of their communities.
+2.2. The library: An ideal venue for community-based co-design
+Librarians have long focused on supporting teens through design
+in their communities (Yip, Lee, & Lee, 2020) and more recently, this
+has included mental health support (Society, 2023). In libraries, the
+application of participatory design strategies, such as co-design, has
+significantly enhanced the development of learning programs to sup-
+port teens. By considering the perspectives of patrons from diverse
+backgrounds, particularly young people, these approaches foster more
+inclusive and engaging educational experiences. As opposed to the tra-
+ditional notion of the role of librarians in teaching patrons, in co-design
+sessions, librarians were able to learn alongside with the patrons. In a
+study by Yip and Lee (2018), co-designing with library patrons included
+creating a safe ‘‘experimenting space’’ which allowed for flexibility
+and room for failures, thus nurturing the co-design process. Library
+co-design allowed for new and valuable learning activities for both
+librarians and patrons. In addition, the library is a free and accessible
+community resource, uniquely positioned to provide technology edu-
+cation (such as virtual reality design, 3D printing, etc.). As libraries
+across the U.S. aim to increase their teen patrons, co-design offers an
+engaging format by which to work with teens to improve their mental
+health. This is especially important for topics such as mental health
+where providing a venue for open and honest conversation from all
+participants can be extremely useful and needed.
+2.3. Virtual reality a tool for co-design
+The concept of game development for the purpose of supporting
+mental health presents a promising medium to increase teen engage-
+ment (Fleming et al., 2017). In a systematic review, serious games
+intended to promote positive outcomes, were found to effectively ad-
+dress anxiety and depression (Dewhirst, Laugharne, & Shankar, 2022;
+Lau, Smit, Fleming, & Riper, 2017). Teens report playing casual video
+games to reduce stress and anxiety and an openness to games intended
+to improve mental health (Pine, Sutcliffe, McCallum, & Fleming, 2020).
+Virtual reality, in particular, can potentially both engage and support
+teen mental health (Anon, 2023b). This immersion likely has led to
+the success of VR to treat pain (Jeffs et al., 2014) and public speaking
+anxiety in adolescents (Kahlon, Lindner, & Nordgreen, 2019). Recent
+studies have also explored how the characters in VR promote empathy
+toward children (Muravevskaia & Gardner-McCune, 2023) and support
+emotion regulation (Kitson, Antle, & Slovak, 2023). VR also presents
+a unique and interesting technology that appears engaging to teens as
+a platform for designing for mental health (Wang, Zhu, & Lin, 2022).
+In addition, VR is a technology that many local libraries are hoping
+to implement. For example, Dahya et al. (2019) implemented and
+tested VR programming with multiple libraries in Washington state and
+concluded that VR, despite its limitations in terms of the breadth of
+content and accessibility, has strong potential for engaging youth in
+libraries and deserves focus for future research.
+2.4. The value of participatory design with teens
+Participatory design (PD) is an approach in which people who
+are ‘‘destined to use the system play a critical role in designing it’’
+(p.xi) (Schuler & Namioka, 1993). In PD, the goal is to engage users
+in design through cooperative and collaborative relationships that can
+empower users and make improvements in people lives (Spinuzzi,
+2005). Co-design is a co-creation activity within participatory design
+in which the participant is directly involved in the making of the
+product in design and prototyping phases (Harrington, Flint, & Healey,
+2014). In co-design it is important to consider the participant’s role
+(user, tester, informant, or design partner) (Druin, 2002), the method
+of involvement (Fails, Guha, & Druin, 2013), and the participant’s
+level of leadership (Yip et al., 2013) as each can shape not only
+the design process but the design outcome as well. While still rare
+in the design of new technologies, co-design has been a successful
+methodology for working with teens in general (Bell & Davis, 2016;
+Fisher, Bishop, Magassa, & Fawcett, 2014; Fitton et al., 2016) and
+in technology-related endeavors such as addressing cyberbullying (de
+Almeida, Villela, Santos, & Guimarães, 2022). Examples of engaging
+teens in co-design for mental health include suicide prevention through
+social media (Thorn et al., 2020) and stress reduction via a social
+robot (Björling, Rose, & Ren, 2018). Co-design with youth specifically
+for virtual reality has also shown some success. For instance, Realpe
+et al. (2020) engaged youth in the co-design of a virtual environment
+as a social cognition intervention for people with a first episode of psy-
+chosis. Björling, Cicero, Sankar, and Sekar (2019) also engaged teens
+to develop a virtual environment intended to increase mindfulness and
+reduce stress.
+3. Design methods
+3.1. Our approach: The [redacted] program
+Teens were guided by the overarching design prompt: How might
+we design a virtual reality environment to support teen well-being? The
+[redacted] program was conducted as a multi-year project across three
+different public libraries with the goal of engaging teens in the co-
+design of a VR experience aimed to support teen mental health and
+wellness. The project was developed to achieve four primary goals: (1)
+increase mental health knowledge and strategies for the participating
+teens; (2) increase the digital and workplace literacies and VR technical
+skills for participating college interns; (3) improve participating library
+staff skills, capabilities, and comfort in using participatory design and
+engaging in programs on the topic of mental health, and (4) create
+resources to be publicly distributed for library staff to design/adapt and
+conduct co-design sessions with their local community of teens. The
+resulting experience and blueprint document are publicly available via
+[redacted] website.
+3.2. Selection and participation of children and youth
+Participation was voluntary for both the library program and the
+research study. The study was reviewed and approved by the univer-
+sity’s institutional review board. This study involved 30 teens who
+assented or consented to participate at one of the three local library
+sites. Teens ranged in age from 14–18 and in grades from 9–12. All
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+2 
+
+E.A. Björling et al.
+Table 1
+Description of the three sites for the [redacted] Program.
+Site Location Mode Teens Ages Interns Staff
+1 Urban online 12 14–18 2 3
+2 Rural in-person 9 14–18 2 2
+3 Urban hybrid 9 14–18 2 3
+agreed to allow their program design artifacts and video recordings
+gathered during design sessions to be included in the research study.
+Teens were consented and assented by the library staff and informed
+that they could disengage at any time from the research and stay in the
+design program. Parents of minors were sent a passive, informational
+consent informing them of the research and offering them the option
+to ask questions or remove their child from the study. All uniquely
+identifying study data was kept confidential during the study and
+analysis. Librarians were also offered the option to be interviewed
+by the research team. Participating librarians went through a verbal
+consent process before conducting the interviews.
+3.2.1. Program sites
+The three participating libraries were located in different geo-
+graphic settings: Site 1 was an urban library in the Northwest, Site 2
+was a rural library in the South, and Site 3 was an urban library on the
+East Coast. Librarians at the first library site planned and implemented
+the co-design sessions as a flagship site. They also developed and shared
+the project blueprint containing the road map and guidelines to support
+sites 2 & 3 in their implementation. Sites 2 & 3 were encouraged to
+make iterations on the road map as necessary in order to meet the
+needs of their teen community. For a full analysis of the librarian
+experiences during this program, see [redacted reference]. Due to a
+range of pandemic regulations at program sites, site 1 was fully online,
+site 2 was fully in-person, and site 3 was a hybrid of online and
+in-person attendance. See Table 1 below for all site details.
+3.2.2. Program phases
+The project consisted of librarians leading a small group of local
+teens in a library-based, after school program through a series of 13
+weekly design sessions. In the initial phase (weeks 1–6), teens learned
+about and discussed teen mental health as well as their stressors and
+what wellness meant to them. Then, they explored virtual reality
+environments together such as Beat Saber and VR Chat. In the second
+phase (weeks 7–10), teens participated in a collaborative design sprint
+(e.g. brainstorming, ideations, sketching, story-boarding) and learned
+some of the mechanics of VR game design and explored prototyping
+tools for VR. They then handed off their design ideas to VR developers
+to further develop their designs into the Unity game engine (Haas,
+2014). In the final phase (weeks 11–13), teens were able to test their
+VR build and provide feedback to the developers. See Fig. 1 for an
+illustration of the full program activities.
+3.2.3. Program support
+Teens were each provided an Occulus Quest headset (Anon, 2023c)
+for the duration of the program. In addition, the project staff included
+library interns. Interns were trained by a software developer who
+introduced them to Unity 3D. With the help of the software developer,
+the interns programmed the experiences at the project’s three locations
+using design ideas supplied by the teens and generated during design
+sessions. The interns worked to ensure teens’ ideations could be fully
+developed into a functioning VR environment. The design process
+included several design iterations; each of these iterations entailed the
+interns building out the teens designs, and then teens were able to
+experience a demo of the build. Teens then offered feedback for the
+interns made requested iterations to the VR experience. See Fig. 2 for
+an illustration of the co-design process.
+Table 2
+Description of the collaborative, thematic analysis process.
+Phase Activity
+Familiarity Explored assigned data with the research question in mind.
+Extracted salient visual artifacts, video clips, and written data.
+Initial Coding Discussed and organized excerpts and began initial coding.
+Create Themes As a team, organized codes and excerpts to create
+initial themes.
+Returned to the raw data to gather more excerpts that related to
+initial themes.
+Review Themes As a team, discussed and organize new excerpts, codes
+and further developed themes.
+Define Themes Using raw data as evidence, created final definitions of themes.
+All teen co-design sessions included structured guidelines and tasks,
+often using Miro boards (a digital collaboration platform) for online
+and hybrid sessions as well as pens, paper and post-its for in-person
+sessions. See Fig. 3 for a completed Miro board exercise.
+In addition to the road map, librarians received instructions on how
+to set up and troubleshoot technical issues with VR headsets and apps,
+examples of co-design activities as well as direct consultation with the
+librarians from site 1.
+3.3. Qualitative analysis
+This 13-week, 3-site project resulted in 83 h of video data, 368
+digital and physical designs, 15 storyboards, and over 1900 com-
+ments (digital and physical post-it notes and margin notes. Given
+the large amount of data generated from this project, the team of
+researchers conducted a collaborative, thematic analysis described pre-
+viously by Björling, Thomas, Rose, and Cakmak (2020). In this variation
+of an inductive, thematic analysis (Fereday & Muir-Cochrane, 2006),
+six members of the researcher team (two per each site) were assigned
+unique data sources in an attempt to review as much data as possi-
+ble. The process included each stage in the thematic process defined
+by Clarke, Braun, and Hayfield (2015). Although team members re-
+viewed raw data individually, the team worked together to discuss
+and define codes and themes. See Table 2for a description of analytic
+activities for each stage in the process. In order to truly collaborate on
+the analysis procedure, individual researchers extracted salient excerpts
+and images into a shared Miro board (Chan, Ho, & Tom, 2023). From
+these individual extractions the full 6-person team triangulated data
+from all sources and collaboratively conducted the analysis (code and
+theme creations and definitions). During the discussion of analyses,
+excerpts were organized into categorical (e.g. Thoughts and Feelings
+about VR) and emergent (e.g. Constructive Destruction) themes.
+4. Findings
+Overall, teens were very engaged in the program as defined by their
+active participation and attendance. In our pilot program at site 1, most
+teens attended every single week of the 13-week program which is un-
+common given the length of the program and typical library attendance
+from previous teen programs. The site 1 program took place during the
+peak of the pandemic and therefore teens engaged online and tended to
+be verbally quiet. However, they were quickly engaged through Zoom
+chat, collaborative board tasks, and in virtual reality spaces providing
+feedback and working together. Our exploratory findings are organized
+into four sections. First, we describe teens’ expressions about their
+mental health needs. Second, we describe the affordances of VR for co-
+design. Third, we articulate the components teens found important in
+VR design as well as their final VR environments. Finally, we discuss the
+feedback we received from teens about their experience in the program.
+See Table 3 for an overview of high level qualitative findings from the
+program.
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+3 
+
+E.A. Björling et al.
+Fig. 1. Program overview.
+Fig. 2. Co-design workflow.
+4.1. Teen mental health needs
+Overall, teens welcomed conversations about mental health. They
+articulated these needs through their conversations and design artifacts
+(sketches, VR designs) throughout the program. During the initial
+phases of the project, teens reflected on stress and relaxation. All teens
+reported feeling overwhelmed with stress, usually as a result of school
+or relationship strains. Teens were mostly open in their responses to
+how and why they experience stress. For example, one teen clearly ar-
+ticulated the vast and serious landscape that is the world of adolescents
+and wanting to be a kid. This teen also included issues of race, gender
+and the common feeling of being unheard by adults.
+‘‘.. Our world is literally falling apart, all these adults have these high
+expectations for us. Am I gay? Am I trans? What am I? Who am I?
+What do I do? Should I protest the police? Will I get shot by them?
+Should I stand up for my black friend? Should I sit down and shut up?
+Is the coronavirus a hoax? Is the vaccine gonna kill me or save me?
+...Why can’t I just smile, be a kid? Why don’t my parents understand
+me and my dreams? Why won’t you listen? I’m anxious and you tell me
+to just smile? You had it worse? Maybe you did, but that doesn’t change
+my experience. You can’t even understand my experience! I’m sorry... I
+should just go back to memes, tik-tok, anime and video games, that’s all
+we do anyways right? Right?’’ (Site 2, Session 2)
+Desiring a break from the mind was a common theme throughout
+design sessions. As one teen articulated, they hoped to ‘‘Take a break
+from the ‘mess’ they are dealing with right now’’(e.g. homework;
+social media etc.) (Site 1, Session 5). Teens also talked about what
+was relaxing for them and how they would like to feel. They articulated
+wanting to ‘‘worry less’’ and ‘‘feel more at peace.’’ They also described
+wanting ‘‘more self-love’’ and ‘‘tranquility.’’
+4.2. Affordances of virtual reality
+Engaging teens with the VR technology offered some insight into
+what they experienced and what may be specifically valuable about this
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+4 
+
+E.A. Björling et al.
+Fig. 3. Miro design board example articulating the idea for the ‘‘Garden of Growth’’.
+Table 3
+Categories and associated themes identified from teen artifacts, discussions and designs
+throughout the [redacted] program.
+Category Theme
+Mental Health Needs
+Wanting to be a kid
+Wanting to take a break
+Wanting to be at peace
+VR Affordances
+Being transported
+Collaborative interaction
+Freeing the imagination
+Pain Points Technical challengesSocial challenges
+VR Purpose
+Help me to be myself
+Help me to relieve stress
+Help me to overcome hard times
+Help adults to understand me
+Important Design Components
+Nature & animals
+Sound or music
+Interaction (doing vs. witnessing)
+Ability to iterate on and share VR design
+Final Designs
+Improving the world around me
+Constructive destruction
+Being with animals
+type of technology for co-design. With these affordances, there were
+also barriers we encountered both technical and social. First, virtual
+reality offered teens being transported to a new place and to be able to
+explore things that they were not used to seeing in reality. As the site 1
+program was conducted during the pandemic, teens found the virtual
+spaces a refreshing way to connect with one another and nature. ‘‘I
+liked how in VR we were able to walk around by the trees and plant flowers
+out there’’ Site 1, Session 12). Within VR, several of the teens had the
+feeling of being immersed in the virtual space and liked exploring the
+surroundings. One of the librarians noted that a couple teens were so
+immersed in an experience, that they did not want to take the headset
+off even if it was break time. One teen stated, ‘‘It was really interesting
+seeing how realistic certain games or rides are so realistic in VR like being
+on swings’’ (Site 2, Session 2).
+Virtual reality also offered teens collaborative interaction. In asking
+about what recommendation the teens had for the VR experience, teens
+desired more interaction with the objects within VR (more interaction
+with the goat, gestures to interact with the goat, being able to dig holes
+more interaction with the plant. Teens desired physical interactions in
+VR, such as objects being destroyed, planting seeds in a garden. For
+example, during a session in which teens explored Marble Puzzle a
+game in VR Chat, teens engaged in problem solving puzzles together.
+One teen was struggling to keep a ball in place. In this instance, teens
+worked together to connect pipes to support the player’s ball. Teens and
+librarians reflected upon how much the teens enjoyed working together
+with a specific purpose. ‘‘My favorite part about VR so far is multiplayer
+aspects’’ (Site 2, Design Session 3).
+Freeing the Imagination was another affordance of using VR for co-
+design activities. As the virtual space allowed the teens to interact using
+the digital tools, teens were able to create a completely new environ-
+ment, object or interaction from reality. Teens recognized the value
+of creating an alternative reality in which things could be designed
+specifically to meet their needs. This was also an opportunity for using
+their imaginations. In one example, teens noted how they enjoyed going
+against gravity in the imaginative space they were exploring in VR Chat
+‘‘I liked hanging upside down’’ [Site 2, Session 12].
+Technical challenges were identified both in relation to the use
+of VR and in using VR as a design tool. When asked how easy it
+was to understand the user interface within the software, the me-
+chanics and the overall set up for different applications. Teens found
+it straightforward and easy to navigate, ‘‘the mechanic seemed fairly
+self-explanatory’’. However, other teens needed more instruction and
+guidance and sometimes felt frustration, (‘‘it’s difficult’’). For instance,
+for the question about what might be desirable for the usage of VR,
+a teen wrote ‘‘a guide to teach what you can do’’. We also experienced
+a social challenge resulting from the VR technology. Two teens who
+had planned to engage in the program at Site 2, were withdrawn by
+their parents having learned the VR headsets were part of the Facebook
+company. So this created a barrier for both librarians and the teens
+wanting to be in the program as alternative headsets were not available.
+4.3. The potential purpose of virtual reality
+During a brainstorming session teens expressed ideas for how to
+support teen mental health, teens articulated several ideas. First, when
+asked to imagine what the VR environment could be, one teen offered
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+5 
+
+E.A. Björling et al.
+Fig. 4. Articulation of VR as a way to help adults better understand teens. (Site 3, Session 9).
+the relief to be able to be your authentic self , (Site 3, Session 12).
+Second, teens identified stressors (e.g. school, struggles with parents)
+in real life that they would like to reduce. Probably the most commonly
+suggested goal for the VR environment was to ‘‘Help me relieve stress’’
+(Site 3, Session 2).
+At the end of the experience, the user will be able to easily identify what
+destresses them. (Site 2, Session 12)
+Teens also suggested VR should help teens overcome hard times in
+the real world. During the preliminary weeks of the program, teens
+explored numerous VR environments including the popular physical
+game BeatSaber. In this game, a player attempts to strike down moving
+shapes with their light swords all timed to popular music. Overall, teens
+liked this game in particular and felt it had positive emotional effects.
+As one teen described, ‘‘it’s super relaxing and a good distraction from
+the busy inner working of your mind’’ (Site 2, Design Session 3). Not
+surprisingly, teens experienced a pleasant sense of focus and/or letting
+go of busy thoughts during their VR experiences.
+Finally, teens suggested that VR could potentially Help adults un-
+derstand teens. Similar to the teen quote from the mental health section
+regarding adults not understanding teens, a teen participant illustrated
+an example of how VR may provide an experience for adults that may
+encourage empathy for teens. See Fig. 4 for this illustration.
+4.4. Design components
+During design activities teens identified several important compo-
+nents that they felt were necessary in their VR environments intended
+to improve mental health. Nature and animals were by far the most
+common components teens identified as important in a VR environment
+for mental health. Teens strongly advocated including elements related
+to nature in their designs. These included animals, trees, waterfalls,
+and flowers. They expressed positive emotions toward these elements
+and talked about how interacting with them would give them peace
+and quiet, helping them break free from the mess they might be
+dealing with in reality. They emphasized making the environment as
+relaxing as possible. They expressed a specific interest in projecting
+real-world experiences into the VR world, especially ones that would
+help a person relax or meditate. All three sites suggested and discussed
+animals when brainstorming about what to build. Sometimes animals
+were associated as pets and some animals were characters in a story.
+Teens also suggested that VR has the potential to be different from
+real life. For example, one teen suggested they include ‘‘animals that
+you would not be able usually interact with..’’ [Site 2, Design Session 6].
+Another teen suggested, ‘‘Focus on things that are cool but you cannot
+experience on a daily basis: shooting star in the sky; different art mediums;
+campfire...’’ [Site 1, Design Session 4].
+Teens also experienced and identified the importance of sound or
+music (including sounds in nature) in VR environments. They expe-
+rienced and desired interaction in which they were active and not
+passive participants in VR. And finally the teens identified the ability
+to iterate upon and share their VR designs as important (see Fig. 5).
+4.5. Teen final designs
+Throughout the design process, teens cared deeply about creating
+stress-relieving environments from both realistic and surrealistic lenses.
+Teens shared examples of being in nature, fun games, working together
+or even practicing mindfulness ideas. See Fig. 6 for some examples.
+Countering these calm ideations were far less common ideations
+of destruction and even one example of violence. See Fig. 7. It is
+not surprising that a first person shooter reference was part of teen
+ideations given the popularity of these types of video games for youth.
+Through the design sprint, however, the teens’ desire for destruction
+became far more constructive. In the end, teens designed interactive
+environments in which they could engage in both supportive (growing
+plants) and destructive ways (throwing hammers). This design ten-
+sion between wanting to improve the environment around them and
+needing to let off steam, express frustration or anger emerged in their
+designs and resulted in healthy creations.
+4.5.1. Design 1 - Improving the world around me: De-Stress Gardening
+As they ideated about their designs, teens wanted to not just explore
+nature, but interact with it. For example, one teen suggested, ‘‘You
+can collect stones of different colors and extract them into paint; then
+use the paint to paint flowers’’ (Site 1, Session 7). The teens designs
+encompassed both interaction and nature. For the teens, nature was
+deeply associated with the realism in their design.‘‘The trees moved
+with the wind; I wish I could hear the sound of water; feel the cold
+breeze.’’ Teens at site 1 designed an environment called ‘‘De-Stress
+Gardening.’’ This world centered around gardening and growing as well
+as destroying behaviors to relieve stress. Teens crafted two interactive
+spaces: a garden where they could plant and color flowers using a
+paintbrush, and a machine for producing compost to fertilize the plants
+as needed. Seeking to incorporate playfulness and release, they added a
+goat roaming the garden and a sound-activated soap bubble machine.
+Adjacent to the garden, they designed a mood check-in room where
+participants could destroy blocks with hammers or throw them against
+walls. The remnants of these smashed objects could then be repurposed
+as compost in the garden (see Fig. 8).
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+6 
+
+E.A. Björling et al.
+Fig. 5. An example of a collage teens created which illustrates their interest in nature and animals.
+4.5.2. Design 2 - Constructive destruction: Purr-Fect
+Destructive desires within VR designs could lead to teens to create
+unhealthy environments. However, we found that teens were actually
+most interested in using this aspect to create more stress-relieving
+experiences instead, leading to positive outcomes. Site 3 teens opted
+to emphasize the playful potential of VR by creating an experience
+wherein users can put their real-world problems aside for a while and
+just focus on being a cat. See Fig. 9.
+From this vantage point, the user has cat paws and can knock items
+off tables and explore platforms high up around the room. See Fig. 10
+for in-game illustrations of player interactions.
+‘‘The one that they decided to go with was a ‘‘Purr-Fect’’ play experience
+where you get to live life as a cat. You don’t have the responsibilities
+of a teen student of an office worker or what have you - and so its
+an experience where you get to live life as a cat, a different life from
+yourself and then there are all kinds of little activities that [the teens]
+came up with like knocking things off tables, interacting with different
+games, interacting with different cats, customizing your cat.’’ - Librarian,
+Site 3
+4.5.3. Design 3 - Animal excursion: Pastoral relaxation
+Combining nature, animals and interaction, Site 2 teens designed
+an immersive nature walk, allowing players to venture outdoors and
+encounter animals not commonly found in their area, such as wolves
+and bears. They also designed a winding path through hilly terrain
+adorned with trees. The teens designed a world full of green, open space
+for the player to relax and unwind. The highlight of this environment
+is its expansive space and the ability to interact directly with animals
+that might not be feasible in the real world (see Fig. 11).
+4.6. The experience of the program?
+Across all three sites, during exit reflections, teens expressed a desire
+to have more conversation about mental health and said they valued
+learning about mental health through the program. They also desired
+more agency over their designs.
+‘‘My view of mental health has changed from thinking of people as either
+healthy or not to thinking more of it as a spectrum.’’ (Site 1, Session
+12)
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+7 
+
+E.A. Björling et al.
+Fig. 6. Ideation sketches. (Site 3, Session 7).
+In this program, the teens worked with undergraduate student
+interns who contributed to the design as the VR developers. While all
+the design ideas came from the teens, the actual implementation of
+these in the virtual environment was done by the student interns who
+have expertise in coding in Unity. In any kind of game or VR design
+project, it would be typical to go through the process of modifying
+the initial ideas or giving up some of the initial ideas due to various
+constraints in the implementation (e.g., tech, time, design platform,
+etc.). However, because this project had multiple stakeholders working
+together, and the interns held the power to realize the ideas in the
+VR environment or make changes. This role of the intern developers
+may have unintentionally minimized the teens’ sense of agency in the
+creation process. As one teen stated early on in the project, they wrote
+one of their fears on a sticky note, Not feeling like our ideas are expressed.,
+Site 2, (Session 3).Teens also felt some limitations in that they wanted
+to be able to edit and iterate upon the VR creations as well as share the
+creations with others outside the project. In a study of social VR with
+teens, Maloney, Freeman, and Robb (2021b) identified a need for space
+and tools for the users in the offline world to also actively participate.
+Reflecting on the teens’ experience, treating the sites and the
+needs/wants of the teens from each site independently also seem
+important in this kind of multi-site design process. In this project, the
+interns were working with multiple library sites, learning from each of
+those experiences, and trying to apply it in their future development.
+A concrete example that showcased the importance of considering
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+8 
+
+E.A. Björling et al.
+Fig. 7. Teen [tongue in cheek] illustration of gun violence as a VR ideation.
+(Site 3, Session 2).
+local needs/wants was the use of small animals in the VR experience.
+Because the earlier Urban group was enthusiastic about the idea of
+including a baby goat in the VR experience, the interns later suggested
+that for another site, but the post-design interviews revealed that the
+Rural group was not so interested or excited about it because goats
+are so commonly found in their environment. The librarian stated
+that this experience might have made the teens feel like they do
+not have the full agency in the development process. In a study of
+design sessions with aboriginal and indigenous youth exploring health
+information technology (HIT) design, Cheng, Piper, Ottavio, Davenport,
+and Hickie (2021), identified three principles: control (over data and
+use), usability (easy integration, guidance) and affirmation (make users
+feel represented and included) as key to successful HIT. We believe
+our teen program included usability and affirmation, but likely this
+finding about teens wanting more agency aligns well with the principle
+of control and perhaps ownership identified as an important component
+for engagement in co-design (van Rijn & Stappers, 2008).
+For the final session reflection, teens stated the opportunity of
+learning a new technology as one of the favorite parts of the whole
+program ‘‘Programming, getting to figure out how to implement real life
+concepts and imitate them in VR was my favorite part in VR’’ [Site 1,
+Session 13].
+5. Limitations
+While the librarians made efforts to promote the program to all
+teens, we note that naturally teens who were more inclined to gaming
+and VR tended to show interest in participation. This project required a
+great deal of flexibility due to ranging COVID-19 restrictions across the
+country. Librarians and staff had to continually iterate upon materials
+which may have limited teen engagement to some extent. We heard
+from teens that they desired more agency over their designs and the
+ability to share and iterate upon their existing work. This concept
+of ownership is essential in participatory design and therefore, future
+programs will be designed to support teen ownership and the ability
+to demonstrate and share the designs. A known and difficult limitation
+was the hardware (Oculus Quest) ownership company is a social media
+giant. This may limit access to the devices or the program depending
+upon parental concerns. Although we intended to train teens in Unity
+game development, this was far too difficult to balance with access
+and engagement. Luckily we were able to find similar ‘‘plug and play’’
+platforms (E.g. CoSpaces) which allowed teens to design VR environ-
+ments without needing a significant amount of coding skill. Another
+consideration when working with virtual reality is the importance of
+transition and exit. As mentioned in our findings, teens tend to find
+VR very immersive and some were resistant to exiting the program.
+Designing for exit is a principle suggested by Björling and Riek (2022)
+and invites the researcher or design to consider pain points such as
+exit and transition. Finally, it is important to note that conducting
+library programs or research in social virtual spaces requires special
+considerations. Maloney suggests a set of guidelines for research in
+social VR can be found here (Maloney, Freeman, & Robb, 2021a).
+6. Discussion and next steps
+6.1. Creating a third space
+We were not terribly surprised by the teens desire for animals and
+components of nature as this has been identified before in VR co-design
+for stress reduction (Björling et al., 2019) and VR nature environments
+have been shown to reduce stress in teens and young adults (Björling,
+Sonney, Rodriguez, Carr, Zade, & Moon, 2022). However, we did see
+an interesting effect of VR, specifically at Site 1 where teens were still
+isolated during the pandemic. VR became a useful opportunity for teens
+to create a third place (not school, not home) where they could gather,
+be social, and creative. This creation of a third place also ties in with
+the idea that the library is often one of the few third places that teens
+are able to access easily (outside of school and home).
+6.2. Constructive destruction
+During design sessions, teens ideated about misbehaving, breaking
+or destroying things in a safe VR environment. This type of activ-
+ity allows for a therapeutic release of negative feels and expressions
+without causing harm or resulting in negative consequences. Site 3
+instinctively designed their VR environment, Purr-Fect, around this
+idea. Constructive destruction is a known method both for expression
+and to release stress (Ferraro, 2023) Examples of constructive destruc-
+tion are graffiti (Macdonald, 2001) and even library programming for
+teens (Ferraro, 2023).
+6.3. Affecting change
+Teens also illustrated the concepts of transforming the world around
+them for the better, through nurturing and growing a farm. This
+suggests that another desire they have is to feel capable of affecting
+change in the world around them. Similar to the known benefits of
+constructive destruction, volunteering in the world around them has
+been shown to improve teen mental health (Piliavin & Siegl, 2007).
+Given their awareness of and largeness of many of our modern day
+problems (e.g. climate change, school shootings) it seems appropriate
+that creating environments in which one could take immediate, local
+action to create improvement would feels satisfying and potentially
+translate into self-efficacy in the real world.
+6.4. Teen agency
+Going forward, we believe that clearly discussing the process of
+iterative design and setting a reasonable expectation for all design
+participants, especially in terms of how ideas emerge, evolve, and
+sometimes get thrown out. This is especially true for participants who
+are new to the co-design process and also to help ensure positive collab-
+orative design experience there are some underlying power dynamics
+among the participants (due to demographics, level of expertise, etc.).
+We continue to engage librarians and teens in developing this program
+further. We see mental health as an important topic for teens the library
+as an appropriate community space aimed to provide teens mental
+health support. We feel confident in the incredible value of co-design
+and see virtual reality as a novel technology that is engaging to teens,
+and yet has limitations that must be balanced similar to any other
+technology.
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+9 
+
+E.A. Björling et al.
+Fig. 8. Site 1 De-Stress Gardening. (A) The player can plant a flower in the ground and water it. (B) The player can blow bubbles and pop them as a stress relieving exercise.
+(C) The player can rate how they are feeling as a form of self-assessment before entering the room in (image D). In the room, the player can throw hammers and smash objects.
+Fig. 9. Group digital sketch of the cat abilities and interactions during the ideation stage.
+Fig. 10. Collage of Purr-Fect: (A) Cat paws the player is given as well as a toy fish turned on its side that is ready to be knocked off the table. (B) The starting point of the
+experience where there is a person sitting down at a table and with multiple coffee cups that can be manipulated by the player. (C) A person is dangling a toy by a string the
+player can interact with. (D) A cat tower that the player can climb by jumping using a button on the VR controller.
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+10 
+
+E.A. Björling et al.
+Fig. 11. Collage of images from Pastoral Relaxation: (A) The player can walk over a bridge. (B) A sheep can be pet. (C) The player is holding up a fish which then can be cooked
+over a fire. (D) The trees in the world have apples that can be picked.
+7. Conclusion
+As the need for teen mental health support increases, engaging teens
+in co-design of mental health activities may be a potential pathway to
+eventually increasing resources. Offering teens a space within the pub-
+lic library to engage in co-design meets the needs of the teen patrons as
+well as the mission of the public library system. Virtual reality afford a
+novel technology and successful community-based activity for library
+settings if resources are available. Teens found discussions of mental
+health and co-design engaging and beneficial. They desired the ability
+to iterate further on existing designs as well as share their designs with
+others.
+Selection and participation of children
+The study was reviewed and approved by the university’s institu-
+tional review board. This study involved 30 teens consented across the
+three library sites. Teens ranged in age from 14–18 and in grades from
+9–12. All teens consented to allow their program design artifacts and
+video recordings gathered during design sessions to be included in the
+research study. Teens were consented by the library staff and informed
+that they could disengage at any time from the research. Parents of
+teens were given an informational letter informing them of the research
+and offering contact information for study investigators.
+Funding and support
+This project was funded by the Institute of Museum and Library
+Services, CARES Act Grants for Museums and Libraries, Log Number:
+CAGML-247285-OMLS-20
+CRediT authorship contribution statement
+Elin A. Björling: Formal analysis, Investigation, Methodology, Su-
+pervision, Writing – original draft, Writing – review & editing, Concep-
+tualization, Project administration. Kung Jin Lee: Writing – original
+draft, Writing – review & editing. Jin Ha Lee: Conceptualization,
+Data curation, Formal analysis, Investigation, Methodology, Project
+administration, Supervision, Writing – original draft, Writing – review
+& editing. Ruican Zhang: Formal analysis, Writing – original draft,
+Writing – review & editing. Sean Roth: Formal analysis, Visualization,
+Writing – original draft, Writing – review & editing. Juan Rubio:
+Conceptualization, Data curation, Project administration, Writing –
+review & editing.
+Declaration of competing interest
+The authors declare the following financial interests/personal rela-
+tionships which may be considered as potential competing interests:
+Elin Bjorling reports financial support was provided by Institute of
+Museum and Library Services. If there are other authors, they declare
+that they have no known competing financial interests or personal
+relationships that could have appeared to influence the work reported
+in this paper.
+Data availability
+The authors do not have permission to share data.
+References
+American Psychological Association (2014). Stress in America 2013 highlights: Are
+teens adopting adults’ stress habits. https://www.apa.org/news/press/releases/
+stress/2013/stress-report.pdf.
+Anon (2023a). Filling gaps in access to mental health treatment for teens and young
+adults | commonwealth fund. https://www.commonwealthfund.org/publications/
+2022/jul/filling-gaps-access-mental-health-treatment-teens-and-young-adults . (Ac-
+cessed on 30 October 2023).
+Anon (2023b). How virtual reality is helping young people with their mental health.
+https://www.smh.com.au/lifestyle/health-and-wellness/how-virtual-reality-is-
+helping-young-people-with-their-mental-health-20221208-p5c4ub.html . (Accessed
+on 20 March 2023).
+Anon (2023c). Meta quest 2: Immersive all-in-one VR headset | meta store | meta store.
+https://www.meta.com/quest/products/quest-2/. (Accessed on 24 October 2023).
+Bell, A., & Davis, K. (2016). Learning through participatory design: Designing digital
+badges for and with teens. In Proceedings of the the 15th international conference on
+interaction design and children (pp. 218–229). ACM.
+Björling, E. A., Cicero, R., Sankar, A., & Sekar, A. (2019). Thought disposal: Co-
+designing a virtual interaction to reduce stress in teens. In Proceedings of the 18th
+ACM international conference on interaction design and children (pp. 562–567). New
+York, NY, USA: Association for Computing Machinery, http://dx.doi.org/10.1145/
+3311927.3325313.
+Björling, E., & Riek, L. (2022). Designing for exit: How to let robots go. In Proceedings
+of we robot.
+Björling, E. A., Rose, E., & Ren, R. (2018). Teen-robot interaction: A pilot study of
+engagement with a low-fidelity prototype. In Companion of the 2018 ACM/IEEE
+international conference on human-robot interaction (pp. 69–70).
+Björling, E. A., Sonney, J., Rodriguez, S., Carr, N., Zade, H., & Moon, S. H. (2022).
+Exploring the effect of a nature-based virtual reality environment on stress in
+adolescents. Frontiers in Virtual Reality, 3, 28.
+Björling, E. A., Thomas, K., Rose, E. J., & Cakmak, M. (2020). Exploring teens as robot
+operators, users and witnesses in the wild. Frontiers in Robotics and AI, 7, 5.
+Centers for Disease Control and Prevention (2021). Youth risk behavior report: 2021.
+https://www.cdc.gov/yrbs/results/2021-yrbs-results.html .
+Chan, T. A. C. H., Ho, J. M.-B., & Tom, M. (2023). Miro: Promoting collaboration
+through online whiteboard interaction. RELC Journal, Article 00336882231165061.
+Cheng, V. W. S., Piper, S. E., Ottavio, A., Davenport, T. A., & Hickie, I. B. (2021).
+Recommendations for designing health information technologies for mental health
+drawn from self-determination theory and co-design with culturally diverse pop-
+ulations: template analysis. Journal of Medical Internet Research, 23(2), Article
+e23502.
+Clarke, V., Braun, V., & Hayfield, N. (2015). Thematic analysis. Qualitative Psychology:
+A Practical Guide to Research Methods, 3, 222–248.
+Dahya, N., Lee, J., Lee, K., King, W., Goel, M., & Yassin, H. (2019). Virtual reality in
+public libraries. University of Washington Information School, https://ischool.uw.
+edu/vrinlibraries.
+de Almeida, A. F. P., Villela, M. L. B., Santos, C. Q., & Guimarães, G. C. (2022).
+Participatory design with teenagers for cyberbullying prevention and mitigation.
+In Proceedings of the 21st Brazilian symposium on human factors in computing systems
+(pp. 1–7).
+Dewhirst, A., Laugharne, R., & Shankar, R. (2022). Therapeutic use of serious games
+in mental health: scoping review. BJPsych Open, 8(2), Article e37.
+Druin, A. (2002). The role of children in the design of new technology. Behaviour and
+Information Technology, 21(1), 1–25.
+Eiland, L., & Romeo, R. D. (2013). Stress and the developing adolescent brain.
+Neuroscience, 249, 162–171.
+Fails, J. A., Guha, M. L., & Druin, A. (2013). Methods and techniques for involving
+children in the design of new technology for children. Foundations and Trends® in
+Human–Computer Interaction, 6(2), 85–166.
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+11 
+
+E.A. Björling et al.
+Fereday, J., & Muir-Cochrane, E. (2006). Demonstrating rigor using thematic analysis:
+A hybrid approach of inductive and deductive coding and theme development.
+International Journal of Qualitative Methods, 5(1), 80–92. http://dx.doi.org/10.1177/
+160940690600500107.
+Ferraro, A. (2023). Programming with constructive destruction, a guest post by
+austin ferraro. https://teenlibrariantoolbox.com/2023/03/17/programming-with-
+constructive-destruction-a-guest-post-by-austin-ferraro/ . (Accessed on 22 March
+2023).
+Fisher, K. E., Bishop, A. P., Magassa, L., & Fawcett, P. (2014). Action!: codesigning
+interactive technology with immigrant teens. In Proceedings of the 2014 conference
+on interaction design and children (pp. 345–348). ACM.
+Fitton, D., Bell, B. T., Little, L., Horton, M., Read, J. C., Rouse, M., et al. (2016).
+Working with teenagers in HCI research: A reflection on techniques used in the
+taking on the teenagers project. In Perspectives on HCI research with teenagers (pp.
+237–267). Springer.
+Fleming, T. M., Bavin, L., Stasiak, K., Hermansson-Webb, E., Merry, S. N., Cheek, C.,
+et al. (2017). Serious games and gamification for mental health: current status and
+promising directions. Frontiers in Psychiatry, 7, 215.
+Haas, J. K. (2014). A history of the unity game engine. Diss. Worcester Polytechnic
+Institute, 483(2014), 484.
+Hamilton, J. L., Stange, J. P., Abramson, L. Y., & Alloy, L. B. (2015). Stress and
+the development of cognitive vulnerabilities to depression explain sex differences
+in depressive symptoms during adolescence. Clinical Psychological Science, 3(5),
+702–714.
+Harrington, K., Flint, A., & Healey, M. (2014). Engagement through partnership: Students
+as partners in learning and teaching in higher education. Higher Education Academy.
+Hossain, M. M., Nesa, F., Das, J., Aggad, R., Tasnim, S., Bairwa, M., et al. (2022).
+Global burden of mental health problems among children and adolescents during
+COVID-19 pandemic: A systematic umbrella review. medRxiv.
+Jeffs, D., Dorman, D., Brown, S., Files, A., Graves, T., Kirk, E., et al. (2014). Effect of
+virtual reality on adolescent pain during burn wound care. Journal of Burn Care &
+Research, 35(5), 395–408.
+Kahlon, S., Lindner, P., & Nordgreen, T. (2019). Virtual reality exposure therapy for
+adolescents with fear of public speaking: a non-randomized feasibility and pilot
+study. Child and Adolescent Psychiatry and Mental Health, 13(1), 1–10.
+Kitson, A., Antle, A. N., & Slovak, P. (2023). Co-designing a virtual reality intervention
+for supporting cognitive reappraisal skills development with youth. In Proceedings
+of the 22nd annual ACM interaction design and children conference (pp. 14–26).
+Lau, H. M., Smit, J. H., Fleming, T. M., & Riper, H. (2017). Serious games for
+mental health: are they accessible, feasible, and effective? A systematic review
+and meta-analysis. Frontiers in Psychiatry, 7, 209.
+Leadbeater, B. J., & Way, N. (1996). Urban girls: Resisting stereotypes, creating identities.
+NYU Press.
+Leonard, N. R., Gwadz, M. V., Ritchie, A., Linick, J. L., Cleland, C. M., Elliott, L., et
+al. (2015). A multi-method exploratory study of stress, coping, and substance use
+among high school youth in private schools. Frontiers in Psychology, 6, 1028.
+Macdonald, N. (2001). Constructive destruction: Graffiti as a tool for making masculin-
+ity. In The graffiti subculture: youth, masculinity and identity in London and New York
+(pp. 94–150). Springer.
+Maloney, D., Freeman, G., & Robb, A. (2021a). Social virtual reality: ethical considera-
+tions and future directions for an emerging research space. In 2021 IEEE conference
+on virtual reality and 3D user interfaces abstracts and workshops (pp. 271–277). IEEE.
+Maloney, D., Freeman, G., & Robb, A. (2021b). Stay connected in an immersive world:
+Why teenagers engage in social virtual reality. In Interaction design and children (pp.
+69–79).
+Muravevskaia, E., & Gardner-McCune, C. (2023). Designing a virtual reality empathy
+game framework to create empathic experiences for children. International Journal
+of Child-Computer Interaction, 35, Article 100561.
+O’reilly, M. (2020). Social media and adolescent mental health: the good, the bad and
+the ugly. Journal of Mental Health, 29(2), 200–206.
+Piliavin, J. A., & Siegl, E. (2007). Health benefits of volunteering in the wisconsin
+longitudinal study. Journal of Health and Social Behavior, 48(4), 450–464.
+Pine, R., Sutcliffe, K., McCallum, S., & Fleming, T. (2020). Young adolescents’ interest
+in a mental health casual video game. Digital Health, 6, Article 2055207620949391.
+Realpe, A., Elahi, F., Bucci, S., Birchwood, M., Vlaev, I., Taylor, D., et al. (2020).
+Co-designing a virtual world with young people to deliver social cognition therapy
+in early psychosis. Early Intervention in Psychiatry, 14(1), 37–43.
+Schuler, D., & Namioka, A. (1993). Participatory design: Principles and practices. CRC
+Press.
+Society, A. P. (2023). Libraries as mental health hubs. https://www.apa.org/monitor/
+2020/04/libraries-health-hubs . (Accessed on 31 October 2023).
+Spinuzzi, C. (2005). The methodology of participatory design. Technical Communication,
+52(2), 163–174.
+Stringer, H. (2020). Libraries as mental health hubs. Monitor on Psychology, 51(3), 26.
+Thorn, P., Hill, N. T., Lamblin, M., Teh, Z., Battersby-Coulter, R., Rice, S., et al. (2020).
+Developing a suicide prevention social media campaign with young people (The#
+Chatsafe project): co-design approach. JMIR Mental Health, 7(5), Article e17520.
+van Rijn, H., & Stappers, P. J. (2008). Expressions of ownership: motivating users in
+a co-design process. In PDC: vol. 8, (pp. 178–181).
+Wang, X., Zhu, X., & Lin, J. (2022). Application of virtual reality technology in
+adolescent mental health science education. Wireless Communications and Mobile
+Computing, 2022.
+Yip, J. C., Foss, E., Bonsignore, E., Guha, M. L., Norooz, L., Rhodes, E., et al. (2013).
+Children initiating and leading cooperative inquiry sessions. In Proceedings of the
+12th international conference on interaction design and children (pp. 293–296).
+Yip, J., & Lee, K. J. (2018). The design of digital learning activities for libraries through
+participatory design. In Reconceptualizing libraries (pp. 203–216). Routledge.
+Yip, J. C., Lee, K. J., & Lee, J. H. (2020). Design partnerships for participatory
+librarianship: A conceptual model for understanding librarians co designing with
+digital youth. Journal of the Association for Information Science and Technology,
+71(10), 1242–1256.
+International Journal of Child-Computer Interaction 42 (2024) 100693 
+12 
+
+Update
+International Journal of Child-Computer Interaction
+Volume 46, Issue , December 2025, Page 
+ https://doi.org/10.1016/j.ijcci.2025.100784DOI:
+
+Corrigendum to “Designing for Teen Mental Health: An exploration of the 
+co-design of virtual reality in the public library setting” [International 
+Journal of Child-Computer Interaction 42 (2024) 1–12 100693]
+Elin A. Bj¨orling a,*, Kung Jin Lee c, Jin Ha Lee b, Ruican Zhong a, Sean Roth a, Juan Rubio d
+a Human Centered Design and Engineering, University of Washington, Seattle, 98195, WA, United States of America
+b School of Information, University of Washington, Seattle, 98195, WA, United States of America
+c Ewha Womans University, 52, Ewhayeodae-gil, Seodaemun-gu, Soul, 03760, Republic of Korea
+d Seattle Public Library, 1000 Fourth Ave., Seattle, 98104, WA, United States of America
+The authors regret the following errors in the article draft mistakenly 
+published in December of 2024: 
+1. Author Ruican Zhong was mistakenly listed as “Ruican Zhang”.
+2. Author Lee’s affiliation is The Information School, not School of 
+Information at University of Washington.
+3. Ewha Womans University is located in Seoul, South Korea, not 
+Soul.
+4. In the second paragraph of the introduction, “virtual reality” is 
+now lowercase.
+5. In the first paragraph of the background section, the “importance 
+of library locals.” has been changed to “importance of local 
+libraries.”
+6. The title of section 2.3, has been changed from “Virtual reality a 
+tool for co-design” to “Virtual reality as a tool for co-design”.
+7. In section 2.4, the sentence “empower users and make improve-
+ments in people lives”. has been changed to “empower users and 
+make improvements in people’s lives””.
+8. The three instances of “[redacted]” in section 3.1 and one 
+instance in Table 1 have been updated to “VRTality”.
+9. In section 3.2.1, the word “Northwest” has been changed to 
+“Northwestern U.S.”
+10. In section 3.2.1, the word “South” has been changed to “Southern 
+U.S.”
+11. In section 3.2.1, the phrase “the first library site” has been 
+changed to “Site 1”.
+12. In section 3.2.1, the phrase “sites 2 & 3” has been capitalized to 
+“Sites 2 & 3”.
+13. In section 3.2.1, [redacted reference] has been replaced with Lee, 
+Bj¨orling, McLean, Moreno, & Lee (2024).
+14. In section 3.2.1, the sentences “Due to a range of pandemic reg-
+ulations at program sites, site 1 was fully online, site 2 was fully 
+in-person, and site 3 was a hybrid of online and in-person 
+attendance. See Tabl e1 below for all site details.” have been 
+updated to “Due to a range of pandemic regulations at program 
+sites, the co-design program at Site 1 was conducted online, Site 2 
+was fully in-person, and Site 3 was a hybrid of online and in- 
+person attendance. See Table 1 above for all site details.”
+15. In section 3.2.3, the term “Occulus” has been changed to 
+“Oculus”.
+16. In section 3.2.3, the sentences “The design process included 
+several design iterations; each of these iterations entailed the 
+interns building out the teens designs, and then teens were able to 
+experience a demo of the build. Teens then offered feedback for 
+the interns made requested iterations to the VR experience.” has 
+been updated to “The design process included several design it-
+erations; each of these iterations entailed the interns building out 
+the teens’ designs, after which the teens were able to experience a 
+demo of the build. Teens then offered feedback for the interns 
+who made requested iterations to the VR experience.”
+17. In Tabel 2, the Phases have been updated as follows: “Familiarity” 
+updated to “Familiarized”; “Initial Coding” updated to “Initial 
+Codes”; “Create Themes” updated to “Created Themes”; “Review 
+Themes” updated to “Reviewed Themes”; “Define Themes” 
+updated to “Defined Themes”.
+18. In Table 2, “Returned to the raw data to gather more excerpts that 
+related to initial themes” has been updated to “Returned to the 
+raw data and gathered more excerpts that related to initial 
+themes”.
+DOI of original article: https://doi.org/10.1016/j.ijcci.2024.100693.
+This article is part of a special issue entitled: FabLearn Europe/MakeEd’22 published in International Journal of Child-Computer Interaction.
+* Corresponding author.
+E-mail address: bjorling@uw.edu (E.A. Bj¨orling). 
+Contents lists available at ScienceDirect
+International Journal of Child-Computer Interaction
+journal homepage: www.elsevier.com/locate/ijcci
+https://doi.org/10.1016/j.ijcci.2025.100784
+International Journal of Child-Computer Interaction 46 (2025) 100784 
+Available online 30 September 2025 
+2212-8689/© 2025 Published by Elsevier B.V. 
+
+19. In Table 2, “As a team, discussed and organize new excerpts, 
+codes” has been updated to “As a team, discussed and organized 
+new excerpts, codes”.
+20. At the end of section 3.2.3, “site 1” has been capitalized to “Site 
+1”.
+21. In section 3.3, “83 h” is updated to “83 hours”, a close parenthesis 
+has been added after “margin notes,” and a space has been added 
+between “2” and “for” to “See Table 2for”.
+22. In section 4, both instances of “site 1” have been capitalized to 
+“Site 1”.
+23. In section 4.1, a space has been added before the parenthetical 
+and the text is no longer bolded. A comma has been added after 
+“e.g.,”: “Take a break from the ‘mess’ they are dealing with right 
+now’’ (e.g., homework; social media etc.).
+24. In section 4.1, “worry less” has been italicized.
+25. In Table 3, “[redacted]” has been updated to “VRTality”.
+26. In section 4.2, “site 1” has been capitalized to “Site 1”.
+27. In the second paragraph of section 4.2, a comma has been added 
+after “dig holes,” and a close parenthesis has been added after 
+“plant”.
+28. In the second paragraph of section 4.2, “objects being destroyed, 
+planting seeds in a garden” has been updated to “objects being 
+destroyed or planting seeds in a garden”.
+29. In the “Freeing the Imagination” paragraph of section 4.2, 
+“imagination” has been made lowercase.
+30. In the “Freeing the Imagination” paragraph of section 4.2, the 
+phrase “create a completely new environment, object or inter-
+action from reality.” has been updated to “create a completely 
+new environment, object or interaction entirely different from 
+reality.”
+31. In the “Freeing the Imagination” paragraph of section 4.2, the 
+square brackets around “Site 2, Session 12” have been changed to 
+parentheses.
+32. In the “Technical challenges” paragraph of section 4.2, “the use of 
+VR” has been changed to “the use of VR in general”.
+33. In the “Technical challenges” paragraph of section 4.2, the sen-
+tence “When asked how easy it was to understand the user 
+interface within the software, the mechanics and the overall set 
+up for different applications. Teens found it straightforward and 
+easy to navigate, ‘‘the mechanic seemed fairly self-explanatory’’.” 
+was updated to “Regarding the user interface within the software, 
+the mechanics, and the overall set up for different applications, 
+teens found it straightforward and easy to navigate ("The me-
+chanics seemed fairly self-explanatory").”
+34. In the “Technical challenges” paragraph of section 4.2, “We also 
+experienced” has been changed to “Program managers also 
+experienced”.
+35. In the “Technical challenges” paragraph of section 4.2, “Facebook 
+company” has been changed to “Facebook company, now Meta”.
+36. In section 4.3, the sentence “During a brainstorming session teens 
+expressed ideas for how to support teen mental health, teens ar-
+ticulated several ideas.” has been updated to “During a brain-
+storming session, teens expressed several ideas for how to support 
+teen mental health.”
+37. At the end of section 4.3, the bold italicized text “Help adults 
+understand” has been made lowercase: “help adults understand”. 
+The bold and italics are retained.
+38. In section 4.4, the quote “animals that you would not be able 
+usually interact with. Has been updated to “animals that you 
+would not usually interact with.” (italics are retained).
+39. At the end of section 4.4, “[Site 1, Design Session 4]” has been 
+updated to read ““(Site 1, Session 12)”.
+40. The heading for section 4.5 has been updated to “Final teen 
+designs”.
+41. In section 4.5.1, “The teens designs” has been updated to “The 
+designs”, and “site 1” has been capitalized.
+42. The block quote in section 4.5.2 has been corrected from “You 
+don’t have the responsibilities of a teen student of an office 
+worker or what have you” to “You don’t have the responsibilities 
+of a teen student, an office worker, or what have you” and “its” 
+has been corrected to “it’s”.
+43. In the paragraph that begins “In this program,” in section 4.6 the 
+following change has been made: “the actual implementation of 
+these” to “the actual implementation of these ideas”.
+44. In the paragraph that begins “In this program,” in section 4.6 the 
+following change has been made: “interns held the power to 
+realize the ideas in the VR environment or make changes. This 
+role of the intern” to “interns held the power to realize the ideas 
+in the VR environment or make changes, this role of the intern”.
+45. In the paragraph that begins “In this program,” in section 4.6 the 
+following change has been made: “note, Not feeling like our ideas 
+are being expressed., Site 2, (Session 3).Teens” to note, Not 
+feeling like our ideas are expressed (Site 2, Session 3). Teens” All 
+italics are retained.
+46. At the end of section 4.6, the square brackets around “Site 1, 
+Session 13” have been changed to parentheses.
+47. In section 6.1, a period has been added after “(Bj¨orling et al., 
+2019).” The following sentence begins, “VR nature …”.
+48. In section 6.2, “negative feels” has been changed to “negative 
+feelings.”
+49. In section 6.2, a period has been added after “(Ferraro, 2023).”
+50. In the last sentence of section 6.2, “and” has been changed to 
+“or”.
+51. In the last sentence of section 6.3, “feels” has been changed to 
+“feel”.
+52. In section 6.4, “get thrown out” has been changed to “are some-
+times set aside”.
+53. In section 6.4, the sentence “This is especially true for partici-
+pants who are new to the co-design process and also to help 
+ensure positive collaborative design experience there are” has 
+been changed to “This is especially true for participants who are 
+new to the co-design process. Also, to help ensure a positive 
+collaborative design experience, it is important to note that there 
+are”.
+54. In the last sentence of section 6.4, “and yet has” has been changed 
+to “and yet VR has”.
+55. In the conclusion section “Selection and participation of chil-
+dren,” the sentence “Teens ranged in age from 14 to 18 and in 
+grades from 9 to 12” has been changed to “Teens ranged in age 
+from 14 to 18 and were in grades 9–12”.
+The authors would like to apologise for any inconvenience caused.
+E.A. Bj¨orling et al.                                                                                                                                                                                                                              International Journal of Child-Computer Interaction 46 (2025) 100784 
+2 

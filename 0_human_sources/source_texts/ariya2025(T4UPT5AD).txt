@@ -1,0 +1,1138 @@
+Designing and engaging students in
+library tours using mixed reality: a
+study on library anxiety, knowledge
+acquisition, and student engagement
+Pakinee Ariya
+College of Art, Media and Technology, Chiang Mai University,
+Chiang Mai, Thailand
+Songpon Khanchai
+Faculty of Public Health, Chiang Mai University, Chiang Mai, Thailand
+Kannikar Intawong
+Department of Library and Information Science, Faculty of Humanities,
+Chiang Mai University, Chiang Mai, Thailand, and
+Kitti Puritat
+Faculty of Public Health, Chiang Mai University, Chiang Mai, Thailand
+Abstract
+Purpose – The purpose of this study is to explore the effectiveness of mixed reality (MR) technology in
+enhancing library tours for ﬁrst-year students at a university academic library. It speci ﬁcally aims to
+investigate whether MR tours can reduce library anxiety, improve knowledge acquisition and increase
+motivation when compared to traditional library tours.
+Design/methodology/approach – This study uses a quasi-experimental research design, comparing two
+groups of ﬁrst-year students (n = 96). One group (n = 48) experiences a MR library tour using the HoloLens 2
+device, while the other group ( n = 48) participates in a traditional library tour led by library staff. The
+participants’ library anxiety, knowledge acquisition and motivation are measured using relevant questionnaires
+before and after the tours.
+Findings – The ﬁndings indicate that while both MR and traditional tours are effective in imparting
+knowledge, there is no statistically signi ﬁcant difference in overall knowledge acquisition. However, the MR
+tour signiﬁcantly enhances students’ perceived competence, interest and effort, providing higher engagement
+and motivation. Traditional tours, on the other hand, are more effective in reducing library anxiety, particularly
+in relation to interactions with librarians.
+Originality/value – This study highlights the potential of MR technology to enhance library tours by
+balancing immersive experiences with ease of use. MR bridges the gap between virtual reality ’s immersion
+and the accessibility, lower cost of content development and simplicity of application usage. It aligns with
+trends in academic libraries by offering high engagement without common health issues like motion sickness.
+However, while MR applications can be developed at a relatively lower cost, the high cost of MR equipment
+This research was partially supported by Chiang Mai University.
+Disclosure statement: No potential conﬂict of interest was reported by the author(s).
+Data availability: The data presented in this study are available on request from the corresponding
+author. The data are not publicly available due to privacy and ethical reasons.
+Digital Library
+Perspectives
+269
+Received 5 November 2024
+R e v i s e d1 1F e b r u a r y2 0 2 5
+Accepted 19 February 2025
+Digital Library Perspectives
+V ol. 41 No. 2, 2025
+pp. 269-292
+© Emerald Publishing Limited
+2059-5816
+DOI 10.1108/DLP-11-2024-0174
+The current issue and full text archive of this journal is available on Emerald Insight at:
+https://www.emerald.com/insight/2059-5816.htm
+
+remains a limitation for institutions. Despite this, MR presents a promising solution for improving student
+engagement and learning, with the potential to become more accessible as hardware costs decrease.
+Keywords Knowledge acquisition, Academic libraries, Student engagement, Mixed reality,
+Library anxiety, Library tours, XR technology
+Paper type Research paper
+Introduction
+In recent years, the rapid advancement of technology has led to growing interest in the utilization of
+virtual reality (VR), augmented reality (AR) and mixed reality (MR) within educational settings.
+VR technology typically uses a headset to eliminate real-world visual stimuli, immersing the user
+in a fully virtual environment. While VR technology immerses users in a virtual world, AR enables
+them to view and interact with their physical surroundings while simultaneously integrating
+and superimposing digital information onto the real-world environment (Su et al., 2023). MR
+merges aspects of both VR and AR, resulting in an interactive and immersive experience that
+integrates digital and physical environments. Unlike AR, MR generates a spatially aware setting
+that enables users to engage with virtual objects within a three-dimensional space using devices
+such as Microsoft’s HoloLens 2 ( Maas and Hughes, 2020). Transitioning to its applications in
+education, MR in education can provide multiple learningopportunities tailored to individual,
+group and contextual requirements (Liu et al., 2017; Maas and Hughes, 2020). Additionally, it
+emphasizes sensory, tactile and immersive learning experiences, while also delivering the
+necessary knowledge and desired educational outcomes (Liu et al., 2017; Smith, 2018).
+The university library plays a crucial role in facilitating instruction, education and research
+by providing access to its collections, particularly for new students. Library orientation
+programs, designed by librarians or educational institutions, aim to acquaint users with the
+library’s extensive range of resources and services, ultimately enhancing their ability to use
+them effectively. A lack of orientation may lead to challenges in navigating the library and
+accessing its resources ( Agyeiku, 2022). The orientations also play a vital role in building
+students’ conﬁdence, reducing anxiety and fostering information literacy skills. According to
+Goldman et al. (2016), ﬁrst-year students who participate in orientation programs designed to
+introduce them to the library’s resources and services are more inclined to seek research support
+for their essays, tasks, projects and presentations. Additionally, Maduako et al. (2013a)
+indicated that academic library orientation ensures students with the intellectual capabilities and
+skills to access, retrieve and use information, thereby creating a foundation for learning.
+Moreover, the beneﬁts of library orientation extend beyond students’ academic years, providing
+a lifelong impact by enabling users to develop essential library skills for identifying, accessing,
+retrieving and using library materials. Despite the beneﬁts of library orientation, when students
+enter the library for learning or orientation, several factors contribute to their anxiety levels
+(Bowers, 2010). These factors include technological challenges in accessing the library ’s
+resources, interactions with library staff members and feeling overwhelmed by the amount of
+information available. To illustrate,Jiao and Onwuegbuzie (1998) introduced the term library
+anxiety to characterize the apprehension experienced by students who lack a functional
+understanding of how to use the library. They identiﬁed ﬁve main components of this anxiety:
+barriers related to staff, affective barriers, comfort within the library, knowledge of the library
+and mechanical barriers. Each component re ﬂects the student ’s perception of the library
+environment. In cases where students feel neglected by library staff or perceive themselves as
+incompetent in using library resources effectively, their anxiety levels increase. Conversely, a
+more welcoming library environment reduces this anxiety. The most essential aspect of library
+anxiety is the student’s knowledge of the library; the more knowledgeable students are about the
+DLP
+41,2
+270
+
+library’s layout, resources and services, the more at ease and self-assured they become (Carlile,
+2007). With increased conﬁdence, students are more likely to frequently visit the library and use
+its resources. Regarding the obstacles apart from library anxiety encountered in library
+orientation, ( Maduako, 2013a ; Maduako, 2013b ), identi ﬁed other challenges in library
+orientation, such as insuf ﬁcient library staff for instruction, limited time frames, inadequate
+provisions for user education, lack of student interest and resource constraints.
+To address these challenges, MR presents a potential solution by creating a more immersive
+and interactive experience. By using MR, libraries can create supportive and engaging
+environments that help reduce anxiety and enhance the learning experience, thereby improving
+students’ ability to acquire and retain knowledge during orientations. Therefore, the objectives
+of this study are to investigate the effectiveness of MR in reducing library anxiety and to
+evaluate its impact on students’ knowledge acquisition and motivation compared to traditional
+library orientation methods. This research seeks to answer three key research questions:
+RQ1. Can the MR library tour reduce library anxiety amongﬁrst-year students compared
+to the traditional library tour?
+RQ2. How does the use of a MR application compare to traditional library tours in terms of
+improving students’ knowledge acquisition about the library’s resources and services?
+RQ3. Can the MR application enhance motivation including perceived competence,
+interest and effort more effectively than traditional library tours?
+These research questions aim to contribute signi ﬁcantly to academic understanding by
+advancing knowledge of MR applications in educational settings and providing insights into
+innovative methods for library tours. Practically, the ﬁndings could lead to improvements in
+library services and support for students, thereby enhancing the overall student experience
+and contributing to their academic success.
+Literature review
+Library tours and anxiety
+Research shows a strong positive correlation between library utilization andacademic success.
+LeMaistre et al. (2018) found that students who actively use library resources tend to have
+higher GPAs, longer retention rates and greater academic engagement. However, library anxiety
+remains a signi ﬁcant challenge, negatively impacting students ’ academic performance by
+leading to procrastination and lower-quality work (McPherson, 2015). Originally introduced by
+Mellon (1986), library anxiety refers to students feeling intimidated by the library ’s size,
+uncertain about locating resources and unsure how to begin using them. Many students also
+believe they are alone in their struggles, reinforcing their discomfort. This anxiety discourages
+library use and hinders learning, making it crucial to explore effective interventions.
+Studies indicate that orientation programs help reduce library anxiety and improve
+student con ﬁdence in navigating resources ( Muszkiewicz, 2017 ; Parks, 2019 ). Emerging
+technologies like augmented and VR have also shown potential. Sample (2020) found that
+virtual library tours enhanced familiarity with library layouts and resources, reducing
+anxiety. However, the study lacked statistical analysis and had a small sample size.
+Kannegiser (2021a) demonstrated that AR interventions improved students ’ perceptions of
+library staff, lowering staff-related anxiety. However, its AR applications were limited to
+basic video overlays rather than fully immersive experiences. Meanwhile, Sureephong et al.
+(2024) found that a Metaverse-based intervention was less effective than traditional library
+programs in reducing anxiety, particularly in fostering student –librarian interactions. These
+Digital Library
+Perspectives
+271
+
+ﬁndings highlight the complexity of addressing library anxiety and the need for further
+research into innovative, evidence-based interventions to better support students.
+Library tour and knowledge acquisition
+A library tour is an instructional strategy designed to enhance students’ knowledge acquisition by
+familiarizing them with a university library ’s structure, resources and services, while also
+demonstrating the role and support of librarians (Luetkenhaus, 2019). Library orientation further
+involves instructing, informing and guiding users to effectively use library resources (Manuwaet al.,
+2018). These orientations aim to introduce students—especiallyﬁrst-year students—to information
+literacy, alleviate library anxiety and integrate them into university library systems (Muszkiewicz,
+2017; Omeluzoret al., 2018). V arious approaches are used, including guided tours, handouts,
+interactive presentations and online scavenger hunts (Onwuchekwa, 2017; Goldmanet al., 2016).
+Studies highlight the positive impact of library orientations on student outcomes.David-West
+(2020)found that orientations at the University of Port Harcourt, Nigeria, signiﬁcantly improved
+students’ utilization of library resources, fostering a stronger reading culture and better information
+access. Similarly,Adeolu (2022)identiﬁed a positive correlation between user education and the
+effective use of library services among engineering undergraduates. Research also indicates that
+library orientations enhance knowledge acquisition.Baca (2014) found that library orientation
+sessions at John Brown University improved students’ conﬁdence and ability to use library resources
+effectively. Similarly,Koelling and Townsend (2 019) reported high satisfaction rates for
+individualized information literacy training at the University of Mexico. However, challenges persist,
+such as low attendance rates, lack of awareness and difﬁculties in engaging students (Aharonyet al.,
+2020; Zhang et al., 2015). Exploring technological solutions,Sureephonget al. (2024)examined
+Metaverse-based library orientation but found no signiﬁcant difference in knowledge acquisition
+compared to traditional methods, suggesting that both approaches are equally effective.
+Library tours and motivation
+Motivation plays a crucial role in how students engage with library tours, particularly
+inﬂuencing their perceived competence, interest and effort. Perceived competence refers to
+students’ conﬁdence in navigating the library, interest reﬂects their engagement and enthusiasm
+and effort represents their level of active participation. Research suggests that interactive and
+engaging library orientations enhance these factors, leading to greater participation and resource
+utilization (Aharony et al. ,2 0 2 0). Traditional library tours often rely on passive learning
+approaches, while interactive elements such as gamiﬁcation and digital enhancements improve
+motivation and engagement (Reed and Miller, 2020). self-determination theory explains how
+these approaches foster autonomy, competence and relatedness (Deci and Ryan, 2000), leading
+to higher perceived competence and sustained interest. Tours that allow self-paced exploration
+enhance autonomy, interactive guidance builds competence and social engagement through
+librarians or digital tools strengthens relatedness.
+Innovative approaches, such as gamiﬁcation and immersive technologies, further enhance
+perceived competence, interest and effort. LeMire et al. (2018) demonstrated that AR tours
+increase engagement by providing real-time interactive content, while Reed and Miller
+(2020) found that game-based challenges and rewards signi ﬁcantly boost competence and
+effort. Similarly, Sureephong et al. (2024) reported that VR-based library orientations
+improve engagement, particularly for students who prefer self-directed digital learning.
+However, while immersive technologies increase initial motivation, long-term effects remain
+uncertain. As library tours evolve, integrating student-centered, interactive experiences can
+further enhance motivation and sustained engagement, ensuring students feel con ﬁdent and
+actively participate in academic library use.
+DLP
+41,2
+272
+
+XR technology in libraries
+Extended Reality (XR), encompassing MR, VR and AR, has transformed educational
+experiences by integrating digital and physical environments. Milgram and Kishino (1994)
+ﬁrst introduced MR as an interactive medium that blends real and virtual objects along a
+reality-virtuality continuum. In education, XR-based learning environments offer signiﬁcant
+advantages, including self-directed, experiential and sensory learning, making complex
+subjects more accessible ( Cowling and Birt, 2020 ; Mann et al., 2018; Davies, 2021; Videla
+et al., 2021). Studies have demonstrated its potential across disciplines—Aguayo and Eames
+(2023) found that MR signi ﬁcantly improved ecological literacy in marine conservation,
+while Malik et al. (2023) and Guha et al. (2023) showed that MR-based instruction in
+medical education enhanced technical skills, student engagement and comprehension.
+Despite these successes, MR adoption in academic libraries remains underexplored, with
+Gračanin et al. (2017) being one of the few studies investigating MR applications in library
+services. Their “mixed library ” system improved user interactions through context-aware
+services, reducing the need for physical signs and direct staff assistance. However,
+technological challenges, such as depth perception issues, tracking inaccuracies and
+occlusion, remain signiﬁcant obstacles.
+Beyond MR, other XR technologies have been explored for academic library tours and
+orientation programs. Burke et al. (2013) implemented a mobile scavenger hunt to enhance
+student engagement, while LeMire et al. (2018) used AR-based applications to provide
+contextual information overlays during physical library tours. Similarly, Reed and Miller
+(2020) integrated gami ﬁcation into library orientation with the LibGO application,
+increasing user engagement. In the realm of VR-based solutions, Lin et al. (2021) developed
+EduV enture, which allowed students to explore libraries remotely using VR 360° tours,
+while Sureephong et al. (2024) introduced VR-LIBO, a fully immersive 3D library
+environment designed to support remote learners, particularly during the COVID-19
+pandemic. While these innovations offer high engagement and interactive learning
+experiences, VR implementation is constrained by equipment costs, motion sickness
+concerns and the complexity of development. Table 1 provides a summary of studies that
+have explored different technological approaches to enhance library tours.
+With the emergence of Metaverse-based platforms, libraries are exploring new ways to
+extend digital services beyond physical spaces. Metaverse-infused academic libraries have
+been shown to enhance accessibility, support AI-driven research assistance and incorporate
+gamiﬁcation for user engagement ( Amzat and Adewojo, 2023 ; Kim et al. , 2024 ; Spyrou
+et al., 2025). However, challenges remain, including technology adoption barriers, usability
+concerns and the need for librarian training (Subaveerapandiyan and Sinha, 2024). Given the
+increasing integration of XR in library settings, further research is necessary to evaluate its
+long-term impact on student engagement, knowledge acquisition and library anxiety
+reduction (Clark, 2019; Fujiuchi and Riggie, 2019). While Kastner (2023) highlights the role
+of immersive technologies in rede ﬁning library learning spaces, empirical studies on MR ’s
+effectiveness in library orientations remain limited. To address these gaps, this study
+examines how MR technology can reduce library anxiety and enhance knowledge
+acquisition, contributing to the broader discourse on immersive technologies in academic
+libraries.
+Research methodology
+This study uses a quasi-experimental research design (Gopalan et al., 2020; Tongpaenget al.,
+2024) to conduct a comprehensive comparison of experiences perceived by students in the
+MR group and the Traditional Library Tour group within the main university library. This
+Digital Library
+Perspectives
+273
+
+Table 1. Summary of using technology to enhance library tours
+Study Name
+Type of
+approaches Library tour type Description of approach
+Burke et al.
+(2013)
+Mobile
+scavenger hunt
+Mobile
+application
+Physical tour Utilizes a mobile
+application to provide
+questions that lead users
+to ﬁnd answers in the
+physical library,
+enhancing user
+engagement during
+exploration
+LeMire et al.
+(2018)
+Libr-AR-y tours Augmented
+reality mobile
+application
+Physical tour Uses augmented reality
+for a physical tour,
+providing contextual
+information overlaid on
+the physical environment
+Reed and Miller
+(2020)
+LibGO Mobile
+application with
+gamiﬁcation
+concept
+Physical tour Combines mobile
+application technology
+with gamiﬁcation to create
+a more engaging physical
+tour experience with game
+mechanic design
+Lin et al. (2021) EduV enture Virtual Reality
+Wearable VR
+360°
+Online tour Uses wearable VR 360°
+technology for an online
+tour, offering an
+immersive virtual
+experience of the library
+from a distance
+Leenaraj et al.
+(2023)
+CMU journey Augmented
+reality mobile
+application with
+gamiﬁcation
+concept
+Physical tour Leverages augmented
+reality and gamiﬁcation
+for a physical tour,
+enhancing interaction and
+learning and focusing on
+improving intrinsic
+motivation
+Sureephong et al.
+(2024)
+VR-LIBO Immersive
+virtual reality
+Online tour Provides an immersive
+virtual reality experience
+for online tours, fully
+engaging and interactive
+users in an immersive 3D
+virtual environment
+Kasneci et al.
+(2023)
+Gamiﬁed
+metaverse
+platform
+Immersive
+virtual reality
+with gamiﬁcation
+concept
+Online tour Combines immersive
+virtual reality with
+gamiﬁcation for online
+tours, offering a
+comprehensive and
+interactive library
+exploration experience
+with various game
+elements
+Source(s): Table by authors
+DLP
+41,2
+274
+
+design allows for the examination of the effects of the two different tour methods on student
+outcomes. The study involves a comparison between two groups. The ﬁrst group, designated
+as the MR Group, interacts with the virtual tour orientation through the application of a MR
+experience using the HoloLens 2 device. This experience provides informational content and
+immersive visuals, enabling a self-guided virtual tour of the main university library. The
+second group, termed the Traditional Group, engages with staff and librarians who lead the
+students on a guided tour of the main university library, providing information and
+knowledge about library services and resources as well as allowing students to use the library
+services and resources. This study was approved by the Chiang Mai University Research
+Ethics Committee (CMUREC No. 67/135).
+Participants
+The sample for this study consists of ﬁrst-year students who have never used the university
+library before, ensuring that both groups had no prior experience or familiarity with the
+library. Participants were recruited through announcements on social media platforms,
+primarily Facebook, with an offer of ﬁnancial compensation of 50 baht (approximately US
+$2) for their participation. A total of 115 students expressed interest in participating. To
+ensure an equal distribution of age and gender between the two groups, 96 students were
+randomly selected. The participants were then divided into two groups, each consisting of 48
+students. The MR Group included 48 participants who experienced the library tour through a
+MR application using the HoloLens 2 device. The Traditional Group also comprised 48
+participants who experienced the library tour led by library staff. The demographics of the
+participants are shown inTable 2.
+Instrument
+Application of mixed reality for library guide tour
+Development of mix reality in Chiang Mai University library. This study aims to design and
+develop a MR application for Chiang Mai University (CMU) Library to enhance the library
+tour experience, reduce library anxiety and improve student engagement. By integrating
+interactive and visually engaging features, the application allows users to explore the
+library’s layout, resources and services, making the learning process more memorable and
+effective compared to traditional methods. As an extension of the XR library orientation
+project, the implementation of MR-based library guide tours creates a low-pressure,
+immersive environment, helping students familiarize themselves with library services and
+reduce anxiety associated with library use. Additionally, this approach enhances student
+engagement at CMU Library by incorporating immersive MR technologies, enabling
+Table 2. Demographic of participants
+Categories Data
+Sample size(N) 96
+Mean age (S.D.) 20.12 (0.84)
+Male (%) 48 (50.00%)
+Female (%) 48 (50.00%)
+Has experience using mixed reality (%) 2 (2.08%)
+No experience using mixed reality (%) 94 (97.91%)
+Has experience in library guide tours (%) 0 (0.00%)
+Source(s): Table by authors
+Digital Library
+Perspectives
+275
+
+students to interact with the library environment through AR overlays, interactive displays
+and virtual non-playable characters (NPCs). These features create a dynamic and informative
+experience, fostering con ﬁdence in navigating library spaces, seeking assistance and using
+available resources.
+To develop the MR library guide tour application, we used the Unity game engine
+(version 2022.1.8) in conjunction with the MR Toolkit for Microsoft HoloLens 2. This
+project was a collaborative effort between librarians from CMU Library, researchers from
+the Department of Library and Information Science, the College of Art, Media and
+Technology and the Game in Information System and Digital Cultural Heritage Lab at CMU.
+The application was designed to provide detailed information and interactive visuals to help
+students navigate and understand the library ’s resources and services. Key features include
+AR overlays, which present digital information about speci ﬁc sections, available resources
+and library services, offering an interactive and intuitive user experience.
+Digital mapping for interactive library tour design. To enhance the library tour
+experience with MR in the university library, we used the blueprint from the main university
+library, as shown in Figures 1 and 2, to plan and design the interactive points for resources
+and services within the library. The mapping system aims to engage students, helping them
+Figure 1. Interactive location map points on theﬁrst ﬂoor for library services and resources
+Figure 2. Interactive location map points on the secondﬂoor for library services and resources
+DLP
+41,2
+276
+
+become familiar with and effectively learn about the library’s resources and services through
+an AR overlay of the library environment. A key technical aspect involves using the spatial
+mapping system Hammady et al. (2020) and Hübner et al. (2020) provided by the MR device
+HoloLens 2, which is essential for seamlessly blending digital information with the physical
+world. This technology enables the device to interact with and understand the physical
+surroundings of the students. The interactive mapping design includes a map with various
+strategically placed interactive points throughout Chiang Mai University Library. It features
+two types of location points for interaction, each designed to enhance the overall student
+experience.
+Interactive location points for library services. Visualized on the map as green symbols,
+these interactive points are strategically placed throughout the library to engage students in
+learning about the various services offered. At these locations, the MR headset overlays
+digital information, providing detailed descriptions of each service, its bene ﬁts and step-by-
+step instructions on how to use it. For example, when approaching an interactive point near
+the reference desk, the headset might display information on the list of services provided by
+library staff and librarians. These interactive points are designed to be highly informative and
+user-friendly, enhancing the overall learning experience by offering real-time updates and
+comprehensive guidance on library services.
+Interactive location points for library resources. Visualized on the map as blue symbols,
+these interactive points are strategically distributed throughout the library to help students
+explore and understand the various resources available. These points are designed to enhance
+the discovery and utilization of library resources, making it easier for students to locate and
+learn about books, journals, databases and other materials. For instance, when a student
+approaches an interactive point in the stacks, the MR headset might display information
+about how to use CMU OP AC for searching books and resources, and how toﬁnd them using
+the Dewey Decimal System. In the reference section, interactive points could offer tutorials
+on using speci ﬁc databases and tips for conducting effective research. By integrating these
+interactive location points, the library aims to facilitate a more intuitive and engaging
+resource discovery process, supporting students’ academic success and research capabilities.
+Library anxiety questionnaire
+The Library Anxiety Questionnaire ( Sureephong et al., 2024) was designed to measure the
+level of anxiety students feel when using the library. It consists of 20 items, each rated on a 5-
+point Likert scale ranging from 1 (strongly disagree) to 5 (strongly agree). The items cover
+various aspects of library use, including comfort with the library layout, con ﬁdence in using
+library resources, perceived helpfulness of library staff and overall anxiety levels. This
+comprehensive approach allows for a detailed assessment of the different dimensions of
+library anxiety.
+Knowledge acquisition questionnaire
+The Knowledge Acquisition Questionnaire was created by librarians and researchers to
+evaluate the effectiveness of the library tour in imparting knowledge about the library ’s
+resources and services, which are bene ﬁcial for supporting research and learning during
+university studies. It includes 30 questions covering areas such as available resources like
+books, journals and digital databases, as well as services offered by the library, such as
+research assistance and interlibrary loans. Additionally, the questionnaire assesses students ’
+understanding of how to use the library’s catalog and other digital systems.
+Digital Library
+Perspectives
+277
+
+Intrinsic motivation inventory questionnaire
+The Intrinsic Motivation Inventory (IMI) Questionnaire ( Leenaraj et al. , 2023 ; Vo set al. ,
+2011) was used to assess the intrinsic motivation of students participating in the library tours.
+This tool evaluates various facets of intrinsic motivation, focusing on key subscales:
+Perceived Competence, which assesses participants’ feelings of capability and effectiveness
+during the activity; Interest/Enjoyment, which measures how much participants enjoy and
+ﬁnd the activity interesting; and Effort/Importance, which gauges the amount of effort
+participants put into the activity and the importance they attribute to it. These subscales
+collectively provide insights into the participants ’ intrinsic motivation and overall
+engagement during the library tours.
+Conceptual model: Mixed reality in library tours
+This conceptual model, illustrated in Figure 3, demonstrates how MR technology inﬂuences
+motivation, engagement, library anxiety reduction and knowledge acquisition in academic
+library tours. The framework consists of three key components: Inputs, Processes and
+Outputs. The Inputs include student characteristics, MR technology and library services,
+which collectively shape how students interact with MR-based library tours. Student
+characteristics, such as digital literacy and familiarity with immersive technology, affect
+engagement levels, while MR technology, including HoloLens 2 and AR overlays, provides
+an interactive and immersive learning experience. Additionally, library services, such as
+orientation materials and virtual NPC guides, further support students by enhancing access to
+structured information and resources.
+The Processes section highlights motivation as the core mechanism driving engagement,
+based on Self-Determination Theory. Key motivational factors perceived competence,
+interest and effort are in ﬂuenced by MR experiences, increasing students ’ conﬁdence in
+using library resources and sustaining engagement. Knowledge acquisition in MR-based
+learning bene ﬁts from an optimized cognitive load, ensuring information is presented
+intuitively to enhance comprehension and retention. Additionally, MR-based learning
+reduces library anxiety by familiarizing students with the library environment in a low-
+Figure 3. Conceptual model of the study
+DLP
+41,2
+278
+
+pressure, self-guided manner, making them more comfortable seeking assistance when
+needed. The Outputs of this model indicate that increased engagement leads to reduced
+library anxiety and improved knowledge acquisition. While MR enhances motivation and
+engagement, its impact on knowledge acquisition remains comparable to traditional tours.
+This framework illustrates how MR-based library tours can be effectively integrated into
+academic libraries, leveraging digital innovation to create a more engaging and accessible
+Research procedures
+The research procedures for this study were carefully designed to compare the effectiveness
+of MR and traditional library tours on ﬁrst-year students ’ experiences at Chiang Mai
+University Library. The study was structured into three main processes: recruitment,
+experimentation and post-assessment with data analysis. Initially, ﬁrst-year students with no
+prior library experience were recruited and randomly assigned to either the MR Group or the
+Traditional Library Tour Group. An overview of the research procedures is shown in
+Figure 4.
+Recruitment process. The recruitment process began by inviting 115 ﬁrst-year students
+from across CMU to participate in the study during the 2023 academic year. The total
+population of ﬁrst-year students at CMU in 2023 was approximately 7,500. Participants were
+selected based on their lack of prior experience with the university library to ensure unbiased
+results. From the initial pool, 19 students were excluded, leaving 96 students, who were then
+Figure 4. An overview of the research procedures
+Digital Library
+Perspectives
+279
+
+randomly assigned to one of two groups: the MR Group or the Traditional Library Tour
+Group, each consisting of 48 participants. This random assignment was essential to ensure a
+balanced distribution of gender and comparable groups for the study.
+Experiment process. In the experiment process, participants in both groups ﬁrst provided
+their consent by signing consent forms, ensuring they understood the study ’s purpose,
+procedures and their rights. They were also briefed on the research objectives, taking
+approximately 10 min to complete the form and brieﬁng. The MR Group then participated in
+ﬁeld tests using the MR application with the HoloLens 2 device, which offered an immersive
+virtual tour with detailed information and interactive visuals, lasting approximately 30 min.
+Before the experiments for this group, the researchers set up the MR device and provided
+brief instructions by the librarian on the goal of using the device to visit all location points set
+on the map.
+Meanwhile, the Traditional Library Tour Group experienced a conventional library tour
+led by library staff and librarians. This tour involved direct interaction with the staff, who
+provided information and answered questions about the library ’s layout, services and
+resources. Each traditional tour group consisted of 5 –10 participants, led by a librarian who
+could answer questions in real time as well as guide participants in learning about and using
+the library services and resources the experiment process shown in Plate 1. Each tour round
+also lasted approximately 30 min.
+Post assessment and data analysis process. The post-assessment and data analysis
+process involved conducting a post-assessment to measure and compare library anxiety,
+knowledge acquisition and motivation among participants in both groups, evaluating the
+impact of the respective tour methods. The collected quantitative data from both groups were
+analyzed and compared using the SPSS statistical program to identify trends, relationships
+and signiﬁcant differences between the MR Group and the Traditional Library Tour Group.
+Data collection and analysis
+This study used a quasi-experimental research design and was conducted at Chiang Mai
+University Library during the 2023 academic year. The experiment involved 96 ﬁrst-year
+students, randomly assigned to either the MR Group ( n = 48) as the experimental group,
+which experienced the library tour using the HoloLens 2 device, or the Traditional Library
+Plate 1. Experiment process of mixed reality group (left) and traditional library tour group (right)
+DLP
+41,2
+280
+
+Tour Group (n = 48) as the control group, which received a guided tour led by library staff.
+Data were collected using three validated questionnaires: the Library Anxiety Questionnaire,
+which measured pre- and post-tour anxiety levels; the Knowledge Acquisition
+Questionnaire, which assessed students’ understanding of library resources and services; and
+the IMI Questionnaire, which evaluated perceived competence, interest and effort during the
+tour.
+The collected data were analyzed using IBM SPSS Statistics 27. The Shapiro –Wilk test
+was performed to assess data normality. Paired-sample t-tests were conducted to compare
+pre- and post-tour scores for library anxiety, knowledge acquisition and motivation, with
+separate analyses for the IMI subscales (perceived competence, interest and effort).
+Statistical signiﬁcance was set at p < 0.05, and Cohen ’s d was calculated to measure the
+effect size of the differences observed between groups.
+Results
+Design outcomes of mixed reality in the library
+MR technology in the library serves multiple design functions, enhancing user experience
+and facilitating access to information. By blending physical and digital environments, MR
+introduces interactive and immersive features that transform how users engage with library
+resources and services. The primary design functions of MR in the library include:
+Interactive learning and resource discovery. This design function focuses on facilitating
+interactive learning and resource discovery by overlaying digital information in the form of
+slide presentations and 3D models with interactive guides on how to use library services and
+resources. MR technology enhances this process by superimposing digital information onto
+physical objects. For example, when a user approaches a computer to search for books on
+CMU OPAC, the MR headset can display step-by-step instructions on how to use the system.
+This interactive approach makes it easier for users to discover and explore library resources
+and services, thereby enhancing their learning experience during the library tour orientation,
+as shown in Figure 5.
+Virtual librarian assistance. As the objective of the project was to reduce library anxiety
+and help users become familiar with staff and librarians, this function provides simulated
+virtual assistance and support through virtual librarians or avatars that offer help and
+guidance. Users can interact with these virtual assistants to obtain information and answers
+about library services and resources, as shown in Figure 6 . This function enhances user
+engagement and ensures that support is readily available without the need for physical staff
+presence.
+Figure 5. Providing interactive learning services and resources in the library
+Digital Library
+Perspectives
+281
+
+Promote event and Real-Time information. This design function synchronizes real-time
+information with the library ’s website to promote events, new training sessions and
+services. It provides users with real-time updates about library events, new arrivals and
+available resources, ensuring that they are kept informed about the latest offerings, as
+shown in Figure 7 . This function enhances users ’ ability to make the most of the library ’s
+resources by providing access to up-to-date information. Real-time noti ﬁcations can also
+alert users to important announcements or changes in library services, ensuring they are
+always aware of any signi ﬁcant updates.
+Mapping system for enhanced navigation. One of the key design functions of MR is to
+provide enhanced navigation and way ﬁnding within the library for self-guided library tour
+orientation. Using spatial mapping and AR overlays, MR devices like the HoloLens 2 can
+guide users through the library, helping them locate speci ﬁc sections, resources or services,
+as shown in Figure 8. This feature is particularly beneﬁcial for new users or those unfamiliar
+with the library layout, reducing confusion and saving time.
+Result of library anxiety questionnaire. The analysis of the Library Anxiety
+Questionnaire revealed that both control and experimental group showed reductions in
+overall library anxiety shown in Table 3. Signiﬁcant differences were found in the items “I
+am comfortable asking a librarian for help ” (t = 2.230, p = 0.031, d = 0.322) and “The
+librarian is available to provide help in Research Support and Technology Services ” (t =
+2.141, p = 0.037, d = 0.309), with the control group scoring higher than the experimental
+group in both items. These results suggest that while the MR provided an engaging and
+interactive experience, the traditional library tour was still more effective in dimensions
+involving interactions with librarians, such as comfort in asking a librarian for help and the
+Figure 6. Virtual librarian providing information and assistance to users
+Figure 7. Function for providing event promotion and real-time information in the system
+DLP
+41,2
+282
+
+availability of librarians to provide help in Research Support and Technology Services. For
+the other items, no signi ﬁcant differences were observed, indicating that both the MR and
+Traditional tours were similarly effective in creating a welcoming environment, reducing
+feelings of being overwhelmed and helping students understand how to use library services
+and resources. The calculated effect sizes (Cohen’s d) for the signiﬁcant items indicate small
+to medium effects, suggesting that the observed differences, although statistically signiﬁcant,
+are moderate in practical terms.
+Result of knowledge acquisition questionnaire. The data from the knowledge acquisition
+questionnaire assessed students’ knowledge acquisition regarding the library’s resources and
+services, as shown in Table 4. To ensure the data was normally distributed, the Shapiro–Wilk
+test was conducted. The results con ﬁrmed that the data was normally distributed for both
+groups, allowing for the use of parametric tests. A paired-samplet-test was then conducted to
+compare the knowledge acquisition scores between the control and experimental group. The
+results showed that the mean score for the experimental group was 18.97 with a standard
+deviation of 5.10, while the mean score for the control group was 17.91 with a standard
+deviation of 5.24, indicating similar results. The paired-sample t-test results indicated no
+statistically signiﬁcant difference in the improvement of knowledge acquisition between the
+experimental group and the control group ( t = −0.977, p = 0.333). The mean difference
+between the two groups was −1.062. Additionally, Cohen’s d was calculated to measure the
+effect size of the differences between the two groups, which was −0.141, indicating a very
+small effect.
+Result of IMI motivation questionnaire. The data from the IMI questionnaire assessed
+students’ perceived competence, interest and effort during the library tours, as shown in
+Table 5. To ensure the data was normally distributed, the Shapiro –Wilk test was conducted,
+conﬁrming normal distribution for both groups, which allowed for the use of parametric
+tests. For perceived competence, the mean score was 3.43 with a standard deviation of 0.98
+for the control group and 3.81 with a standard deviation of 1.10 for the experimental group.
+The paired-sample t-test indicated a statistically signi ﬁcant difference in perceived
+competence between the two groups ( t = −2.140, p = 0.038), with a mean difference of
+−0.375 and a Cohen’sdo f −0.309, indicating a small to medium effect size.
+In terms of interest, the mean score was 3.45 with a standard deviation of 0.98 for the
+control group and 3.85 with a standard deviation of 0.92 for the experimental group. The t-
+test showed a signi ﬁcant difference in interest between the two groups ( t = −2.289, p =
+0.027), with a mean difference of −0.395 and a Cohen ’sdo f −0.330, indicating a small to
+medium effect size. For effort, the mean score was 3.43 with a standard deviation of 1.12 for
+the control group and 3.89 with a standard deviation of 0.92 for the experimental group. The
+Figure 8. Mapping system for enhanced navigation in the mixed reality system
+Digital Library
+Perspectives
+283
+
+Table 3. Results of library anxiety using paired-sample T-test between control and experimental groups
+Library anxiety questionnaire Group
+Mean
+score
+(SD) N t
+Sig.
+(two-
+tailed)
+Cohen’s
+d
+I am comfortable asking a librarian for help Experimental (mixed
+reality)
+3.95 (0.98) 48
+Control (traditional) 3.97 (0.93) 48 2.230 0.031* 0.322
+Experimental (mixed
+reality)
+3.66 (0.83) 48
+Libraries are welcoming places Control (traditional) 3.87 (0.91) 48 −0.598 0.553 0.086
+Experimental (mixed
+reality)
+3.97 (0.91) 48
+Libraries overwhelm me, so I feel frozen and don ’t even know where to begin Control (traditional) 3.91 (0.85) 48 0.416 0.679 0.060
+Experimental (mixed
+reality)
+3.85 (0.77) 48
+The librarian is available to provide help in research support and technology
+services
+Control (traditional) 3.97 (0.86) 48 2.141 0.037* 0.309
+Experimental (mixed
+reality)
+3.64 (0.88) 48
+I know how to utilize the services and resources offered by academic libraries Control (traditional) 4.08 (0.79) 48 0.713 0.479 0.103
+Note(s): *p-value less than 0.05
+Source(s): Table by authors
+DLP
+41,2
+284
+
+t-test revealed a signi ﬁcant difference in effort between the two groups ( t = −2.349, p =
+0.023), with a mean difference of −0.458 and a Cohen ’sdo f −0.339, indicating a small to
+medium effect size. Overall, these results shown that the MR Library Tour was more
+effective in enhancing students ’ perceived competence, interest and effort compared to the
+Traditional Library Tour.
+Discussion and ﬁndings
+Reducing library anxiety
+Regarding the effect of using MR technology for library tours compared to traditional library
+tours ( RQ1) in reducing library anxiety, the results of the library anxiety questionnaire
+revealed some signi ﬁcant differences. Speci ﬁcally, signi ﬁcant differences were found in
+dimensions related to librarian participation, such as “I am comfortable asking a librarian for
+help” and “The librarian is available to provide help in Research Support and Technology
+Services,” with the Traditional group showing signiﬁcantly better results. This indicates that
+traditional tours may better alleviate certain aspects of library anxiety related to seeking help
+from librarians. The familiarity and direct interaction with staff might provide a sense of
+reassurance that MR experiences do not fully replicate. However, no signi ﬁcant differences
+Table 4. The result of knowledge acquisition using paired-sample T-test between control and
+experimental group
+Group N
+Mean
+score
+Standard
+deviation
+Mean
+difference t
+Sig.
+(two-tailed) Cohen ’sd
+Control (traditional) 48 17.91 5.24 −1.062 −0.977 0.333 −0.141
+Experimental (mixed reality) 48 18.97 5.10
+Source(s): Table by authors
+Table 5. The result of IMI motivation questionnaire using paired-sample T-test between control and
+experimental group
+IMI
+questionnaires Group N
+Mean
+score SD
+Mean
+difference t
+Sig.
+(two-tailed) Cohen ’sd
+Perceived
+competence
+Control
+(traditional)
+48 3.89 0.92
+Experimental
+(mixed reality)
+48 3.43 0.98 −0.375 −2.140 0.038* −0.309
+Control
+(traditional)
+48 3.81 1.10
+Interest Experimental
+(Mixed Reality)
+48 3.45 0.98 −0.395 −2.289 0.027* −0.330
+Control
+(Traditional)
+48 3.85 0.92
+Effort Experimental
+(Mixed Reality)
+48 3.43 1.12 −0.458 −2.349 0.023* −0.339
+Note(s):* p-value less than 0.05
+Source(s): Table by authors
+Digital Library
+Perspectives
+285
+
+were observed in other areas, suggesting both methods were equally effective in making the
+library environment welcoming and reducing feelings of being overwhelmed.
+This outcome aligns with the ﬁndings of similar extended reality technologies such as AR
+(Kannegiser, 2021a; Kannegiser, 2021b; Tang, 2021) and VR ( Sample, 2020; Sureephong
+et al., 2024), which have also faced challenges in reducing library anxiety related to seeking
+help from librarians. The results indicate that users of these technologies lack direct
+interaction with librarians, leading to weaker emotional connection and trust ( Matteson and
+Miller, 2013). Unlike traditional tours, which provide real-time interpersonal engagement,
+MR tours rely on virtual guidance, which does not fully replicate the social reassurance and
+empathy offered by human interaction. This limitation could make students hesitant to seek
+help even after completing the tour. To address this, integrating AI-driven virtual librarians
+or interactive chat-based support systems could enhance personalized assistance within MR
+environments. Additionally, incorporating gami ﬁcation concepts ( Reed and Miller, 2020 ),
+such as quests requiring librarian interaction, could help foster familiarity and con ﬁdence in
+seeking support. Future research should explore hybrid approaches that combine MR
+experiences with real-time librarian engagement to maintain interactivity while addressing
+the social aspect of anxiety reduction.
+Effect on knowledge acquisition
+To compare the knowledge acquisition from using MR and traditional library tours to
+improve knowledge (RQ2), the results showed that the knowledge acquisition questionnaire
+revealed no statistically signi ﬁcant difference between the MR and Traditional groups in
+terms of overall knowledge gained about library resources and services. The mean scores for
+both groups were comparable, indicating that both tour methods were effective in imparting
+knowledge. Observations during the experiment indicated that while MR technology offers
+an engaging and interactive way to learn about the library, traditional tours with direct staff
+interaction are just as effective in educating students about library resources and services.
+This outcome contradicts ﬁndings from studies that have used MR to enhance knowledge
+acquisition, particularly in subjects like science ( Aguayo and Eames, 2023 ; Hidayat and
+Wardat, 2023) and medicine ( Curran et al. , 2023 ; Pelanis et al. , 2020 ), where signi ﬁcant
+improvements in learning outcomes were observed. The difference in results suggests that
+library-related knowledge does not require complex visualization or interactive simulations
+to the same extent as scienti ﬁc and medical subjects. Unlike science and medicine, where
+spatial reasoning, procedural learning and hands-on experimentation bene ﬁt from MR ’s
+immersive and interactive features, library knowledge is primarily factual and procedural,
+focusing on understanding cataloging systems, database searches and resource organization,
+which can be effectively conveyed through both MR and traditional instructional methods.
+Additionally, MR’s effectiveness in science and medicine is largely attributed to its ability to
+simulate real-world environments and provide hands-on virtual practice, which is less
+relevant for library instruction, where learning primarily involves conceptual navigation
+rather than physical or spatial manipulation. However, despite the comparable effectiveness
+of MR and traditional library tours in terms of knowledge acquisition, MR ’s engagement-
+driven approach offers potential advantages in knowledge retention and recall over extended
+periods, which future longitudinal studies should investigate.
+Enhancing student engagement and motivation
+To examine the impact of MR technology on student motivation compared to traditional
+library tours ( RQ3), IMI questionnaire assessed perceived competence, interest and effort
+among participants. The results showed that the MR group reported signi ﬁcantly higher
+DLP
+41,2
+286
+
+means in all three areas compared to the Traditional group, as shown in Table 4 . For
+perceived competence, the MR group felt more capable and effective during the library tour.
+In terms of interest, the MR tour was found to be more engaging, likely due to the interactive
+and immersive elements provided by the MR application. For effort, participants in the MR
+group reported putting in more effort during the tour. Our study demonstrated that the use of
+MR for library tours was signi ﬁcantly more effective in enhancing students ’ motivation
+compared to traditional tours in all dimensions of perceived competence, interest and effort.
+This ﬁnding aligns with other studies that have used MR for tours in real places
+(Hammady et al., 2020; Tongpaenget al.,2 0 2 4; Trunﬁo et al.,2 0 2 2). The results suggest that
+MR enhances motivation by providing an immersive experience that seamlessly integrates
+physical and digital elements with interactive features, allowing for self-paced exploration
+and a greater sense of autonomy, aligning with Self-Determination Theory ( Huang et al. ,
+2019). Unlike traditional tours, where students follow a structured path led by library staff,
+MR-based tours empower students to explore the library environment at their own pace,
+reinforcing active learning and engagement. Additionally, the gami ﬁed aspects of MR
+technology, such as interactive quests, augmented overlays and real-time feedback,
+contribute to a more stimulating learning experience. Studies in other educational domains
+have shown that gami ﬁcation elements increase motivation by triggering reward-based
+learning mechanisms ( Hamari et al. , 2016 ), which foster higher cognitive involvement,
+encouraging students to actively engage with learning content rather than passively absorb
+information. Furthermore, the multisensory interaction of MR, which combines visual,
+auditory and spatial elements, contributes to deeper engagement compared to conventional
+guided tours, where engagement is largely limited to verbal explanations.
+Conclusion
+This study aimed to explore the effectiveness of MR technology in enhancing library tours
+for ﬁrst-year students at Chiang Mai University Library. Using a quasi-experimental design,
+the research compared MR library tours with traditional library tours in terms of their impact
+on library anxiety, knowledge acquisition and student motivation. The ﬁndings indicate that
+both MR and traditional tours were effective in imparting knowledge, with no statistically
+signiﬁcant difference in overall knowledge gained about library resources and services.
+However, MR technology signiﬁcantly enhanced engagement and motivation, with students
+in the MR group reporting higher levels of perceived competence, interest and effort than
+those in the Traditional Library Tour group. In contrast, traditional library tours were more
+effective in reducing library anxiety, particularly in areas related to seeking help from
+librarians, suggesting that direct human interaction remains an essential factor in easing
+student concerns.
+Despite these beneﬁts, the widespread adoption of MR in academic libraries faces several
+challenges. The high cost of MR equipment remains a signi ﬁcant limitation for institutions,
+particularly those with budget constraints. Additionally, the technical development of MR
+content requires specialized expertise, making it resource-intensive for libraries to create and
+maintain immersive learning experiences. Furthermore, while MR provides engaging digital
+interactions, it cannot fully replace the importance of direct human interaction, which plays a
+crucial role in fostering student con ﬁdence and reducing library anxiety. Addressing these
+barriers through cost-ef ﬁcient MR solutions, scalable content development strategies and
+hybrid approaches that integrate MR with traditional methods will be essential for practical
+adoption.
+Digital Library
+Perspectives
+287
+
+Limitations and future works
+While this study provides valuable insights into the impact of MR library tours on student
+engagement, knowledge acquisition and library anxiety, several limitations must be
+acknowledged. The sample was relatively small, consisting of 96 ﬁrst-year students from a
+single university, which affects the generalizability of theﬁndings. Additionally, self-selection
+via social media and ﬁnancial compensation may have introduced selection bias, potentially
+inﬂuencing participant motivation and engagement. The study also measures only short-term
+effects, making it unclear whether MR-based library tours have lasting impacts on student
+learning, library usage or academic success; future longitudinal studies could address this gap.
+Another limitation is the assumption that all students had equal familiarity with digital
+technology, as prior MR/VR/AR experience was not controlled for, meaning some participants
+may have had a learning advantage that inﬂuenced their engagement levels. Furthermore, the
+study relied on self-reported measures for assessing library anxiety, knowledge acquisition and
+motivation, which are susceptible to social desirability and self-perception biases.
+Future research should address the aforementioned limitations and expand on the current
+ﬁndings. One avenue for future work is to explore the integration of MR library tours with other
+emerging technologies, such as arti ﬁcial intelligence and large language models (LLMs)
+Kasneci et al. (2023), to create more personalized and adaptive learning experiences. This
+integration could also simulate virtual NPCs of library staff to reduce library anxiety and
+support users in real-time. Investigating the potential of MR to support various learning styles
+and accommodate students with different needs, including those with disabilities, would also be
+valuable. Additionally, the development of MR content should focus on reducing complexity
+while maintaining high levels of engagement and interactivity. Implementing gami ﬁcation
+concepts in future MR applications could further enhance user engagement and motivation.
+Collaborations between academic institutions, technology developers and educational
+researchers could foster innovations that make MR more accessible and affordable.
+References
+Adeolu, O.S. (2022),“Inﬂuence of user education on library information resources and services use
+among engineering undergraduates of private universities in oyo state, Nigeria”, International
+Journal of Education, Library and Information Communication Technology, V ol. 1 No. 1,
+pp. 22-23, available at: https://ijelict.acu.edu.ng/index.php/ijelict/article/view/84/27
+Aguayo, C. and Eames, C. (2023),“Using mixed reality (XR) immersive learning to enhance
+environmental education”, The Journal of Environmental Education, V ol. 54 No. 1, pp. 58-71,
+doi: 10.1080/00958964.2022.2152410.
+Agyeiku, J.O. (2022),“The effect of library orientation programme on the use of library resources by
+new students in the university of education, winneba. (UEW)”, Library Philosophy and Practice
+(e-Journal), p. 6757, available at:https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=
+13212&context=libphilprac
+Aharony, N., Julien, H. and Nadel-Kritz, N. (2020),“Survey of information literacy instructional
+practices in academic libraries”, Journal of Librarianship and Information Science, V ol. 52
+No. 4, pp. 964-971, doi:10.1177/0961000619891762.
+Amzat, O.B. and Adewojo, A.A. (2023),“Metaverse-infused academic libraries: a glimpse into the
+future”, Library Hi Tech News, V ol. 40 No. 10, pp. 17-19, doi:10.1108/lhtn-10-2023-0187.
+Baca, L.-A. (2014), “The effect of library orientation on library knowledge”, The Christian Librarian,
+V ol. 57 No. 2, p. 13, doi:10.55221/2572-7478.1411.
+Bowers, S. (2010), “Library anxiety of law students: a study utilizing the multidimensional library
+anxiety scale”, available at: https://digitalcommons.du.edu/cgi/viewcontent.cgi?article=1671&
+context=law_facpub(accessed 28 August 2024).
+DLP
+41,2
+288
+
+Burke, A., Lai, A. and Rogers, A. (2013),“The NC state university libraries’ mobile scavenger hunt: a
+case study”, In Harmon C. and Messina M. (Eds),Mobile Library Services: Best Practices,
+Scarecrow Press, MD, pp. 65-78.
+Carlile, H. (2007), “The implications of library anxiety for academic reference services: a review of
+literature”, Australian Academic and Research Libraries, V ol. 38 No. 2, pp. 129-147, doi:
+10.1080/00048623.2007.10721282.
+Clark, C.M. (2019),“Extended reality in informal learning environments”,I nV a r n u m ,K . J .( E d . ) ,Beyond
+Reality Augmented, Virtual and Mixed Reality in the Library, ALA Editions, Chicago, IL, pp. 17-30.
+Cowling, M. and Birt, J. (2020),“Mixed reality multimodal learning analytics”, M.A. Peters and R.
+Heraud, (Eds), Encyclopedia of Educational Innovation, Springer, pp. 1-8, doi:10.1007/978-
+981-13-2262-4_149-1.
+Curran, V .R., Xu, X., Aydin, M.Y . and Meruvia-Pastor, O. (2023),“Use of extended reality in medical
+education: an integrative review”, Medical Science Educator, V ol. 33 No. 1, pp. 275-286, doi:
+10.1007/s40670-022-01698-4.
+David-West, B.T. (2020),“Library user education and student’s utilization of library resources in
+university of port Harcourt, Rivers state, Nigeria”, Information and Knowledge Management,
+V ol. 10 No. 1, pp. 5-10, doi:https://doi.org/10.7176/IKM/10-1-02.
+Davies, R.C. (2021),“Mixing realities: the new partnership between human and machine”,I nM .A .
+Peters and R. Heraud, (Eds),Encyclopedia of Educational Innovation, Springer, Singapore,
+pp. 1-8, doi: 10.1007/978-981-13-2262-4_155-1.
+Deci, E.L. and Ryan, R.M. (2000),“The ‘what’ and ‘why’ of goal pursuits: human needs and the self-
+determination of behavior”, Psychological Inquiry, V ol. 11 No. 4, pp. 227-268, doi:10.1207/
+s15327965pli1104_01.
+Fujiuchi, K. and Riggie, J. (2019),“Academic library collections in the age of extended reality (XR)”,
+Collection Management, V ol. 44 Nos 2/4, pp. 296-303, doi:10.1080/01462679.2019.1566109.
+Goldman, C., Turnbow, D., Roth, A., Friedman, L. and Heskett, K.M. (2016),“Creating an engaging
+library orientation:ﬁrst year experience courses at university of California, san diego”,
+Comminfolit, V ol. 10 No. 1, pp. 81-98, doi:10.15760/COMMINFOLIT.2016.10.1.16.
+Gopalan, M., Rosinger, K.O. and Ahn, J.B. (2020),“Use of quasi-experimental research designs in
+education research: growth, promise, and challenges”, Review of Research in Education, V ol. 44
+No. 1, pp. 218-243, doi:10.3102/0091732X20903302.
+Gračanin, D., Ciambrone, A., Tasooji, R. and Handosa, M. (2017), “Mixed library — bridging real
+and virtual libraries ”, In Lackey, S. and Chen, J. (Eds), Virtual, augmented and mixed
+reality, VAMR 2017, Held as Part of HCI International 2017, V ancouver , BC, Canada, July
+9-14, 2017, Proceedings 9 , Springer , Cham, V ol. 10280, pp. 227-238, doi: 10.1007/978-3-
+319-57987-0_18 .
+Guha, P ., Lawson, J.C., Minty, I., Kinross, J. and Martins, G. (2023),“Can mixed reality technologies
+teach surgical skills better than traditional methods? A prospective randomised feasibility study”,
+BMC Medical Education, V ol. 23 No. 1, doi:10.1186/s12909-023-04122-6.
+Hamari, J., Shernoff, D.J., Rowe, E., Coller, B., Asbell-Clarke, J. and Edwards, T. (2016),“Challenging
+games help students learn: an empirical study on engagement,ﬂow and immersion in game-
+based learning”, Computers in Human Behavior, V ol. 54, pp. 170-179, doi:10.1016/j.
+chb.2015.07.045.
+Hammady, R., Hammady, R., Ma, M., Strathern, C., Mohamad, M. and Mohamad, M. (2020),“Design
+and development of a spatial mixed reality touring guide to the Egyptian museum”, Multimedia
+Tools and Applications, V ol. 79 Nos 5/6, pp. 3465-3494, doi:10.1007/S11042-019-08026-W.
+Hidayat, R. and Wardat, Y . (2023),“A systematic review of augmented reality in science, technology,
+engineering and mathematics education”, Education and Information Technologies,V o l .2 9
+No. 8, pp. 9257-9282, doi:10.1007/s10639-023-12157-x.
+Digital Library
+Perspectives
+289
+
+Huang, Y .-C., Backman, S.J., Backman, K.F., McGuire, F.A. and Moore, D. (2019),“An investigation of
+motivation and experience in virtual learning environments: a self-determination theory”, Education
+and Information Technologies, V ol. 24 No. 1, pp. 591-611, doi:10.1007/s10639-018-9784-5.
+Hübner, P ., Clintworth, K., Liu, Q., Weinmann, M. and Wursthorn, S. (2020),“Evaluation of hololens
+tracking and depth sensing for indoor mapping applications”, Sensors, V ol. 20 No. 4, p. 1021,
+doi: 10.3390/S20041021.
+Jiao, Q.G. and Onwuegbuzie, A.J. (1998),“Perfectionism and library anxiety among graduate
+students”, The Journal of Academic Librarianship, V ol. 24 No. 5, pp. 365-371, doi:10.1016/
+S0099-1333(98)90073-8.
+Kannegiser, S. (2021a), “Creating an augmented reality orientation using learning and design
+theories ”, College and Undergraduate Libraries , V ol. 28 No. 2, pp. 148-164, doi: 10.1080/
+10691316.2021.1896980 .
+Kannegiser, S. (2021b),“Effects of an augmented reality library orientation on anxiety and Self-Efﬁcacy: an
+exploratory study”, College and Research Libraries, V ol. 82 No. 3, p. 352, doi:10.5860/crl.82.3.352.
+Kasneci, E., Sessler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., Gasser, U., Groh, G.,
+Günnemann, S., Hüllermeier, E., Krusche, S., Kutyniok, G., Michaeli, T., Nerdel, C., Pfeffer, J.,
+Poquet, O., Sailer, M., Schmidt, A., Seidel, T. and Stadler, M. (2023),“ChatGPT for good? On
+opportunities and challenges of large language models for education”, Learning and Individual
+Differences, V ol. 103, p. 102274, doi:10.1016/j.lindif.2023.102274.
+Kastner, S. (2023),“Libraries in XR and the metaverse. International federation of library associations
+and institutions (IFLA)”, available at: https://repository.iﬂa.org/items/8bdbd0c4-145f-4bf6-
+b2c2-34572dd02785
+Kim, Y ., Kim, Y ., Kwon, N. and Kim, H. (2024),“A usability evaluation of a metaverse library: a case
+study of the “community virtual library”, Journal of Librarianship and Information Science, doi:
+10.1177/0961 0006241307389.
+Koelling, G. and Townsend, L. (2019),“Research clinics: an alternative model for large-scale
+information literacy instruction”, Communications in Information Literacy, V ol. 13 No. 1,
+pp. 75-90, doi: 10.15760/COMMINFOLIT.2019.13.1.6.
+Leenaraj, B., Arayaphan, W., Intawong, K. and Puritat, K. (2023),“A gamiﬁed mobile application for
+ﬁrst-year student orientation to promote library services”, Journal of Librarianship and
+Information Science, V ol. 55 No. 1, pp. 137-150, doi:10.1177/09610006211067273.
+LeMaistre, T., Shi, Q. and Thanki, S. (2018),“Connecting library use to student success”, Portal:
+Libraries and the Academy, V ol. 18 No. 1, pp. 117-140, doi:10.1353/PLA.2018.0006.
+LeMire, S., Graves, S.J., Hawkins, M. and Kailani, S. (2018),“Libr-AR-y tours: increasing engagement
+and scalability of library tours using augmented reality”, College and Undergraduate Libraries,
+V ol. 25 No. 3, pp. 261-279, doi:10.1080/10691316.2018.1480445.
+Lin, H.C.-S., Y u, S.-J., Sun, J.C.-Y . and Jong, M.S.Y . (2021),“Engaging university students in a library
+guide through wearable spherical video-based virtual reality: effects on situational interest and
+cognitive load”, Interactive Learning Environments, V ol. 29 No. 8, pp. 1-16, doi:10.1080/
+10494820.2019.1624579.
+Liu, D., Dede, C. and Huang, R. (Eds) (2017),Virtual, Augmented, and Mixed Realities in Education,
+Smart Computing and Intelligence, Springer Singapore, doi:10.1007/978-981-10-5490-7.
+Luetkenhaus, H. (2019),“Book review: planning academic library orientations: case studies from
+around the world”, Reference and User Services Quarterly, V ol. 58 No. 4, pp. 259-259, doi:
+10.5860/rusq.58.4.7155.
+Maas, M.J. and Hughes, J. (2020),“Virtual, augmented and mixed reality in K–12 education: a review
+of the literature”, Routledge, V ol. 29 No. 2, doi:10.1080/1475939X.2020.1737210.
+Maduako, P .U. (2013b),“User education and library use in colleges of education in Abia and Imo
+states”, available at: https://digitalcommons.unl.edu/libphilprac/955/(accessed 28 August 2024).
+DLP
+41,2
+290
+
+Maduako, P .U. (2013a),“Library instruction and academic performance of undergraduates at Babcock
+University, Nigeria”, Contemporary Humanities, V ol. 6, pp. 39-58.
+Malik, R., Abbas, J.R., Jayarajah, C., Bruce, I.A. and Tolley, N. (2023),“Mixed reality enhanced
+otolaryngology case-based learning: a randomized educational study”, The Laryngoscope,
+V ol. 133 No. 7, pp. 1606-1613, doi:10.1002/lary.30364.
+Mann, S., Furness, T.A., Y uan, Y ., Iorio, J. and Wang, Z. (2018),“All reality: virtual, augmented, mixed
+(X), mediated (X, Y), and multimediated reality”, ArXiv, abs/1804.08386, doi:10.48550/
+arxiv.1804.08386.
+Manuwa, A., Agboola, B. and Aduku, B.S. (2018),“Effects of library orientation on library use in two
+academic libraries in Gashu’a, Y obe state, Nigeria”, Journal of Library and Information
+Sciences, V ol. 6 No. 2, pp. 49-55, doi:10.15640/jlis.v6n2a5.
+Matteson, M.L. and Miller, S.S. (2013),“A study of emotional labor in librarianship”, Library and
+Information Science Research, V ol. 35 No. 1, pp. 54-62, doi:10.1016/j.lisr.2012.07.005.
+McPherson, M.A. (2015),“Library anxiety among university students: a survey”, IFLA Journal, V ol. 41
+No. 4, pp. 317-325, doi:10.1177/0340035215603993.
+Mellon, C.A. (1986),“Library anxiety: a grounded theory and its development”, College and Research
+Libraries, V ol. 47 No. 2, pp. 276-282, doi:10.5860/CRL.76.3.276.
+Milgram, P . and Kishino, F. (1994),“A taxonomy of mixed reality visual displays”, IEICE Transactions
+on Information and Systems, V ol. 77 No. 12, pp. 1321-1329.
+Muszkiewicz, R. (2017),“Get to know your librarian: How a simple orientation program helped
+alleviate library anxiety”, Public Services Quarterly, V ol. 13 No. 4, pp. 223-240, doi:10.1080/
+15228959.2017.1319780.
+Omeluzor, S.U., Akibu, A.A., Dika, S.I. and Ukangwa, C.C. (2018),“Methods, effect, and challenges of
+library instruction in academic libraries”, Journal of Library and Information Sciences, V ol. 6
+No. 2, pp. 1-8, doi: 10.15640/jlis.v6n2a5.
+Onwuchekwa, E.O. (2017),Information Literacy and Lifelong Learning in the National Open
+University of Nigeria, University of Pretoria, 5 April.
+Parks, C. (2019), “Testing a warmth-based instruction intervention for reducing library anxiety inﬁrst-
+year undergraduate students”, Evidence Based Library and Information Practice, V ol. 14 No. 2,
+pp. 70-84, doi: 10.18438/EBLIP29548.
+Pelanis, E., Kumar, R.P ., Aghayan, D.L., Palomar, R., Fretland, Å.A., Brun, H., Elle, O.J. and Edwin, B.
+(2020), “Use of mixed reality for improved spatial understanding of liver anatomy”, Minimally
+Invasive Therapy and Allied Technologies, V ol. 29 No. 3, pp. 154-160, doi:10.1080/
+13645706.2019.1616558.
+Reed, K. and Miller, A. (2020),“Applying gamiﬁcation to the library orientation”, Information
+Technology and Libraries, V ol. 39 No. 3, pp. 1-26, doi:10.6017/ital.v39i3.12209.
+Sample, A. (2020), “Using augmented and virtual reality in information literacy instruction to reduce
+library anxiety in nontraditional and international students”, Information Technology and
+Libraries, V ol. 39 No. 1, doi:10.6017/ITAL.V39I1.11723.
+Smith, J. (2018), “Kō rimurimu ‘to be covered in seaweed’: sensory knowing, holistic understanding,
+and meaningful encounters within a marine science Centre”, available at: https://hdl.handle.net/
+10292/11734 (accessed 26 August 2024).
+Spyrou, O., Hurst, W. and Krampe, C. (2025),“A reference architecture for virtual human integration in
+the metaverse: enhancing the galleries, libraries, archives, and museums (GLAM) sector with
+AI-Driven experiences”, Future Internet, V ol. 17 No. 1, p. 36, doi:10.3390/ﬁ17010036.
+Su, S., Wang, R., Zhou, R., Chen, Z. and Zhou, F. (2023),“The effectiveness of virtual reality,
+augmented reality, and mixed reality training in total hip arthroplasty: a systematic review and
+meta-analysis”, Journal of Orthopaedic Surgery and Research, V ol. 18 No. 1, doi:10.1186/
+s13018-023-03604-z.
+Digital Library
+Perspectives
+291
+
+Subaveerapandiyan, A. and Sinha, P . (2024),“From books to bytes and custodians to navigators:
+exploring metaverse literacy for library professionals”, Journal of the Australian Library and
+Information Association, V ol. 73 No. 4, pp. 565-583, doi:10.1080/24750158.2024.2380540.
+Sureephong, P ., Chernbumroong, S., Niemsup, S., Homla, P ., Intawong, K. and Puritat, K. (2024),“Exploring
+the impact of the gamiﬁed metaverse on knowledge acquisition and library anxiety in academic
+libraries”, Information Technology and Libraries, V ol. 43 No. 1, doi:10.5860/ital.v43i1.16651.
+Tang, Y . (2021),“Help ﬁrst-year college students to learn their library through an augmented reality
+game”, The Journal of Academic Librarianship, V ol. 47 No. 1, p. 102294, doi:10.1016/j.
+acalib.2020.102294.
+Tongpaeng, Y ., Nobnop, R., Wongwan, N., Homla, P ., Intawong, K. and Puritat, K. (2024),
+“Comparison of gamiﬁed and non-gamiﬁed mixed reality in enhancing museum visitor
+engagement, motivation, and learning outcome”, Journal of Heritage Tourism, V ol. 19 No. 6,
+doi:, doi: 10.1080/1743873x.2024.2351852.
+Trunﬁo, M., Jung, T. and Campana, S. (2022),“Mixed reality experiences in museums: exploring the impact
+of functional elements of the devices on visitors’ immersive experiences and post-experience
+behaviours”, Information and Management, V ol. 59 No. 8, p. 103698, doi:10.1016/j.im.2022.103698.
+Videla, R., Aguayo, C. and V eloz, T. (2021),“From stem to steam: an inactive and ecological
+continuum”, frontiers in education”, Frontiers Media S.A, V ol. 6, p. 709560, doi:10.3389/
+FEDUC.2021.709560.
+V os, N., van der Meijden, H. and Denessen, E. (2011),“Effects of constructing versus playing an
+educational game on student motivation and deep learning strategy use”, Computers and
+Education, V ol. 56 No. 1, pp. 127-137, doi:10.1016/J.COMPEDU.2010.08.013.
+Zhang, Q., Goodman, M. and Xie, S. (2015),“Integrating library instruction into the course
+management system for aﬁrst-year engineering class: an evidence-based study measuring the
+effectiveness of blended learning on students’ information literacy levels”, College and Research
+Libraries, V ol. 76 No. 7, pp. 934-958, doi:10.5860/CRL.76.7.934.
+Further reading
+Adetayo, A.J., Adekunmisi, S.R., Abata-Ebire, B.D. and Adekunmisi, A.A. (2023),“Metaverse
+academic library: would it be patronized?”, Digital Library Perspectives, V ol. 39 No. 2,
+pp. 229-240, doi: 10.1108/dlp-04-2022-0036.
+Guo, Y ., Y uan, Y ., Li, S., Guo, Y ., Fu, Y . and Jin, Z. (2024),“Applications of metaverse-related
+technologies in the services of US urban libraries”, Library Hi Tech, V ol. 42 No. 5,
+pp. 1477-1495, doi:10.1108/lht-10-2022-0486.
+Noh, Y . (2023),“A study on the developmental direction of the metaverse libraries for the future”, Libri,
+V ol. 73 No. 3, pp. 239-252, doi:10.1515/libri-2022-0060.
+Subaveerapandiyan, A. (2025),“Metaverse literacy among Gulf region librarians: understanding
+immersive technology adoption and perceptions”, Business Information Review, doi: 10.1177/
+02663821241310056.
+Corresponding author
+Kitti Puritat can be contacted at: kitti.p@cmu.ac.th
+For instructions on how to order reprints of this article, please visit our website:
+www.emeraldgrouppublishing.com/licensing/reprints.htm
+Or contact us for further details: permissions@emeraldinsight.com
+DLP
+41,2
+292
+
+Reproduced with permission of copyright owner. Further
+reproduction prohibited without permission.

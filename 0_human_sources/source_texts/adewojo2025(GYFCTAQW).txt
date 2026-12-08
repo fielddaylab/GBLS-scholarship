@@ -1,0 +1,514 @@
+Opinion Article
+Business Information Review
+2025, Vol. 42(2) 106 –111
+© The Author(s) 2025
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/02663821251328838
+journals.sagepub.com/home/bir
+Game-changing libraries: Enhancing
+information literacy through gami ﬁcation
+Akinade Adewojo  and Emmanuel Ade ﬁla
+Nigerian Stored Products Research Institute, Nigeria
+Abstract
+This paper explores the integration of gami ﬁcation into library instruction to enhance information literacy skills among
+users. It examines the bene ﬁts, challenges, and future directions of gami ﬁed approaches in library settings. The study
+employs a literature review to analyze existing research on gami ﬁcation and information literacy in libraries. It synthesizes
+key ﬁndings and identiﬁes trends, challenges, and opportunities for further exploration. The ﬁndings of this study revealed
+that Gami ﬁcation offers signi ﬁcant potential for promoting information literacy skills through engaging and interactive
+learning experiences. Bene ﬁts include increased user motivation, enhanced learning outcomes, personalized instruction,
+and community building. However, challenges such as design complexity, overemphasis on rewards, accessibility, and
+sustainability must be addressed for effective implementation.
+Keywords
+Educational technology, gami ﬁcation, information literacy, library instruction, user engagement
+Introduction
+Information literacy is crucial for navigating the vast
+amount of information available in the digital age, espe-
+cially within library settings, where users seek knowledge
+and resources. Gami ﬁcation, the integration of game ele-
+ments into non-game contexts, offers a promising approach
+to enhance information literacy skills by engaging users in
+interactive and immersive learning experiences (V orontsova
+and Grishina, 2023 ). Information literacy encompasses the
+ability to locate, evaluate, and effectively use information
+from various sources. In libraries, information literacy skills
+are essential for patrons to conduct research, critically assess
+information credibility, and ethically use information. With
+the proliferation of online resources, the need for robust
+information literacy skills is more pressing than ever.
+Gil-Aciron (2022) , stated that Gami ﬁcation leverages
+elements of game design, such as points, badges, leader-
+boards, and narrative, to motivate and engage individuals in
+non-game activities. By incorporating game mechanics into
+educational settings, gami ﬁcation aims to make learning
+more enjoyable, interactive, and effective. In the context of
+libraries, gami ﬁcation presents an innovative approach to
+fostering information literacy skills among users of all ages.
+Gamiﬁcation strategies offer dynamic approaches to
+enhance information literacy. Quests and challenges engage
+users in active exploration of library resources, such as
+virtual scavenger hunts within catalogues or databases
+(Acosta Guzm ´an, 2023 ). Points and badges incentivize
+learning progression, while interactive tutorials simulate
+research scenarios for risk-free skill practice. Wulantari
+et al. (2023) , Leaderboards and competitions foster moti-
+vation and healthy competition, allowing users to track
+progress and strive for improvement. Additionally, inte-
+grating storytelling elements into educational content cre-
+ates immersive experiences, enhancing user engagement
+and knowledge retention ( Palioura and Dimoulas, 2022 ).
+These strategies collectively enrich information literacy
+initiatives, making learning more interactive, enjoyable, and
+impactful within library settings. Gami ﬁcation offers a
+dynamic and interactive approach to enhancing information
+literacy skills in libraries, catering to diverse learning styles
+and preferences. By integrating gami ﬁcation strategies such
+as quests, points, interactive tutorials, leaderboards, and
+storytelling, libraries can empower users to become pro ﬁ-
+cient information seekers in the digital age. Embracing
+gamiﬁcation as a pedagogical tool holds immense potential
+for transforming traditional library instruction into engaging
+and impactful learning experiences.
+Corresponding author:
+Emmanuel Ade ﬁla, Information and Documentation Department,
+Nigerian Stored Products Research Institute, Km 3, Asa Dam Road, Ilorin
+240424, Nigeria.
+Email: adeﬁlaademidun20@gmail.com
+
+
+Understanding gami ﬁcation in libraries
+Gamiﬁcation in libraries involves the application of game
+design principles and mechanics to non-game contexts,
+particularly in information literacy instruction ( Sanchez
+et al., 2020 ). At its core, gami ﬁcation seeks to engage
+and motivate users by incorporating elements such as goals,
+progression, rewards, and feedback. Clear objectives are
+established, providing users with a sense of purpose and
+direction in their learning journey. Progression is tracked
+through levels, points, or badges, offering users a tangible
+representation of their accomplishments and encouraging
+continued engagement. Rewards, ranging from virtual in-
+centives to real-world prizes, incentivize desired behaviours
+and provide users with a sense of achievement ( John et al.,
+2023). Ultimately, gamiﬁcation aims to create engaging and
+immersive experiences that captivate users ’ attention and
+foster active participation in learning activities.
+Applying gamiﬁcation to information literacy instruction
+offers a myriad of bene ﬁts for both users and libraries alike.
+Firstly, gamiﬁcation increases motivation by making learning
+more enjoyable and rewarding. By integrating elements like
+points, badges, and leaderboards, gami ﬁed systems provide
+users with tangible incentives to engage with library resources
+and services. This heightened motivation leads to enhanced
+learning outcomes, as users become more actively involved in
+information literacy activities. Interactive tutorials, quests, and
+challenges simulate real-world research scenarios, allowing
+users to practice and apply the ir skills in a supportive envi-
+ronment. Consequently, users develop stronger information
+literacy skills, including the ability to locate, evaluate, and
+effectively use information from various sources.
+Furthermore,Salman et al. (2024)opined that gamiﬁcation
+facilitates personalized learning experiences tailored to indi-
+vidual preferences and pace. By analyzing user interactions,
+gamiﬁed systems can provide personalized feedback and
+recommendations, ensuring that instruction is adapted to meet
+the needs of diverse learners. This personalized approach
+promotes self-directed learning and empowers users to take
+ownership of their educationa l journey. Additionally, gami-
+ﬁcation fosters community building and collaboration among
+users. Leaderboards and competitions promote healthy com-
+petition, encouraging users to share knowledge and resources
+with their peers ( Feng et al., 2022 ). This collaborative envi-
+ronment not only enhances engagement but also facilitates the
+exchange of ideas and experiences among library patrons.
+However, despite its many bene ﬁts, implementing ga-
+miﬁcation in libraries also presents several challenges and
+considerations. Designing effective gami ﬁed systems re-
+quires careful planning and consideration of user prefer-
+ences, learning objectives, and technical requirements
+(Krath and V on Kor ﬂesch, 2020 ). Creating engaging nar-
+ratives, designing meaningful challenges, and integrating
+game mechanics seamlessly into instructional content can
+be time-consuming and resource-intensive. Moreover, there
+is a risk of overemphasizing rewards, leading to extrinsic
+motivation rather than genuine interest in learning, bal-
+ancing extrinsic and intrinsic motivation is essential to
+ensure that gami ﬁcation enhances rather than detracts from
+the learning experience ( Mindenhall, 2023 ).
+Accessibility and inclusivity are also critical consider-
+ations when implementing gami ﬁed systems in libraries.
+Designs must accommodate users with diverse back-
+grounds, abilities, and learning styles. This requires careful
+consideration of accessibility standards and usability
+guidelines to ensure that all users can fully participate in
+gamiﬁed activities. Additionally, maintaining and sustain-
+ing gamiﬁed systems over time requires ongoing investment
+in monitoring user engagement, collecting feedback, and
+reﬁning gami ﬁcation strategies. Libraries must allocate
+resources to support these efforts and ensure that gami ﬁ-
+cation remains effective and engaging in the long term.
+In conclusion, gamiﬁcation holds signiﬁcant potential for
+enhancing information literacy instruction in libraries by
+increasing motivation, personalizing learning experiences,
+and fostering community engagement. However, libraries
+must carefully consider the challenges and considerations
+associated with implementing gami ﬁcation, including de-
+sign complexity, balancing rewards and motivation, pro-
+moting accessibility and inclusivity, and ensuring
+maintenance and sustainability. By addressing these factors,
+libraries can harness the power of gami ﬁcation to create
+engaging and impactful learning experiences for their users.
+Gamiﬁcation strategies for
+information literacy
+Incorporating game elements into library instruction sessions
+can signiﬁcantly enhance engagement and learning outcomes
+for users. One approach is to introduce elements like quests
+and challenges during instruction sessions. For example, users
+could participate in a virtual scavenger hunt where they must
+locate speciﬁc resources within the l ibrary catalog or data-
+bases. This fosters active engagement and encourages ex-
+ploration of library resource s in a fun and interactive way.
+Additionally, incorporating points and badges into instruction
+sessions rewards users for their participation and accom-
+plishments, providing tangible incentives to engage with the
+material (Qiao et al., 2023). By gamifying library instruction
+sessions, educators can create dynamic and immersive learning
+experiences that captivate users ’ attention and promote in-
+formation literacy skills development.
+B. Designing gami ﬁed learning experiences for different
+user groups requires careful consideration of their unique
+needs, preferences, and learning styles. For example, younger
+users may respond well to gami ﬁed experiences that incor-
+porate elements of storytelling and narrative, while adult
+Adewojo and Ade ﬁla 107
+
+learners may prefer more structured challenges and compe-
+titions. Tailoring gamiﬁed experiences to different user groups
+ensures that instruction remains relevant and engaging for all
+participants. Additionally,Saleem et al. (2022), incorporating
+collaborative elements into gami ﬁed learning experiences
+promotes teamwork and communication skills development,
+allowing users to learn from one another and share knowledge
+and resources. By designing gami ﬁed learning experiences
+with the diverse needs of user groups in mind, libraries can
+effectively promote information literacy skills development
+across a wide range of audiences.
+C. Integrating technology and digital tools in gami ﬁed
+instruction enhances user engagement and expands the
+possibilities for interactive learning experiences. For ex-
+ample, interactive tutorials and modules can simulate real-
+life research scenarios, allowing users to practice infor-
+mation literacy skills in a risk-free environment. Digital
+tools such as virtual reality (VR) and augmented reality
+(AR) can further enhance gami ﬁed instruction by creating
+immersive learning environments that transport users to
+different contexts and scenarios ( Lampropoulos, 2024 ).
+Additionally, leveraging social media platforms and online
+communities allows users to collaborate, share experiences,
+and compete with one another in gami ﬁed activities
+Merhabi et al. (2021). By integrating technology and digital
+tools into gamiﬁed instruction, libraries can offer innovative
+and interactive learning experiences that cater to the needs
+and preferences of modern learners.
+Behl et al. (2022) , Incorporating game elements into
+library instruction sessions, designing gami ﬁed learning
+experiences for different user groups, and integrating
+technology and digital tools are key strategies for promoting
+information literacy skills development through gami ﬁca-
+tion. By adopting these approaches, libraries can create
+dynamic and engaging learning environments that inspire
+curiosity, foster critical thinking, and empower users to
+become pro ﬁcient information seekers in the digital age.
+Implementing gami ﬁcation in
+library settings
+Training library staff on gamiﬁcation techniques is essential
+for successful implementation in library settings. Staff
+members need to understand the principles of gami ﬁcation,
+including how to incorporate game elements into their in-
+structional sessions effectively. Training sessions can cover
+topics such as designing quests and challenges, im-
+plementing points and badges systems, and utilizing tech-
+nology and digital tools to enhance gami ﬁed experiences.
+Additionally, staff should be trained on how to adapt ga-
+miﬁcation techniques to different user groups and learning
+objectives, ensuring that instruction remains engaging and
+relevant ( Jayalath and Esichaikul, 2022 ). By equipping
+library staff with the necessary knowledge and skills, li-
+braries can ensure that gami ﬁcation initiatives are im-
+plemented effectively and contribute to the development of
+information literacy skills among users.
+Collaboration with educators and instructional designers is
+crucial for designing and implementing gami ﬁed learning
+experiences in library settings. Educators bring expertise in
+pedagogy and curriculum development, while instructional
+designers possess skills in designing interactive and engaging
+learning experiences (Abuhassna and Alnawajha, 2023). By
+partnering with these stakeholders, libraries can leverage their
+expertise to create gamiﬁed information literacy modules that
+align with educational objectives and best practices. Collab-
+oration also facilitates the sh aring of resources and best
+practices, allowing libraries to learn from educators ’ experi-
+ences in gamifying instruction. Through ongoing collabora-
+tion, libraries can ensure that gamiﬁed learning experiences are
+well-designed, effective, and impactful in promoting infor-
+mation literacy skills development among users.
+Creating and evaluating gami ﬁed information literacy
+modules is essential for assessing their effectiveness and
+identifying areas for improvement. Libraries can work with
+instructional designers and educators to develop gami ﬁed
+modules that target speci ﬁc information literacy skills and
+learning objectives. These modules can incorporate ele-
+ments such as quests, challenges, points, badges, and in-
+teractive tutorials to engage users and promote active
+learning. Once implemented, libraries should conduct
+evaluations to assess the modules ’ impact on user en-
+gagement, learning outcomes, and information literacy skill
+development. Feedback from users and stakeholders can
+help libraries identify strengths and weaknesses in the
+gamiﬁed modules and make necessary adjustments to im-
+prove their effectiveness. By continuously evaluating and
+reﬁning gamiﬁed information literacy modules, libraries can
+ensure that they remain relevant, engaging, and effective in
+promoting information literacy skills among users.
+Behl et al. (2022) Implementing gami ﬁcation in library
+settings requires training library staff on gami ﬁcation
+techniques, collaborating with educators and instructional
+designers, and creating and evaluating gamiﬁed information
+literacy modules. By adopting these strategies, libraries can
+create dynamic and engaging learning experiences that
+promote information literacy skills development among
+users effectively.
+Assessing the impact of gami ﬁcation on
+information literacy skills
+Methods for evaluating the effectiveness of gami ﬁed in-
+struction encompass various approaches to assess the im-
+pact of gami ﬁcation on information literacy skills. One
+method involves conducting pre- and post-tests to measure
+108 Business Information Review 42(2)
+
+changes in users’ knowledge and proﬁciency in information
+literacy concepts. These tests can include questions related
+to information seeking, evaluation, and use, allowing re-
+searchers to gauge the effectiveness of gami ﬁed instruction
+in improving users ’ skills. Additionally, observation and
+user feedback can provide valuable insights into users ’
+engagement levels, interactions with gamiﬁed elements, and
+overall learning experiences. Observational studies can
+track users ’ behavior during gami ﬁed instruction sessions,
+while surveys and interviews can gather users ’ perceptions,
+preferences, and satisfaction with the gami ﬁed approach.
+Furthermore, analyzing usage data from gamiﬁed platforms,
+such as participation rates, completion rates, and time spent
+on tasks, can provide quantitative measures of user en-
+gagement and interaction with gami ﬁed elements. By
+employing a combination of quantitative and qualitative
+methods, researchers can comprehensively evaluate the
+effectiveness of gami ﬁed instruction in promoting infor-
+mation literacy skills development among users.
+B. Measuring changes in information literacy outcomes
+and user engagement requires the use of standardized as-
+sessment tools and metrics tailored to gami ﬁed instruction.
+One approach is to use validated instruments, such as the
+Information Literacy Assessment Test (ILA T), to measure
+changes in users ’ information literacy outcomes before and
+after participating in gami ﬁed instruction. These assess-
+ments can cover various aspects of information literacy,
+including searching for information, critically evaluating
+sources, and ethically using information, providing a
+comprehensive evaluation of users ’ skills development.
+Additionally, researchers can measure changes in user en-
+gagement by tracking metrics such as participation rates,
+completion rates, and user feedback. Analyzing these
+metrics over time allows researchers to assess the impact of
+gamiﬁed instruction on user engagement and interaction
+with instructional materials. Furthermore, conducting
+follow-up surveys or interviews with users can provide
+insights into their perceptions, attitudes, and behaviors
+regarding gami ﬁed instruction and its impact on their in-
+formation literacy skills. By employing a combination of
+assessment tools and metrics, researchers can effectively
+measure changes in information literacy outcomes and user
+engagement resulting from gami ﬁed instruction, providing
+valuable insights into its effectiveness and impact on users ’
+skills development.
+Evaluating the impact of gami ﬁcation on information
+literacy skills requires employing methods such as pre- and
+post-tests, observation, user feedback, usage data analysis,
+and standardized assessment tools. By using a combination
+of quantitative and qualitative approaches, researchers can
+comprehensively assess the effectiveness of gami ﬁed in-
+struction in promoting information literacy skills devel-
+opment among users and measure changes in information
+literacy outcomes and user engagement over time.
+Future directions
+Emerging trends in gamiﬁcation and information literacy are
+likely to include advancements in technology integration,
+personalization, and interdisciplinary collaboration, with the
+rapid evolution of digital technologies, gamiﬁed experiences
+may increasingly incorporate immersive technologies such as
+virtual reality (VR) and augmented reality (AR) to create more
+interactive and engaging learning environments
+Lampropoulos (2024). Additionally, there may be a shift to-
+wards personalized gamiﬁed experiences tailored to individual
+users’ preferences, learning styles, and skill levels. Further-
+more, interdisciplinary collaboration between librarians, ed-
+ucators, instructional designers, and game developers may lead
+to the development of innovative gamiﬁcation strategies that
+combine expertise from diverseﬁelds to enhance information
+literacy instruction (Jug, 2023).
+B. Potential challenges and opportunities for further
+research in gami ﬁcation and information literacy include
+addressing issues of accessibility, inclusivity, and sustain-
+ability. As gami ﬁcation becomes more prevalent in library
+settings, ensuring that gami ﬁed experiences are accessible
+to users with diverse backgrounds, abilities, and learning
+styles will be crucial. Additionally, research is needed to
+explore the long-term impact of gami ﬁed instruction on
+information literacy skills development and user engage-
+ment. Furthermore, there is an opportunity to investigate the
+effectiveness of different gami ﬁcation strategies, such as
+points, badges, leaderboards, and narrative, in promoting
+information literacy skills among various user groups.
+Moreover, understanding the potential ethical consider-
+ations and unintended consequences of gami ﬁcation in li-
+brary settings is essential for responsible implementation.
+Overall, future research in gami ﬁcation and information
+literacy should focus on advancing our understanding of
+best practices, addressing emerging challenges, and maxi-
+mizing the potential bene ﬁts of gami ﬁed instruction for
+promoting information literacy skills development.
+Conclusion
+Gamiﬁcation presents a promising approach to enhancing
+information literacy skills within library settings. By in-
+corporating game elements such as quests, challenges,
+points, badges, and narratives into instructional sessions,
+libraries can create dynamic and engaging learning expe-
+riences that motivate users to actively participate in
+information-seeking tasks. The bene ﬁts of gami ﬁcation
+include increased user motivation, enhanced learning out-
+comes, personalized learning experiences, community
+building, and collaboration. However, implementing ga-
+miﬁcation in libraries also poses challenges, such as design
+complexity, overemphasis on rewards, accessibility, and
+sustainability.
+Adewojo and Ade ﬁla 109
+
+Moving forward, it is essential for libraries to continue
+exploring emerging trends in gami ﬁcation and information
+literacy, such as advancements in technology integration
+and interdisciplinary collaboration. Additionally, further
+research is needed to address potential challenges and
+opportunities, including issues of accessibility, inclusivity,
+sustainability, and the long-term impact of gami ﬁed in-
+struction on information literacy skills development. By
+leveraging gami ﬁcation effectively and responsibly, li-
+braries can empower users to become proﬁcient information
+seekers in the digital age, contributing to their lifelong
+learning and success.
+Declaration of con ﬂicting interests
+The author(s) declared no potential con ﬂicts of interest with re-
+spect to the research, authorship, and/or publication of this article.
+Funding
+The author(s) received no ﬁnancial support for the research, au-
+thorship, and/or publication of this article.
+ORCID iDs
+Akinade Adewojo  https://orcid.org/0000-0002-2921-8500
+Emmanuel Ade ﬁla  https://orcid.org/0000-0002-3464-4002
+References
+Abuhassna H and Alnawajha S (2023) Instructional design made
+easy! Instructional design models, categories, frameworks,
+educational context, and recommendations for future work.
+European Journal of Investigation in Health, Psychology and
+Education 13(4): 715 –735.
+Acosta Guzm ´an MO (2023) Gamiﬁcation Activities to Enhance
+Reading Skills Intenthgradee Students from “San Antonio of
+Padua” School during the Period 2020 –2021. Master ’s
+thesis.
+Behl A, Jayawardena N, Pereira V , et al. (2022) Gami ﬁcation and
+e-learning for young learners: a systematic literature review,
+bibliometric analysis, and future research agenda. Techno-
+logical Forecasting and Social Change 176: 121445.
+Feng Y , Yi Z, Yang C, et al. (2022) How do gami ﬁcation me-
+chanics drive solvers ’ knowledge contribution? A study of
+collaborative knowledge crowdsourcing. Technological
+Forecasting and Social Change 177: 121520.
+Gil-Aciron LA (2022) The gamer psychology: a psychological
+perspective on game design and gami ﬁcation. Interactive
+Learning Environments 32: 183 –207.
+Jayalath J and Esichaikul V (2022) Gami ﬁcation to enhance
+motivation and engagement in blended eLearning for tech-
+nical and vocational education and training. Technology,
+Knowledge and Learning 27(1): 91 –118.
+John D, Hussin N, Zaini MK, et al. (2023) Gami ﬁcation equi-
+librium: the fulcrum for balanced intrinsic motivation and
+extrinsic rewards in learning systems: immersive gamiﬁcation
+in muhamad khairulnizam ZainiLearning system. Interna-
+tional Journal of Serious Games 10(3): 83 –116.
+Jug T (2023) Exploring the role of games and gami ﬁcation in
+academic libraries from the perspective of LIS educators.
+Education for Information 39(3): 341 –358.
+Krath J and V on Korﬂesch HF (2021) Designing gami ﬁcation and
+persuasive systems: a systematic literature review. In: Pro-
+ceedings of the 5th international GamiFIN conference, Levi,
+Finland, 7 –10 April 2021, 100 –109.
+Lampropoulos G and Kinshuk (2024) Virtual reality and gami-
+ﬁcation in education: a systematic review. Educational
+Technology Research & Development 72: 1691 –1785.
+Merhabi MA, Petridis P and Khusainova R (2021) Gami ﬁcation
+for brand value co-creation: a systematic literature review.
+Information 12(9): 345.
+Mindenhall MA (2023) Workplace Fun’s Effect on Psychological
+Safety: A Qualitative Descriptive Phenomenological Study .
+Doctoral dissertation, Northcentral University, Scottsdale,
+AZ.
+Palioura M and Dimoulas C (2022) Digital storytelling in edu-
+cation: a transmedia integration approach for the non-
+developers. Education Sciences 12(8): 559.
+Qiao S, Yeung SSS, Zainuddin Z, et al. (2023) Examining the
+effects of mixed and non-digital gami ﬁcation on students ’
+learning performance, cognitive engagement and course
+satisfaction. British Journal of Educational Technology
+54(1): 394 –413.
+Saleem AN, Noori NM and Ozdamli F (2022) Gami ﬁcation ap-
+plications in e-learning: a literature review. Technology,
+Knowledge and Learning 27(1): 139 –159.
+Salman O, Khasawneh Y , Alqudah H, et al. (2024) Tailoring
+gamiﬁcation to individual learners: a study on personalization
+variables for skill enhancement. International Journal of
+Data and Network Science 8(2): 789 –796.
+Sanchez E, van Oostendorp H, Fijnheer JD, et al. (2020) Gami-
+ﬁcation Encyclopedia of Education and Information Tech-
+nologies. Cham, Switzerland: Springer International
+Publishing, 816 –827.
+V orontsova YV and Grishina AS (2023) Check for updates the
+immersive approach and gami ﬁcation: new forms of educa-
+tional technologies through games. The World of Games:
+Technologies for Experimenting, Thinking, Learning: XXIII
+Professional Culture of the Specialist of the Future1(830): 290.
+Wulantari NP , Rachman A, Sari MN, et al. (2023) The role of
+gamiﬁcation in English language teaching: a literature review.
+Journal of Education 6(1): 2847 –2856.
+Author biographies
+Dr. Akinade Adebowale Adewojo is the acting Head of
+Department of Information and Documentation at the Ni-
+gerian Stored Products Research Institute, he is a published
+author, who has explored various aspects of librarianship
+110 Business Information Review 42(2)
+
+such as emerging trends in library and information science;
+drones, 3D, and big data with over 30 publications in in-
+ternational and local journals. Adewojo is also known for
+his dedication to lifelong learning and his commitment to
+advancing the ﬁeld of library and information science
+through innovative research and practice.
+Adeﬁla Emmanuel , System Librarian, Nigerian Stored
+Product Research institute. Obtained his BLIS at Adeleke
+University (Ede, Nigeria) in 2018 and his MLIS from
+Adeleke university (Ede Nigeria) in 2022. Emmanuel
+contributes her expertise to the information and docu-
+mentation Department at the library, providing digital
+services for the researchers, regarding information on post
+harvest technology to reduce waste of farm produce. He has
+quite a number of publication on arti ﬁcial intelligence, big
+data, among many others.
+Adewojo and Ade ﬁla 111

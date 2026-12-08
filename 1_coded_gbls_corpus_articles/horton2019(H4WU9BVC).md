@@ -32,7 +32,7 @@ Evidence: "The two games, Never Alone and Mulaka, were chosen for their unique d
 Confidence: high
 
 ## Findings
-The thesis finds that games possess unique interactive qualities that can foster ethnocultural empathy through their mechanics, characters, environments, and immersive narratives. Both Never Alone and Mulaka demonstrate culturally derived game design elements—cooperative mechanics reflecting Indigenous values of interdependence, character designs rooted in traditional art, environments embedding cultural information, and narratives based on traditional oral storytelling. The co-development processes of both games involved meaningful collaboration with Indigenous community members throughout production. The Sámi Game Jam provided firsthand experience of collaborative development in an Indigenous context. The thesis proposes two theoretical models as tools for future developers.
+The thesis finds that games possess unique interactive qualities that can foster ethnocultural empathy through their mechanics, characters, environments, and immersive narratives. Both Never Alone and Mulaka demonstrate culturally derived game design elements—cooperative mechanics reflecting Indigenous values of interdependence, character designs rooted in traditional art, environments embedding cultural information, and narratives based on traditional oral storytelling. The co-development processes of both games involved meaningful collaboration with Indigenous community members throughout production. The Sámi Game Jam provided firsthand experience of collaborative development in an Indigenous context. The thesis proposes two theoretical models as tools for future developers. Findings are argued and illustrated rather than measured.
 
 Evidence: "the results of this thesis proposed ways that games, as a unique, interactive medium, can be successfully used to both address, and even eliminate, much of the cultural disconnection and ignorance present in today's world" (Abstract); "the interactivity of video games has tremendous potential to generate a greater sense of empathy from those within and outside the community represented" (Section 4.2.4).
 
@@ -49,24 +49,24 @@ Confidence: high
 
 Laura K. Horton's 2019 Master's thesis from Aalto University's Media Lab explores how collaboratively designed video games can foster ethnocultural empathy between communities, with particular attention to Indigenous cultural content and inclusive game production practices. The thesis addresses three research questions: whether games can be designed to encourage ethnocultural empathy, what game design methods can elicit empathy in players, and how designers can work sensitively with Indigenous communities during game development.
 
-The theoretical foundation of the thesis rests primarily on Wang et al.'s (2003) Scale of Ethnocultural Empathy, which defines ethnocultural empathy as "empathy directed toward people from racial and ethnic cultural groups who are different from one's own ethnocultural group." Wang's construct comprises three domains: intellectual empathy (cognitive perspective-taking across cultures), empathic emotions (affective responses to other cultures' experiences), and communicative empathy (expressing understanding of another's cultural perspective). Horton adapts these psychological theories to game design, examining how four game elements—mechanics, characters, environments, and immersive narratives—can each activate one or more domains of ethnocultural empathy.
+The theoretical foundation of the thesis rests primarily on Wang et al.'s (2003) Scale of Ethnocultural Empathy, which defines ethnocultural empathy as "empathy directed toward people from racial and ethnic cultural groups who are different from one's own ethnocultural group." Wang's construct comprises three domains: intellectual empathy (cognitive perspective-taking across cultures), empathic emotions (affective responses to other cultures' experiences), and communicative empathy (expressing understanding of another's cultural perspective). Horton adapts these psychological theories to game design, examining how four game elements—mechanics, characters, environments, and immersive narratives—can each activate one or more domains of ethnocultural empathy. Notably, the thesis uses the SEE only as a conceptual foundation and does not administer the questionnaire itself.
 
 The literature review draws on a wide range of sources in game studies, including Schell's compositional model of game design, Järvinen's game elements framework, and research on empathic game design by scholars such as Belman and Flanagan, Kors et al., and Bachen et al. The thesis also engages with scholarship on Indigenous game development, particularly LaPensée's work on Indigenous game mechanics and Lagace's research on Indigenous representations in video games. A key argument throughout is that e-empathic game mechanics should not simply apply Indigenous content to existing game systems but should instead be derived from the cultural perspectives of the Indigenous communities themselves.
 
-From this theoretical foundation, Horton develops two analytical models. The Ethnocultural Empathy Analysis Model cross-references the three domains of e-empathy with the four game design elements, generating specific analytical questions for each intersection. The Intercultural Sensitivity Model, derived from Chen and Starosta's (1997) framework, provides reflective questions for assessing collaborative development practices with Indigenous communities.
+From this theoretical foundation, Horton develops two analytical models. The Ethnocultural Empathy Analysis Model cross-references the three domains of e-empathy with the four game design elements, generating specific analytical questions for each intersection. The Intercultural Sensitivity Model, informed by Chen and Starosta's intercultural sensitivity framework (open-mindedness, interaction involvement, self-monitoring, self-esteem, non-judgement, and empathy), provides reflective questions for assessing collaborative development practices with Indigenous communities, such as whether the community is interested in sharing its stories, whether community members were involved at all production stages, and whether developers provided an inclusive and respectful working space.
 
-These models are applied to three case studies. Never Alone (Kisima Ingitchuna), developed by Upper One Games in collaboration with the Iñupiat community of northern Alaska, is analyzed as a cooperative puzzle-platformer whose mechanics, character designs, environments, and narrative all draw from Iñupiat cultural traditions. The game's cooperative gameplay reflects Indigenous values of interdependence and reciprocity, its character designs are inspired by traditional Alaska Native art, and its narrative incorporates traditional storytelling with voice-over narration in the Iñupiat language. The development process involved extensive collaboration with approximately forty Iñupiat storytellers, elders, and community members.
+These models are applied to three case studies. Never Alone (Kisima Ingitchuna), published by Upper One Games—founded by the Cook Inlet Tribal Council and described as the first Indigenous-owned game developer in the United States—is analyzed as a cooperative puzzle-platformer whose mechanics, character designs, environments, and narrative all draw from Iñupiat cultural traditions. The game's cooperative gameplay reflects values of resilience, intergenerational exchange, and interdependence; its visual style is inspired by traditional Alaska Native art; its collectible "cultural insights" replace conventional score rewards with documentary vignettes featuring community members; and its narrative adapts the traditional "Kunuuksaayuka" tale with permission from the original storyteller's oldest living descendant, narrated in the Iñupiat language. The development team worked personally with roughly forty Alaska Native storytellers, elders, artists, and community members, with cultural ambassadors present for game decisions.
 
-Mulaka, developed by the Mexican studio Lienzo with the Tarahumara people of northern Mexico, is analyzed as an action-adventure game whose mechanics—including unlimited stamina reflecting Tarahumara endurance running, a "three soul health bar" based on Tarahumara beliefs, and spirit shapeshifting abilities drawn from Tarahumara mythology—embed cultural perspectives directly into gameplay. The development involved consultation with Tarahumara community leaders and cultural anthropologist Enrique Servín.
+Mulaka, developed by the Mexican studio Lienzo in consultation with Tarahumara community members and cultural anthropologist Enrique Servín, is analyzed as an action-adventure game whose mechanics—unlimited stamina reflecting Tarahumara endurance running, a "three soul health bar" based on Tarahumara cosmology, healing through traditional dance, shared "kórima" currency, and shapeshifting into demigod animal forms—embed cultural perspectives directly into gameplay. Because the Tarahumara have no formal representative council, the developers traveled to speak with as many community members as possible and obtained approval from the cultural governess.
 
-The third case study is Horton's own participation in the 2018 Sámi Game Jam in Utsjoki, Finland, where she collaborated with Sámi community members to create games based on Sámi life. This provided firsthand experience of collaborative game development in an Indigenous context.
+The third case study is Horton's own participation in the 2018 Sámi Game Jam in Utsjoki, Finland, where game developers and Sámi community members collaborated to create small games based on Sámi life, offering firsthand experience of collaborative development in an Indigenous context.
 
-The thesis concludes that games, as an interactive medium, possess significant potential to address cultural disconnection and promote intercultural understanding. It calls for the game industry to adopt more inclusive development methods, particularly with Indigenous communities, and proposes its two theoretical models as practical tools for future developers seeking to create ethnocultural empathic games through respectful collaboration.
+The thesis concludes that games, as an interactive medium, possess significant potential to address cultural disconnection and promote intercultural understanding. It calls for the game industry to adopt more inclusive development methods and proposes its two models as practical tools for developers. Horton is explicit about the work's limits: she writes as a non-Indigenous game artist and designer rather than an anthropologist or psychologist, the planned game prototype was set aside in favor of theory, and the models are proposed rather than validated. For the games-based library services review, the thesis offers no library setting or library evidence; its value is conceptual—a framework for culturally respectful game creation, participatory co-production with marginalized communities, and games as carriers of cultural heritage that libraries hosting game jams, design workshops, or heritage programming could adapt.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua
-Version: 1.0
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.1
 
 ## Source_Type
 Value: dissertation_or_thesis
@@ -78,34 +78,35 @@ Reason_Against: none
 ## Evidence_Type
 Value:
 - theoretical_or_conceptual
+- instrument_or_framework_development
 - content_or_artifact_analysis
 - practitioner_reflection
 Confidence: high
-Evidence: Chapters 2–3 constitute a theoretical literature review producing two analytical models; Chapter 4 applies those models to three game case studies via playthrough observation and personal reflection on the Sámi Game Jam.
-Reason_For: The thesis develops conceptual frameworks (Ethnocultural Empathy Analysis Model, Intercultural Sensitivity Model) without empirical testing; the case-study analyses examine game artifacts rather than collecting participant data; the Sámi Game Jam section is a first-person practitioner reflection.
-Reason_Against: The case-study component could arguably be classified as implementation_case rather than content_or_artifact_analysis, since it examines real production processes; however, the primary analytical lens is artifact-based.
+Evidence: "two theoretical models were developed and proposed" (Abstract); Chapters 2–3 constitute a theoretical literature review producing those models; Chapter 4 applies them to three game case studies via playthrough observation, development-blog and interview research, and personal reflection on the Sámi Game Jam.
+Reason_For: The thesis advances conceptual argument without empirical test (theoretical_or_conceptual); its central deliverable is two proposed analytical models, i.e., conceptual frameworks/coding-style question sets (instrument_or_framework_development); the case analyses examine games, blogs, and interviews as artifacts rather than collecting participant data (content_or_artifact_analysis); the Sámi Game Jam chapter is a first-person reflective account (practitioner_reflection).
+Reason_Against: The Never Alone and Mulaka chapters examine real production efforts and could arguably be coded implementation_case; they are retained under artifact analysis because the evidence base is published games and secondary documentation rather than study of the production process itself.
 
 ## Primary_Methodology
 Value: theoretical_or_conceptual
 Confidence: high
-Evidence: "In the formulation of this theoretical thesis, a number of methods were utilized" (Section 1.4); the thesis develops two theoretical models from literature review and applies them analytically to case studies without empirical data collection from participants.
-Reason_For: The core contribution is the development and application of theoretical models; no surveys, experiments, or systematic qualitative data collection from human subjects were conducted. The case-study analyses are interpretive applications of the models, not independent empirical studies.
-Reason_Against: The case-study component involves qualitative observation of games and a personal reflective account, which could suggest case_or_design_study; however, these are subordinate to the theoretical framework-building purpose.
+Evidence: "In the formulation of this theoretical thesis, a number of methods were utilized" (Section 1.4); "as the research progressed I realized that my focus was becoming more theoretical than practical" (Section 1.1); two models are derived from literature and then applied analytically.
+Reason_For: The core contribution is development and application of conceptual models; no surveys, experiments, or systematic data collection from human participants occurred. The case analyses are interpretive applications of the models.
+Reason_Against: The formal game analysis of Never Alone and Mulaka is methodologically close to content_analysis, and the Sámi Game Jam chapter is close to case_or_design_study; both are subordinate to the thesis's framework-building purpose, which is explicitly described as theoretical.
 
 ## Library_Context
 Value: non_library_context
 Confidence: high
-Evidence: The thesis is situated in a Media Lab game design program; case studies involve commercial game development (Never Alone, Mulaka) and a game jam event; no library setting is discussed.
-Reason_For: All contexts discussed—game industry, game jams, Indigenous co-development—are outside libraries and cultural heritage institutions.
-Reason_Against: The thesis touches on cultural preservation and heritage themes that could relate to cultural heritage institutions, but no library or heritage institution is identified as a setting.
+Evidence: The thesis is situated in a Media Lab game design program; case studies involve commercial game development (Never Alone, Mulaka) and a game jam event; no library or heritage institution is named anywhere.
+Reason_For: All settings discussed—game industry studios, a community game jam, Indigenous communities—fall outside libraries and cultural heritage institutions.
+Reason_Against: The thesis engages heritage preservation themes (language, oral tradition, cultural stewardship) that overlap with cultural_heritage_institution concerns, but no such institution is a setting or actor in the work.
 
 ## Game_Format
 Value:
 - digital_game
 - game_creation
 Confidence: high
-Evidence: Never Alone and Mulaka are digital video games (puzzle-platformer and action-adventure respectively); the Sámi Game Jam involved participants creating games.
-Reason_For: Two case studies analyze commercially released digital games; the third case study involves game creation activities at a game jam.
+Evidence: Never Alone is a "classic 3D puzzle-platformer video game"; Mulaka is "a 3D action-adventure video game"; the Sámi Game Jam was a "game development event" where participants "create small games based on Sámi life."
+Reason_For: Two case studies analyze commercially released digital games; the third centers on collaborative game creation at a jam, and the thesis as a whole is about game design and co-development.
 Reason_Against: none
 
 ## Service_Area
@@ -113,40 +114,40 @@ Value:
 - creation_and_making
 - cultural_heritage_and_research
 Confidence: medium
-Evidence: The Sámi Game Jam case study centers on collaborative game creation with Indigenous community members; the thesis extensively discusses cultural preservation, self-representation, and heritage sharing through games.
-Reason_For: Game creation is a primary focus (game jam, co-development processes); cultural heritage themes are prominent (preservation of Indigenous stories, languages, traditions through games).
-Reason_Against: These service areas are identified by analogy to library services rather than as actual library service areas; the thesis does not discuss library programming or heritage services. The mapping is inferential.
+Evidence: The Sámi Game Jam case study centers on collaborative game creation with Indigenous community members; the thesis repeatedly frames games as means of cultural preservation and self-representation ("ensure their culture, history, and traditions will be passed on to their own youth").
+Reason_For: Game design, co-development, and creative production are the thesis's subject matter (creation_and_making); preservation, documentation, and sharing of Indigenous cultural heritage through games is its dominant purpose (cultural_heritage_and_research).
+Reason_Against: The schema's service areas describe library functions, and this source describes none; the mapping is analogical. community_and_inclusion is a plausible third value given the equity and belonging themes, but was not added because no library inclusion service is described.
 
 ## Audience
-Value: educators
+Value: underserved_or_special_population
 Confidence: medium
-Evidence: The thesis is addressed to "academic researchers and developers (commercial or otherwise)" and proposes models "for game developers and researchers" (Section 4.1.3); it is written within an academic program.
-Reason_For: The intended readership is game developers, researchers, and educators in game design—professionals who could inform library programming or collection development.
-Reason_Against: The thesis does not address librarians or library educators specifically; the audience is the game industry and game studies academy.
+Evidence: The thesis centers "an often-marginalized Indigenous community"; Never Alone was initiated by the Cook Inlet Tribal Council to reach Iñupiat youth facing "dislocation, depression, and high suicide rates"; the Sámi Game Jam brought together developers and "members from the Sámi culture."
+Reason_For: Where the thesis identifies a target population for the projects it analyzes, it is consistently a specifically named Indigenous community—both as co-creators and as intended beneficiaries of cultural reconnection.
+Reason_Against: The analyzed games were also released commercially to a broad global market, so general_public is defensible; and because no library service is described, not_applicable could be argued. The prior code of educators conflated the thesis's intended readership (developers and researchers) with the service audience and has been revised.
 
 ## Intended_Outcome
 Value: cultural_stewardship_and_preservation
 Confidence: medium
-Evidence: "properly designed empathic games are an opportunity for Indigenous communities to reconnect with their own cultures and begin to repair our world's cultural misunderstandings" (Section 1.2); the thesis emphasizes games as vehicles for cultural preservation, self-representation, and heritage sharing.
-Reason_For: The dominant outcome theme is the preservation and sharing of Indigenous cultural heritage through games, including language, storytelling, and traditional knowledge.
-Reason_Against: The thesis also emphasizes empathy-building and community belonging, which could map to belonging_and_community; however, cultural stewardship is the more specific and dominant framing.
+Evidence: "the preservation and safeguarding of their sacred traditions, arts, practices, rituals and knowledge are considered paramount for the wellbeing and empowerment of cultural minorities" (Section 1.2); Never Alone was "a direct reclamation of cultural sovereignty and identity"; Mulaka aimed to "help preserve the beautiful Indigenous traditions, mythology, and language of the Tarahumara community."
+Reason_For: Across all three case studies the stated purpose is to document, preserve, share, and reclaim Indigenous cultural heritage through games, making stewardship the most specific and recurrent outcome framing.
+Reason_Against: The thesis's titular aim—eliciting ethnocultural empathy and repairing "cultural misunderstandings"—also maps to belonging_and_community and, in part, to learning_and_literacy; the field permits only one value, and cultural stewardship was judged dominant.
 
 ## Evidence_Confidence
 Value: theoretical_or_conceptual
 Confidence: high
-Evidence: The thesis develops two analytical models from literature review and applies them interpretively; no empirical outcome measurement, control groups, or validated assessment instruments are used.
-Reason_For: The evidence base is theoretical argument and interpretive case analysis; claims about games' capacity to foster empathy are argued rather than demonstrated through outcome data.
-Reason_Against: The case studies provide illustrative evidence of co-development practices, but these are descriptive rather than evaluative.
+Evidence: Two analytical models are derived from literature and applied interpretively; no outcome measurement, comparison group, or validated instrument is used, and the SEE questionnaire itself is explicitly not administered ("does not make use of the questionnaire itself").
+Reason_For: Claims about games' capacity to foster ethnocultural empathy are argued from prior literature and illustrated through artifact analysis and personal reflection rather than demonstrated with outcome data.
+Reason_Against: The case studies cite reception facts (e.g., Never Alone reaching "nearly 3 million players" and winning awards), but these are reach and acclaim indicators, not empathy outcomes.
 
 ## Service_Conditions_Addressed
 Value:
 - skilled_facilitation_required
 - community_assessment_needed
 - inclusive_design_or_accessibility
-Confidence: medium
-Evidence: The Intercultural Sensitivity Model addresses the need for developers to possess intercultural sensitivity skills (open-mindedness, self-monitoring, non-judgement); the thesis emphasizes understanding specific Indigenous communities rather than applying universal approaches; inclusive design is discussed through accessibility of Indigenous perspectives and confronting media stereotypes.
-Reason_For: The thesis explicitly argues that respectful co-development requires specific facilitation skills (intercultural sensitivity) and community-specific understanding; it addresses barriers faced by Indigenous communities in media representation.
-Reason_Against: These conditions are framed for game developers rather than library service providers; the mapping to library service conditions is analogical.
+Confidence: high
+Evidence: "it is highly recommended that game development teams employ some form of intercultural sensitivity training" (Section 3.3.2); "inclusive game production should also take into account that not all Indigenous communities are the same. For proper co-creation, developers should always make sure to approach the correct Indigenous community and avoid common tropes or generalizations" (Section 3.3.1); "well designed game characters should also be used to confront the tropes commonly found in aboriginal media clichés" (Section 3.2.3).
+Reason_For: The thesis explicitly argues that respectful co-development depends on facilitator capability (intercultural sensitivity, training, listening "as students, not borrowers"); on understanding the specific community, its authorities, and its permission structures rather than applying a universal model; and on addressing representational barriers faced by marginalized Indigenous participants, including ownership, royalties, and stereotype correction.
+Reason_Against: These conditions are specified for game production teams rather than library staff, so applying them to library service design requires translation. evaluation_or_reflection was considered because the two models are reflective question sets, but they function as design-review prompts rather than outcome assessment, so it was not added.
 
 ## Conceptual_Theme
 Value:
@@ -154,9 +155,9 @@ Value:
 - social_equity_and_access
 - participatory_culture_and_production
 Confidence: high
-Evidence: The thesis treats games as a medium for cultural expression and sharing ("games are not only an artistic and popular medium, but one that can create an accessible, inclusive space for sharing perspectives"); it centers equity for Indigenous communities and challenges media stereotypes; it emphasizes participatory co-creation with communities.
-Reason_For: Games are framed as legitimate cultural media comparable to oral storytelling; the thesis explicitly addresses equity and access for marginalized Indigenous communities; collaborative game development with communities is a core theme.
-Reason_Against: none
+Evidence: "Games are not only an artistic and popular medium, but one that can create an accessible, inclusive space for sharing perspectives" (Section 1.2); "for centuries, most have had to fight for their own voice"; "the consultation, or even full-on collaboration with Indigenous community members, should be employed during every step of a game's production."
+Reason_For: Games are treated as legitimate expressive cultural media comparable to oral storytelling; equity, marginalization, and representational justice for Indigenous peoples are central; and community co-creation—shifting Indigenous people from represented subjects to producers—is the thesis's organizing commitment.
+Reason_Against: game_literacy is partially present in the close reading of mechanics, rules, and representations, but that analysis serves design guidance rather than player-side critical reading, so it was not added.
 
 ## Coding_Confidence
 Value: medium
@@ -164,24 +165,27 @@ Value: medium
 # Potential Contributions to Review
 
 ## Games as Mainstream Cultural Media
-Contribution_Text: Horton's thesis provides detailed case-study evidence that digital games can function as vehicles for cultural preservation and intercultural understanding, particularly through Indigenous co-development. The analysis of Never Alone and Mulaka demonstrates how game mechanics, character design, environments, and narratives can embed and transmit cultural knowledge—supporting the argument that games are legitimate cultural media comparable to oral storytelling traditions. The thesis's theoretical models offer a framework for evaluating how games carry cultural meaning beyond entertainment value.
+Contribution_Text: Horton's thesis provides detailed case-study evidence that digital games can function as vehicles for cultural expression and intercultural understanding, particularly through Indigenous co-development. The analyses of Never Alone and Mulaka show how mechanics, character design, environments, and narrative can carry cultural knowledge—cooperative mechanics expressing Iñupiat interdependence, a "three soul health bar" expressing Tarahumara cosmology—supporting the argument that games belong alongside literature, film, and oral tradition as cultural media rather than mere entertainment.
+
+## Games as Cultural Media and Heritage
+Contribution_Text: The thesis is a useful non-library reference point for treating games as heritage objects and heritage practice. It documents how Indigenous communities have used game production to safeguard language, oral narrative, and traditional art (Iñupiat scrimshaw styles and Iñupiaq-language narration in Never Alone; Tarahumara myths "thought long lost" recovered with an anthropologist's help for Mulaka), and it stresses heritage-specific conditions libraries also face: who owns a story, who may grant permission, whether stories should be shared outside the community, and whether source communities are credited and compensated.
 
 ## Games as Participatory and Expressive Media
-Contribution_Text: The Sámi Game Jam case study and the thesis's emphasis on collaborative co-development with Indigenous communities illustrate participatory culture in practice—community members are not passive consumers but active creators who shape game content, mechanics, and narratives. The thesis argues that genuine co-development empowers communities to control their own representation and pass cultural knowledge to future generations through game creation, extending participatory culture principles into Indigenous contexts.
+Contribution_Text: The Sámi Game Jam case study and the thesis's insistence on community presence "during every step of a game's production" illustrate participatory culture in practice: community members are not audiences but co-authors who shape content, mechanics, and narrative, with Upper One Games standing as a community-owned studio. The thesis argues that genuine co-development lets communities control their own representation and transmit cultural knowledge to their own youth, extending participatory-production arguments into Indigenous contexts.
 
 ## Community, Belonging, Wellness, and the Public Commons
-Contribution_Text: The thesis documents how collaborative game development with Indigenous communities can address real-world issues including cultural disconnection, loss of identity, and intergenerational knowledge transfer. The Never Alone case study shows how a community-initiated game project was motivated by concerns about youth disconnection and suicide, and how the development process itself fostered community engagement and cultural reconnection. While not a library context, this demonstrates how games-based creative activities can support belonging and community wellness.
+Contribution_Text: The thesis documents how collaborative game development can respond to cultural disconnection and intergenerational rupture. The Never Alone case shows a community-initiated project motivated by youth dislocation, depression, and high suicide rates, where the Cook Inlet Tribal Council sought a culturally grounded game to "instill a sense of reconnection to the community within their youth." Although the setting is not a library, this offers an argument-level precedent for games-based creative work as support for belonging and community wellness, with the caveat that outcomes are asserted rather than measured.
 
 ## Game Design Workshops, Jams, and Participatory Creation
-Contribution_Text: The Sámi Game Jam case study provides a concrete example of a game jam structured around Indigenous cultural collaboration, offering a model for library-hosted game creation events that center community voices. The thesis's Intercultural Sensitivity Model could inform facilitation of culturally sensitive game design workshops in library makerspaces or community programs.
+Contribution_Text: The Sámi Game Jam case study provides a concrete example of a game jam structured around Indigenous cultural collaboration, offering a transferable model for library-hosted game creation events that center community voices. The thesis's Intercultural Sensitivity Model—questions about community interest in sharing, involvement at every production stage, avoidance of generalization, and provision of a respectful working space—could be adapted as a planning checklist for culturally sensitive design workshops in library makerspaces or community programs.
 
 ## Productive Incongruences
-The thesis operates entirely outside library contexts, so all service-area, audience, and service-condition mappings are analogical rather than direct. The schema's library-focused categories required interpretation to identify potential relevance. The thesis's primary contribution is to game studies and Indigenous game development rather than to library service literature; its value to the GBLS review lies in providing theoretical grounding and case-study evidence that can inform library programming around game creation, cultural heritage, and community engagement. No "other" values were assigned to Service_Conditions_Addressed.
+The thesis operates entirely outside library and cultural heritage institutions, so the Service_Area, Audience, and Service_Conditions_Addressed values are analogical rather than direct: the schema's library-oriented categories had to be read as "what library function would this inform." Service_Area in particular lacks a not_applicable option, forcing selection of the nearest library functions (creation_and_making, cultural_heritage_and_research) for a source that describes commercial game production and a community game jam. The Audience field also invites conflation of a source's intended readership with a service's intended participants; the audit resolved this in favor of the populations the analyzed projects served (Indigenous communities) rather than the thesis's readers (developers and researchers). Finally, Intended_Outcome permits one value although the thesis pursues two outcomes in tandem—cultural stewardship and cross-cultural empathy. No "other" values were assigned to any field. The article is retained in scope because it supplies conceptual grounding and heritage-ethics guidance that the review's cultural-media, participatory-creation, and game-jam sections can use, not because it reports library evidence.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
+Audited: yes
+Audited_By: claude-opus-5
+Audit_Action: revised classifications; revised summary
+Audit_Notes: Audit triggered by medium-confidence fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed). Re-decided each against the source. Revised Audience from educators -> underserved_or_special_population, because the prior code conflated the thesis's intended readership with the service audience; the projects analyzed target named Indigenous communities. Added instrument_or_framework_development to Evidence_Type, since the thesis's central deliverable is two proposed analytical models ("two theoretical models were developed and proposed," Abstract). Raised Service_Conditions_Addressed from medium -> high: intercultural sensitivity training, community-specific permission and approach, and representational/ownership barriers are all explicitly discussed in Sections 3.2.3 and 3.3. Confirmed Source_Type, Primary_Methodology, Library_Context, Game_Format, Evidence_Confidence, Conceptual_Theme, and retained Service_Area and Intended_Outcome at medium with the analogical mapping documented. Overall Coding_Confidence held at medium because the residual uncertainty stems from applying a library-oriented schema to a non-library source. Summary revised for factual precision (the ~40 collaborators were Alaska Native across Iñupiaq, Tlingit, Yup'ik, and Tagish communities, not Iñupiat alone; the Intercultural Sensitivity Model is informed by, not derived from, Chen and Starosta), expanded with the SEE-not-administered caveat, Upper One Games/Cook Inlet Tribal Council ownership, concrete Mulaka mechanics and permission process, and the author's own stated limitations, and closed with an explicit note on indirect GBLS relevance. Added one contribution block targeting the exact manuscript heading "Games as Cultural Media and Heritage"; verified all five Target_Section headings are verbatim manuscript headings. Expanded Productive Incongruences to record the schema-fit issues. Not flagged for human review.
 Sampled_For_Quality: no
