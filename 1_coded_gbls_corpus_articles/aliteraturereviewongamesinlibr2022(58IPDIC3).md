@@ -11,95 +11,91 @@ Attachment_Key: RY29MJ62
 # Structured Extraction
 
 ## Purpose
-The article sets out to conduct a literature review of the scientific literature on games and gamification in libraries, with a secondary objective of identifying domains and subdomains of games and gamification in the scientific literature. The author also aims to provide an updated, broader perspective on the subject in response to growing scientific literature.
+The article sets out to conduct a literature review of the scientific literature on games and gamification in libraries, with a secondary objective of identifying domains and subdomains of games and gamification in that literature. The author frames the review as a response to the growing body of scholarship and as a way to provide an updated, broader perspective than earlier reviews and guides.
 
-Evidence: "My objective was to conduct a literature review of the scientific literature on games and gamification in libraries. A secondary objective was to identify domains and subdomains of games and gamification in the scientific literature."
+Evidence: "My objective was to conduct a literature review of the scientific literature on games and gamification in libraries. A secondary objective was to identify domains and subdomains of games and gamification in the scientific literature." Also: "I conducted this literature review, considering that there should be an updated literature review on games and gamification in libraries."
 Confidence: high
 
 ## Method
-Thematic analysis of 31 selected peer-reviewed scientific articles, using Atlas.ti software for text analysis, conceptual analysis, coding, and network analysis. The author searched multiple scientific databases (EBSCO, Emerald, ProQuest) using keywords "Game," "Gamification," and "Libraries."
+Thematic analysis of 31 selected peer-reviewed scientific articles using Atlas.ti software. The author searched EBSCO, Emerald, and ProQuest with the keywords "Game," "Gamification," and "Libraries," selected articles judged relevant following Creswell and Creswell's (2020) advice, then performed a word/topic text analysis, a conceptual analysis, thematic coding, and a network analysis of the resulting codes. The approach is described as inspired by Hassio and Madge (2020).
 
-Evidence: "I used 31 scientific articles on games and gamification in libraries to be analyzed through thematic coding, using the Atlas.ti software." and "I searched multiple scientific databases as EBSCO, Emerald and ProQuest, using relevant keywords as Game, Gamification and Libraries."
+Evidence: "I used 31 scientific articles on games and gamification in libraries to be analyzed through thematic coding, using the Atlas.ti software." and "I searched multiple scientific databases as EBSCO, Emerald and ProQuest, using relevant keywords as Game, Gamification and Libraries." and "It was, also, conducted a network analysis of the codes, in the Atlas.ti software."
 Confidence: high
 
 ## Population and Data
-31 peer-reviewed scientific articles on games and gamification in libraries, selected from databases including EBSCO, Emerald, and ProQuest. The articles span from 2006 to 2021.
+A corpus of 31 peer-reviewed scientific articles on games and gamification in libraries, retrieved from EBSCO, Emerald, and ProQuest. The article does not list the 31 items individually, report inclusion/exclusion criteria beyond perceived relevance, or specify a date range; the works cited in the results and reference list range from 2006 to 2021.
 
-Evidence: "I first made an initial review, selecting 31 scientific articles that I considered relevant for my final literature review" and the reference list showing articles from 2006 to 2021.
-Confidence: high
+Evidence: "I selected only peer-reviewed scientific articles. I first made an initial review, selecting 31 scientific articles that I considered relevant for my final literature review" and "My literature review is relevant because it included also some of the latest scientific articles produced on the researched subject (Adedokun et al., 2021; Stark et al., 2021; Tang, 2021; Yap & Penaflor, 2020)."
+Confidence: medium
 
 ## Findings
-Twelve codes were identified: Collection, Database, Digital Application, Event, Game Club, Instruction, Journalism, Literature Review, Orientation, Program, Promotion, and Social Game. Network analysis revealed Promotion as the central code, with all other themes potentially causing its appearance. Five main categories of research were identified: Instruction, Collection, Game Club, Program, and Event. Instruction (including Orientation) was the most frequent and important type of gamification in libraries. The analyzed texts generally discuss students, games, and libraries, making academic application one of the most important subjects.
+Twelve codes were applied: Collection, Database, Digital Application, Event, Game Club, Instruction, Journalism, Literature Review, Orientation, Program, Promotion, and Social Game, each defined in a codebook. Network analysis identified Promotion as the central code, with the other themes treated as causes of its appearance; Promotion was found in eight of the analyzed papers. Five categories were named as the main research categories: Instruction, Collection, Game Club, Program, and Event. Because Orientation is itself a form of instruction, the author concludes Instruction could be considered the most important and most used type of game/gamification work in libraries. Game Club and Program had medium frequency; Digital Application, Database, and Social Game were infrequent; Literature Review and Journalism were dropped from the network for low frequency and lack of connections. The initial text analysis showed the corpus discusses "students, games and libraries," which the author reads as evidence that academic application is one of the most important subjects in this literature.
 
-Evidence: "In total, there were 12 codes: Collection, Database, Digital Application, Event, Game Club, Instruction, Journalism, Literature Review, Orientation, Program, Promotion, Social Game." and "the results showed that the promotion code was the central code" and "there are 5 main categories of research in the analyzed scientific papers, on games and gamification in libraries: Instruction, Collection, Game Club, Program and Event."
+Evidence: "In total, there were 12 codes: Collection, Database, Digital Application, Event, Game Club, Instruction, Journalism, Literature Review, Orientation, Program, Promotion, Social Game." / "the results showed that the promotion code was the central code" / "The Promotion code was found in 8 scientific papers" / "there are 5 main categories of research in the analyzed scientific papers... Instruction, Collection, Game Club, Program and Event."
 Confidence: high
 
 ## Implications
-The article recommends that libraries implement more games for instruction and orientation, increase gaming collections, create more video game clubs and gaming programs, and organize more gaming events. It argues that promotion of games and gamification is an under-researched but critical area, since creating gaming services is not enough—they must be promoted to attract users. The author calls for new research specifically on promoting games and gamification in libraries.
+The article recommends that libraries implement more games for instruction and orientation, expand gaming collections, create more video game or gaming clubs and ongoing gaming programs, and host more gaming events. Its central argument is that promotion is an under-researched but critical subject: because gaming services are interactive and depend on attendance, users must be convinced to come. The author calls for a more comprehensive literature on the promotion of games and gamification in libraries and states that the review has no important limitations.
 
-Evidence: "Every library could use this result, to organize more relevant actions for gamers." and "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted" and "This paper could represent an argument for beginning new research on promoting the games and gamification in libraries."
+Evidence: "Libraries could implement more games to instruct users on how to use the libraries... while gaming events could be another important point on the agenda of the libraries." / "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted" / "I concluded that there should exist a more comprehensive literature on the promotion of games and gamification in libraries." / "There are no important limitations to my research."
 Confidence: high
 
 # Summary
 
-Constantin Ciornei's 2022 article, published in *Qualitative and Quantitative Methods in Libraries*, presents a literature review of scientific publications on games and gamification in libraries. The author, a PhD candidate at the University of Bucharest, aimed to map the thematic landscape of this growing research domain and to identify potential new subdomains worthy of further investigation.
+Constantin Ciornei's 2022 article, published in *Qualitative and Quantitative Methods in Libraries*, presents a literature review of scholarly publications on games and gamification in libraries. The author, a PhD candidate in communication sciences at the University of Bucharest, states two objectives: to review the relevant scientific literature on games and gamification in libraries, and to identify domains and possible new subdomains for research in that area. The review is framed as a response to a growing literature and as an update to earlier work, including Folmar's (2015) practitioner guide (whose examples stop at 2015) and Brown's (2014) review, which Ciornei characterizes as narrower because it addressed how videogames are assessed rather than the field as a whole. The method is described as inspired by Hassio and Madge (2020).
 
-The study analyzed 31 peer-reviewed scientific articles drawn from multiple databases (EBSCO, Emerald, and ProQuest) using the keywords "Game," "Gamification," and "Libraries." The articles spanned from 2006 to 2021, including some of the most recent publications in the field. The methodological approach was thematic analysis conducted through Atlas.ti qualitative analysis software. The process involved text analysis to identify frequently used words and topics, conceptual analysis to find recurring concepts, thematic coding to assign codes to documents, and network analysis to visualize connections between codes.
+The study analyzed 31 peer-reviewed articles retrieved from EBSCO, Emerald, and ProQuest using the keywords "Game," "Gamification," and "Libraries," with relevance judgments made following Creswell and Creswell's (2020) guidance. The 31 items are not listed individually, and no explicit inclusion criteria, date range, or screening counts are reported; works cited in the results and references span roughly 2006 to 2021, and the author notes that the review includes recent publications (Adedokun et al., 2021; Stark et al., 2021; Tang, 2021; Yap & Peñaflor, 2020). Analysis was conducted in Atlas.ti and proceeded in stages: a text analysis to identify the most frequently used words and topics, a conceptual analysis to identify the most frequently used concepts, thematic coding of the 31 documents, and a network analysis to visualize how the codes relate.
 
-Through this analysis, twelve codes emerged from the corpus: Collection (gaming materials in libraries), Database (gamified databases), Digital Application (gamified digital tools), Event (gaming events), Game Club (gaming clubs), Instruction (games for instructing patrons), Journalism (games as journalistic subjects), Literature Review, Orientation (games for orienting patrons), Program (recurrent gamified actions), Promotion (promoting gamified services), and Social Game (gamified social services). A codebook was constructed to define each code's meaning and provide illustrative references.
+Twelve codes emerged and are defined in a codebook: Collection (gaming materials in libraries), Database (gamified databases), Digital Application (gamified digital applications), Event (gaming events), Game Club (gaming clubs), Instruction (games for instructing patrons in using library resources and services), Journalism (games treated as a journalistic subject), Literature Review, Orientation (games that help patrons orient themselves in the library), Program (recurrent gamified actions), Promotion (promotion of gamified actions and services), and Social Game (gamified social services such as social networks). Each code is illustrated with references from the corpus.
 
-The network analysis produced the article's most significant finding: the Promotion code emerged as the central code in the thematic network. All other identified themes could be considered causes of the appearance of promotion activities. For instance, instruction games in libraries determine the need for promotional actions, as librarians create promoting actions to announce the availability of new services or resources. The Promotion code appeared in eight of the thirty-one analyzed papers, indicating its surprising importance in the domain.
+The network analysis produced the article's headline finding: Promotion is the central code. Ciornei reports that all the other main themes can be considered causes of the appearance of Promotion — for example, instructional games generate promotional activity because librarians create announcements to make new services and resources known. Promotion was coded in eight of the analyzed papers, which the author describes as a "surprising" importance for this subject. On frequency, Instruction (with Orientation treated as a form of instruction, though coded separately because it appeared so often) is identified as the most important and most used type of game and gamification work in libraries; Game Club and Program had medium frequency; Digital Application, Database, and Social Game were not recurrent; and Literature Review and Journalism were removed from the network because of very low frequency and absence of meaningful connections to other codes. The resulting thematic group that defines the subject is given as Game Club, Collection, Event, Instruction (including Orientation), and Program, "with Promotion as a central mission." The initial text analysis also showed that the corpus most often discusses students, games, and libraries, which the author interprets as evidence that the academic application of games and gamification is one of the most important subjects in this literature.
 
-Beyond the centrality of promotion, the analysis identified five main categories of research on games and gamification in libraries: Instruction, Collection, Game Club, Program, and Event. Instruction was found to be the most frequent and important type of gamification in libraries, with Orientation considered a subcategory of Instruction since orientation is a form of library instruction. Game Club and Program held medium frequency, while codes such as Digital Application, Database, and Social Game were not recurrent in the analyzed texts. The codes Literature Review and Journalism were eliminated from the network due to their low frequency and lack of relevant connections to other codes.
+From these results Ciornei draws practical and research implications. Libraries, he suggests, could use the five categories to organize more relevant activity for gamers: more instructional and orientation games, more gaming collections, more video game or gaming clubs, more ongoing gaming programs, and more and better-supported gaming events. More centrally, he argues that promotion deserves its own research agenda, because interactive gaming services depend on users choosing to attend and must sometimes be promoted in real time; creating events or clubs is "not enough" if users are not convinced to come and play. He concludes that a more comprehensive literature on the promotion of games and gamification in libraries should exist, and that the domain, as a growing field, requires continual review to surface relevant examples and innovations.
 
-The article also noted that the analyzed texts generally discuss students, games, and libraries, making the academic application of games and gamification in libraries one of the most important subjects in the scientific literature. This suggests that most research on the topic has been conducted in academic library settings.
-
-Ciornei draws several implications from these findings. First, libraries could use the identified categories to organize more relevant actions for gamers—implementing more instructional games, increasing gaming collections, creating video game clubs, establishing constant gaming programs, and organizing gaming events. Second, and perhaps most importantly, the author argues that promotion of games and gamification in libraries represents an under-researched but critical area. Since gaming services are interactive and depend on user participation, promotion is essential to convince users to engage with library-provided gaming activities. The author calls for new, more comprehensive research specifically focused on promoting games and gamification in libraries, arguing that creating such services is insufficient without effective promotion strategies.
-
-The article positions itself as broader than previous reviews, such as Brown's (2014) review focused on methods for evaluating games and gamification implementation, by covering all research perspectives in the domain. Ciornei concludes that the subject is growing as a scientific domain that requires constant revision and review to surface relevant examples and innovations.
+For a review of games-based library services, the article's value is as a field-level mapping rather than as evidence about outcomes: it offers a compact typology of service forms (collections, instruction and orientation, clubs, programs, events) and names promotion/outreach as a neglected condition for participation. Its limitations should be read alongside its claims. The corpus is small and not enumerated, the search was limited to three databases and three keywords, the "network" causal language is asserted rather than tested, frequency counts are reported only qualitatively (apart from the eight Promotion papers), and the author states flatly that "there are no important limitations to my research." No original data about patrons, programs, or outcomes is collected, and the review does not distinguish among library types beyond its observation that academic applications predominate.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua
-Version: 1.0
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.2
 
 ## Source_Type
 Value: peer_reviewed_journal_article
 Confidence: high
-Evidence: Published in *Qualitative and Quantitative Methods in Libraries (QQML)*, 11(4), 701–707, 2022, with ISSN 2241-1925 and © ISAST. Received and accepted dates are noted.
-Reason_For: QQML is a scholarly journal with a formal submission and acceptance process, consistent with peer review.
-Reason_Against: The article does not explicitly state "peer-reviewed" about itself, though the process indicators (received/accepted dates, ISSN) strongly support this classification.
+Evidence: Published in *Qualitative and Quantitative Methods in Libraries (QQML)*, 11(4), 701–707, 2022; "Received: 16.11.2022 Accepted: 7.12.2022 ISSN 2241-1925 © ISAST."
+Reason_For: QQML is a scholarly journal with a formal submission/acceptance process and ISSN, consistent with peer review.
+Reason_Against: The very short interval between received and accepted dates, and the article's limited methodological reporting, suggest light review; the article does not describe its own review process.
 
 ## Evidence_Type
 Value:
 - evidence_synthesis
 Confidence: high
-Evidence: "My objective was to conduct a literature review of the scientific literature on games and gamification in libraries." The article synthesizes 31 existing peer-reviewed articles through thematic coding and network analysis.
-Reason_For: The article explicitly synthesizes existing scholarship rather than generating new primary data from participants or artifacts. It is a literature review by design.
-Reason_Against: None. The article is unambiguously a synthesis of existing literature.
+Evidence: "My objective was to conduct a literature review of the scientific literature on games and gamification in libraries"; 31 existing peer-reviewed articles analyzed through thematic coding and network analysis in Atlas.ti.
+Reason_For: The work synthesizes existing scholarship rather than generating new primary data from participants or non-scholarly artifacts; it is a literature review by design.
+Reason_Against: The coding of article texts in Atlas.ti resembles content_or_artifact_analysis, but because the artifacts analyzed are the scholarly literature itself, evidence_synthesis is the correct fit.
 
 ## Primary_Methodology
 Value: evidence_synthesis
 Confidence: high
-Evidence: "I used 31 scientific articles on games and gamification in libraries to be analyzed through thematic coding, using the Atlas.ti software." The method section describes searching databases, selecting articles, and conducting text analysis, conceptual analysis, thematic coding, and network analysis on existing publications.
-Reason_For: The article reviews, synthesizes, and maps existing scholarship using thematic and network analysis of a corpus of published articles. This fits the evidence_synthesis methodology definition precisely.
-Reason_Against: None. The methodology is clearly and explicitly described as a literature review/synthesis.
+Evidence: "This literature review was conducted using a thematic analysis of the selected scientific articles"; method section describes database searching, selection of 31 articles, text analysis, conceptual analysis, thematic coding, and network analysis.
+Reason_For: The study reviews and maps existing scholarship, matching the evidence_synthesis definition (literature review / research mapping).
+Reason_Against: The analytic technique is thematic content analysis; however, the unit of analysis is published scholarship, so evidence_synthesis takes precedence over content_analysis.
 
 ## Library_Context
-Value: academic_library
+Value: unspecified_library_context
 Confidence: medium
-Evidence: "the analyzed texts discuss students, games and libraries, making the academic application of games and gamification in libraries one of the most important subjects." The references predominantly cite academic library contexts (e.g., Broussard 2012 on academic libraries, Levine 2006 on academic libraries, Courtier & DeLooper 2017 on community college library).
-Reason_For: The article's own analysis concludes that academic libraries are the dominant context in the reviewed literature, and the majority of cited sources focus on academic or university libraries.
-Reason_Against: The article does not restrict itself exclusively to academic libraries; some references (e.g., Buchanan & Elzen 2012, Ferguson 2016) may address broader library contexts. The author frames the review as covering "libraries" generally, not academic libraries specifically.
+Evidence: Search keywords were "Game, Gamification and Libraries"; the codebook defines all codes generically ("Gaming Materials in Libraries," "Gaming Events in Libraries"); the only type-related remark is that "the analyzed texts discuss students, games and libraries, making the academic application of games and gamification in libraries one of the most important subjects."
+Reason_For: The review is scoped to "libraries" in general and never restricts, differentiates, or compares library types; its codes and recommendations are addressed to libraries undifferentiated. This matches "discusses libraries in general, does not clearly identify a library type."
+Reason_Against: The corpus is in fact dominated by academic-library sources (Broussard 2012, 2014; Boyle 2018; Courtier & DeLooper 2017; Stark et al. 2021; Tang 2021) and the author twice notes the salience of the academic context, so academic_library is a defensible alternative; multiple_library_types is weaker because no explicit cross-type comparison is made.
 
 ## Game_Format
 Value:
 - digital_game
 - gamification
 Confidence: medium
-Evidence: The article covers "games and gamification in libraries." References include video game clubs (Boyle 2018), digital games in academic libraries (Broussard 2012), gamified databases (Adedokun 2021), gamified digital applications (Kim 2015), and augmented reality games (Tang 2021). The keywords are "games; gamification; libraries."
-Reason_For: The reviewed literature predominantly addresses digital/video games and gamification (applying game elements to non-game contexts), as reflected in the keywords, codebook, and cited sources.
-Reason_Against: The article does not systematically categorize game formats; it treats "games" broadly. Some sources may involve tabletop or other formats, but the article does not specify. The format coding is inferred from the corpus rather than explicitly stated.
+Evidence: Keywords "games; gamification; libraries"; gamification defined from Werbach and Hunter (2012); codes include Database ("Gamified Databases in Libraries"), Digital Application ("Gamified Digital Application in Libraries"), and Social Game ("Gamified Social Services in Libraries"); cited corpus features video game clubs (Boyle 2018), digital games in academic libraries (Broussard 2012), and an AR library game (Tang 2021).
+Reason_For: The article's framing device is "games and gamification," and the concrete examples in its codebook and corpus are overwhelmingly digital games and gamified systems/services.
+Reason_Against: The article never classifies formats itself and uses "games" generically, so unspecified_game_format is arguable; analog/tabletop play (e.g., Nicholson 2013 on games, toys, and puzzles) and AR (Tang 2021) appear in the corpus but are not distinguished by the author.
 
 ## Service_Area
 Value:
@@ -108,47 +104,46 @@ Value:
 - programming_and_facilitation
 - outreach_and_partnerships
 Confidence: medium
-Evidence: The five main categories identified are "Instruction, Collection, Game Club, Program and Event," with Promotion as the central code. Instruction maps to learning_and_literacy; Collection maps to collections_and_access; Game Club, Program, and Event map to programming_and_facilitation; Promotion maps to outreach_and_partnerships.
-Reason_For: The article's identified thematic categories directly correspond to multiple service areas: collections (Collection code), learning/instruction (Instruction and Orientation codes), programming (Game Club, Program, Event codes), and outreach/promotion (Promotion code).
-Reason_Against: The article is a literature review mapping themes rather than describing specific library services in detail. The mapping from codes to service areas involves interpretive judgment.
+Evidence: "the thematic group that could define the subject of games and gamification in libraries are Game Club, Collection, Event, Instruction (including Orientation) and Program, with Promotion as a central mission."
+Reason_For: The article's own categories map directly onto these service areas: Collection → collections_and_access; Instruction and Orientation → learning_and_literacy; Game Club, Program, Event → programming_and_facilitation; Promotion → outreach_and_partnerships.
+Reason_Against: The mapping from the author's codes to schema service areas is interpretive, and because the article is a thematic map rather than a service account, none of these areas is described in operational detail.
 
 ## Audience
 Value: students
 Confidence: medium
-Evidence: "the analyzed texts discuss students, games and libraries, making the academic application of games and gamification in libraries one of the most important subjects." Multiple references focus on student instruction and orientation (Broussard 2012, 2014; Smith & Baker 2011; Tang 2021).
-Reason_For: The article's own analysis identifies students as the primary audience discussed in the reviewed literature, particularly in academic library settings.
-Reason_Against: The article is a literature review about the field rather than a description of a specific service for a specific audience. The audience is inferred from the corpus, not from a program description. Some sources may address general public or other audiences.
+Evidence: "After conducting the Text Analysis with the Atlas.ti software, I found that, in general, the analyzed texts discuss students, games and libraries"; instruction/orientation examples target student users (Broussard 2012, 2014; Smith & Baker 2011; Tang 2021).
+Reason_For: Students are the only audience the article explicitly names, and it is named as a dominant feature of the literature reviewed.
+Reason_Against: The article describes no specific service for a specific audience, so not_applicable is defensible; the audience is a property of the corpus rather than of a program, and the recommendations are addressed to "library users" and "gamers" generally.
 
 ## Intended_Outcome
 Value: engagement_and_participation
 Confidence: medium
-Evidence: "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted, sometimes in real time because these events and actions are interactive, they depend on users to come and interact, while the users need to be convinced to come and play the games organized and proposed by libraries."
-Reason_For: The article's central finding—that Promotion is the central code—directly concerns getting users to participate in library gaming services. The argument is that creating services is insufficient without promoting them to attract users.
-Reason_Against: The article is a literature review rather than an intervention study, so "intended outcome" is somewhat indirect. The outcome is inferred from the article's recommendations rather than measured.
+Evidence: "these events and actions are interactive, they depend on users to come and interact, while the users need to be convinced to come and play the games organized and proposed by libraries."
+Reason_For: The article's central claim — that promotion is the connecting concern of the field — is explicitly about attracting attendance, use, and participation in library gaming services.
+Reason_Against: As a literature review the article assesses no outcome itself; the outcome is inferred from its recommendations, and learning_and_literacy would be an equally plausible reading given the prominence of the Instruction code.
 
 ## Evidence_Confidence
 Value: theoretical_or_conceptual
-Confidence: high
-Evidence: The article synthesizes existing literature through thematic coding and network analysis. It does not present original empirical data, measure outcomes, or test hypotheses. Its conclusions are based on patterns identified in existing scholarship.
-Reason_For: The article advances a conceptual mapping of the field without empirical testing or direct outcome evidence. It identifies themes and patterns in existing literature, which is useful for understanding the landscape but does not demonstrate impact.
-Reason_Against: One could argue the thematic analysis of 31 articles constitutes a form of systematic evidence synthesis that goes beyond purely theoretical work. However, the article does not claim to demonstrate outcomes.
+Confidence: medium
+Evidence: No original data on patrons, programs, or outcomes; conclusions are patterns and assertions drawn from coding 31 published articles, e.g., "the results showed that the promotion code was the central code."
+Reason_For: The article advances a conceptual mapping and an argument about the field's priorities without empirical test of any service outcome; its claims are useful for understanding assumptions, not for demonstrating impact.
+Reason_Against: not_applicable is arguable, since the article makes no service-outcome claims at all; conversely one could argue the thematic coding of 31 papers constitutes a (weak) systematic synthesis, though frequencies are reported only qualitatively and the corpus is not enumerated.
 
 ## Service_Conditions_Addressed
 Value:
-- evaluation_or_reflection
-- sustainable_operations
-Confidence: low
-Evidence: The article argues that "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted" and calls for "more comprehensive literature on the promotion of games and gamification in libraries." It also notes the domain "needs to be revised and reviewed constantly."
-Reason_For: The promotion argument touches on sustainable operations (services must be actively promoted to be viable) and evaluation/reflection (the author calls for ongoing review of the field and new research).
-Reason_Against: The article does not explicitly discuss implementation conditions, prerequisites, or design principles for GBLS. The service conditions are inferred from recommendations rather than directly addressed. The connection to evaluation_or_reflection is tenuous—the author calls for more research on promotion, not for libraries to evaluate their own services.
+- other
+Confidence: medium
+Evidence: "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted, sometimes in real time... while the users need to be convinced to come and play the games organized and proposed by libraries"; "there should exist a more comprehensive literature on the promotion of games and gamification in libraries."
+Reason_For: The article's one substantive condition claim is that active promotion and marketing is a prerequisite for participation in games-based services — a condition not represented in the schema's list. It is documented under Productive Incongruences.
+Reason_Against: The article does not analyze how promotion works or what makes it effective, so even this condition is asserted rather than examined; not_applicable is a defensible alternative. The previously coded sustainable_operations and evaluation_or_reflection are not supported: the article addresses neither staffing, funding, continuity, nor assessment of whether outcomes occurred (its call is for more published research on promotion, not for local evaluation).
 
 ## Conceptual_Theme
 Value:
-- multiple_themes
-Confidence: medium
-Evidence: The article spans multiple conceptual traditions: games as cultural media (treating games as legitimate library materials), service ecology (interconnections among collections, programs, events, and promotion), and information behavior (instruction and orientation as forms of information literacy). The network analysis explicitly shows interconnections among themes.
-Reason_For: The article integrates multiple conceptual traditions by mapping themes across collections, instruction, programming, events, and promotion, and by showing how these themes interconnect through the network analysis.
-Reason_Against: The article does not explicitly engage with any single theoretical framework or conceptual tradition. It is a thematic mapping rather than a theoretically grounded analysis. "multiple_themes" may overstate the conceptual depth.
+- not_identified
+Confidence: high
+Evidence: The only conceptual citation is a definition of gamification from Werbach and Hunter (2012, p. 25); the remaining citations are methodological (Creswell & Creswell, 2020) or substantive examples. No theoretical framework is introduced, applied, or critiqued.
+Reason_For: The article foregrounds no theoretical or disciplinary grounding; it is an inductive thematic map of a literature, which matches "does not foreground explicit theoretical or conceptual grounding."
+Reason_Against: The network claim that all themes converge on Promotion gestures at an ecological, service-interdependence view, which could be read as a faint service_ecology framing; it is asserted rather than theorized, so multiple_themes overstates the article's conceptual content.
 
 ## Coding_Confidence
 Value: medium
@@ -156,21 +151,24 @@ Value: medium
 # Potential Contributions to Review
 
 ## Characteristics and Limitations of the Source Base
-Contribution_Text: Ciornei (2022) provides a thematic mapping of 31 peer-reviewed articles on games and gamification in libraries published between 2006 and 2021, identifying five main research categories (Instruction, Collection, Game Club, Program, Event) and revealing that most existing research focuses on academic library settings and student audiences. This contributes to understanding the composition and limitations of the current evidence base: the field skews toward academic libraries, with underrepresentation of public library contexts, and the dominance of instruction-related research suggests gaps in other service areas. The article also highlights that promotion of gaming services is an under-researched but central theme, indicating a gap between service creation and service utilization in the literature.
+Contribution_Text: Ciornei (2022) offers a thematic map of 31 peer-reviewed articles on games and gamification in libraries, identifying five main research categories (Instruction, Collection, Game Club, Program, Event) and reporting that the corpus most frequently discusses "students, games and libraries," which the author reads as evidence that academic applications dominate the literature. The article is also useful as an example of the source base's methodological thinness: the 31 items are never enumerated, inclusion criteria amount to the author's judgment of relevance, the search covered only three databases and three keywords, frequency claims are reported qualitatively rather than quantitatively (apart from eight papers coded Promotion), causal language about the code network is asserted rather than tested, and the author states that "there are no important limitations to my research." It can therefore be cited both for its typology and as an illustration of the uneven reporting standards that complicate synthesis in this field.
 
 ## The Need for a Field-Level Synthesis
-Contribution_Text: Ciornei (2022) explicitly positions the article as a response to the need for an updated, broader synthesis of the games and gamification in libraries literature, noting that prior reviews (e.g., Brown 2014) focused on narrower perspectives such as evaluation methods. The article's network analysis revealing Promotion as the central connecting code demonstrates how a field-level synthesis can surface structural relationships among service themes that individual studies do not reveal. This supports the argument that the field requires ongoing synthesis to identify emerging priorities and gaps.
+Contribution_Text: Ciornei (2022) explicitly motivates the paper by the need for an updated, broader synthesis, noting that practitioner guides such as Folmar (2015) rely on pre-2015 examples and that Brown's (2014) review addressed only a narrower question (how videogames are assessed). The article's attempt to relate its codes to one another — concluding that Instruction (with Orientation) is the most used service form while Promotion functions as a "central mission" connecting the others — illustrates how field-level synthesis can surface relationships among service themes that individual studies do not show, while also demonstrating why such syntheses need transparent corpora and criteria to be cumulative.
+
+## Outreach, Participation, and New Audiences
+Contribution_Text: Ciornei (2022) elevates promotion from an afterthought to the organizing concern of games-based library services. Coding 31 articles, the author finds Promotion in eight of them and treats it as the code toward which the other service themes converge, arguing that libraries "are creating promoting actions to announce the availability of new services or resources" and that interactive gaming programs must sometimes be promoted in real time because they "depend on users to come and interact." The claim is asserted rather than demonstrated, but it supports the review's treatment of outreach and marketing as a condition for participation rather than a separate add-on activity.
 
 ## Gaps in the Literature and Future Research Agenda
-Contribution_Text: Ciornei (2022) identifies promotion of games and gamification in libraries as a critical under-researched area, arguing that "it's not enough only to create gaming events or clubs, these types of services and resources need to be promoted." The article calls for new research specifically on promoting gaming services and resources, noting that interactive services depend on user participation and require active promotion strategies. This contributes to the review's identification of gaps by highlighting a disconnect between service development and service utilization in the existing literature.
+Contribution_Text: Ciornei (2022) names the promotion of games and gamification in libraries as an under-researched area and calls for "a more comprehensive literature" and new research on categories, themes, and perspectives for promoting these services and resources. The underlying gap identified is the distance between service creation and service uptake: the reviewed literature describes what libraries build (collections, instruction, clubs, programs, events) far more than how libraries bring users to it. The article's own reporting gaps — an unenumerated corpus, absent inclusion criteria, and a declaration of no important limitations — additionally support the review's argument for stronger methodological reporting in GBLS synthesis work.
 
 ## Productive Incongruences
-The article's primary contribution is as a literature review mapping the thematic landscape of games and gamification in libraries. Several coding decisions reflect the article's indirect relationship to specific service conditions and outcomes: the Service_Conditions_Addressed field was coded at low confidence because the article does not explicitly discuss implementation prerequisites, and the Intended_Outcome field required inference from the article's recommendations rather than from measured outcomes. The Game_Format coding was also inferred from the reviewed corpus rather than explicitly stated by the author. These tensions reflect the article's nature as a meta-level synthesis rather than a study of specific services or interventions.
+Service_Conditions_Addressed was coded `other` because the one condition the article genuinely advances — that games-based services require active, sometimes real-time promotion and marketing in order to attract participation — is not represented among the schema's condition categories (access infrastructure, skilled facilitation, community assessment, sustainable operations, inclusive design, evaluation). "Promotion/demand generation as a prerequisite for participation" should be considered for the lexicon, since this article makes it the field's central concern. Two further mismatches are worth noting. First, several fields (Game_Format, Audience, Library_Context) can only be inferred from the reviewed corpus rather than from the article's own scope, because the article is a meta-level map that deliberately treats "games," "users," and "libraries" generically; Library_Context was therefore coded `unspecified_library_context` even though the author observes academic predominance. Second, the Evidence_Confidence field sits awkwardly: the article presents analytic results about a literature while making no outcome claims about services, so `theoretical_or_conceptual` is the best available fit but understates the (weak) empirical coding work performed.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
+Audited: yes
+Audited_By: claude-opus-5
+Audit_Action: revised classifications; revised summary
+Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology (all high), and Service_Area, Audience, Intended_Outcome, Game_Format (retained at medium with strengthened reasoning). Revisions: Service_Conditions_Addressed, sustainable_operations + evaluation_or_reflection -> other (neither staffing/funding/continuity nor outcome assessment is addressed; the real condition claimed is promotion as a prerequisite for participation, now documented under Productive Incongruences); Conceptual_Theme, multiple_themes -> not_identified (the only conceptual citation is Werbach & Hunter's gamification definition; no framework is applied), confidence low/medium -> high; Library_Context, academic_library -> unspecified_library_context (review is scoped to "libraries" generically and never differentiates types; academic predominance is a finding about the corpus, noted in Reason_Against); Evidence_Confidence confidence lowered high -> medium to register the not_applicable alternative. Population and Data confidence lowered to medium and corrected: the 31 articles are not enumerated and no date range is stated, so the "2006-2021" span is an inference from the reference list. Summary revised for factual precision on that point and expanded to cover the article's self-reported absence of limitations, its unreported inclusion criteria, and its asserted (not tested) network causality, which the prior summary omitted. Added one contribution block ("Outreach, Participation, and New Audiences") and softened an unsupported inference about public-library underrepresentation in the source-base contribution. All contribution targets verified as exact manuscript headings. Overall Coding_Confidence remains medium, reflecting a thin source whose scope fields must be inferred; not flagged for human review.
 Sampled_For_Quality: no

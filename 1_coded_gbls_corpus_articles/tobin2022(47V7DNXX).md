@@ -54,7 +54,7 @@ For games-based library services, the review's relevance is peripheral. It docum
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua; claude-opus-5
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
 Version: 1.1
 
 ## Source_Type

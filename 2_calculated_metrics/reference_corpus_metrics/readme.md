@@ -1,6 +1,6 @@
 # GBLS Reference Corpus Metrics
 
-Generated: 2026-12-08 16:18
+Generated: 2026-12-08 17:19
 Articles: 2305 | Journals: 3 | Feature assignments: 25683
 Coding basis: abstract-only
 

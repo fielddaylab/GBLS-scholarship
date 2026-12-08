@@ -3,8 +3,8 @@
   "earliest_year": 1852,
   "latest_year": 2026,
   "unique_feature_labels": 112,
-  "total_article_feature_assignments": 5622,
-  "mean_features_per_article": 16.732,
+  "total_article_feature_assignments": 5611,
+  "mean_features_per_article": 16.699,
   "median_summary_word_count": 526.5,
   "articles_with_contributions": 325,
   "not_dated_articles": 5

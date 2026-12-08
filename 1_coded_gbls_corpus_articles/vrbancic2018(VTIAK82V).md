@@ -53,7 +53,7 @@ The authors conclude that while Scrabble Scramble is a unique, engaging, and act
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua; claude-opus-5
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
 Version: 1.1
 
 ## Source_Type

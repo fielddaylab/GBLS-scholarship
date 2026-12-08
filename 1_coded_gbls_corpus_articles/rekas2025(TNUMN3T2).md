@@ -51,7 +51,7 @@ The implication the authors draw is that the ongoing reassessment of ownership, 
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua; claude-opus-5 (audit)
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
 Version: 1.1
 
 ## Source_Type

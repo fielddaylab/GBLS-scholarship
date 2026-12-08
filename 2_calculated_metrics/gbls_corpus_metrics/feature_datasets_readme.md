@@ -1,7 +1,7 @@
 # GBLS Feature Datasets
 
-Generated: 2026-12-08 16:18
-Articles: 336 | Feature assignments: 5622
+Generated: 2026-12-08 17:19
+Articles: 336 | Feature assignments: 5611
 
 ## Quick start (Python / Colab)
 

@@ -1,11 +1,11 @@
 feature_group,feature_value,article_count,total_articles,article_pct,rank_within_group
-service_conditions_addressed,skilled_facilitation_required,251,336,74.7,1
-service_conditions_addressed,access_infrastructure_required,192,336,57.1,2
-service_conditions_addressed,inclusive_design_or_accessibility,154,336,45.8,3
-service_conditions_addressed,evaluation_or_reflection,122,336,36.3,4
+service_conditions_addressed,skilled_facilitation_required,244,336,72.6,1
+service_conditions_addressed,access_infrastructure_required,202,336,60.1,2
+service_conditions_addressed,inclusive_design_or_accessibility,156,336,46.4,3
+service_conditions_addressed,evaluation_or_reflection,135,336,40.2,4
 service_conditions_addressed,community_assessment_needed,101,336,30.1,5
-service_conditions_addressed,sustainable_operations,60,336,17.9,6
-service_conditions_addressed,other,22,336,6.5,7
+service_conditions_addressed,sustainable_operations,62,336,18.5,6
+service_conditions_addressed,other,24,336,7.1,7
 service_conditions_addressed,not_applicable,10,336,3.0,8
 service_conditions_addressed,none,2,336,0.6,9
 service_conditions_addressed,institutional_capacity,1,336,0.3,10

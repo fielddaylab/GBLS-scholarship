@@ -3,8 +3,8 @@ total_articles,336.0
 earliest_year,1852.0
 latest_year,2026.0
 unique_feature_labels,112.0
-total_article_feature_assignments,5622.0
-mean_features_per_article,16.732
+total_article_feature_assignments,5611.0
+mean_features_per_article,16.699
 median_summary_word_count,526.5
 articles_with_contributions,325.0
 not_dated_articles,5.0
