@@ -29,6 +29,142 @@ are usable with adjudication, two are not usable at all.
 
 ---
 
+## 0. Executive summary
+
+### The human verdict on the machine summaries
+
+154 reviews from 14 librarians and researchers across 113 articles. Mean
+**4.44 / 5**, median 5. The distribution matters more than the mean:
+
+| | Unusable | Poor | Adequate | Good | Excellent |
+| --- | --- | --- | --- | --- | --- |
+| n | **0** | 6 | 11 | 47 | 90 |
+| share | 0% | 3.9% | 7.1% | 30.5% | 58.4% |
+
+**The pipeline produces summaries that librarians consider usable, and that
+result is solid.** It is the one claim in this report that survives every
+robustness check, because it is a statement about an aggregate rate rather than
+about any individual score. Not one article in the double-rated set drew an
+"Unusable" from any rater.
+
+### What can be trusted
+
+| claim | evidence | status |
+| --- | --- | --- |
+| 89% of summaries are acceptable (4–5) | AC1 = 0.757, CI [0.53, 0.91] | **trustworthy** |
+| Nothing in the corpus is unusable | AC1 = 1.000 at the 1-vs-2+ cut | **trustworthy** |
+| Non-scholarly sources summarise worse | 4.60 vs 4.18, p = 0.0018; corroborated by note rate 29% vs 55% | **trustworthy** |
+| Fabrication is punished more than omission | 3.41 vs 4.22, p = 0.0174 | **trustworthy** |
+| The AI coder matches humans on 7 of 8 facets | α_set inside the human range | **trustworthy** |
+| Any individual article's score | α = 0.19; ~half the variance is the rater | **not trustworthy** |
+| Good (4) vs Excellent (5) | AC1 = 0.184, CI crosses zero | **not trustworthy** |
+| accuracy / coverage / clarity as separate constructs | r = 0.78–0.81; coverage α = −0.096 | **not trustworthy** |
+| Audience, Intended_Outcome facets | α = 0.26, 0.30 | **not trustworthy** |
+
+The single most important caveat: rater means run from **4.00 (R08) to 4.88
+(R10)**. The same summary handed to those two raters would be expected to
+differ by nearly a full point on identity of rater alone. Any sentence of the
+form "article X received a 4.2" is not defensible.
+
+### Which scales are reliable
+
+Reliability lives at the bottom of the scale and dies at the top:
+
+| cut | Gwet AC1 | usable? |
+| --- | --- | --- |
+| 1 vs 2+ | **1.000** | yes |
+| ≤2 vs 3+ | **0.894** | yes |
+| ≤3 vs 4+ (acceptable vs not) | **0.757** | **yes — use this** |
+| ≤4 vs 5 (good vs excellent) | **0.184** | no |
+
+**Use two levels: acceptable (4–5) versus not (1–3).** The three-level
+not-acceptable / acceptable / excellent scheme scores AC1 = 0.284 and fails,
+because it splits precisely at the unreliable boundary — and that split
+produces the largest single disagreement cell, 33% of all rater pairs. Reaching
+a conventional 0.70 on the raw 1–5 scale would require roughly **12 raters per
+article**.
+
+For triage tiers, derive them from *agreement* rather than from the mean: all
+raters ≥4, all raters ≤3, and disagreed-needs-adjudication.
+
+### What was removed, and why
+
+53 exclusions, every one itemised in `data/clean/exclusions.csv`:
+
+| what | n | mean score | why |
+| --- | --- | --- | --- |
+| instrument tests | 40 | — | the project lead's own rows from building the tool; confirmed not data |
+| rater could not judge | 9 | 2.78 | truncated PDF, unreadable language, substance in unwatched linked media |
+| rater not independent | 4 | 4.50 | rater authored or is a domain expert on the source |
+| citation-metadata complaints | 6 | 3.83 | **kept** — out of scope, but the rater still judged the summary |
+
+The nine could-not-judge reviews are the important ones: they score a **broken
+input**, not a summary. One scored a 1 while writing *"The tool did a great job
+of summarizing the first page, but it's obvious that much of the article is
+missing."* The six citation-metadata reviews were kept because all six come
+from a single rater, so dropping them would skew the rater mix worse than the
+confound does. Full reasoning in §9.
+
+Nothing is deleted from `data/raw/`; the 13 confounded rows are flagged, and
+`load_reviews(include_flagged=True)` restores them. Excluding them shifts the
+mean +0.09 and moves every coefficient slightly more conservative.
+
+### How to make the summaries better
+
+1. **Make the Purpose / Methods / Findings / Implications scaffold conditional
+   on source type.** Highest-value change available, and it fixes two findings
+   at once: the genre gap (§8) and the fabrication penalty (§7) are the same
+   defect from different angles. A structured-abstract template cannot
+   represent a link list or a news report, so it invents the missing parts.
+2. **Forbid a library-application sentence where the source makes none.**
+   Reviewers caught this repeatedly on pure game-studies theory papers.
+3. **Tune toward restraint over coverage.** Raters forgive incompleteness and
+   punish invention, so trading recall for precision is a net win here.
+4. **Gate corpus intake** on PDF completeness, extractable text, language, and
+   linked-media dependence. Nine reviews in this dataset scored a broken input.
+5. **Prioritise the weak genres** — blogs at 3.50 and toolkits at 3.89 against
+   4.58 for journal articles.
+
+### How to make the analysis better
+
+The measurement is currently weaker than the thing it measures. In order of
+payoff:
+
+1. **Get more double coding.** 33 of 198 articles have two or more ratings.
+   This one constraint is why every interval in this report is wide, and it is
+   the only fix that improves all of them at once.
+2. **Fix the queue, not the raters.** 13 accounts hold a 20-article queue and
+   have submitted nothing. The shortfall is onboarding and follow-up, not
+   throughput.
+3. **Stop assigning purely at random.** The sampler draws independently per
+   rater, so overlap is accidental (§1). Deliberately routing the same articles
+   to 2–3 raters would build the overlap set directly instead of hoping for it.
+4. **Address the selection problem.** Assignment was random but completion was
+   not, so the double-rated subset is ~16 points less scholarly than the
+   unrated remainder — and non-scholarly sources draw more disagreement. The
+   reliability figures are a **floor measured on the hard end of the corpus**,
+   not a corpus-wide estimate. Stratifying future assignment by genre removes
+   this caveat.
+5. **Collapse the rubric** to one judgment plus a required note. Three
+   collinear dimensions, two with ~zero reliability, cost rater effort and buy
+   nothing.
+6. **Use the AI as the second coder** on the seven facets where it is
+   interchangeable, excluding `Audience`. The only affordable route to
+   corpus-wide double coding.
+7. **Double-code the comment themes.** All 73 notes were themed by a single
+   reader, so that layer carries no reliability estimate — the one part of this
+   analysis with an unmeasured error term.
+8. **Train raters on the 4/5 boundary, or abandon it.** Abandoning is cheaper
+   and the data supports it.
+
+### The honest one-sentence framing
+
+The summaries are good, and we can demonstrate that they are *acceptable* — but
+we cannot yet defend a claim about any single summary, or about how good the
+good ones are.
+
+---
+
 ## 1. How summaries were assigned
 
 From `site/server.mjs`:
@@ -330,7 +466,7 @@ summary, is it for *inventing* or for *leaving out*?
 | summary **adds** something not in the source | 27 | **3.41** |
 | summary **leaves something out** | 9 | **4.22** |
 
-**Omission scores +0.81 points higher, permutation p = 0.0188.**
+**Omission scores +0.81 points higher, permutation p = 0.0174.**
 
 Fabrication-type themes are `inflation_false_scholarliness`,
 `overstatement_of_claims`, `factual_error_numbers` and

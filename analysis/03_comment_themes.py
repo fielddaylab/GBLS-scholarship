@@ -183,14 +183,27 @@ def main():
     print("\n" + "-" * 78)
     print("Fabrication costs more than omission")
     print("-" * 78)
-    fabricate = {
-        k for theme, keys in by_theme.items() if theme in FABRICATION_THEMES
-        for k in keys
-    }
-    omit = {
-        k for theme, keys in by_theme.items() if theme in OMISSION_THEMES
-        for k in keys
-    } - fabricate
+    # sorted() is load-bearing: these are sets of string keys, and Python
+    # randomises string hashing per process, so unsorted iteration would feed
+    # the permutation test a different pool order on every run and the p-value
+    # would wobble between runs.
+    fabricate = sorted(
+        {
+            k
+            for theme, keys in by_theme.items()
+            if theme in FABRICATION_THEMES
+            for k in keys
+        }
+    )
+    omit = sorted(
+        {
+            k
+            for theme, keys in by_theme.items()
+            if theme in OMISSION_THEMES
+            for k in keys
+        }
+        - set(fabricate)
+    )
 
     fab_scores = [scored[k]["overall"] for k in fabricate if k in scored]
     omit_scores = [scored[k]["overall"] for k in omit if k in scored]

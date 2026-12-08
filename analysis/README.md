@@ -94,6 +94,13 @@ heavily skewed, and the subgroups are small. `permutation_subset_test` compares
 a theme against the commented-review corpus it was drawn from, not against the
 overall mean, so themes are compared with like.
 
+**Determinism.** Every random procedure takes a fixed seed, and any set of
+string keys is `sorted()` before it reaches a shuffle. Python randomises string
+hashing per process, so an unsorted set would feed the permutation test a
+different pool order on each run and the p-value would wobble. Verified: the
+scripts produce byte-identical statistics under `PYTHONHASHSEED` 0, 1, 42 and
+999.
+
 ## Data caveats that bound every number here
 
 - Only **33 articles carry two or more primary-set ratings** out of 198

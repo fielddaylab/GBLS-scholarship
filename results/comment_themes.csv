@@ -12,7 +12,7 @@ citation_metadata_not_summary,out_of_scope,3,4.333,0.333,0.3781,citation metadat
 wording_style_nit,summary_style,5,4.4,0.4,0.2177,wording or phrasing nitpick
 praise_accurate_captures_source,praise,16,4.688,0.688,0.0001,praised as accurate and faithful
 praise_saves_reading_time,praise,3,5.0,1.0,0.0001,praised as a time-saver over reading the source
-_fabrication_vs_omission,meta,36,3.407,0.815,0.0163,omission-type criticism minus fabrication-type criticism
+_fabrication_vs_omission,meta,36,3.407,0.815,0.0174,omission-type criticism minus fabrication-type criticism
 _scholarly_vs_other_source,meta,154,4.596,0.412,0.0018,scholarly source types minus all other source types
 source_defect_truncated_or_untouched,source_defect,6,2.667,,,"EXCLUDED FROM PRIMARY: source PDF truncated, or linked media never read"
 citation_metadata_not_summary,out_of_scope,6,3.833,,,citation metadata wrong (not a summary fault)
