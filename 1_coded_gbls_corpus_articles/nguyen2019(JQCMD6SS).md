@@ -1,11 +1,11 @@
-Nguyen, C. Thi. (2019). "Games and the Art of Agency." *Philosophical Review*, 128(4), 423–462.
+# Nguyen, C. Thi. (2019). "Games and the Art of Agency." *Philosophical Review*, 128(4), 423–462.
 
 # Objective Metadata
 
-Citation_Key: nguyen2019(JQCMD6SS)
+Citation_Key: nguyen2019
 Year: 2019
 Zotero_Item_Key: JQCMD6SS
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: EMXZBHFX
 
 # Structured Extraction
@@ -163,3 +163,11 @@ Contribution_Text: Nguyen's pluralist account of play—distinguishing Suitsian 
 
 ## Productive Incongruences
 The article is a work of philosophy published in *Philosophical Review* with no connection to library services, library contexts, or games-based library services. It does not describe, evaluate, or discuss any library program, collection, or intervention. Its primary contribution to the GBLS review is conceptual and foundational—providing theoretical grounding for understanding games as a medium and art form—but it cannot contribute evidence about library service implementation, outcomes, or conditions. The schema fields for Service_Area, Audience, Intended_Outcome, and Service_Conditions_Addressed are all coded as not_applicable, reflecting this fundamental mismatch between the article's philosophical orientation and the review's focus on library services. The article's relevance is limited to the conceptual terrain sections of the review where theoretical grounding for understanding games is needed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

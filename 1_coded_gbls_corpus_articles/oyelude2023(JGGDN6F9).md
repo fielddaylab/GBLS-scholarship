@@ -1,8 +1,8 @@
-Oyelude, A. A. (2023). Indigenous knowledge preservation as a sign of respect for culture: concerns of libraries, archives and museums. *Insights*, 36, 21, 1–7. https://doi.org/10.1629/uksg.628
+# Oyelude, A. A. (2023). Indigenous knowledge preservation as a sign of respect for culture: concerns of libraries, archives and museums. *Insights*, 36, 21, 1–7. https://doi.org/10.1629/uksg.628
 
 # Objective Metadata
 
-Citation_Key: oyelude2023(JGGDN6F9)
+Citation_Key: oyelude2023
 Year: 2023
 Zotero_Item_Key: JGGDN6F9
 Better_BibTeX_Citation_Key: oyelude2023
@@ -162,3 +162,11 @@ This article is out of scope for the Games-Based Library Services (GBLS) literat
 ## Productive Incongruences
 
 The primary incongruence is that this article does not fit the GBLS project's scope at all. The schema values assigned above (Service_Area, Intended_Outcome, Conceptual_Theme, Service_Conditions_Addressed) are being applied to indigenous knowledge preservation rather than game-based services, which creates a fundamental mismatch. The article's conceptual grounding in social equity and access for indigenous communities is valuable in its own right but does not contribute to understanding games-based library services. No "other" values were assigned because the article simply does not belong in the corpus.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

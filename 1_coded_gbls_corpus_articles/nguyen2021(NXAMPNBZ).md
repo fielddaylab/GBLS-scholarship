@@ -1,11 +1,11 @@
-C. Thi Nguyen, "How Twitter Gamifies Communication," forthcoming in *Applied Epistemology*, ed. Jennifer Lackey (OUP)
+# C. Thi Nguyen, "How Twitter Gamifies Communication," forthcoming in *Applied Epistemology*, ed. Jennifer Lackey (OUP)
 
 # Objective Metadata
 
-Citation_Key: nguyen2021(NXAMPNBZ)
+Citation_Key: nguyen2021
 Year: 2021
 Zotero_Item_Key: NXAMPNBZ
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: JVDFHZ9E
 
 # Structured Extraction
@@ -153,3 +153,11 @@ No "other" values were assigned in Step 2. The incongruence is fundamental: the 
 
 ## Out of Scope
 This article is out of scope for the Games-Based Library Services literature review. It contains no discussion of libraries, library services, library patrons, or any cultural heritage institution. Its subject matter—Twitter's gamification of public discourse, echo chambers, and moral outrage porn—falls entirely within philosophy and social media studies. While its philosophical analysis of gamification is intellectually rigorous and could theoretically inform critical thinking about gamification in any domain, the article itself makes no connection to library services and provides no evidence, case studies, or discussion relevant to GBLS practice, programming, collections, or policy. Including it would require the review to import the article's philosophical framework by inference rather than by the article's own content, which would misrepresent the source base.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

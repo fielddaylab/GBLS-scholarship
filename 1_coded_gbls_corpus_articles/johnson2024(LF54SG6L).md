@@ -1,11 +1,11 @@
-Johnson, M., & Robson, D. (2024). *Cataloging tabletop role playing games: Leveling up their description & discovery* [Conference presentation]. OLAC Coffee Talk, November 20, 2024.
+# Johnson, M., & Robson, D. (2024). *Cataloging tabletop role playing games: Leveling up their description & discovery* [Conference presentation]. OLAC Coffee Talk, November 20, 2024.
 
 # Objective Metadata
 
-Citation_Key: johnson2024(LF54SG6L)
+Citation_Key: johnson2024
 Year: 2024
 Zotero_Item_Key: LF54SG6L
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: D7ETXSWN
 
 # Structured Extraction
@@ -158,3 +158,11 @@ Contribution_Text: The presentation directly addresses the problem of cataloging
 
 ## Productive Incongruences
 The presentation's audience (cataloging professionals at a OLAC event) does not map cleanly onto the schema's Service_Audience values, which are designed around program participants rather than professional implementers. The "educators" value was selected as the closest fit, but the audience is more precisely cataloging and metadata specialists. Additionally, the presentation's focus is narrowly on one game format (TTRPGs) and one service area (cataloging/description), which limits its breadth relative to the review's scope but increases its depth in a specific niche.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

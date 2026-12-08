@@ -1,11 +1,11 @@
-Young, S. W. H., & Brownotter, C. (2018). Toward a more just library: Participatory design with Native American students. *Weave: Journal of Library User Experience*, *1*(9).
+# Young, S. W. H., & Brownotter, C. (2018). Toward a more just library: Participatory design with Native American students. *Weave: Journal of Library User Experience*, *1*(9).
 
 # Objective Metadata
 
-Citation_Key: young2018(PQUI4EBZ)
+Citation_Key: young2018
 Year: 2018
 Zotero_Item_Key: PQUI4EBZ
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: MM47N9TC
 
 # Structured Extraction
@@ -164,3 +164,11 @@ Contribution_Text: The article addresses organizational capacity building throug
 
 ## Productive Incongruences
 The article's connection to Games-Based Library Services is indirect. The "games" referenced are participatory design workshop exercises (e.g., "Clockwise," "Build Your Vehicle") drawn from design facilitation resources like Gamestorming, not games as library collections, programming, or services. The Game_Format field is coded as "unspecified_game_format" with low confidence because the article does not describe games-based library services in the conventional sense. The primary contribution is to participatory design methodology, social equity, and inclusive service design in academic libraries—themes that are relevant to GBLS as cross-cutting conditions but not as core GBLS content. The Service_Area codes (community_and_inclusion, outreach_and_partnerships, professional_capacity) reflect the article's actual focus rather than a games-specific service area. This incongruence should be noted during Stage 2 audit: the article is best understood as contributing to the review's discussion of inclusive participation, community building, and institutional capacity rather than to sections focused on game formats, game collections, or game programming.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

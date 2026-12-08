@@ -1,11 +1,11 @@
-Civallero, E. (2007). Libraries, indigenous peoples, identity & inclusion. Paper presented at the 73rd IFLA General Conference and Council, Durban, South Africa, 19–23 August 2007.
+# Civallero, E. (2007). Libraries, indigenous peoples, identity & inclusion. Paper presented at the 73rd IFLA General Conference and Council, Durban, South Africa, 19–23 August 2007.
 
 # Objective Metadata
 
-Citation_Key: civallero2007(H393P9Q4)
+Citation_Key: civallero2007
 Year: 2007
 Zotero_Item_Key: H393P9Q4
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: NBU5XS8V
 
 # Structured Extraction
@@ -180,3 +180,11 @@ No "other" value was assigned in Service_Conditions_Addressed.
 ## Out of Scope
 
 This article is largely out of scope for the GBLS review. While it addresses important library service topics—indigenous community engagement, cultural heritage preservation, social inclusion, and conditional service design—it does not meaningfully engage with games-based library services. The single mention of "games" as recorded oral tradition content is incidental and provides no substantive contribution to understanding how games function in library contexts, how they support learning or community building, or how libraries can provide access to or facilitate play with games. The article's focus is entirely on sound collections, oral tradition recovery, bilingual education, and indigenous identity consolidation—none of which involve games as a service element, collection type, or programming format. Including this article would require stretching the definition of GBLS beyond recognition.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

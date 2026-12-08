@@ -1,11 +1,11 @@
-Berland, M., & Garcia, A. (2024). *The Left Hand of Data: Designing Education Data for Justice*. Cambridge, MA: The MIT Press.
+# Berland, M., & Garcia, A. (2024). *The Left Hand of Data: Designing Education Data for Justice*. Cambridge, MA: The MIT Press.
 
 # Objective Metadata
 
-Citation_Key: berland2024(BTXASJEW)
+Citation_Key: berland2024
 Year: 2024
 Zotero_Item_Key: BTXASJEW
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: IIGM9DNE
 
 # Structured Extraction
@@ -160,3 +160,11 @@ The book is primarily about educational data justice rather than games-based lib
 
 ## Out of Scope
 This section is deleted because the article does fit the project, albeit with significant incongruences. The book's contributions to thinking about data justice, equity, and critical reflection in educational contexts are relevant to the GBLS review, particularly for sections addressing evaluation concerns and cross-cutting conditions, even though the connection is indirect.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: harris1975(D5E6D3Q5)
+Citation_Key: harris1975
 Year: 1975
 Zotero_Item_Key: D5E6D3Q5
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 2CG95XDF
 
 # Structured Extraction
@@ -153,3 +153,11 @@ Contribution_Text: Harris's 1975 speculative essay provides a revisionist accoun
 
 ## Productive Incongruences
 The article does not concern games, play, or gamification in any capacity. Its relevance to the GBLS review is entirely indirect: it provides historical and conceptual context about the public library's evolving mission, institutional self-understanding, and patterns of inclusion and exclusion. The schema fields Game_Format, Service_Area, Audience, and Intended_Outcome are all forced fits because the article describes no games-based service, program, or intervention. The primary value of the article for the review is its contribution to the historical and philosophical grounding of library service purposes—a contribution that is better captured in the manuscript's historical and conceptual sections than in its service-model or programming sections. No "other" values were assigned in Step 2.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

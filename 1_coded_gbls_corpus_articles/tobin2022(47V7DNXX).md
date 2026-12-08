@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: tobin2022(47V7DNXX)
+Citation_Key: tobin2022
 Year: 2022
 Zotero_Item_Key: 47V7DNXX
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: P82GFC3K
 
 # Structured Extraction
@@ -158,3 +158,11 @@ No `other` values were assigned in Step 2.
 
 ## Out of Scope
 This article is out of scope for the GBLS literature review. It is a book review of a scholarly edited volume on game history methodology and regional perspectives. It does not discuss libraries, library services, library programming, game collections, library patrons, or any aspect of Games-Based Library Services. Its subject — game historiography — is relevant to game studies broadly but not to the specific intersection of games and library service delivery that defines the GBLS project. Including it would dilute the review's focus without contributing evidence about how libraries use games or how games inform library practice.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

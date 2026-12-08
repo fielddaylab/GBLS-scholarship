@@ -1,11 +1,11 @@
-Henry, J., Glauner, D., & LeFoe, G. (2015). A Double Shot of Information Literacy Instruction at a Community College. *Community & Junior College Libraries*, 21(1-2), 27–36. doi:10.1080/02763915.2015.1120623
+# Henry, J., Glauner, D., & LeFoe, G. (2015). A Double Shot of Information Literacy Instruction at a Community College. *Community & Junior College Libraries*, 21(1-2), 27–36. doi:10.1080/02763915.2015.1120623
 
 # Objective Metadata
 
-Citation_Key: henry2004(D3PQ5KEQ)
+Citation_Key: henry2004
 Year: 2015
 Zotero_Item_Key: D3PQ5KEQ
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 759SCVQA
 
 # Structured Extraction
@@ -154,3 +154,11 @@ The article's connection to games-based library services is minimal. Games are m
 
 ## Out of Scope
 This section is deleted because the article, while not centrally about games, does contribute indirectly to the review through its evidence on interactive instruction methodology. Its relevance is tangential rather than absent, and the contribution noted above is legitimate within the scope of the review's interest in how games-based services can be effectively delivered within library instruction contexts.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

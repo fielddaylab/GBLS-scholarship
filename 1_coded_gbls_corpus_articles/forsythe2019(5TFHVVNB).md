@@ -1,8 +1,8 @@
-Forsythe, C. (2019). *Roll for Initiative: A Player's Guide to Tabletop Role-Playing Games in Libraries* [Independent study report, LIS 9410, Simmons University].
+# Forsythe, C. (2019). *Roll for Initiative: A Player's Guide to Tabletop Role-Playing Games in Libraries* [Independent study report, LIS 9410, Simmons University].
 
 # Objective Metadata
 
-Citation_Key: forsythe2019(5TFHVVNB)
+Citation_Key: forsythe2019
 Year: 2019
 Zotero_Item_Key: 5TFHVVNB
 Better_BibTeX_Citation_Key: forsythe2019
@@ -184,3 +184,11 @@ The paper's status as a graduate independent study report creates a mild tension
 
 ## Out of Scope
 This section is deleted because the article fits the GBLS project.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

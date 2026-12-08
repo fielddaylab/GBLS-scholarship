@@ -1,11 +1,11 @@
-IFLA/UNESCO. (2022). *IFLA-UNESCO Public Library Manifesto 2022*.
+# IFLA/UNESCO. (2022). *IFLA-UNESCO Public Library Manifesto 2022*.
 
 # Objective Metadata
 
-Citation_Key: iflaunescopubliclibrarymanifes2022(9BRDHT62)
+Citation_Key: iflaunescopubliclibrarymanifes2022
 Year: 2022
 Zotero_Item_Key: 9BRDHT62
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 53WXPFCU
 
 # Structured Extraction
@@ -52,134 +52,6 @@ Regarding operation and management, the Manifesto calls for clear policies defin
 The Manifesto also emphasizes partnerships as essential for reaching broader and more diverse publics, naming cooperation with user groups, schools, NGOs, library associations, businesses, and other professionals at multiple levels. It concludes by urging decision makers at national and local levels and the library community worldwide to implement its principles.
 
 The document does not specifically address games-based library services, gamification, or game-based learning. However, its emphasis on creativity, digital literacy, community engagement, lifelong learning, and adaptive service delivery provides a broad policy framework within which such services could be situated. Its call for libraries to include "all types of appropriate media and modern technologies" and to stimulate "imagination, creativity, curiosity, and empathy" offers relevant grounding for libraries incorporating games into their service offerings.
-
-# Subjective Metadata
-
-Coded_By: [model name] / [online coder username, if any]
-Version: 1.0
-
-<!--
-  For each field below, use ONLY values from
-  0_human_sources/metadata-schema-and-lexicon.md.
-  Multi-value fields list each value as its own "- " bullet.
-  Each field carries: the value(s), Confidence, Evidence, and brief
-  Reason_For / Reason_Against. Keep the value line first so it stays easy to
-  read and parse.
--->
-
-## Source_Type
-Value: [one schema value]
-Confidence: [high | medium | low]
-Evidence: [quote or reference]
-Reason_For: [why this label fits]
-Reason_Against: [strongest reason it might not fit, or "none"]
-
-## Evidence_Type
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Primary_Methodology
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Library_Context
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Game_Format
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Service_Area
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Audience
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Intended_Outcome
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Evidence_Confidence
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Service_Conditions_Addressed
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Conceptual_Theme
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Coding_Confidence
-Value: [high | medium | low — overall confidence in the classification]
-
-# Potential Contributions to Review
-
-<!--
-  Target_Section must be an EXACT copy of a "## " heading from
-  0_human_sources/current_manuscript.md. Add one block per fitting section.
-  If the article does not fit, use the Productive Incongruences or Out of Scope
-  note instead.
--->
-
-## [Exact ## heading copied from current_manuscript.md]
-Contribution_Text: [concise, review-ready prose explaining what this article
-  contributes to that section.]
-
-## Productive Incongruences
-[Any mismatch with the schema or section structure; record any "other" value
-  assigned above. Or: "No substantial incongruence identified."]
-
-## Out of Scope
-[If the article does not belong in the GBLS review, state so and justify
-  briefly. Otherwise delete this section.]
-
-# Audit Provenance
-
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
 
 # Subjective Metadata
 

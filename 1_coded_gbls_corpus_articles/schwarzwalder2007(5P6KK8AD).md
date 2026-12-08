@@ -1,11 +1,11 @@
-Schwarzwalder, J. (2007). Teaching Through Play: Cooperative Games in the Classroom. *School Library Journal*.
+# Schwarzwalder, J. (2007). Teaching Through Play: Cooperative Games in the Classroom. *School Library Journal*.
 
 # Objective Metadata
 
-Citation_Key: schwarzwalder2007(5P6KK8AD)
+Citation_Key: schwarzwalder2007
 Year: 2007
 Zotero_Item_Key: 5P6KK8AD
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: UGQD6W7K
 
 # Structured Extraction
@@ -160,3 +160,11 @@ Contribution_Text: The article situates tabletop games—including board games, 
 
 ## Productive Incongruences
 The article's primary contribution is as a practical programming guide rather than a research-informed analysis. Its evidence type (practitioner reflection) and methodology (none) limit its usefulness for sections of the review that require empirical grounding. The game_creation value assigned to Game_Format is marginal—the article encourages fan fiction and custom vocabulary games but does not discuss game design or creation as a library service in any depth. The Conceptual_Theme labels (educational_psychology, conditional_benefits) are inferred from the article's practical framing rather than explicitly stated theoretical grounding. These are minor incongruences that do not prevent the article from contributing to the review but should be noted during audit.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

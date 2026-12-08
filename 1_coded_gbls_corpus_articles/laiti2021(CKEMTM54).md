@@ -1,11 +1,11 @@
-Laiti, O., Harrer, S., Uusiautti, S., & Kultima, A. (2021). Sustaining intangible heritage through video game storytelling – the case of the Sami Game Jam. *International Journal of Heritage Studies*, 27(3), 296–311. https://doi.org/10.1080/13527258.2020.1747103
+# Laiti, O., Harrer, S., Uusiautti, S., & Kultima, A. (2021). Sustaining intangible heritage through video game storytelling – the case of the Sami Game Jam. *International Journal of Heritage Studies*, 27(3), 296–311. https://doi.org/10.1080/13527258.2020.1747103
 
 # Objective Metadata
 
-Citation_Key: laiti2021(CKEMTM54)
+Citation_Key: laiti2021
 Year: 2021
 Zotero_Item_Key: CKEMTM54
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: EFM5AEPV
 
 # Structured Extraction
@@ -165,3 +165,11 @@ Contribution_Text: The study contributes methodological insight into how ethnogr
 
 ## Productive Incongruences
 The article operates entirely outside a library context, situated instead in heritage studies, Indigenous studies, and game studies. Its primary contribution to the GBLS review is analogical: the game jam model, the cultural sensitivity conditions, and the participatory creation framework can inform library service design, but the article does not examine or discuss library services. The Service_Area codes (creation_and_making, cultural_heritage_and_research) are assigned by analogy to what the article's activities would correspond to if situated in a library context. The Audience code (underserved_or_special_population) reflects the Sámi community's position as an Indigenous population, though the event's mixed participant composition complicates this label. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

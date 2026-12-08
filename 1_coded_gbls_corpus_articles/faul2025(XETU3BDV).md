@@ -1,11 +1,11 @@
-Faul, A. L. (2025). *Building resilience: Playing tabletop role-playing games* (Master's thesis, University of Saskatchewan).
+# Faul, A. L. (2025). *Building resilience: Playing tabletop role-playing games* (Master's thesis, University of Saskatchewan).
 
 # Objective Metadata
 
-Citation_Key: faul2025(XETU3BDV)
+Citation_Key: faul2025
 Year: 2025
 Zotero_Item_Key: XETU3BDV
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: ZNP3JVSQ
 
 # Structured Extraction
@@ -157,3 +157,11 @@ Contribution_Text: The study's most prominent finding is that TTRPGs foster comm
 
 ## Productive Incongruences
 The study is conducted entirely outside a library context, examining TTRPGs in informal social settings (friends' groups, university, local game stores). Its Service_Area and Intended_Outcome codes are therefore inferred from the transferability of findings to potential library programming rather than from direct observation of library services. The study's theoretical grounding in resiliency theory from educational psychology does not map neatly onto the schema's Conceptual_Theme options; educational_psychology was selected as the closest fit, though the study does not engage with specific learning science frameworks. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

@@ -1,11 +1,11 @@
-Knapp, C. (2023). Gaming in the library: Creating human narratives through community gaming. *The Teaching Librarian*, 30.3, 26–27.
+# Knapp, C. (2023). Gaming in the library: Creating human narratives through community gaming. *The Teaching Librarian*, 30.3, 26–27.
 
 # Objective Metadata
 
-Citation_Key: knapp2023(TI3NIIIS)
+Citation_Key: knapp2023
 Year: 2023
 Zotero_Item_Key: TI3NIIIS
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 38VA3945
 
 # Structured Extraction
@@ -166,3 +166,11 @@ Contribution_Text: Knapp (2023) provides a practitioner perspective on why inclu
 
 ## Productive Incongruences
 The article's primary value is as a practitioner advocacy piece rather than a research contribution. Its lack of empirical grounding limits its evidential weight but does not diminish its usefulness for understanding professional rationales for gaming services. The "social currency" concept is introduced without empirical validation but offers a potentially useful framework for thinking about gaming's social function in library contexts. The Library_Context coding (school_library + public_library) reflects ambiguity in the source; the article does not clearly specify which library type it addresses, though the publication venue suggests school libraries. No "other" values were assigned in Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

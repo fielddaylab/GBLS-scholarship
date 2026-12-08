@@ -1,11 +1,11 @@
-Lagace, N. (2018). *Indigenous representations and the impacts of video games media on Indigenous identity* (Master's thesis, University of Manitoba).
+# Lagace, N. (2018). *Indigenous representations and the impacts of video games media on Indigenous identity* (Master's thesis, University of Manitoba).
 
 # Objective Metadata
 
-Citation_Key: lagace2018(TE4GGJRK)
+Citation_Key: lagace2018
 Year: 2018
 Zotero_Item_Key: TE4GGJRK
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: VVNFEA89
 
 # Structured Extraction
@@ -173,3 +173,11 @@ Contribution_Text: The thesis contributes scholarly analysis of Indigenous repre
 
 ## Productive Incongruences
 The thesis operates entirely outside library contexts, focusing on academic Native Studies, community-based digital media projects, and video game analysis. While it provides rich conceptual grounding for understanding games as cultural media, participatory production, and equity issues, it does not discuss library services, programming, collections, or institutional contexts. The Service_Area, Audience, Intended_Outcome, and Service_Conditions_Addressed fields required inference about how the thesis's findings might apply to library settings rather than describing actual library services. The Evidence_Confidence field reflects the theoretical and interpretive nature of the work rather than empirical evaluation of library outcomes. No "other" service condition values were assigned, but the non-library context represents a fundamental mismatch with the GBLS review's focus on library service delivery.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

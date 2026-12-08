@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: vos2012(M5TWPW8V)
+Citation_Key: vos2012
 Year: 2012
 Zotero_Item_Key: M5TWPW8V
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: KFAV9RVM
 
 # Structured Extraction
@@ -164,3 +164,11 @@ Contribution_Text: Vos (2012) implicitly addresses two service conditions. First
 
 ## Productive Incongruences
 The article's publication in *School Library Journal* creates a mild tension with its actual public library context. The schema's Library_Context field correctly identifies the setting as a public library based on the source text, but the journal's primary readership is school librarians. This does not affect the article's relevance but is worth noting for Stage 2 audit. No "other" values were assigned.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

@@ -1,8 +1,8 @@
-Clossen, A. (2024). Dungeons and Dragons in the Information Literacy Classroom: How We Taught Bias in a For-Credit IL Class. *College & Research Libraries*, 800–803.
+# Clossen, A. (2024). Dungeons and Dragons in the Information Literacy Classroom: How We Taught Bias in a For-Credit IL Class. *College & Research Libraries*, 800–803.
 
 # Objective Metadata
 
-Citation_Key: clossen2024(JWXSD4IS)
+Citation_Key: clossen2024
 Year: 2024
 Zotero_Item_Key: JWXSD4IS
 Better_BibTeX_Citation_Key: clossen2024(JWXSD4IS)
@@ -152,3 +152,11 @@ Contribution_Text: The article illustrates how participatory culture practices f
 
 ## Productive Incongruences
 The article's connection to games is inspirational rather than operational: no actual role-playing game is played, and the "game" element is the adoption of character-creation logic as a pedagogical frame. This makes the Game_Format coding (tabletop_roleplaying_game) somewhat strained—the schema value fits the inspiration source but not the implemented activity. The article also does not fit neatly into the programming_and_facilitation service area because the activity is embedded in a credit-bearing course rather than offered as a library program. These tensions are minor and do not undermine the article's relevance to the review's sections on information literacy instruction and participatory media.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

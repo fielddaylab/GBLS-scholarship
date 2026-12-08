@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: chen2024(DVHJLGKN)
+Citation_Key: chen2024
 Year: 2024
 Zotero_Item_Key: DVHJLGKN
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: KUVQ4SA9
 
 # Structured Extraction
@@ -154,3 +154,11 @@ Contribution_Text: The study illustrates methodological limitations common in ga
 
 ## Productive Incongruences
 The article operates entirely outside a library context — it is an educational technology study conducted in a university learning technology research institute. Its relevance to GBLS is analogical: it provides evidence about digital game-based learning design and conditional benefits that may inform library game-based programming, but it does not describe or evaluate any library service. The Service_Area coding (learning_and_literacy) and Service_Conditions_Addressed coding (community_assessment_needed) are applied by analogy to a non-library context. The schema's library-centered framing does not cleanly accommodate purely educational technology research, though such research can still inform library service design principles.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

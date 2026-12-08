@@ -1,11 +1,11 @@
-The Public Library: A Living Force for Popular Education. UNESCO/LBA/1 (Rev.), 16 May 1949.
+# The Public Library: A Living Force for Popular Education. UNESCO/LBA/1 (Rev.), 16 May 1949.
 
 # Objective Metadata
 
-Citation_Key: thepubliclibraryalivingforcefo1949(SNDG68JB)
+Citation_Key: thepubliclibraryalivingforcefo1949
 Year: 1949
 Zotero_Item_Key: SNDG68JB
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: WFUNS46V
 
 # Structured Extraction
@@ -148,3 +148,11 @@ Contribution_Text: This 1949 UNESCO manifesto provides historical evidence of ho
 
 ## Productive Incongruences
 This source is from 1949 and does not discuss games, play, or games-based services in any form. It is included in the corpus likely as historical context for library service evolution rather than as direct evidence about games-based library services. The schema fields for Game_Format and Service_Area are difficult to apply meaningfully because the source addresses general library services rather than games-based programming. The document's value is primarily historical and conceptual—establishing the democratic mission and community education role that games-based services might be seen as extending.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

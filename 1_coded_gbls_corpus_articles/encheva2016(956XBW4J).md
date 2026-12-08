@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: encheva2016(956XBW4J)
+Citation_Key: encheva2016
 Year: 2016
 Zotero_Item_Key: 956XBW4J
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: GZSAVMVZ
 
 # Structured Extraction
@@ -158,3 +158,11 @@ Contribution_Text: Encheva (2016) contributes to the discussion of professional 
 
 ## Productive Incongruences
 The article's connection to games-based library services is indirect: it concerns game-based *education for librarians* rather than game-based *services delivered by libraries*. The games discussed are planned digital serious games for teaching information literacy to LIS students, not games played in library service settings. This places the article at the boundary of the GBLS scope—it is relevant to the professional capacity and training dimension of the review but does not describe a library service per se. The Service_Conditions_Addressed field is coded with medium confidence because facilitation is mentioned but not analyzed as a condition. The Evidence_Type dual coding (theoretical_or_conceptual + practitioner_reflection) reflects the article's hybrid nature as both a conceptual argument and an institutional reflection, which the schema does not cleanly distinguish.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

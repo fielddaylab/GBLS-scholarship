@@ -1,11 +1,11 @@
-Edwards-Waller, L. (2020). The Mysterious Affair at Squire: Using Code-Breaking Games to Deliver Law Library Skills. *Legal Information Management*, 20, 218–222. doi:10.1017/S1472669620000511
+# Edwards-Waller, L. (2020). The Mysterious Affair at Squire: Using Code-Breaking Games to Deliver Law Library Skills. *Legal Information Management*, 20, 218–222. doi:10.1017/S1472669620000511
 
 # Objective Metadata
 
-Citation_Key: edwardswaller2020(8KE8STWZ)
+Citation_Key: edwardswaller2020
 Year: 2020
 Zotero_Item_Key: 8KE8STWZ
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: HWJGTQ49
 
 # Structured Extraction
@@ -157,3 +157,11 @@ Contribution_Text: This article offers a detailed, practitioner-grounded account
 
 ## Productive Incongruences
 The article's setting (a specialized academic law library at Cambridge) is well within scope but represents a narrow library type and audience. The conceptual grounding is implicit rather than explicit: the article does not invoke learning science frameworks by name, which makes the educational_psychology theme assignment somewhat inferential. The Evidence_Confidence classification as promising_evidence is debatable given the authors' explicit acknowledgment that no longer-term outcome studies were conducted; descriptive_only is a reasonable alternative. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

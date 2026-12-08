@@ -1,11 +1,11 @@
-LaPensée, E. (2020). SPEAR: a framework for Indigenous cultural games. *ANTARES*, 12(28), 5–22. http://dx.doi.org/10.18226/19844921.v12.n2.01
+# LaPensée, E. (2020). SPEAR: a framework for Indigenous cultural games. *ANTARES*, 12(28), 5–22. http://dx.doi.org/10.18226/19844921.v12.n2.01
 
 # Objective Metadata
 
-Citation_Key: lapense2020(U8VCE9E7)
+Citation_Key: lapense2020
 Year: 2020
 Zotero_Item_Key: U8VCE9E7
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: QPJKP4TK
 
 # Structured Extraction
@@ -173,3 +173,11 @@ Contribution_Text: LaPensée provides concrete evidence of equity gaps in the ga
 
 ## Productive Incongruences
 The article operates entirely outside library contexts. It is a contribution to Indigenous studies and game studies, not to library and information science. Several schema fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed) required mapping from a game development framework to library service categories, which introduces interpretive tension. The SPEAR framework is designed for game developers and researchers, not librarians. Its relevance to GBLS is analogical: the principles of equity, community engagement, participatory creation, and cultural expression align with library values, but the article does not describe, evaluate, or reference any library service. The review should treat this article as a cross-disciplinary source that informs the conceptual and ethical grounding of games-based services rather than as evidence of library practice. No "other" value was assigned in Service_Conditions_Addressed; all conditions mapped to existing schema values, albeit with the caveat that they originate outside library contexts.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

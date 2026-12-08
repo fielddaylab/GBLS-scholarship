@@ -1,8 +1,8 @@
-Ferguson, C. L. (2016). Ready Librarian One. *Serials Review, 42*(1), 42–46. https://doi.org/10.1080/00987913.2015.1137672
+# Ferguson, C. L. (2016). Ready Librarian One. *Serials Review, 42*(1), 42–46. https://doi.org/10.1080/00987913.2015.1137672
 
 # Objective Metadata
 
-Citation_Key: ferguson2016(GPRBGW43)
+Citation_Key: ferguson2016
 Year: 2016
 Zotero_Item_Key: GPRBGW43
 Better_BibTeX_Citation_Key: ferguson2016ready
@@ -178,3 +178,11 @@ Contribution_Text: Ferguson (2016) explicitly identifies gaps in assessment and 
 
 ## Productive Incongruences
 No substantial incongruence identified. The article fits comfortably within the schema and review structure. The Evidence_Type dual coding (evidence_synthesis + practitioner_reflection) reflects the column's hybrid nature but does not create a meaningful tension with the schema.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

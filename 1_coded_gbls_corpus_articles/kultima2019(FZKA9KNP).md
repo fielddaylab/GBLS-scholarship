@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: kultima2019(FZKA9KNP)
+Citation_Key: kultima2019
 Year: 2019
 Zotero_Item_Key: FZKA9KNP
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: J5S8N7D5
 
 # Structured Extraction
@@ -170,3 +170,11 @@ Contribution_Text: While Sami Game Jam was not a library service, the study surf
 
 ## Productive Incongruences
 The article describes a community-organized game jam in a cultural center setting, not a library service. All service-area, audience, outcome, and condition labels are mapped by analogy to what the event accomplished, assuming transferability to library contexts. The Library_Context is coded as non_library_context, which limits direct applicability. The peripheral library connection (a lávvu borrowed from a Norwegian library) is noted but does not constitute a library service context. The Conceptual_Theme of social_equity_and_access is strongly present but framed through indigenous rights and reconciliation rather than library equity frameworks. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

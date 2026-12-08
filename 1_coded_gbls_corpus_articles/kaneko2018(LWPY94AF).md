@@ -1,11 +1,11 @@
-Kaneko, K., Saito, Y., Nohara, Y., Kudo, E., & Yamada, M. (2018). Does physical activity enhance learning performance?: Learning effectiveness of game-based experiential learning for university library instruction. *The Journal of Academic Librarianship*, 44(6), 569–581. https://doi.org/10.1016/j.acalib.2018.06.002
+# Kaneko, K., Saito, Y., Nohara, Y., Kudo, E., & Yamada, M. (2018). Does physical activity enhance learning performance?: Learning effectiveness of game-based experiential learning for university library instruction. *The Journal of Academic Librarianship*, 44(6), 569–581. https://doi.org/10.1016/j.acalib.2018.06.002
 
 # Objective Metadata
 
-Citation_Key: kaneko2018(LWPY94AF)
+Citation_Key: kaneko2018
 Year: 2018
 Zotero_Item_Key: LWPY94AF
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: DK3DZ25V
 
 # Structured Extraction
@@ -170,3 +170,11 @@ Contribution_Text: The study illustrates several evaluation concerns relevant to
 
 ## Productive Incongruences
 No substantial incongruence identified. The article fits well within the schema and review structure. The gamification format, academic library context, and learning/orientation service area are all clearly represented. The conditional_benefits conceptual theme captures the nuanced findings appropriately.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

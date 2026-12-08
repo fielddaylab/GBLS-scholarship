@@ -1,11 +1,11 @@
-LaPensée, E. (2014). Survivance among social impact games. *Loading… The Journal of the Canadian Game Studies Association, 8*(13), 43–60.
+# LaPensée, E. (2014). Survivance among social impact games. *Loading… The Journal of the Canadian Game Studies Association, 8*(13), 43–60.
 
 # Objective Metadata
 
-Citation_Key: lapense2014(P93KWXJR)
+Citation_Key: lapense2014
 Year: 2014
 Zotero_Item_Key: P93KWXJR
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 599IHPNV
 
 # Structured Extraction
@@ -172,3 +172,11 @@ Contribution_Text: While not situated in libraries, LaPensée's article contribu
 
 ## Productive Incongruences
 The article is fundamentally about social impact game design and Indigenous game studies, not about library services. Its primary value to the GBLS review is as a source of transferable design principles and evidence about culturally responsive game design, rather than as documentation of library practice. The Service_Area coding is the weakest fit because the schema assumes library service contexts. The article's emphasis on Indigenously-determined design and self-determination also resists easy categorization within library service frameworks that typically position libraries as facilitators rather than community-determined partners. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

@@ -1,11 +1,11 @@
-de Groat, G., et al. (2018). *Best Practices for Cataloging Video Games Using RDA and MARC21* (Version 1.1). Prepared by the Online Audiovisual Catalogers, Inc. Cataloging Policy Committee, Video Game RDA Best Practices Task Force.
+# de Groat, G., et al. (2018). *Best Practices for Cataloging Video Games Using RDA and MARC21* (Version 1.1). Prepared by the Online Audiovisual Catalogers, Inc. Cataloging Policy Committee, Video Game RDA Best Practices Task Force.
 
 # Objective Metadata
 
-Citation_Key: degroat2018(TQNWZM9Y)
+Citation_Key: degroat2018
 Year: 2018
 Zotero_Item_Key: TQNWZM9Y
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 9TIWAJ8T
 
 # Structured Extraction
@@ -173,3 +173,11 @@ Contribution_Text: The document identifies several gaps in the metadata infrastr
 
 ## Productive Incongruences
 The schema's Audience field does not have a clean fit for "cataloging professionals" or "metadata specialists." The value "educators" was selected as the closest match since it includes "librarians," but the document's audience is specifically technical services/cataloging staff rather than educators in a broad sense. The Service_Conditions_Addressed field also presents a partial fit: the document assumes skilled catalogers but does not examine facilitation as a variable condition, and its sustainability discussion concerns standards evolution rather than service sustainability. No "other" values were assigned.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

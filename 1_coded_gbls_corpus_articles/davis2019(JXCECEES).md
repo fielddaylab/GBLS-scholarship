@@ -1,11 +1,11 @@
-Robin Camille Davis (2019). Introducing first-year and transfer students to a college library with a historical mystery from the special collections. *College & Undergraduate Libraries*, 26(4), 278–300. doi:10.1080/10691316.2019.1695034
+# Robin Camille Davis (2019). Introducing first-year and transfer students to a college library with a historical mystery from the special collections. *College & Undergraduate Libraries*, 26(4), 278–300. doi:10.1080/10691316.2019.1695034
 
 # Objective Metadata
 
-Citation_Key: davis2019(JXCECEES)
+Citation_Key: davis2019
 Year: 2019
 Zotero_Item_Key: JXCECEES
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: W72HTT3V
 
 # Structured Extraction
@@ -169,3 +169,11 @@ Contribution_Text: Davis (2019) provides a rich illustration of multiple cross-c
 
 ## Productive Incongruences
 No substantial incongruence identified. The article fits well within the schema and the review's section structure. The digital_game label for Game_Format is a marginal fit — the digital components are tools within the escape room framework rather than standalone digital games — but the escape_room_or_breakout_box label captures the dominant format accurately.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

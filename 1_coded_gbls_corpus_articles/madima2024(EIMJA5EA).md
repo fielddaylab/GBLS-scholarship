@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: madima2024(EIMJA5EA)
+Citation_Key: madima2024
 Year: 2024
 Zotero_Item_Key: EIMJA5EA
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 7FFJW3TT
 
 # Structured Extraction
@@ -162,3 +162,11 @@ The article's primary context is non-library (schools, communities, digital heri
 
 ## Out of Scope
 This section is deleted because the article fits the project, albeit with limitations. While the article does not describe library services, it contributes to the review's conceptual grounding in games as cultural media and heritage, and its discussion of digitisation, preservation, and equitable access is relevant to the review's treatment of collections, access, and cultural stewardship.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

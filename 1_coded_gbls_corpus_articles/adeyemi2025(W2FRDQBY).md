@@ -1,8 +1,8 @@
-Adeyemi, I. O. (2025). Ethical issues in the adoption and use of gamified library services: A narrative review and future research directions. *Business Information Review*, 0(0), 1–8. https://doi.org/10.1177/02663821251328821
+# Adeyemi, I. O. (2025). Ethical issues in the adoption and use of gamified library services: A narrative review and future research directions. *Business Information Review*, 0(0), 1–8. https://doi.org/10.1177/02663821251328821
 
 # Objective Metadata
 
-Citation_Key: adeyemi2025(W2FRDQBY)
+Citation_Key: adeyemi2025
 Year: 2025
 Zotero_Item_Key: W2FRDQBY
 Better_BibTeX_Citation_Key: adeyemi2025
@@ -172,3 +172,11 @@ The article's primary focus on ethics and governance does not map cleanly onto t
 
 ## Out of Scope
 This section is deleted because the article fits the GBLS review project. It directly addresses gamified library services, discusses ethical conditions for implementation, and contributes to understanding cross-cutting conditions and professional capacity gaps in the field.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

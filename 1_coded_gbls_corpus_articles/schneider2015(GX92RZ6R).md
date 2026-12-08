@@ -1,8 +1,8 @@
-Schneider, E., & Hutchison, B. (2015). Referencing the Imaginary: An Analysis of Library Collection of Role-Playing Game Materials. *The Reference Librarian*, 56(3), 174–188. DOI: 10.1080/02763877.2014.1002716
+# Schneider, E., & Hutchison, B. (2015). Referencing the Imaginary: An Analysis of Library Collection of Role-Playing Game Materials. *The Reference Librarian*, 56(3), 174–188. DOI: 10.1080/02763877.2014.1002716
 
 # Objective Metadata
 
-Citation_Key: schneider2015(GX92RZ6R)
+Citation_Key: schneider2015
 Year: 2015
 Zotero_Item_Key: GX92RZ6R
 Better_BibTeX_Citation_Key: schneider2015
@@ -171,3 +171,11 @@ Contribution_Text: The article argues that RPG rulebooks function as reference m
 
 ## Productive Incongruences
 The article's primary focus is on collection assessment and cataloging rather than on programming, facilitation, or service delivery, which creates some tension with the schema's service-oriented fields. The Intended_Outcome field is somewhat awkward because the article is diagnostic rather than prescriptive—it reveals gaps rather than demonstrating outcomes. The Evidence_Confidence label "promising_evidence" reflects the systematic but non-experimental nature of the study: it provides valuable baseline data but does not evaluate whether improved collection or cataloging leads to better patron outcomes. The Audience field ("educators") is a stretch since the schema defines it for program audiences rather than research readership; "not_applicable" would be defensible but was not selected because the article does implicitly target library professionals as the audience for its recommendations.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

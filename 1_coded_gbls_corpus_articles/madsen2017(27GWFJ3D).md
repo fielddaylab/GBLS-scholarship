@@ -1,11 +1,11 @@
-Deborah L. Madsen (2017). "The Mechanics of Survivance in Indigenously-Determined Video-Games: Invaders and Never Alone." *Transmotion*, 3(2), 79–110.
+# Deborah L. Madsen (2017). "The Mechanics of Survivance in Indigenously-Determined Video-Games: Invaders and Never Alone." *Transmotion*, 3(2), 79–110.
 
 # Objective Metadata
 
-Citation_Key: madsen2017(27GWFJ3D)
+Citation_Key: madsen2017
 Year: 2017
 Zotero_Item_Key: 27GWFJ3D
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 6RPEMR83
 
 # Structured Extraction
@@ -163,3 +163,11 @@ No `other` values were assigned in Step 2. The incongruence is fundamental: the 
 ## Out of Scope
 
 This article is out of scope for the GBLS review. It is a theoretical/analytical study of Indigenous video-game mechanics published in an Indigenous studies journal, with no connection to library services, library contexts, or library programming. While it offers valuable insights into how games function as cultural media and can encode Indigenous epistemologies, these insights are not situated within or connected to any library service framework. Including it would require the review to make inferential leaps the article does not support.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

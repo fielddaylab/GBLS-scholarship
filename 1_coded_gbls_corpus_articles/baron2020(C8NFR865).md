@@ -1,8 +1,8 @@
-Baron, [Author]. (2020). The Gaming Program at Oxford College Library. In S. Crowe & E. Sclippa (Eds.), *Games and Gamification in Academic Libraries*. Association of College & Research Libraries.
+# Baron, [Author]. (2020). The Gaming Program at Oxford College Library. In S. Crowe & E. Sclippa (Eds.), *Games and Gamification in Academic Libraries*. Association of College & Research Libraries.
 
 # Objective Metadata
 
-Citation_Key: baron2020(C8NFR865)
+Citation_Key: baron2020
 Year: 2020
 Zotero_Item_Key: C8NFR865
 Better_BibTeX_Citation_Key: baron2020(C8NFR865)
@@ -183,3 +183,11 @@ Contribution_Text: Baron illustrates several cross-cutting conditions through th
 
 ## Productive Incongruences
 No substantial incongruence identified. The chapter fits well within the schema and review structure, though its breadth across multiple service areas and game formats means it contributes to many sections rather than a single one. The multi-faceted nature of the program is itself a finding relevant to the review's argument about service ecology.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

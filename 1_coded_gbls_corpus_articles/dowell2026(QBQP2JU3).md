@@ -1,11 +1,11 @@
-Dowell, M. L. (2026). Games in ICT policy education: Engaging students and promoting critical thinking. *Journal of Education for Library and Information Science, 67*(4), 383–390. https://doi.org/10.3138/jelis-2025-0028
+# Dowell, M. L. (2026). Games in ICT policy education: Engaging students and promoting critical thinking. *Journal of Education for Library and Information Science, 67*(4), 383–390. https://doi.org/10.3138/jelis-2025-0028
 
 # Objective Metadata
 
-Citation_Key: dowell2026(QBQP2JU3)
+Citation_Key: dowell2026
 Year: 2026
 Zotero_Item_Key: QBQP2JU3
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 8R8BJVJP
 
 # Structured Extraction
@@ -154,3 +154,11 @@ Contribution_Text: Dowell (2026) situates her work within the broader trend of g
 
 ## Productive Incongruences
 The article operates primarily in an educational setting (a university course) rather than a library service context, which creates tension with the Service_Area and Intended_Outcome fields that are designed around library services delivered to patrons. The Library_Context of "library_school" captures the institutional setting, but the intervention itself is pedagogical rather than service-oriented. Additionally, the Service_Conditions_Addressed field's "skilled_facilitation_required" label is somewhat imprecise here: the facilitation is inherent to the classroom teaching context rather than describing a condition that must be separately established in a library service environment. No "other" values were assigned.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

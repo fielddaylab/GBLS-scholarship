@@ -1,11 +1,11 @@
-Morgan, D. L. (2023). Exploring the use of artificial intelligence for qualitative data analysis: The case of ChatGPT. *International Journal of Qualitative Methods, 22*, 1–10. https://doi.org/10.1177/16094069231211248
+# Morgan, D. L. (2023). Exploring the use of artificial intelligence for qualitative data analysis: The case of ChatGPT. *International Journal of Qualitative Methods, 22*, 1–10. https://doi.org/10.1177/16094069231211248
 
 # Objective Metadata
 
-Citation_Key: morgan2023(F8PNFHLN)
+Citation_Key: morgan2023
 Year: 2023
 Zotero_Item_Key: F8PNFHLN
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: HNXPIMUE
 
 # Structured Extraction
@@ -146,3 +146,11 @@ Value: low — overall confidence in the classification is low because the artic
 ## Out of Scope
 
 This article is out of scope for the Games-Based Library Services (GBLS) literature review. Morgan (2023) is a methodological article about the use of ChatGPT for qualitative data analysis, published in the *International Journal of Qualitative Methods*. It contains no discussion of games, play, libraries, library services, or any related context. The article's subject matter—evaluating AI tools for qualitative research coding—does not intersect with the GBLS review's focus on games-based library services in any capacity. While the article's findings about AI capabilities could theoretically be relevant to any field using qualitative research methods, this tangential methodological relevance does not constitute a contribution to a literature review specifically about games in library settings.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

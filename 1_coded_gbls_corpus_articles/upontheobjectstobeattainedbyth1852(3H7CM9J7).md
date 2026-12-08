@@ -1,11 +1,11 @@
-Upon the Objects to be Attained by the Establishment of a Public Library: Report of the Trustees of the Public Library of the City of Boston, 1852
+# Upon the Objects to be Attained by the Establishment of a Public Library: Report of the Trustees of the Public Library of the City of Boston, 1852
 
 # Objective Metadata
 
-Citation_Key: upontheobjectstobeattainedbyth1852(3H7CM9J7)
+Citation_Key: upontheobjectstobeattainedbyth1852
 Year: 1852
 Zotero_Item_Key: 3H7CM9J7
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 7CSB3H78
 
 # Structured Extraction
@@ -150,3 +150,11 @@ Contribution_Text: The 1852 Trustees' Report serves as a foundational artifact f
 
 ## Productive Incongruences
 The article is a historical policy report from 1852 and contains no reference to games, play, or gamification. It is included in the corpus likely to illustrate the historical evolution of library service principles (access, equity, collections) rather than for its contribution to Games-Based Library Services (GBLS) specifically. The "Game_Format" and "Service_Area" fields related to games are not applicable, but the document's arguments about access and community support remain relevant to the broader service ecology of libraries.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

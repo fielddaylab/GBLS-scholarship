@@ -1,11 +1,11 @@
-Fostering connections: the UMass Amherst Libraries outreach series. Vadnais, A. M., & Weiss, L. (2022). Public Services Quarterly, 18(3), 218–223. https://doi.org/10.1080/15228959.2022.2084489
+# Fostering connections: the UMass Amherst Libraries outreach series. Vadnais, A. M., & Weiss, L. (2022). Public Services Quarterly, 18(3), 218–223. https://doi.org/10.1080/15228959.2022.2084489
 
 # Objective Metadata
 
-Citation_Key: annette2022(N5U6J7Z7)
+Citation_Key: annette2022
 Year: 2022
 Zotero_Item_Key: N5U6J7Z7
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 425KDXNZ
 
 # Structured Extraction
@@ -169,3 +169,11 @@ Contribution_Text: The article highlights several conditions relevant to sustain
 
 ## Productive Incongruences
 The article's primary focus is on a broader outreach series of which games are only one component. The schema's Game_Format field captures the tabletop games and gamification elements, but many events (open mic nights, yoga, concerts, therapy dog visits) fall outside game-based services. The article contributes to GBLS literature through its demonstration of games as one tool within a larger well-being and community-building program, rather than as a standalone service. The Evidence_Confidence rating of promising_evidence reflects the informal nature of the assessment, which is appropriate for a practitioner reflection but limits the strength of claims.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

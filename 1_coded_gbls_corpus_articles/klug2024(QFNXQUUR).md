@@ -1,11 +1,11 @@
-Klug, B. (2024). It's Your Move: Teaching Biomedical Literature Searching With Gaming Technologies. *Journal of Hospital Librarianship*, 24(4), 381–387. https://doi.org/10.1080/15323269.2024.2406176
+# Klug, B. (2024). It's Your Move: Teaching Biomedical Literature Searching With Gaming Technologies. *Journal of Hospital Librarianship*, 24(4), 381–387. https://doi.org/10.1080/15323269.2024.2406176
 
 # Objective Metadata
 
-Citation_Key: klug2024(QFNXQUUR)
+Citation_Key: klug2024
 Year: 2024
 Zotero_Item_Key: QFNXQUUR
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: PQTJ25ST
 
 # Structured Extraction
@@ -158,3 +158,11 @@ Contribution_Text: Klug (2024) identifies several implementation conditions rele
 
 ## Productive Incongruences
 The article's setting (academic health sciences library instruction) is narrower than the general public library context that dominates much of the GBLS literature. Its focus on gamification platforms (Kahoot!, Quizizz) rather than traditional games or game collections means it contributes primarily to the instruction and gamification dimensions of the review rather than to collections, programming formats, or community engagement. The "digital_game" label for Game_Format is a marginal fit, as the tools discussed are gamification platforms rather than conventional digital games. No "other" values were assigned.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

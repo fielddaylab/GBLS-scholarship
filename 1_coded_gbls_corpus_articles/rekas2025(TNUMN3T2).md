@@ -1,11 +1,11 @@
-Rekas, A., & Voigts, M. (2025). Copyright and games preservation: Lessons and opportunities in de-colonization. *Proceedings of DiGRA 2025*.
+# Rekas, A., & Voigts, M. (2025). Copyright and games preservation: Lessons and opportunities in de-colonization. *Proceedings of DiGRA 2025*.
 
 # Objective Metadata
 
-Citation_Key: rekas2025(TNUMN3T2)
+Citation_Key: rekas2025
 Year: 2025
 Zotero_Item_Key: TNUMN3T2
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: CTGF49UQ
 
 # Structured Extraction
@@ -162,3 +162,11 @@ Contribution_Text: Rekas and Voigts (2025) contribute a postcolonial equity lens
 
 ## Productive Incongruences
 The article's primary focus on legal and policy frameworks rather than library service implementation creates some tension with the schema's Service_Conditions_Addressed field, which is designed for practical implementation conditions. The conditions identified (access infrastructure, sustainable operations, inclusive design) are discussed at a systemic/legal level rather than as actionable service design principles. Additionally, the article's strong postcolonial studies framing and focus on global equity could suggest a more specific conceptual theme than the schema's current options allow, though social_equity_and_access captures the essential orientation. The Audience field also presents mild tension: the article is written for an academic conference audience but addresses concerns relevant to general public access.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

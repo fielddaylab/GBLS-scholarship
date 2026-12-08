@@ -2,10 +2,10 @@
 
 # Objective Metadata
 
-Citation_Key: siderius2011(NIJBM2YU)
+Citation_Key: siderius2011
 Year: 2011
 Zotero_Item_Key: NIJBM2YU
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: G9A45FTV
 
 # Structured Extraction
@@ -157,3 +157,11 @@ Contribution_Text: Siderius (2011) represents the kind of practitioner guidance 
 
 ## Productive Incongruences
 The Game_Format coding presents a mild tension: the games described are adapted physical activities that blend gamification elements with open play, but do not fit neatly into any single schema category. The gamification label captures the application of game mechanics to educational tasks, while toy_or_open_play captures the physical, exploratory nature of activities like treasure hunts. Neither label fully captures the hybrid character of these library-skill game adaptations. No "other" value was assigned, but this represents a borderline case worth noting for Stage 2 review.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

@@ -1,11 +1,11 @@
-Gibson, J. (2009). *Managing Indigenous Digital Data: An Exploration of the Our Story Database in Indigenous Libraries and Knowledge Centres of the Northern Territory*. UTSePress.
+# Gibson, J. (2009). *Managing Indigenous Digital Data: An Exploration of the Our Story Database in Indigenous Libraries and Knowledge Centres of the Northern Territory*. UTSePress.
 
 # Objective Metadata
 
-Citation_Key: gibson2009(NV656ZFJ)
+Citation_Key: gibson2009
 Year: 2009
 Zotero_Item_Key: NV656ZFJ
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 6TSS522V
 
 # Structured Extraction
@@ -171,3 +171,11 @@ No "other" value was assigned in Service_Conditions_Addressed. The incongruence 
 ## Out of Scope
 
 This article is out of scope for the GBLS review. It concerns the management of Indigenous digital data through the Our Story database system in the Northern Territory's Libraries and Knowledge Centres program. There is no discussion of games, play, game-based activities, gamification, or any related concept anywhere in the source text. The article's focus on digital repatriation, Indigenous cultural heritage preservation, database management, and library service delivery in remote communities, while potentially valuable for broader library services literature, does not intersect with the games-based library services domain that this review addresses. Including it would require a conceptual stretch that the source text does not support.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

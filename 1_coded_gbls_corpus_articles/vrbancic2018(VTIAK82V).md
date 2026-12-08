@@ -1,11 +1,11 @@
-Vrbancic, Emilie K., and Suzanne L. Byerley. (2018). High-touch, low-tech: Investigating the value of an in-person library orientation game. *College & Undergraduate Libraries*, 25(1), 39–51. https://doi.org/10.1080/10691316.2017.1318429
+# Vrbancic, Emilie K., and Suzanne L. Byerley. (2018). High-touch, low-tech: Investigating the value of an in-person library orientation game. *College & Undergraduate Libraries*, 25(1), 39–51. https://doi.org/10.1080/10691316.2017.1318429
 
 # Objective Metadata
 
-Citation_Key: vrbancic2018(VTIAK82V)
+Citation_Key: vrbancic2018
 Year: 2018
 Zotero_Item_Key: VTIAK82V
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: GKC2S533
 
 # Structured Extraction
@@ -170,3 +170,11 @@ Contribution_Text: The article's evidence base—a 29% student response rate, a 
 
 ## Productive Incongruences
 No substantial incongruence identified.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

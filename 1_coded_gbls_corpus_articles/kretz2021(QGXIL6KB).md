@@ -1,11 +1,11 @@
-Kretz, Chris, Claire Payne, and Dana Reijerkerk. 2021. "Study Room Time Machine: Creating a Virtual Library Escape Game during COVID." *College & Undergraduate Libraries* 28 (3–4): 273–295. doi:10.1080/10691316.2021.1975341.
+# Kretz, Chris, Claire Payne, and Dana Reijerkerk. 2021. "Study Room Time Machine: Creating a Virtual Library Escape Game during COVID." *College & Undergraduate Libraries* 28 (3–4): 273–295. doi:10.1080/10691316.2021.1975341.
 
 # Objective Metadata
 
-Citation_Key: kretz2021(QGXIL6KB)
+Citation_Key: kretz2021
 Year: 2021
 Zotero_Item_Key: QGXIL6KB
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 8DJGSF49
 
 # Structured Extraction
@@ -175,3 +175,11 @@ Contribution_Text: This article exemplifies the small-sample, single-site eviden
 
 ## Productive Incongruences
 No substantial incongruence identified. The skilled_facilitation_required coding for Service_Conditions_Addressed is a partial fit (design-phase collaboration rather than in-game facilitation), but this tension is noted in the Reason_Against field and does not require a separate incongruence entry.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

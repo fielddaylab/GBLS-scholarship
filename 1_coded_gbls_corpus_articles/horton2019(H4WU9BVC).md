@@ -1,11 +1,11 @@
-Laura K. Horton (2019). *Collaborative Game Development with Indigenous Communities: A Theoretical Model for Ethnocultural Empathy*. Master's Thesis, Aalto University.
+# Laura K. Horton (2019). *Collaborative Game Development with Indigenous Communities: A Theoretical Model for Ethnocultural Empathy*. Master's Thesis, Aalto University.
 
 # Objective Metadata
 
-Citation_Key: horton2019(H4WU9BVC)
+Citation_Key: horton2019
 Year: 2019
 Zotero_Item_Key: H4WU9BVC
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: IAHF9IPG
 
 # Structured Extraction
@@ -177,3 +177,11 @@ Contribution_Text: The Sámi Game Jam case study provides a concrete example of 
 
 ## Productive Incongruences
 The thesis operates entirely outside library contexts, so all service-area, audience, and service-condition mappings are analogical rather than direct. The schema's library-focused categories required interpretation to identify potential relevance. The thesis's primary contribution is to game studies and Indigenous game development rather than to library service literature; its value to the GBLS review lies in providing theoretical grounding and case-study evidence that can inform library programming around game creation, cultural heritage, and community engagement. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

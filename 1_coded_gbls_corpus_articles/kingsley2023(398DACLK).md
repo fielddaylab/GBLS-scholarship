@@ -1,11 +1,11 @@
-Kingsley, T., & Grabner-Hagen, M. M. (2023). It's a Winning Condition! Examining the Impact of Meaningful Gamification with Preservice Teachers. *College Teaching*, 71(4), 260–272.
+# Kingsley, T., & Grabner-Hagen, M. M. (2023). It's a Winning Condition! Examining the Impact of Meaningful Gamification with Preservice Teachers. *College Teaching*, 71(4), 260–272.
 
 # Objective Metadata
 
-Citation_Key: kingsley2023(398DACLK)
+Citation_Key: kingsley2023
 Year: 2023
 Zotero_Item_Key: 398DACLK
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: 7FBX3ERF
 
 # Structured Extraction
@@ -156,3 +156,11 @@ Contribution_Text: Kingsley and Grabner-Hagen (2023) provide empirical evidence 
 
 ## Productive Incongruences
 The article is conducted entirely in a non-library context (a university teacher preparation course), which limits its direct applicability to games-based library services. However, its empirical findings on gamification design, motivation, and implementation conditions are transferable to library programming contexts that use gamification (e.g., library instruction sessions, staff training, or gamified orientation programs). The Service_Area label of "learning_and_literacy" was assigned with medium confidence because the article does not describe a library service; the label captures the activity type rather than a library-delivered service. No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

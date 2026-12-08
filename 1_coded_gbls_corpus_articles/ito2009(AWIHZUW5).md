@@ -1,11 +1,11 @@
-Ito, M., & Bittanti, M. (2010). Gaming. In *Hanging Out, Messing Around, and Geeking Out: Kids Living and Learning with New Media* (pp. 195–242). Cambridge, MA: MIT Press. doi:10.7551/mitpress/8402.001.0001
+# Ito, M., & Bittanti, M. (2010). Gaming. In *Hanging Out, Messing Around, and Geeking Out: Kids Living and Learning with New Media* (pp. 195–242). Cambridge, MA: MIT Press. doi:10.7551/mitpress/8402.001.0001
 
 # Objective Metadata
 
-Citation_Key: ito2009(AWIHZUW5)
+Citation_Key: ito2009
 Year: 2010
 Zotero_Item_Key: AWIHZUW5
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: T89A37SV
 
 # Structured Extraction
@@ -165,3 +165,11 @@ Contribution_Text: The chapter provides substantial evidence of structural inequ
 
 ## Productive Incongruences
 The chapter operates entirely outside library contexts, which creates a tension with the GBLS framework. Its findings about gaming practices, learning ecologies, and participation gaps are highly relevant to library service design but are not generated from or validated within library settings. The Service_Area, Intended_Outcome, and Service_Conditions_Addressed codes required inferential mapping from youth practice findings to potential library service implications. Additionally, the Audience field struggles to capture the chapter's broad age range (7–29) and mixed contexts (home, school, café, online). No "other" values were assigned to Service_Conditions_Addressed.
+
+# Audit Provenance
+
+Audited: no
+Audited_By: not audited
+Audit_Action: not audited
+Audit_Notes: n/a
+Sampled_For_Quality: no

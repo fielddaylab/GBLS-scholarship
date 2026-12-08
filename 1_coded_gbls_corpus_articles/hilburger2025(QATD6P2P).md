@@ -1,11 +1,11 @@
-Hilburger, C., Shepp, M., & Telford, K. (2025). A critical hit: Reimagining new student orientation through the lens of Dungeons & Dragons. *Marketing Libraries Journal, 9*(1), 75–111.
+# Hilburger, C., Shepp, M., & Telford, K. (2025). A critical hit: Reimagining new student orientation through the lens of Dungeons & Dragons. *Marketing Libraries Journal, 9*(1), 75–111.
 
 # Objective Metadata
 
-Citation_Key: hilburger2025(QATD6P2P)
+Citation_Key: hilburger2025
 Year: 2025
 Zotero_Item_Key: QATD6P2P
-Better_BibTeX_Citation_Key: unknown
+Better_BibTeX_Citation_Key: 
 Attachment_Key: NDUR8JPU
 
 # Structured Extraction
@@ -60,118 +60,6 @@ Using a qualitative case study methodology grounded in Constructivist Learning T
 The authors note challenges including limited staffing, overcrowding at quest points, and the need for modular design to accommodate a future library renovation. They address these through strategies such as preparing staffed and unstaffed quest variants, printing quest sheets in randomized order to distribute crowds, and designing the event to be adaptable as library spaces evolve.
 
 The article concludes that integrating D&D elements into library orientation effectively enhanced student engagement, library visibility, and partnership building. The authors argue that gamification and active learning approaches can transform orientation from a passive informational event into a memorable experience that promotes a sense of belonging. They have made a toolkit of resources and templates available for other libraries wishing to replicate the event. The authors are careful to note that while circulation increases are encouraging, additional data will be needed before definitively connecting them to orientation outreach efforts.
-
-# Subjective Metadata
-
-Coded_By: [model name] / [online coder username, if any]
-Version: 1.0
-
-## Source_Type
-Value: [one schema value]
-Confidence: [high | medium | low]
-Evidence: [quote or reference]
-Reason_For: [why this label fits]
-Reason_Against: [strongest reason it might not fit, or "none"]
-
-## Evidence_Type
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Primary_Methodology
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Library_Context
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Game_Format
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Service_Area
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Audience
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Intended_Outcome
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Evidence_Confidence
-Value: [one schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Service_Conditions_Addressed
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Conceptual_Theme
-Value:
-- [schema value]
-Confidence:
-Evidence:
-Reason_For:
-Reason_Against:
-
-## Coding_Confidence
-Value: [high | medium | low — overall confidence in the classification]
-
-# Potential Contributions to Review
-
-## [Exact ## heading copied from current_manuscript.md]
-Contribution_Text: [concise, review-ready prose explaining what this article
-contributes to that section.]
-
-## Productive Incongruences
-[Any mismatch with the schema or section structure; record any "other" value
-assigned above. Or: "No substantial incongruence identified."]
-
-## Out of Scope
-[If the article does not belong in the GBLS review, state so and justify
-briefly. Otherwise delete this section.]
-
-# Audit Provenance
-
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
 
 # Subjective Metadata
 
