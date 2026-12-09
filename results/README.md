@@ -1,5 +1,16 @@
 # Reviewer study results
 
+**INTAKE POLICY (new, effective 2026-12-09):**
+[`INTAKE_POLICY.md`](INTAKE_POLICY.md) — no document is summarised until its
+extracted text passes `analysis/15_check_source_texts.py`. 13 of 336 published
+summaries were invented from unreadable PDF bytes, and the summary-level AI
+audit missed 10 of them.
+
+**ROUND 3 PROMPT:** `prompt_library/extract_one_article_round3.md` — genre-aware
+generation. Every change answers a defect human reviewers named, with a measured
+effect size, and all are floor-raising (they remove ways of being wrong rather
+than asking for more content).
+
 **GENERATOR CHOICE: [`GENERATOR_DECISION.md`](GENERATOR_DECISION.md)** — why
 Qwen3-14B-AWQ stays the generator until a human round or a validated judge
 exists, and why the acceptance rate is conditional on corpus genre mix as well

@@ -61,6 +61,12 @@ results/       coefficients and the written report
 | `08_make_negative_controls.py` | Builds seeded corruptions with known ground truth, so sensitivity can be measured at all. Deterministic, no model in the loop. |
 | `09_ai_rate_summaries.py` | Rates summaries with an LLM auditor through the human rubric verbatim. OpenAI-compatible; repetitions and prompt variants are first-class. |
 | `10_analyse_ai_ratings.py` | Analyses the audit run in four steps, deliberately ordered: self-consistency, control sensitivity, discriminant validity, then human agreement **beside the degenerate baselines**. |
+| `12_publish_articles.py` | Builds article JSON from coded markdown and rebuilds the site indexes. Refuses to overwrite rated summaries without --force. |
+| `13_double_code_comments.py` | Independent second coding of the reviewer comments, for inter-coder reliability. |
+| `14_comment_coding_agreement.py` | Per-theme agreement between the two codings. Reports per-theme, not one headline kappa. |
+| **`15_check_source_texts.py`** | **INTAKE GATE. Rejects unreadable source text before a model sees it. Run before every generation pass.** |
+| `16_generate_round3.py` | Round-3 genre-aware generation via `class:gbls-summary`. Classifies genre first, then permits only the sections that genre warrants. |
+| `17_audit_round3_opus.py` | Stage-2 repair audit of round-3 summaries. Removes unsupported claims and downgrades over-strong attribution; does NOT grade quality. |
 | `11_model_provenance.py` | Recovers which model generated each arm and flags auditors that share a family with it. |
 | `05_power_and_design.py` | Forward-looking: what the trivial baselines score, how much more human review is worth collecting, and the sample sizes Phases 2 and 3 require. Reproduces every figure in `results/METHOD.md`. |
 | `06_lowdata_strategies.py` | What is claimable when no more human data is available: the AI-human sample asymmetry, the leave-one-out substitution benchmark, negative-control power, the Phase 3 pivot, and Bayesian posteriors. Reproduces `results/LOW_DATA_STRATEGY.md`. |
