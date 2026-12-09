@@ -62,6 +62,38 @@ FAMILY_PATTERNS = [
 ]
 
 
+# Whether the weights are obtainable, which is what matters for a living
+# review: the instrument must stay runnable and third-party reproducible after
+# any single vendor's API goes away.  Verified 2026-12-08.
+OPEN_WEIGHTS = {
+    "deepseek": "MIT (deepseek-ai/DeepSeek-V4.1-Flash-1017)",
+    "glm": "MIT (zai-org/GLM-5.3)",
+    "qwen3": "Apache 2.0",
+    "qwen4-35b": "open",
+    "swift": "open (Qwen-derived)",
+    "llama": "Llama community licence",
+    "mistral": "Apache 2.0",
+    "gemma": "Gemma terms",
+}
+
+CLOSED_WEIGHTS = ("claude", "opus", "sonnet", "haiku", "fable", "gpt", "luna",
+                  "terra", "astra", "gemini", "qwen4-max")
+
+
+def weights_status(model_string):
+    """'open', 'closed' or 'unknown' for a model name."""
+    if not model_string:
+        return "unknown"
+    lowered = model_string.lower()
+    for needle in CLOSED_WEIGHTS:
+        if needle in lowered:
+            return "closed"
+    for needle, _ in OPEN_WEIGHTS.items():
+        if needle in lowered:
+            return "open"
+    return "unknown"
+
+
 def family_of(model_string):
     """Map a model string to its family, or None if unrecognised."""
     if not model_string:
@@ -218,10 +250,14 @@ def main():
         "\n'same family' does not mean unusable -- it means the result measures\n"
         "self-preference and belongs in the control condition, not the headline.\n"
     )
-    header = f"{'auditor':24s}" + "".join(f"{n.split(' (')[0][:16]:>18s}" for n in arm_families)
+    header = (
+        f"{'auditor':26s}{'weights':>9s}"
+        + "".join(f"{n.split(' (')[0][:14]:>16s}" for n in arm_families)
+    )
     print(header)
     for auditor in auditors:
         fams = set(family_of(auditor) or [])
+        status = weights_status(auditor)
         cells = []
         for name, gen_fams in arm_families.items():
             if not fams:
@@ -230,7 +266,10 @@ def main():
                 cells.append("SAME FAMILY")
             else:
                 cells.append("disjoint ok")
-        print(f"{auditor:24s}" + "".join(f"{c:>18s}" for c in cells))
+        print(
+            f"{auditor:26s}{status:>9s}"
+            + "".join(f"{c:>16s}" for c in cells)
+        )
         for name, cell in zip(arm_families, cells):
             rows.append(
                 {
@@ -252,7 +291,11 @@ Reading this table:
   * No single auditor is disjoint from all arms, which is why the design calls
     for 4-6 auditors across families, reported separately and never pooled.
   * Run the same-family auditors too: the self-preference delta they produce is
-    the control that makes the primary auditors credible."""
+    the control that makes the primary auditors credible.
+  * For a LIVING review, prefer open weights among the disjoint options: the
+    instrument then stays runnable and third-party reproducible after any one
+    vendor's API changes. Note that open weights is not the same as "fits on
+    current hardware" -- see results/MODEL_ROLES.md for the VRAM arithmetic."""
     )
 
     os.makedirs(RESULTS, exist_ok=True)
