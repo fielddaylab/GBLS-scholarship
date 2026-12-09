@@ -31,3 +31,6 @@ data/raw/ai_ratings/*.jsonl
 data/raw/ai_ratings/ai_ratings_long.csv
 data/raw/judge_sweep/*.jsonl
 data/raw/fewshot_scaling/*.jsonl
+# Contributor identity map for the draft comments: names and emails stay local,
+# the same treatment the summary-review rater identities get.
+data/raw/draft_comments/contributor_map.csv
