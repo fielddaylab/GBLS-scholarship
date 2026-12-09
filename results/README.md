@@ -12,6 +12,10 @@ round that is not going to happen;
 [`LOW_DATA_STRATEGY.md`](LOW_DATA_STRATEGY.md) is what to do instead — five
 routes to a defensible claim, four of which need no new human ratings.
 
+**Starting from here?** [`NEXT_STEPS.md`](NEXT_STEPS.md) is the checklist:
+what exists today, what has to be collected, and what the whole remaining
+plan costs (about 90 minutes each from seven existing raters, plus compute).
+
 Reproduce everything here from the committed raw export:
 
 ```sh
@@ -642,6 +646,7 @@ In cost order, cheapest first:
 
 | file | contents |
 | --- | --- |
+| **`NEXT_STEPS.md`** | **what is required from here: asset inventory, critical path, total cost** |
 | **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
 | **`LOW_DATA_STRATEGY.md`** | **what is claimable with no further human data, and the recommended plan** |
 | `sampling_and_coverage.csv` | assignment model test, rating-count ladder, IRR-set bias check |
