@@ -54,12 +54,15 @@ Output: data/raw/ai_ratings/<model>__<variant>.jsonl
 from __future__ import annotations
 
 import argparse
+import concurrent.futures as futures
 import csv
 import glob
 import json
 import os
+import random
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -294,14 +297,17 @@ def call_model(
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.load(response)
 
-    def post_with_retry(body, attempts=3):
+    def post_with_retry(body, attempts=5):
         """Retry transient upstream failures.
 
-        The fleet gateway returns 502 when a paid upstream hiccups, and some
-        backends (GLM via the Alibaba relay) do this intermittently on an
-        otherwise valid request.  Retrying with backoff turns a spurious run
-        failure into a short pause; a genuine 400 is re-raised immediately by
-        the caller's handler instead.
+        Two retryable cases:
+          * 429 -- the paid relay rate-limits above ~8 concurrent requests.
+            This is the normal signal to slow down, not an error, so back off
+            and retry rather than dropping the item.
+          * 5xx -- the fleet gateway returns 502 when a paid upstream hiccups.
+
+        A genuine 4xx (other than 429) means the request itself is wrong and is
+        raised immediately for the caller to inspect.
         """
         last = None
         for attempt in range(attempts):
@@ -309,14 +315,19 @@ def call_model(
                 return post(body)
             except urllib.error.HTTPError as exc:
                 detail = exc.read().decode(errors="replace")
-                # 4xx is a real problem with the request; do not retry it here
-                if exc.code < 500:
+                if exc.code == 429:
+                    last = _RequestRejected(exc.code, detail)
+                elif exc.code < 500:
                     raise _RequestRejected(exc.code, detail) from exc
-                last = _RequestRejected(exc.code, detail)
+                else:
+                    last = _RequestRejected(exc.code, detail)
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 last = RuntimeError(f"{type(exc).__name__}: {exc}")
             if attempt < attempts - 1:
-                time.sleep(2 * (attempt + 1))
+                # exponential backoff with jitter, so parallel workers that all
+                # hit the limit at once do not retry in lockstep
+                delay = min(30.0, 2.0 * (2**attempt))
+                time.sleep(delay * (0.5 + random.random()))
         raise last if last else RuntimeError("request failed with no error")
 
     try:
@@ -451,6 +462,17 @@ def main():
     )
     parser.add_argument("--dry-run", action="store_true", help="count work, call nothing")
     parser.add_argument("--sleep", type=float, default=0.0)
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=8,
+        help=(
+            "parallel in-flight requests. The bottleneck is HTTP round-trip "
+            "latency, not local compute, so this is the only lever that "
+            "matters. Measured on the Alibaba relay: 8 gives ~7.5x over "
+            "serial; above ~8 the relay returns 429 (retried with backoff)."
+        ),
+    )
     args = parser.parse_args()
 
     sets = {"clean": load_clean, "controls": load_controls, "pairs": load_pairs}
@@ -487,6 +509,52 @@ def main():
     safe_model = re.sub(r"[^A-Za-z0-9._-]", "_", args.model)
     done = 0
     failures = 0
+    progress_lock = threading.Lock()
+    write_lock = threading.Lock()
+
+    def rate_one(job):
+        """Issue one rating call.  Runs on a worker thread."""
+        variant, rep, item = job
+        prompt = PROMPT_VARIANTS[variant].format(
+            rubric=RUBRIC,
+            source=item["source"] or "[source text unavailable]",
+            summary=item["summary"],
+        )
+        started = time.time()
+        try:
+            reply = call_model(
+                args.base_url,
+                args.model,
+                prompt,
+                api_key=args.api_key,
+                temperature=args.temperature,
+                max_tokens=args.max_tokens,
+                disable_thinking=not args.allow_thinking,
+            )
+            scores = parse_scores(reply)
+            error = None if scores else "unparseable reply"
+        except (
+            urllib.error.URLError,
+            OSError,
+            KeyError,
+            RuntimeError,
+        ) as exc:
+            scores, error = None, f"{type(exc).__name__}: {exc}"
+
+        return {
+            "item_id": item["item_id"],
+            "item_set": item["item_set"],
+            "article_id": item["article_id"],
+            "condition": item["condition"],
+            "expected_verdict": item.get("expected_verdict", ""),
+            "model": args.model,
+            "variant": variant,
+            "rep": rep,
+            "temperature": args.temperature,
+            "elapsed_s": round(time.time() - started, 2),
+            "error": error,
+            **(scores or {}),
+        }
 
     for variant in variants:
         path = os.path.join(OUT, f"{safe_model}__{variant}.jsonl")
@@ -503,62 +571,34 @@ def main():
             if seen:
                 print(f"\n{variant}: resuming, {len(seen)} calls already recorded")
 
+        jobs = [
+            (variant, rep, item)
+            for rep in range(1, args.reps + 1)
+            for item in items
+            if (item["item_id"], rep) not in seen
+        ]
+        if not jobs:
+            print(f"{variant}: nothing to do")
+            continue
+
+        # The bottleneck is HTTP round-trip latency, not local compute, so run
+        # several calls in flight.  Each record is flushed as it completes, so
+        # the run still resumes cleanly if it is interrupted.
         with open(path, "a", encoding="utf-8") as out:
-            for rep in range(1, args.reps + 1):
-                for item in items:
-                    if (item["item_id"], rep) in seen:
-                        continue
-                    prompt = PROMPT_VARIANTS[variant].format(
-                        rubric=RUBRIC,
-                        source=item["source"] or "[source text unavailable]",
-                        summary=item["summary"],
-                    )
-                    started = time.time()
-                    try:
-                        reply = call_model(
-                            args.base_url,
-                            args.model,
-                            prompt,
-                            api_key=args.api_key,
-                            temperature=args.temperature,
-                            max_tokens=args.max_tokens,
-                            disable_thinking=not args.allow_thinking,
-                        )
-                        scores = parse_scores(reply)
-                        error = None if scores else "unparseable reply"
-                    except (
-                        urllib.error.URLError,
-                        OSError,
-                        KeyError,
-                        RuntimeError,
-                    ) as exc:
-                        scores, error = None, f"{type(exc).__name__}: {exc}"
-
-                    record = {
-                        "item_id": item["item_id"],
-                        "item_set": item["item_set"],
-                        "article_id": item["article_id"],
-                        "condition": item["condition"],
-                        "expected_verdict": item.get("expected_verdict", ""),
-                        "model": args.model,
-                        "variant": variant,
-                        "rep": rep,
-                        "temperature": args.temperature,
-                        "elapsed_s": round(time.time() - started, 2),
-                        "error": error,
-                        **(scores or {}),
-                    }
-                    out.write(json.dumps(record) + "\n")
-                    out.flush()
-
-                    done += 1
-                    if error:
-                        failures += 1
-                    if done % 25 == 0 or done == total:
-                        print(
-                            f"   {done}/{total} calls, {failures} failed",
-                            flush=True,
-                        )
+            with futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+                for record in pool.map(rate_one, jobs):
+                    with write_lock:
+                        out.write(json.dumps(record) + "\n")
+                        out.flush()
+                    with progress_lock:
+                        done += 1
+                        if record["error"]:
+                            failures += 1
+                        if done % 50 == 0 or done == total:
+                            print(
+                                f"   {done}/{total} calls, {failures} failed",
+                                flush=True,
+                            )
                     if args.sleep:
                         time.sleep(args.sleep)
 

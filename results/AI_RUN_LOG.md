@@ -78,7 +78,7 @@ retried, 5xx is retried three times with backoff.
 python3 analysis/09_ai_rate_summaries.py \
     --base-url http://10.130.0.208:8000/v1 \
     --model class:code.paid.deepseek \
-    --items all --reps 5 --variant all --max-tokens 4000
+    --items all --reps 5 --variant all --workers 8 --max-tokens 4000
 ```
 
 - **392 items** — 198 clean production summaries, 30 seeded negative controls,
@@ -88,13 +88,40 @@ python3 analysis/09_ai_rate_summaries.py \
   how well it could agree with humans.
 - **3 prompt variants** — `v1_direct`, `v2_reviewer_persona`, `v3_check_first`.
   If a coefficient moves with wording, the finding is about the prompt.
-- **5,880 calls**, ~2.9 s each, **~4.8 h** serial. Measured, not estimated.
+- **5,880 calls** at 8 concurrent, **~2.4 calls/s, ~40 min total**
 - temperature 0.0, output to `data/raw/ai_ratings/<model>__<variant>.jsonl`
 
 The harness appends one JSON object per call and skips `(item_id, rep)` pairs
 already recorded, so the run resumes after any interruption rather than
 restarting. Failures are written with an `error` field and are retried simply
 by rerunning the same command.
+
+### The bottleneck is latency, not compute
+
+Worth stating because it is counter-intuitive on a GPU fleet: **this workload
+cannot use local GPUs at all.** Every call is an HTTP round trip to a remote
+relay, the harness waits for the reply, and during that wait all six A5000s on
+t6000 sit at **0% utilisation**. Offering more GPUs does not help; DeepSeek
+V4.1-Flash is 552B and does not fit in 144 GB even at IQ2_XS.
+
+The only lever that matters is **concurrent requests in flight**. Measured
+against the Alibaba relay on 8 identical items:
+
+| workers | wall time | effective per call | parsed |
+| --- | --- | --- | --- |
+| 1 | 23.3 s | 2.92 s | 8/8 |
+| 4 | 6.7 s | 0.84 s | 8/8 |
+| **8** | **3.1 s** | **0.39 s** | **8/8** |
+| 12 | 4.9 s | 0.20 s | **11/24 — 429s** |
+| 20 | 4.0 s | 0.17 s | **11/24 — 429s** |
+
+**8 is the ceiling.** Above it the relay returns HTTP 429 on roughly half the
+requests. Observed end-to-end throughput at 8 workers is **2.4 calls/s against
+0.34 serial — a 7.1× speedup**, taking the full design from ~4.8 h to ~40 min.
+
+429 is a rate-limit signal rather than an error, so `post_with_retry` now
+retries it with exponential backoff **and jitter** — without jitter, parallel
+workers that all hit the limit together retry in lockstep and hit it again.
 
 ## After it finishes
 
