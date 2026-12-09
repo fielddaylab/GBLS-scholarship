@@ -42,6 +42,9 @@ results/       coefficients and the written report
 | `02_taxonomy_reliability.py` | Per-facet reliability, multi-select vs single-label test, AI coder vs humans, `had_issues` validity. |
 | `03_comment_themes.py` | Theme-score association, fabrication vs omission, genre effect, and what the exclusions removed. |
 | `04_sampling_and_coverage.py` | Assignment mechanism vs a random-draw model, rating-count ladder, and whether the double-rated subset is representative. |
+| `08_make_negative_controls.py` | Builds seeded corruptions with known ground truth, so sensitivity can be measured at all. Deterministic, no model in the loop. |
+| `09_ai_rate_summaries.py` | Rates summaries with an LLM auditor through the human rubric verbatim. OpenAI-compatible; repetitions and prompt variants are first-class. |
+| `11_model_provenance.py` | Recovers which model generated each arm and flags auditors that share a family with it. |
 | `05_power_and_design.py` | Forward-looking: what the trivial baselines score, how much more human review is worth collecting, and the sample sizes Phases 2 and 3 require. Reproduces every figure in `results/METHOD.md`. |
 | `06_lowdata_strategies.py` | What is claimable when no more human data is available: the AI-human sample asymmetry, the leave-one-out substitution benchmark, negative-control power, the Phase 3 pivot, and Bayesian posteriors. Reproduces `results/LOW_DATA_STRATEGY.md`. |
 

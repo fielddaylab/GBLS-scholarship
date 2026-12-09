@@ -12,6 +12,11 @@ round that is not going to happen;
 [`LOW_DATA_STRATEGY.md`](LOW_DATA_STRATEGY.md) is what to do instead — five
 routes to a defensible claim, four of which need no new human ratings.
 
+**Which model goes where?** [`MODEL_ROLES.md`](MODEL_ROLES.md) separates the
+generator role (historical, fixed) from the auditor role (your choice), and
+shows which auditors are disjoint from which arm. Read it before running the
+AI round.
+
 **Starting from here?** [`NEXT_STEPS.md`](NEXT_STEPS.md) is the checklist:
 what exists today, what has to be collected, and what the whole remaining
 plan costs (about 90 minutes each from seven existing raters, plus compute).
@@ -647,6 +652,7 @@ In cost order, cheapest first:
 | file | contents |
 | --- | --- |
 | **`NEXT_STEPS.md`** | **what is required from here: asset inventory, critical path, total cost** |
+| **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
 | **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
 | **`LOW_DATA_STRATEGY.md`** | **what is claimable with no further human data, and the recommended plan** |
 | `sampling_and_coverage.csv` | assignment model test, rating-count ladder, IRR-set bias check |
@@ -654,4 +660,5 @@ In cost order, cheapest first:
 | `taxonomy_reliability.csv` | per-facet α_set / α_nom / AC1, single-label comparison, AI-vs-human |
 | `comment_themes.csv` | per-theme n, mean score, delta and permutation p |
 | `power_and_design.csv` | key quantities for planning Phases 2 and 3 |
+| `model_provenance.csv` | generator per arm, and auditor disjointness |
 | `lowdata_strategy.csv` | the substitution benchmark, control counts, and Bayesian posteriors |
