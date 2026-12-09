@@ -1,5 +1,13 @@
 # Reviewer study results
 
+**LIMITATIONS AND FUTURE WORK:**
+[`LIMITATIONS_AND_FUTURE_WORK.md`](LIMITATIONS_AND_FUTURE_WORK.md) — nine
+limitations and six future directions. The construct-validity problem (the
+rubric measures one factor, and the construct raters actually use is
+fitness-for-purpose rather than summary quality) is recorded here as a
+limitation and future work rather than a blocker: the two-lens rubric and a
+further round of human review are the primary recommendation.
+
 **JUDGE VALIDATION — the overnight result:**
 [`JUDGE_SWEEP.md`](JUDGE_SWEEP.md) and
 [`FEWSHOT_SCALING.md`](FEWSHOT_SCALING.md). 5,989 calls, five models, three
@@ -718,6 +726,7 @@ In cost order, cheapest first:
 | **`NEXT_STEPS_2026-12-09.md`** | **current next steps, by dependency — supersedes `NEXT_STEPS.md`** |
 | `NEXT_STEPS.md` | earlier inventory and critical path (pre-audit-run; kept for history) |
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
+| **`LIMITATIONS_AND_FUTURE_WORK.md`** | **what the data does not support, and what would extend it** |
 | **`JUDGE_SWEEP.md`** | **5 judges x 3 framings vs the pre-registered bar; nothing clears** |
 | **`FEWSHOT_SCALING.md`** | **calibration improves ranking and degrades calibration; still fails** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
