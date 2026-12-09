@@ -12,6 +12,10 @@ round that is not going to happen;
 [`LOW_DATA_STRATEGY.md`](LOW_DATA_STRATEGY.md) is what to do instead — five
 routes to a defensible claim, four of which need no new human ratings.
 
+**Which model for what?** [`MODEL_STRATEGY.md`](MODEL_STRATEGY.md) — the
+four jobs (writing summaries, auditing them, scaling to the exhaustive corpus,
+and the RAG interface) and the measured basis for each choice.
+
 **AI rating run in progress** (started 2026-12-09) —
 [`AI_RUN_LOG.md`](AI_RUN_LOG.md) records the auditors, the configuration, and
 the two upstream quirks that had to be handled.
@@ -658,6 +662,7 @@ In cost order, cheapest first:
 | **`NEXT_STEPS.md`** | **what is required from here: asset inventory, critical path, total cost** |
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
+| **`MODEL_STRATEGY.md`** | **which model for summaries, audits, the exhaustive review and RAG** |
 | **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
 | **`LOW_DATA_STRATEGY.md`** | **what is claimable with no further human data, and the recommended plan** |
 | `sampling_and_coverage.csv` | assignment model test, rating-count ladder, IRR-set bias check |
