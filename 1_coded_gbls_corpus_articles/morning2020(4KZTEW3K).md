@@ -38,13 +38,14 @@ Confidence: medium
 
 # Summary
 
+
 The gaming program at Oxford College Library was developed to create a student-friendly environment that encourages social interaction and engagement with library services. The program's centerpiece is the Game Night, which features a variety of gaming options, including tabletop games, console games, and virtual reality experiences. Each Game Night is designed to be unique, with events such as an apocalypse-themed escape room and social deduction games like One Night Ultimate Werewolf. These events have been successful in attracting students, including international students from mainland China, who find the games familiar and accessible. The library partners with student organizations, such as the Game Central Station and the newly formed board game club, Games, Cards, and Pieces, to promote events and provide leadership opportunities for students.
 
-The library also developed a circulating tabletop game collection, which includes a wide range of games from party games like Cards Against Humanity to educational games like Cytosis and Dialect. The collection is popular, with hundreds of checkouts, and is organized using a game collection guide on the LibGuides platform. The games are stored in the library's staff area and can be checked out for three days without the risk of overdue fines. The library has implemented a manual checkout system and a checklist for each game to ensure the collection is maintained and preserved.
+The library also developed a circulating tabletop game collection, which includes a wide range of games from party games like Cards Against Humanity to educational games like Cytosis and Dialect. The collection is popular, with hundreds of checkouts, and is organized using a game collection guide on the LibGuides platform. The games are stored in the library's staff area and can be checked out for three days without the risk of overdue fines. The library initially used a manual checkout log before cataloging the collection, and uses a checklist for each game to ensure the collection is maintained and preserved.
 
 The gaming program has educational applications, with games being used in courses such as ANTH 101: Introduction to Anthropology and ANTH 353: Economics of Anthropology. In these courses, students create their own games based on cultural concepts and play strategic games like Catan to reinforce economic principles. The library also uses gamification strategies in instruction sessions, such as Kahoot! and Jeopardy!-style games, to teach research skills and information literacy concepts. These strategies provide real-time feedback and make learning more engaging for students.
 
-The success of the gaming program at Oxford College Library has established the library as a center for games and learning. The program demonstrates the value of partnerships with student organizations and the integration of games into the curriculum to enhance student engagement and support educational goals. The library continues to explore ways to adapt games from its collection to the information literacy classroom, further expanding the impact of its gaming program.
+The author reports that the gaming program has established the library as a center for games and learning. The author describes the value of partnerships with student organizations and the integration of games into the curriculum to enhance student engagement and support educational goals. The library continues to explore ways to adapt games from its collection to the information literacy classroom, further expanding the impact of its gaming program.
 
 # Subjective Metadata
 
@@ -187,7 +188,14 @@ Two schema-fit notes from the audit. (1) `Conceptual_Theme` originally listed `s
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for uncertain/medium-confidence fields against the source text. Revised Conceptual_Theme (removed redundant `multiple_themes`; added `educational_psychology`; kept `service_ecology` and `conditional_benefits`) and documented the resolution in Productive Incongruences. Added `access_infrastructure_required` to Service_Conditions_Addressed (console sourcing from personal collections, HTC Vive loans, $2,000 funding, storage space constraints). Lowered Intended_Outcome confidence to medium because `equitable_access` is inferential. Corrected the Source_Type evidence line, which incorrectly asserted "Chapter 5" (figures are numbered 1.1 and 1.2). Added substantive Reason_Against text where "None" was unsupportable (Primary_Methodology, Game_Format, Audience, Service_Area, Service_Conditions_Addressed, Evidence_Confidence). Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, Audience, and Evidence_Confidence. Expanded the Structured Extraction evidence lines and the Summary to cover the Werewolf/International Student Association case, donation and crowdfunding decisions, collection maintenance, the Library Lockdown inspiration, and the gamification vs. game-based-learning distinction; verified all summary claims against the source. Added two contribution blocks (Description, Discovery, and Games Advisory; Challenges to Cataloging Games retained and sharpened) and confirmed all Target_Section headings are exact manuscript headings. Overall Coding_Confidence remains high; no human review needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 1
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The most significant problem was the summary's claim that the program 'demonstrates' the value of partnerships and curriculum integration, which overstates a practitioner's own assertion as an established finding; the manual checkout system was also misrepresented as current rather than superseded.

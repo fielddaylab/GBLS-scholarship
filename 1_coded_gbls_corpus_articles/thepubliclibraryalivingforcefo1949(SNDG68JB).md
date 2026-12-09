@@ -31,6 +31,7 @@ Confidence: high
 
 # Summary
 
+
 This document, issued by UNESCO in 1949, affirms the public library as a cornerstone of popular education and a driver of international understanding, essential for promoting peace. It describes the public library as a democratic institution, established by the people for the people, and emphasizes its role in providing free and equal access to a wide range of materials, including books, films, and music. The library should support lifelong learning, help individuals become informed citizens, and foster creativity and appreciation for the arts. It should also be an active, dynamic part of the community, collaborating with schools, universities, museums, and other organizations. The document calls for public libraries to be accessible through open shelves, branches, and mobile units, and urges individuals to engage with and support their local libraries. Ultimately, the public library is envisioned as a "university of the people," offering a liberal education to all.
 
 # Subjective Metadata
@@ -146,7 +147,14 @@ This 1949 source does not discuss games, play as an activity, or game collection
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for uncertain (low/medium) fields against the full source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience, and Evidence_Confidence (all high, all directly evidenced). Revised: Service_Area added `learning_and_literacy` and raised medium -> high, since popular education is the document's central function; Intended_Outcome `learning_and_literacy` confidence medium -> high with equitable_access documented as runner-up on a single-value field; Service_Conditions_Addressed medium -> high and Reason_Against sharpened to explain why inclusive_design_or_accessibility and evaluation_or_reflection were excluded; Conceptual_Theme resolved a value conflict by replacing the residual `multiple_themes` with `service_ecology` alongside `social_equity_and_access`. Game_Format left at `unspecified_game_format` / low: the source contains no games content and the schema offers no not-applicable option, so the value is a documented forced residual. Coding_Confidence raised low -> medium, since every substantive field is now confidently coded and only the inapplicable games field is weak. Findings and Implications extraction expanded to reflect the full text (collection formats, open shelves, inter-agency linkage, branches and mobile units, civic-action section). Summary revised for coverage: added UNESCO's framing (46 countries, peace), the full list of patron aims including freedom of expression and leisure/well-being, inter-library and library-association cooperation, operational prescriptions, and an explicit note that the document contains no games or play content so its relevance is historical and conceptual. Verified in scope for the review as historical context; three contribution targets verified verbatim against manuscript headings. Not flagged for human review.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: Every claim traces to the manifesto text, the attribution verbs (affirms, describes, emphasizes, calls for, urges, envisions) match the document's declarative/advocacy register, and no forbidden analytic sections appear.

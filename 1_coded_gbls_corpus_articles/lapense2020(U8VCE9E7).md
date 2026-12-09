@@ -28,19 +28,14 @@ Confidence: medium
 
 # Summary
 
+
 Video games, which uniquely interweave design, code, art, and sound, can be an especially robust way to express Indigenous cultures. Such games should involve Indigenous people in meaningful roles throughout design and development from conceptualization to distribution with a focus on building capacity to encourage self-determination for Indigenous game developers. This call to action informs SPEAR (Sovereignty, Positionality, Equity, Advocacy, and Reciprocity), a framework for design and development informed by the Indigenous cultural game Thunderbird Strike.
 
 According to the International Game Developers Association (2019), only 5% of game developers identify as Indigenous. Nonetheless, self-expression of Indigenous cultures in video games is on the rise. The commercial games industry trends towards involving Indigenous people in roles such as cultural consultants, such as in Assassin's Creed 3 (UBISOFT, 2012), Spirits of Spring (MINORITY MEDIA, 2014), and Never Alone (E-LINE MEDIA; UPPER ONE GAMES, 2014). Meanwhile, Indigenous game developers are establishing and sustaining space for their games to be recognized through exhibitions and events such as Night of the Indigenous Devs. Whether AAA or indie, there are a myriad of games in which Indigenous cultures inform design.
 
-While all of these games involve contributions by Indigenous people in various roles, there is little work in understanding best practices for designing and developing Indigenous cultural games, meaning games of any form which specifically aim to portray Indigenous cultures. Games, with their interweaving of code, design, art, writing, and sound, offer robust spaces for Indigenous self-expression (LAPENSÉE, 2017). What, then, could the design and development of Indigenous cultural games look like in relation to sovereignty? Sovereignty, as described by Anishinaabe scholar and writer Carol Nadjiwon, who developed wellness curriculum at Batchewana First Nation, means sustaining the right to self-determine governance and expression (personal communication, 2017). This can be exemplified in the efforts of Indigenous people to regain sovereignty after years of colonization, to restore the terms of broken treaties, and/or to prevent continued abuses. Delving into this question led the formation of SPEAR, a framework which stands for Sovereignty, Positionality, Equity, Advocacy, and Reciprocity. The framework is informed by Thunderbird Strike, an Anishinaabe and Métis side-scroller game aimed at sharing thunderbird stories about protecting the lands and waters (Figure 1).
+While all of these games involve contributions by Indigenous people in various roles, there is little work in understanding best practices for designing and developing Indigenous cultural games, meaning games of any form which specifically aim to portray Indigenous cultures. Games, with their interweaving of code, design, art, writing, and sound, offer robust spaces for Indigenous self-expression (LAPENSÉE, 2017). What, then, could the design and development of Indigenous cultural games look like in relation to sovereignty? Sovereignty, as described by Anishinaabe scholar and writer Carol Nadjiwon, who developed wellness curriculum at Batchewana First Nation, means sustaining the right to self-determine governance and expression (personal communication, 2017). This can be exemplified in the efforts of Indigenous people to regain sovereignty after years of colonization, to restore the terms of broken treaties, and/or to prevent continued abuses. Delving into this question led the formation of SPEAR, a framework which stands for Sovereignty, Positionality, Equity, Advocacy, and Reciprocity. The framework is informed by Thunderbird Strike, an Anishinaabe and Métis side-scroller game aimed at sharing thunderbird stories about protecting the lands and waters.
 
 More broadly, this study suggests SPEAR as guidelines for how to convey Indigenous cultures through game design and how to develop Indigenous cultural games, especially where collaboration with Indigenous contributors is concerned with respect to Indigenous research (SMITH, 1999; KOVACH, 2009; KOVACH, 2010; PELTIER, 2018). This research is limited in that each Indigenous cultural game should be informed by the Indigenous contributors involved, recognizing that Thunderbird Strike is positioned specifically as Anishinaabe and Métis.
-
-Figure 1 - Level 1 of Thunderbird Strike
-
-Source: Prepared by the author (2017).
-
-Thunderbird Strike
 
 In Thunderbird Strike, a 2D side-scroller video game optimized for mobile devices with limited access to Internet connections, you fly as a thunderbird, protecting Turtle Island from the snake that threatens to swallow the lands and waters. You need to balance flying through storm clouds to gather lightning energy paired with swooping down to reach targets with lightning strikes to transform them and earn points for a total high score.
 
@@ -48,13 +43,7 @@ Points can be gained in either Destruction or Restoration - Destruction points a
 
 Thunderbird Strike involved integrated teachings from growing up hearing thunderbird stories, reciprocally revisited stories by making offerings to and involving Anishinaabe elders and storytellers, and more specifically included the voices of Métis artist Dylan Miner and Anishinaabe artist and storyteller Isaac Murdoch. Since I am an Anishinaabe, Métis, and Irish game designer, artist, writer, and scholar, the game is positioned as such. The music, sound, and voice-overs were created by Tlicho Dene interdisciplinary musician Casey Koyczan with direction by the game designer. Programming was provided by Indigenous coder Aubrey Jane Scott followed by Adrian Cheater, a white non-binary trans woman who wanted to contribute to Thunderbird Strike as a way to give back to Indigenous communities. I maintained sovereignty in decisions, while input from Indigenous collaborators and playtesters was integrated throughout the process.
 
-The Indigenous-led development process of Thunderbird Strike influenced the design. The use of lightning is intended to evoke experiences of self-determination in the player. Although lightning can be used to obliterate oil extraction infrastructure, it can also be an expression of reciprocity with the lands and waters when used to bring dead animals back to life or activate people (Figure 2). The player is entirely self-determined in their use of lightning and responsible for their own interpretation of their positionality as a thunderbird. Interwoven with Indigenous ways of knowing, both the design and development Thunderbird Strike inform the conceptual framework SPEAR.
-
-Figure 2 - Level 2 of Thunderbird Strike
-
-Source: Prepared by the author (2017).
-
-Indigenous cultural games
+The Indigenous-led development process of Thunderbird Strike influenced the design. The use of lightning is intended to evoke experiences of self-determination in the player. Although lightning can be used to obliterate oil extraction infrastructure, it can also be an expression of reciprocity with the lands and waters when used to bring dead animals back to life or activate people. The player is entirely self-determined in their use of lightning and responsible for their own interpretation of their positionality as a thunderbird. Interwoven with Indigenous ways of knowing, both the design and development Thunderbird Strike inform the conceptual framework SPEAR.
 
 # Subjective Metadata
 
@@ -176,7 +165,14 @@ The article operates entirely outside library contexts: it is a contribution to 
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for uncertain (low/medium-confidence) fields against the source text. Revisions: Audience general_public -> underserved_or_special_population (article explicitly centers Indigenous players and aspiring Indigenous developers; general_public understated this). Intended_Outcome reduced from two values to the single template-compliant primary value creativity_and_production, with equitable_access rationale retained in Reason_Against and captured under Service_Conditions_Addressed and Conceptual_Theme. Conceptual_Theme: removed redundant multiple_themes and added games_as_cultural_media alongside the two named themes, since the traditions can be identified individually. Service_Area: added cultural_heritage_and_research to creation_and_making (games as carriers of story, language, and teachings), confidence held at medium because the mapping is analogical. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Evidence_Confidence, and the four Service_Conditions_Addressed values; evaluation_or_reflection considered and rejected (playtesting is design refinement, not outcome assessment). Strengthened Evidence lines in Structured Extraction with verbatim quotes and added the author's stated limitation to Implications. Summary lightly expanded for coverage: added the Indigenous-cultural-games vs. tokenization distinction, the biskaabiiyang giving-back rationale for free/offline distribution, fuller gameplay detail, the comparative games' grant dependence and reliance on outside programmers, and the author's explicit limitation and non-prescriptive stance. Verified all four Target_Section headings are exact manuscript headings. Noted the source's internal Advocacy/Agency acronym inconsistency and corrected the OCR-garbled DOI in the title line. Overall Coding_Confidence remains medium because the service-oriented fields are mapped by analogy from a non-library source; not flagged for human review.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 2
+Downgraded_Attributions: 0
+Forbidden_Sections: Thunderbird Strike (source heading reproduced as a section); Indigenous cultural games (source heading reproduced as an empty section); Figure 1 / Figure 2 caption blocks
+Audit_Note: The summary is a near-verbatim, truncated copy of the source's abstract, introduction and Thunderbird Strike sections rather than a summary; its claims are all supported and attribution is not overstated, but it reproduced source section headings and figure captions that do not belong in a prose sum

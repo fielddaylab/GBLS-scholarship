@@ -38,7 +38,8 @@ Confidence: medium
 
 # Summary
 
-This presentation by Mackenzie Johnson and Diane Robson explores the challenges of cataloging tabletop role-playing games (TTRPGs). The authors assess various controlled vocabularies, finding that none perfectly capture the complexity of TTRPGs due to issues with definitions and structure. They argue that systems used in TTRPGs are most akin to genre or form classifications and suggest that local call numbers and system-specific headings may be necessary. The UNT Games Library is used as an example to illustrate practical applications. The authors emphasize the importance of user convenience and interoperability in cataloging practices, noting that this is the beginning of an ongoing conversation. They recommend using RPGGeek as a starting resource, though it lacks the detail of BoardGameGeek.
+
+This presentation by Mackenzie Johnson and Diane Robson explores the challenges of cataloging tabletop role-playing games (TTRPGs). The authors cite Smith (2024), who assessed various controlled vocabularies and reported that none is a perfect fit for all TTRPGs due to issues with definitions and structure. They state that systems used in TTRPGs are most akin to genre or form, raise the question of whether local call numbers should be used, and show the UNT Games Library's use of local system headings as an example to illustrate practical applications. The authors point to the International Cataloguing Principles' emphasis on user convenience and interoperability, noting that this is the beginning of an ongoing conversation. They describe RPGGeek as a sufficient starting resource, though it lacks the detail of BoardGameGeek.
 
 # Subjective Metadata
 
@@ -149,7 +150,14 @@ The presentation's audience—cataloging and metadata professionals at an OLAC e
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Re-decided all medium-confidence fields against the source deck. Evidence_Type: removed evidence_synthesis (the talk reports one cited study, Smith 2024, not a body of scholarship) and added instrument_or_framework_development (proposes a system-as-genre/form metadata approach plus local call-number practice); confidence remains medium. Service_Conditions_Addressed: revised not_applicable -> community_assessment_needed on the strength of "convenience of the user first," "the rest are depending on your needs," and the rejection of any universal vocabulary; access_infrastructure_required considered and rejected as off-definition. Population and Data confidence raised medium -> high after specifying the artifacts examined. Conceptual_Theme confirmed as not_identified, confidence raised medium -> high. Audience confirmed as educators at medium confidence with the incongruence documented. Normalized single-value fields (Library_Context, Audience, Intended_Outcome) to the template's inline Value format. Summary lightly revised for completeness and accuracy: added the worked call-number example, the subject/form ambiguity finding, the "depending on your needs" qualifier on the IFLA principles, an explicit note that no outcome evaluation is offered, and a closing paragraph on relevance to games-based library services. Added one contribution target (Infrastructure, Metadata, Licensing, and Preservation Gaps); verified all three targets are verbatim manuscript headings. Overall Coding_Confidence raised medium -> high. No human review needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 2
+Downgraded_Attributions: 5
+Forbidden_Sections: none
+Audit_Note: The most significant problem was misattributing Smith's (2024) controlled-vocabulary assessment to the presenters as their own finding; the summary also overstated an open question about local call numbers as a recommendation of necessity.

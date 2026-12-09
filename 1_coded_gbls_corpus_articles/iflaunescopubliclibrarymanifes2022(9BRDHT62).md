@@ -31,11 +31,12 @@ Confidence: high
 
 # Summary
 
-The IFLA-UNESCO Public Library Manifesto 2022 emphasizes the critical role of public libraries in promoting education, culture, inclusion, and information access. It argues that public libraries are essential for the development of knowledge societies, enabling individuals and communities to participate in democratic processes and lifelong learning. These institutions provide universal access to information, free from censorship, and support the creation and sharing of knowledge across all forms of media and technologies.  
 
-The Manifesto highlights the importance of ensuring that all individuals, regardless of age, ethnicity, gender, religion, or social status, have equal access to library services. It calls for specific provisions for users who may face barriers, such as linguistic minorities, people with disabilities, or those with limited digital skills. Collections and services must reflect the cultural diversity of the community and include both traditional and modern materials.  
+The IFLA-UNESCO Public Library Manifesto 2022 emphasizes the critical role of public libraries in promoting education, culture, inclusion, and information access. It argues that public libraries are essential for the development of knowledge societies, enabling individuals and communities to participate in democratic processes and lifelong learning. These institutions provide universal access to information, free from censorship, and support the creation and sharing of knowledge across all forms of media and technologies.
 
-The document outlines key missions of public libraries, including supporting literacy, fostering creativity, preserving local and Indigenous knowledge, and promoting cultural diversity. It also stresses the need for adequate funding, updated legislation, and the integration of public libraries into national and local strategies for education, culture, and information. In the digital era, libraries must have the same capacity to procure and provide access to digital content as they do for physical resources.  
+The Manifesto highlights the importance of ensuring that all individuals, regardless of age, ethnicity, gender, religion, or social status, have equal access to library services. It calls for specific provisions for users who may face barriers, such as linguistic minorities, people with disabilities, or those with limited digital skills. Collections and services must reflect the cultural diversity of the community and include both traditional and modern materials.
+
+The document outlines key missions of public libraries, including supporting literacy, fostering creativity, preserving local and Indigenous knowledge, and promoting cultural diversity. It also stresses the need for adequate funding, updated legislation, and the integration of public libraries into national and local strategies for education, culture, and information. In the digital era, libraries must have the same capacity to procure and provide access to digital content as they do for physical resources.
 
 Furthermore, the Manifesto underscores the importance of partnerships with schools, non-governmental organizations, businesses, and other professionals to ensure libraries reach a broader and more diverse public. It urges decision-makers and the library community to implement the principles outlined in the document to support the development of equitable, humane, and sustainable societies.
 
@@ -165,7 +166,14 @@ Two incongruences are worth recording. First, the document does not mention game
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience, and Evidence_Confidence as coded (all high, all directly supported). Revised Conceptual_Theme from "social_equity_and_access + multiple_themes" to "social_equity_and_access + service_ecology" to remove the redundant generic label while keeping the document's actual conceptual emphases. Raised Service_Area (medium -> high) and Service_Conditions_Addressed (medium -> high) after confirming quotation-level support for every listed value; deliberately excluded programming_and_facilitation and discovery_and_advisory. Retained Intended_Outcome's four values at medium, since list boundaries remain a judgment call. Retained Game_Format as unspecified_game_format at low confidence and documented it as a schema gap rather than a coding error — the source mentions no games at all. Confirmed the article is in scope as framing/policy context, not as game evidence, so no Out of Scope section. Revised the Summary to remove an unsupported claim that the Manifesto "replaces the earlier 1994 edition" (nothing in the source text states this), and strengthened coverage of the funding, legislation, copyright, network, management, and evaluation provisions that the original summary treated thinly. Expanded the Findings extraction to reflect the full eleven-mission list (count verified against source). Verified all four Target_Section headings against the manuscript and added "Historical Continuities and the Evolving Library Mission." Overall Coding_Confidence held at medium because the Game_Format placeholder and the breadth of the multi-value fields remain unresolved by the schema.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: All claims trace to the Manifesto text, attribution verbs (argues, calls for, stresses, urges) suit a declaratory conceptual document, and no analytic section headers are present.

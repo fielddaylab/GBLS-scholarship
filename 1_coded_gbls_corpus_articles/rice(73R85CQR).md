@@ -38,15 +38,16 @@ Confidence: medium
 
 # Summary
 
+
 Education on a Shoestring: Creating an Online Information Literacy Game by Scott Rice discusses the development of an online board game aimed at reinforcing information literacy concepts among first-year students at the University of North Carolina at Greensboro. The game was created as a complement to traditional library instruction sessions, which are typically one-time introductions with limited follow-up. The goal was to provide a fun and engaging way for students to review and retain the information presented during these sessions.
 
-The game was developed using AJAX (Asynchronous JavaScript and XML) technology, chosen for its ease of implementation and accessibility. It was designed to be simple to use, engaging, and adaptable for librarians with varying levels of technical expertise. The game includes four categories of questions: identifying the best information source, using databases, citing sources and avoiding plagiarism, and a mix of library-specific questions. Special spaces on the board introduce random elements to enhance engagement, and web evaluation exercises require players to assess the credibility of websites.
+The game was developed using AJAX (Asynchronous JavaScript and XML) technology, chosen because the author already knew some JavaScript and because it required no server-side programming, allowing wider implementation. It was designed to be simple to use, engaging, and adaptable for librarians with varying levels of technical expertise. The game includes four categories of questions: identifying the best information source, using databases, citing sources and avoiding plagiarism, and a mix of library-specific questions. Special spaces on the board introduce random elements intended to enhance engagement, and web evaluation exercises ask players to assess websites on considerations such as currency, bias, or trustworthiness.
 
-Accessibility was a key consideration, with features such as screen reader compatibility, keyboard and mouse input options, and adjustments for colorblind users. Testing was conducted with library staff and student workers to gather feedback and make necessary adjustments, including increasing the time allowed for answering questions in the solo version of the game.
+Accessibility was a key consideration, with features such as screen reader compatibility, keyboard and mouse input options, and adjustments for colorblind users. Testing was conducted with library staff and student workers to gather feedback and make adjustments, including increasing the time allowed for answering questions in the solo version of the game.
 
-The game was officially rolled out in Fall 2007 and has since been adopted by multiple institutions. Improvements have been made based on user feedback, including the addition of different question sets, support for JSON format, and enhanced accessibility features. The game has also been recognized for its potential beyond libraries, with educators in various settings expressing interest in using it as an educational tool.
+The game was officially rolled out in Fall 2007 and has since been adopted by multiple institutions. Improvements have been made based on user feedback, including the addition of different question sets, support for JSON format, and a resizable game window. Educators in various settings, including a K-12 teacher, an elementary education professor, and public and special libraries, expressed interest in using it as an educational tool.
 
-The study highlights the importance of simplicity in game design, the value of playtesting, and the need for a plan for assessment and marketing. The game has proven to be adaptable to a wide variety of contexts and usable by individuals with minimal technical skills, making it a valuable resource for libraries and educators seeking to enhance information literacy instruction.
+The author lists lessons learned, including the importance of simplicity in game design, the value of playtesting, and the need for a plan for assessment and marketing, and notes that further assessment such as pre- and post-testing is needed to show the game's educational value. The author states that the game has been adaptable to a variety of contexts and usable by people with little technical skill.
 
 # Subjective Metadata
 
@@ -164,7 +165,14 @@ The chapter's only quantitative outcome data appear in three pie charts whose la
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications and revised summary
 Audit_Notes: Audited for uncertain fields. Re-decided Conceptual_Theme (medium): dropped educational_psychology because the chapter applies no learning-science framework — it cites only generic game-learning claims (Van Eck, FAS Summit) and "digital natives" rhetoric; retained information_behavior_and_practice (ACRL-standards-based question design, web evaluation) and social_equity_and_access (substantive ADA/accessibility section). Added access_infrastructure_required to Service_Conditions_Addressed (no server-side code required of adopters; XML chunking for slow/off-campus connections) and documented sustainable_operations as the weakest of the four. Lowered Service_Area confidence to medium, since the game is largely self-service rather than facilitated programming. Lowered Evidence_Confidence field confidence to medium while retaining promising_evidence over descriptive_only. Most importantly, the previously reported survey percentages (71% fun, 78% learned something new, 47% challenging) could not be verified: the chapter's three pie-chart labels are fragmentary in the source text and the extracted numbers do not reconcile to 100% per chart. Those figures were removed from Findings and the Summary and replaced with a hedged, verifiable statement, with the limitation recorded under Productive Incongruences; Findings confidence lowered to medium. Also corrected an unsupported attribution in the Summary (the author notes the survey was voluntary and that further assessment is needed, but does not discuss self-selection bias). Summary rewritten and expanded for coverage (goals, technology rationale, rules, accessibility steps, rollout channels, post-release improvements, lessons learned) with all claims traced to the source. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Intended_Outcome. Added one contribution target ("Facilitate Inclusive and Meaningful Participation") and verified all four targets against manuscript headings. Not flagged for human review; overall coding confidence remains high apart from the noted figure illegibility.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 4
+Downgraded_Attributions: 3
+Forbidden_Sections: none
+Audit_Note: The most significant problem was the closing claim that the game is 'a valuable resource' for enhancing information literacy instruction, which the source does not support and in fact undercuts by stating that further assessment (pre- and post-testing) is still needed to show the game's educational 

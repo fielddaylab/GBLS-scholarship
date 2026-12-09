@@ -28,13 +28,14 @@ Confidence: medium
 
 # Summary
 
-*Dungeons & Dragons* (D&D) has been around for 37 years and remains the standard for tabletop role-playing games (RPGs). The game relies heavily on imagination, with limited physical aids such as maps, tokens, and dice used to enhance the experience. The Dungeon Master (DM) is responsible for planning and describing the action, while each player controls a character, responding to challenges presented by the DM. D&D encourages socialization, camaraderie, literacy, inventiveness, and storytelling, and has inspired many authors to write books set in its worlds.
+
+*Dungeons & Dragons* (D&D) has been around for 37 years and remains the standard for tabletop role-playing games (RPGs). The game relies heavily on imagination, with limited physical aids such as maps and tokens, and dice used to determine the outcome of certain events. The Dungeon Master (DM) is responsible for planning and describing the action, while each player controls a character, responding to challenges presented by the DM. D&D encourages socialization, camaraderie, literacy, inventiveness, and storytelling, and has inspired many authors to write books set in its worlds.
 
 For over a year, D&D has been incorporated into the programming at Perris Library, with the author serving as the DM. The program started slowly but grew in popularity, eventually expanding to two weekly sessions and inspiring some players to start their own games. The document provides a basic overview of how to set up a D&D campaign at a library, including a list of necessary materials and resources. It recommends the Dungeons & Dragons Starter Set, which includes dice, basic rules, tokens, maps, and character sheets. For more in-depth play, the core rulebooks are suggested, along with additional resources such as the Monster Vault and graph paper for map-making.
 
 The author also offers practical strategies and tips for librarians, such as reading the books thoroughly, ensuring that adventures are episodic, and creating a variety of pre-made characters to get the campaign started quickly. D&D is recommended for groups of 4-6 players, and the author notes that large parties can be problematic. Additional resources, such as an Insider subscription from Wizards of the Coast, are mentioned as helpful but not essential.
 
-The document also highlights alternative tabletop games, such as *Pathfinder*, *Call of Cthulhu*, and *Rifts*, and includes links to resources and websites for further assistance. The author concludes by encouraging librarians to add D&D books to their circulating collection and to keep a reference set on hand for patrons who wish to run their own games.
+The document also lists alternative tabletop games, such as *Pathfinder*, *Call of Cthulhu*, and *Rifts*, and includes links to resources and websites for further assistance. The author also encourages librarians to add D&D books to their circulating collection and to keep a reference set on hand for patrons who wish to run their own games.
 
 # Subjective Metadata
 
@@ -152,7 +153,14 @@ Three mismatches are worth recording. (1) Audience is dual: the article's reader
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audit triggered by medium-confidence fields (Audience, Intended_Outcome, Service_Conditions_Addressed, Conceptual_Theme). Changes against the source text: Audience educators -> general_public (high) because the source states the author invited "the public to attend" and the field codes program audience, not readership. Intended_Outcome reduced from two values to the single value the template allows, engagement_and_participation (medium), with the competing labels documented. Service_Conditions_Addressed gained access_infrastructure_required (most of the article is equipment and cost detail) and confidence raised to high; added the observation that evaluation_or_reflection is explicitly absent. Conceptual_Theme not_identified confirmed and raised to high. Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, and Evidence_Confidence confirmed, with Reason_Against strengthened where it read "None" without justification. Extraction sections confirmed and augmented with the author's explicit rejection of attendance as a success measure and the public-attendance detail. Summary revised for coverage (added the public invitation, DM delegation, the "success won't be measured by large attendance figures" caveat, specific costs, the ages 12+ ratings, the tie-in fiction and "Library Use" details) and for accuracy ("public librarians" -> "librarians," since SLJ serves school and youth librarians while the author works in a public library). Added two contribution targets that are exact manuscript headings and clearly supported: "Tabletop Role-Playing and Live-Action Role-Playing Programs" and "Circulating and In-Library Game Collections." Noted a Vos/Vose byline discrepancy in the source for human verification; this does not affect coding. Overall Coding_Confidence remains high; not flagged.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 1
+Downgraded_Attributions: 1
+Forbidden_Sections: none
+Audit_Note: The summary was essentially faithful to the source; only a minor mischaracterization of the role of dice and one slightly elevated verb were corrected.

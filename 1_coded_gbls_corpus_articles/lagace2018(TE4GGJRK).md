@@ -38,11 +38,12 @@ Confidence: medium
 
 # Summary
 
+
 This thesis explores the complexities of digital representations of Indigenous peoples through video games, connecting Game Theory with Native Studies to examine how these representations can either perpetuate harmful stereotypes or contribute to cultural continuance and survivance. The study begins with an analysis of historical and negative representations of Indigenous peoples, comparing these tropes to contemporary projects within mainstream video game companies, independent companies, and educational service providers. It is asserted that while some digital media representations of Indigenous cultures are stereotypical and problematic, others facilitate a sense of cultural continuance and survivance. Some video games display both stereotypical and cultural continuance within them.
 
-The research highlights the importance of ethical storytelling and the role of Indigenous communities in the development of digital media to ensure accurate and respectful representations of their cultures. The study uses examples from specific games and projects, including discussions of the "Noble Savage" trope, and examines how these representations can either reinforce stereotypes or facilitate cultural continuance. The thesis also discusses the potential of video games as a medium for Indigenous communities to assert their sovereignty and provide positive representations of their cultures.
+The research highlights the importance of ethical storytelling and the role of Indigenous communities in the development of digital media to produce representations of their cultures without distortions or stereotypes. The study uses examples from specific games and projects, including discussions of the "Noble Savage" trope, and examines how these representations can either reinforce stereotypes or facilitate cultural continuance. The thesis also discusses the potential of video games as a medium for Indigenous communities to assert their sovereignty and provide positive representations of their cultures.
 
-The research suggests that video games have the potential to be a powerful medium for Indigenous communities to assert their cultural identity and sovereignty. The study highlights the importance of ethical storytelling and the need for Indigenous communities to have a greater role in the development of digital media to ensure accurate and respectful representations of their cultures. The thesis concludes by pointing to how Indigenous communities use video games, highlighting the importance of learning from the evolution of video games media and where Indigenous communities can contribute to positive representations of Indigenous people.
+The research suggests that video games have the potential to be a powerful medium for Indigenous communities to assert their cultural identity and sovereignty. The thesis concludes by pointing to how Indigenous communities use video games, highlighting the importance of learning from the evolution of video games media and where Indigenous communities can contribute to positive representations of Indigenous people, arguing that examples like the Skins workshops will assist in continuing digital sovereignty for Indigenous communities.
 
 # Subjective Metadata
 
@@ -174,7 +175,14 @@ Second, an `other` value was assigned under Service_Conditions_Addressed. The th
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Library_Context, Game_Format, Evidence_Confidence, and Conceptual_Theme. Lowered Primary_Methodology confidence from high to medium (interpretive humanities criticism rather than systematic coded content analysis; value retained as content_analysis since the game texts carry the argument). Reduced Audience from three values to one single schema value (students/educators/general_public -> underserved_or_special_population, reflecting the Indigenous youth and communities served by the programs the thesis documents) and Intended_Outcome from three to one (-> cultural_stewardship_and_preservation, the thesis's overarching stated purpose), per the schema's single-value requirement for those fields. Added `other` to Service_Conditions_Addressed to capture community consent, cultural protocol, and community authority over traditional knowledge — a condition the thesis treats as decisive (story recorded before adaptation; permission sought to change the protagonist's gender; consultant barring depiction of false face masks) and which no existing schema value covers; documented under Productive Incongruences. Confirmed the article is in scope as conceptual grounding despite the non-library setting. Verified all six Target_Section headings are exact manuscript headings and added two (Game Design Workshops, Jams, and Participatory Creation; Select, Describe, and Provide Access to Appropriate Games) where the article offers clear, review-ready material. Expanded Method, Population and Data, Findings, and Implications extraction with supporting quotations. Revised the summary to add the Indigitalgames.com basis of Chapter Two, the explicit non-empirical method, Loft's media cosmology, the ethical-consultation process behind Never Alone, Westerado's branching anti-colonial option, AbTeC's unmet third goal, and a closing paragraph stating plainly that GBLS relevance is conceptual rather than operational. Overall Coding_Confidence left at medium because the service-facing fields remain analogical mappings from a non-library source.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 2
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary closely tracks the abstract and introduction; the only real problem was a duplicated, slightly inflated claim that the thesis calls for Indigenous communities to have a 'greater role' to 'ensure accurate and respectful' representations, which the source does not state in those terms.

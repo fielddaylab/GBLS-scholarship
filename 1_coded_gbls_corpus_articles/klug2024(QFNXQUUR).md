@@ -38,6 +38,7 @@ Confidence: medium (strongly implied)
 
 # Summary
 
+
 Incorporating gaming activities and elements into biomedical literature searching instruction may be helpful for increasing engagement among adult learners in higher education, medical schools, and hospital settings. However, librarians may experience challenges with implementation, including a lack of time and resources for necessary staff training, ongoing technology maintenance, and costs. Additionally, librarians may need to make a case to administrators and other stakeholders challenging negative perceptions of games as merely recreational tools.
 
 Game-based learning strategies involve the use of different gaming principles in the classroom with the goal of enhancing learning outcomes and increasing engagement. These strategies include the simulation of real-life scenarios through the use of game-based learning platforms, non-digital gaming options, and conventional presentation tools like PowerPoint. Gamification strategies allow students to complete learning tasks in creative ways while earning points, badges, or prizes. Activities range from basic multiple-choice quiz questions to more challenging puzzles and open-ended questions. Common technology tools used to incorporate elements of gamification and game-based learning into the curriculum include free and subscription-based options such as Kahoot!, Quizizz, Poll Everywhere, and Mentimeter.
@@ -170,7 +171,14 @@ The setting (academic health sciences and hospital library instruction) is narro
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications, revised summary
 Audit_Notes: Audited for uncertain fields. Revised Source_Type (peer_reviewed_journal_article -> professional_publication; the item is the journal's TECHNOLOGY column, authored by its own column editor, in a practitioner journal). Revised Primary_Methodology (evidence_synthesis -> theoretical_or_conceptual), resolving a conflict with the Method extraction's "none"; correspondingly revised Evidence_Type (evidence_synthesis + practitioner_reflection -> practitioner_reflection + theoretical_or_conceptual) since the literature review is informal and subordinate to the conceptual argument. Revised Audience (educators -> students, medium confidence) on the reading that Service_Audience names the audience of the described service; documented the competing reading. Confirmed Library_Context, Service_Area, Intended_Outcome, Evidence_Confidence, Conceptual_Theme against the source and rejected multiple_library_types, access_infrastructure_required, and inclusive_design_or_accessibility with reasons recorded. Kept Game_Format (gamification + digital_game) at medium confidence with the tension documented. Summary revised for completeness and accuracy: added the gamification/game-based-learning distinction and tool list the source gives, the specific Duke tutorial exercises, the "balance" claim, the full list of stakeholder resistances including competition and learner self-consciousness, and an explicit note that the learning-styles and "Digital Natives" claims are asserted from secondary sources rather than tested. Added a fourth contribution target (Build Institutional Capacity and Sustainable Service Models); verified all four targets are verbatim manuscript headings. Overall Coding_Confidence left at medium; not flagged for human review.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary reproduces the source's own language nearly verbatim without introducing invented findings, stronger attribution verbs, or extra analytic sections; it omits the resistance and conclusion material but adds nothing unsupported.

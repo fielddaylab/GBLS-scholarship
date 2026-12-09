@@ -28,17 +28,18 @@ Confidence: medium
 
 # Summary
 
-"Playing Games in the School Library: Developing Game-Based Lessons and Using Gamification Concepts" by Sarah Pavey is a comprehensive guide for librarians interested in integrating game-based learning and gamification into their practice. The book is written with the reader in mind, providing a clear and accessible approach to exploring the use of games in a library environment. It illustrates how playing games can enhance the library's offerings and proposes a variety of tools and techniques that will encourage readers to start engaging in this approach. The book is supported by real-world examples from practitioners around the world, giving readers the confidence to include games in their own workplace.
 
-The book explores the use of games-based learning and gamification by school library staff, illustrating how game play can be developed through blended theory and practice, exemplified by case studies taken from a variety of international contexts. It considers practical ideas in context, underpinned by learning theories, and provides an online course for participants to experience the practical aspects of the game design discussed.
+"Playing Games in the School Library: Developing Game-Based Lessons and Using Gamification Concepts" by Sarah Pavey is a guide for librarians interested in integrating game-based learning and gamification into their practice. The book provides an accessible and practical approach to exploring the use of games in a library environment. It illustrates how playing games can enhance the library's offerings and proposes a variety of tools and techniques that will encourage readers to start engaging in this approach. The book is supported by real-world examples from practitioners around the world.
 
-The book delves into the psychology of teaching and learning using games, discussing various pedagogical theories such as behaviorism, cognitive constructivism, social constructivism, social learning theory, multiple intelligences, and brain-based learning. It explains how these theories can be applied to game design and learning outcomes, emphasizing the importance of understanding how students learn in a broader sense to design effective games for use in a library setting.
+The book explores the use of games-based learning and gamification by school library staff, illustrating how game play can be developed through blended theory and practice, exemplified by case studies taken from a variety of international contexts. It considers practical ideas in context, underpinned by learning theories, and is complemented by an online course from the author, available from the School Library Association, for participants to experience the practical aspects of the game design discussed.
 
-The book also discusses the SAMR test for the appropriate use of technology in the classroom, which can be applied equally to the use of games within libraries. It outlines the magic circle model, which is based on video games but has wider application, and discusses several features that may be included in a game, such as game mechanics, content and skills, visual aesthetics, narrative, incentives, and music and sound.
+The book delves into the psychology of teaching and learning using games, discussing various pedagogical theories such as behaviorism, cognitive constructivism, social constructivism, social learning theory, multiple intelligences, and brain-based learning. It proposes how these theories can be applied to game design and learning outcomes, emphasizing the importance of understanding how students learn in a broader sense to design effective games for use in a library setting. It also notes criticisms of each of these theories.
 
-The book highlights the importance of developing emotional and social skills through game-based learning, discussing how games can help students practice communication, oracy, team building, creativity, and problem-solving skills. It also discusses the limitations of this approach to learning and how students may respond to a game-based learning task.
+The book also discusses the SAMR test for the appropriate use of technology in the classroom, which the author argues can be applied equally to the use of games within libraries.
 
-Overall, the book provides a valuable resource for librarians looking to incorporate game-based learning and gamification into their practice. It offers practical ideas and theoretical underpinnings to help librarians create dynamic and engaging learning experiences for students. The book is a must-read for all librarians and teachers interested in using games to enhance learning and promote the library's role in education.
+The book addresses developing emotional and social skills through game-based learning and questions how individual students might respond to the process.
+
+Overall, the book offers practical ideas and theoretical underpinnings to help librarians incorporate game-based learning and gamification into their practice and to enhance awareness and recognition of library services within the school community.
 
 # Subjective Metadata
 
@@ -171,7 +172,14 @@ No substantial incongruence identified. Two schema-fit notes for transparency: (
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for uncertain fields. Primary_Methodology revised theoretical_or_conceptual -> case_or_design_study (schema's theoretical_or_conceptual requires no original data collection, but Pavey solicited original case-study submissions via template; confidence left medium and the competing reading documented). Audience revised educators -> students (Service_Audience concerns the audience of the services described, which are lessons for 5–18 year olds; professional-development dimension retained under Service_Area). Intended_Outcome collapsed to the single template-permitted value learning_and_literacy, with engagement_and_participation and belonging_and_community recorded as close seconds in Reason_Against. Game_Format: removed toy_or_open_play (described artefact/exploration activities are goal-governed, not open play) and added virtual_or_augmented_reality (contents list "Games using mixed reality"; ATHYNOS AR game). Confirmed Source_Type, Evidence_Type, Library_Context, Service_Area, Evidence_Confidence, Service_Conditions_Addressed, and Conceptual_Theme against the source. Strengthened Findings/Implications/Population extraction with verbatim-supported detail (practitioner-observed outcomes; single-lesson limitation; composite student vignettes). Summary revised for Factual Accuracy and Coverage: it now states that case studies were template-solicited and self-reported, distinguishes practitioner observation from measured results, adds concrete examples and the book's own cautions, and notes which chapter content derives from the book's structure. All six contribution targets verified as exact manuscript headings; added "## Instruction, Orientation, and Information Literacy," which the source supports strongly. Deleted the placeholder "## Out of Scope" section per template (article is in scope). Overall Coding_Confidence remains high, with Primary_Methodology, Audience, and Intended_Outcome at medium.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 9
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The most significant problem was the invented 'magic circle model' and list of game features (mechanics, aesthetics, narrative, incentives, music and sound), none of which appear in the source excerpt, alongside evaluative endorsement language presented as the summary's own assessment.

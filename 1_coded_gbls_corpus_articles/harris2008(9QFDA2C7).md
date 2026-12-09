@@ -23,13 +23,14 @@ Confidence: high
 
 # Summary
 
-Gaming has become a popular activity in libraries, but its role in academic libraries has received less attention compared to public libraries. This book aims to show how academic librarians have successfully integrated gaming into their institutions and to provide ideas for others interested in doing so. The book is divided into three main sections: Game Collections and Curricular Support, Gaming as Marketing, and Gaming as an Information Literacy Tool.  
 
-Game collections are being established in academic libraries to serve student gamers or support degree programs in game development. Examples include the Science Library at the University of Oregon, Simon Fraser University, and Pennsylvania College of Technology, which have created collections of video games, consoles, and related materials. These collections are often used to support curricular needs, such as providing games for class use or hosting workshops on careers in the gaming industry.  
+Gaming has become a popular activity in libraries, but its role in academic libraries has received less attention compared to public libraries. This book aims to show how academic librarians have successfully integrated gaming into their institutions and to provide ideas for others interested in doing so. The book is divided into three main sections: Game Collections and Curricular Support, Gaming as Marketing, and Gaming as an Information Literacy Tool.
 
-Gaming is also being used as a marketing tool to attract students to libraries. Events such as Game Nights at Wake Forest University and Claremont Colleges have been successful in drawing students, faculty, and families into the library. Other initiatives include exam week gaming programs, library carnivals, and murder mystery events that encourage students to use library resources.  
+Game collections are being established in academic libraries to serve student gamers or support degree programs in game development. Examples include the Science Library at the University of Oregon, Simon Fraser University, and Pennsylvania College of Technology, which have created collections of video games, consoles, books, journals, and related materials. These collections are also used to support curricular needs, such as providing games for class use, and libraries have hosted workshops on careers in the gaming industry.
 
-In the area of information literacy, games are being used to teach students about library resources and information-seeking skills. Examples include The Library Arcade at Carnegie Mellon University, Quarantined at Arizona State University West, and Bioactive at the University of Florida. These games are designed to be engaging and educational, helping students learn about classification systems, database searches, and citation practices. Some libraries have also used alternate reality games and interactive instruction strategies to enhance information literacy.  
+Gaming is also being used as a marketing tool to attract students to libraries. Events such as Game Nights at Wake Forest University and Claremont Colleges have been successful in drawing students, faculty, and families into the library. Other initiatives include exam week gaming programs, library carnivals, and murder mystery events that encourage students to use library resources.
+
+In the area of information literacy, games are being used to teach students about library resources and information-seeking skills. Examples include The Library Arcade at Carnegie Mellon University, Quarantined at Arizona State University West, and Bioactive at the University of Florida. These games cover topics such as classification systems, choosing resources, database searches, and citation practices. Some libraries have also used alternate reality games and gaming strategies in instruction sessions to support information literacy.
 
 The editors hope that this book will provide librarians with ideas for incorporating gaming into their libraries and continue the conversation about gaming in academic settings.
 
@@ -173,7 +174,14 @@ Finally, the volume illustrates a recurring pattern in the GBLS literature that 
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for two medium-confidence fields. (1) Conceptual_Theme revised multiple_themes -> not_identified: the coder's own Reason_For stated the volume is "primarily practice-oriented rather than theoretically grounded," which contradicts multiple_themes; the introduction invokes no theory or literature base. (2) Service_Conditions_Addressed revised: skilled_facilitation_required removed (no support in source for staff training or facilitation skill as a condition); community_assessment_needed retained at medium on the strength of the Illinois "in response to student requests" and Wake Forest first-year-men targeting; sustainable_operations considered and rejected (continuity reported, not discussed as a requirement). (3) Intended_Outcome reduced from three values to one (learning_and_literacy) to conform to the template's single-value field; the displaced values engagement_and_participation and equitable_access are documented under Productive Incongruences. (4) gamification added to Game_Format on the Dubuque personal-response-system evidence, which the coder had noted but omitted. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Evidence_Confidence, and Coding_Confidence (high). All nine original contribution targets verified as exact manuscript headings; added "Programming Formats and Service Models" for the editors' three-part taxonomy, and corrected the Game Design contribution, which implied patron-led participatory creation the source does not describe. Summary revised for accuracy and completeness: added the editors' framing question about academic library mission and the public-library contrast, the explicit caveat that only the editors' introduction was available, the character of the outcome claims (editorial adjectives plus one attendance count), the Pennsylvania College of Technology and Illinois course-support details, and a closing statement of evidentiary weight; corrected the Fairmont State and Dubuque descriptions and attributed chapters to their authors throughout.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 4
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful to the introduction's own framing; the main problems were an invented characterization of the information literacy games as 'engaging and educational' and lumping Pennsylvania College of Technology's book/journal collection in with video game and console collections.

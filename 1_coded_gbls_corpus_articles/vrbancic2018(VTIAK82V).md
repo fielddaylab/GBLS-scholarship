@@ -38,15 +38,16 @@ Confidence: medium
 
 # Summary
 
-Since 2011, the Kraemer Family Library at the University of Colorado Colorado Springs (UCCS) has offered an in-person, student-centered library orientation game called Scrabble Scramble to incoming first-year students. This game was designed to introduce students to the basic services and resources of an academic library in a welcoming and engaging environment. The study aimed to assess the value of this approach in reducing student anxiety, increasing awareness of library resources, and providing a personal connection between students and library staff.
 
-The method involved developing and implementing the Scrabble Scramble game, which consisted of seven stations where students learned about library services and resources. Feedback was collected through two online surveys: one for students and one for library staff. The student survey was administered after the game, while the staff survey was conducted in January 2015 to assess the game's impact on staff time and morale.
+Since 2011, the Kraemer Family Library at the University of Colorado Colorado Springs (UCCS) has offered an in-person, student-centered library orientation game called Scrabble Scramble to incoming first-year students. This game was designed to introduce students to the basic services and resources of an academic library in a welcoming environment. The article reflects on the value of this approach in reducing student anxiety, increasing awareness of library resources, and providing a personal connection between students and library staff.
+
+The method involved developing and implementing the Scrabble Scramble game, which consisted of seven stations where students learned about library services and resources. Feedback was collected through two online surveys: one for students and one for library staff. The student survey was completed one to three weeks after the game, while the staff survey was conducted in January 2015 to learn whether the game was worth the time taken away from staff's regular duties.
 
 The population included 503 students who participated in Scrabble Scramble in the year under study, with 146 completing the online survey. The staff survey included 13 out of 20 eligible library employees. Data were collected through the surveys, which included both Likert scale questions and open-ended responses.
 
-The findings indicated that the majority of students enjoyed the game and recommended it for future first-year students. Students reported increased awareness of library resources and services, and they found the library staff to be welcoming and friendly. Staff feedback was mixed, with some reporting that the game was enjoyable and valuable, while others felt it was too time-consuming and exhausting.
+The findings reported that the majority of students enjoyed the game (88.36 percent) and recommended it for future first-year students (94.52 percent). Students reported learning how to obtain research assistance and access library resources and services, and most agreed they found the library staff to be welcoming and friendly. Staff feedback was mixed, with some reporting that the game was enjoyable and valuable, while others felt it was too time-consuming and exhausting.
 
-The implications of the study suggest that while the in-person game is valuable for creating a positive first impression and reducing student anxiety, it is not scalable due to staff time constraints. The library has since developed an online tutorial to complement the game and reach more students. The study highlights the importance of maintaining personal interactions with students while also exploring scalable alternatives for library instruction.
+The authors report that while the in-person game is valuable for creating a positive first impression and, in staff's view, easing student anxiety, scalability is an issue because of staff time and energy and rising enrollment, and the game cannot be offered to all GPS sections. The library has since developed an online tutorial mirroring the game's goals to reach more students. The authors state that they will continue to offer the game while developing other instructional opportunities for all GPS sections.
 
 # Subjective Metadata
 
@@ -178,7 +179,14 @@ Conceptual_Theme was revised at audit from educational_psychology to information
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audit triggered by the medium-confidence Conceptual_Theme field. Read the source in full before the coded file. Revised Conceptual_Theme from educational_psychology + conditional_benefits to information_behavior_and_practice + conditional_benefits, because the article's cited frameworks (Bostick's Library Anxiety Scale, Head 2013, Van Scoyoc 2003) concern information seeking and help-seeking anxiety rather than learning science; retained conditional_benefits, since the article's thesis is that the benefit depends on human facilitation and does not survive the move online. Added gamification to Game_Format (tile/point/prize structure applied to orientation) and lowered that field's confidence from high to medium to reflect the hybrid design. Added professional_capacity to Service_Area and evaluation_or_reflection to Service_Conditions_Addressed, both strongly supported by the staff survey and the feedback-to-revision cycle that occupies half the article. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience, Intended_Outcome, and Evidence_Confidence against the source; verified all figures (146/503, 13/20, 88.36%, 94.52%, 11 of 13, ~40% in fall 2015, 11,299 FTE, seven stations reduced to six). Expanded Method, Population and Data, Findings, and Implications with source-verified detail (paper forms 2011–2013, survey distribution and timing, facilitator experience breakdown, improvement recommendations). Revised the summary for coverage: added the pre-2014 paper feedback forms, the program rationale of assessable learning outcomes, the library anxiety grounding, the staff meeting that considered discontinuing the game, and the specific script/space updates; all added claims are quoted or paraphrased from the source. Strengthened and fact-checked all six contribution blocks; all Target_Section headings verified verbatim against the manuscript. Documented the Game_Format hybrid, the multi-value Intended_Outcome, and the Conceptual_Theme change under Productive Incongruences. No human review needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 3
+Downgraded_Attributions: 3
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful; the main issue was presenting anxiety reduction and non-scalability as established study findings when the source only reports staff beliefs and ongoing scalability concerns.

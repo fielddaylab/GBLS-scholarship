@@ -38,6 +38,7 @@ Confidence: medium
 
 # Summary
 
+
 In this paper, we explore the experiences and lessons learned from Sami Game Jam 2018, an event organized in Utsjoki, a small Sámi village next to the border of Finland and Norway. The group of 44 jammers consisted of local Sámi participants and Finnish as well as international game students and professional developers. The event had 12 Sámi themes to explore that were divided between the teams and the event resulted in six games all combining two. The jam was stressful for the participants and organizers, both Sámi and non-Sámi, but in the end created an invaluable space for rich experiences, learning and self-discoveries. Furthermore, the jam provided a platform for indigenous game development and local game education and a platform to develop Sámi Pedagogy further.
 
 The phenomenon of game jams has been growing radically for the past decade. In 2009, the first Global Game Jam attracted only a few thousand participants – in 2019 this number is over 40,000. In 2009 it was still quite rare to organize game jams, but nowadays game jams are run all over the world in many different formats. Game jams can offer arenas for research, game education, innovation and ideation as well as work as places for different disciplines and people with different backgrounds to meet and create together. In this paper, we are exploring the format of game jams as a tool for Sámi language and culture.
@@ -180,6 +181,13 @@ Finally, social_equity_and_access is strongly present but articulated through in
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications, revised summary
 Audit_Notes: Audited against the source text because Coding_Confidence was medium with four medium-confidence fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed). Confirmed Source_Type, Primary_Methodology (retained case_or_design_study; noted qualitative_study/ethnography as the alternative), Library_Context, Game_Format, and Conceptual_Theme. Revisions: Evidence_Type practitioner_reflection -> empirical_study (the paper collects and analyzes original participatory-observation and artifact data under named method and formal research ethics, rather than reporting informal practitioner lessons); Service_Area added learning_and_literacy and raised medium -> high (explicit Sámi Pedagogy / cultural-learning / game-education framing); Audience confirmed as underserved_or_special_population and raised medium -> high (the jam was deliberately curated for and with Sámi participants, with a Sámi expert required on every team); Intended_Outcome reduced from two values to the template-required single value creativity_and_production, with belonging_and_community and learning_and_literacy documented in Reason_Against and Productive Incongruences; Service_Conditions_Addressed added access_infrastructure_required (covered travel, lodging, meals, hardware in a remote arctic site) and "other" for facilitator emotional safety, raised medium -> high; Evidence_Confidence value promising_evidence confirmed but field confidence lowered high -> medium given the organizer-researcher role and the practitioner_knowledge alternative. Overall Coding_Confidence raised medium -> high. Expanded the Method, Population and Data, Findings, and Implications extractions with research-ethics, Discord, and limitation details. Revised the summary for coverage (prior Laiti & Frangou course that motivated the study, research ethics, named games, Itch.io publication and unrealized exhibition, sponsor reluctance, explicit limitations, and the absent library context) while keeping the article's voice. Added a fourth contribution block targeting "## Games as Cultural Media and Heritage" (Sáhkku suppression, Finnish Museum of Games gap, intangible heritage captured in the jam games) and expanded the existing three; verified all four Target_Section headings are verbatim manuscript "##" headings. Rewrote Productive Incongruences to document the "other" value and the single-value Intended_
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary reproduces the source's abstract, introduction and opening of the Sámi Pedagogy section nearly verbatim; every statement, number and hedge is traceable to the source, no attribution verbs overstate the authors' claims, and there are no analytic section headings.

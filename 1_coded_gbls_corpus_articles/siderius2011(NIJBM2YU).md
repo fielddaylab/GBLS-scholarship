@@ -38,15 +38,16 @@ Confidence: medium
 
 # Summary
 
-"Developing Library Games Can Help Students Master Information Skills" by Jennifer A. Siderius explores the use of games in library instruction to support student learning. The author recalls a childhood experience in the school library, where a game helped her and her classmates learn library skills without realizing it. She notes that modern school libraries have evolved to include technology-based games, but there is still room for non-technological games that involve movement, peer interaction, and the use of library resources.  
 
-Siderius argues that games offer multiple benefits for students, including differentiated instruction, promotion of inquiry, and formative assessment. She explains that games allow students to use different learning styles, such as kinesthetic or auditory, to demonstrate mastery of information or library skills. Additionally, games can help students identify their information needs and develop the skills necessary to answer those queries.  
+"Developing Library Games Can Help Students Master Information Skills" by Jennifer A. Siderius explores the use of games in library instruction to support student learning. The author recalls a childhood experience in the school library, where a game helped her and her classmates learn library skills without realizing it. She notes that modern school libraries have evolved to include technology-based games, but there is still room for non-technological games that involve movement, peer interaction, and the use of library resources.
 
-The author provides a step-by-step guide for designing library-skills games, including determining the end goal, knowing the students, establishing a time frame, deciding the game format, writing game questions or tasks, preparing an assessment chart, and playing the game with students for review. She emphasizes the importance of using real games rather than worksheets with dice, and suggests adapting familiar games like basketball, football, or board games to fit the needs of the library and its students.  
+Siderius describes multiple benefits of games for students, including differentiated instruction, promotion of inquiry, and formative assessment. She explains that games allow students to use different learning styles, such as kinesthetic or auditory, to demonstrate mastery of information or library skills. Additionally, games can help students identify their information needs and develop the skills necessary to answer those queries.
 
-Several game examples are provided, such as "Book Bowling," where students bowl and answer questions related to the current unit or library skills, and "Hot Potato," a fast-paced game that can be used for quick assessments or reviews. Other games include "Stump the School Librarian," where students assess the librarian's knowledge of the library, and "Bloom and Grow with Call Numbers," which teaches students how to arrange call numbers in alphabetical order.  
+The author provides a step-by-step guide for designing library-skills games, including determining the end goal, knowing the students, establishing a time frame, deciding the game format, writing game questions or tasks, preparing an assessment chart, and playing the game with students for review. She emphasizes the importance of using real games rather than worksheets with dice, and suggests adapting familiar games like basketball, football, or board games to fit the needs of the library and its students.
 
-Siderius concludes that games can be a valuable tool for librarians to engage students and support learning. She encourages librarians to be flexible and willing to modify or abandon games that do not work, and to start with existing games and adapt them to fit their instructional goals. The report is grounded in the author's professional experience and highlights the potential of games to enhance library instruction in a fun and effective way.
+Several game examples are provided, such as "Book Bowling," where students bowl and answer questions related to the current unit or library skills, and "Hot Potato," a fast-paced game that can be used for quick assessments or reviews. Other games include "Stump the School Librarian," where students assess the librarian's knowledge of the library, and "Bloom and Grow with Call Numbers," which teaches students how to arrange call numbers in alphabetical order.
+
+Siderius describes games as a valuable tool for librarians to engage students and support learning. She encourages librarians to be flexible and willing to modify or abandon games that do not work, and to start with existing games and adapt them to fit their instructional goals. The report is grounded in the author's professional experience and highlights the potential of games to enhance library instruction in a fun way.
 
 # Subjective Metadata
 
@@ -163,7 +164,14 @@ The Game_Format field remains the one imperfect fit. On audit, `toy_or_open_play
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited for the three medium-confidence fields. Game_Format revised (gamification + toy_or_open_play -> gamification + pervasive_game): all six activities have rules, scoring, or win conditions, so open play does not apply, while the shamrock and treasure hunts move play into the stacks and catalog; confidence held at medium and the unnamed "adapted active/party game" format recorded under Productive Incongruences. Service_Conditions_Addressed values confirmed and confidence raised medium -> high (Step 2 "Know your students," the librarian-run facilitation of every format, and Steps 6-7 on assessment charts and revision are explicit); noted why access_infrastructure_required was not applied. Conceptual_Theme values confirmed at medium with stronger quoted evidence and a sharper Reason_Against (borrowed, thin theory; contested learning-styles premise). Other fields spot-checked and confirmed. Findings corrected ("five" -> six game examples) and attribution of benefit claims to professional-press citations made explicit. Summary rewritten for factual accuracy ("GAUCHO" was the answer term in an encyclopedia race, not the name of a game; learning styles described as "kinesthetic or auditory" per source) and for fuller coverage of the seven steps, all six games, and the evidentiary basis. Added the contribution to "## Analog, Digital, and Hybrid Affordances," which the article supports directly; all four Target_Section headings verified verbatim against the manuscript.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 1
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful to the source; the main issue was framing the author's practitioner recommendations as argued conclusions and implying an effectiveness claim the source does not substantiate.

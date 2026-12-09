@@ -48,15 +48,16 @@ Confidence: high
 
 # Summary
 
+
 This study investigated the effects of a game-based educational material using smartphones on experiential learning in the context of university library instruction. The research aimed to determine whether a game-based learning method with physical activity yields higher learning performance for acquiring declarative knowledge about library instruction than a common e-learning method, whether learners who experience a game-based learning method with physical activity are more effectively able to apply their knowledge to physical tasks, and what kind of process learners undergo during the learning experience.
 
 The study employed a comparative experiment, with an experimental group using a game-based educational material and a control group using e-learning materials. Both groups were given the same learning content. The researchers measured learning effectiveness through pre- and post-test scores, delayed-test scores, and learning motivation scores based on the IMMS of the ARCS model. Additionally, the researchers analyzed learners' operation data and behavior data during the learning process, including log data of how learners operated the game-based educational material.
 
 The study involved thirty-six first-year university students, randomly divided into two groups: an experimental group (18 students) and a control group (18 students). The data collected included pre- and post-test scores, delayed-test scores, and learning motivation scores based on the IMMS of the ARCS model. Additionally, the researchers analyzed learners' operation data and behavior data during the learning process, including log data of how learners operated the game-based educational material.
 
-The study found that the game-based experiential learning method was superior in terms of learning motivation, specifically in the areas of Attention, Relevance, and Satisfaction according to the ARCS model. However, there was no significant difference in Confidence scores between the game-based and e-learning methods. In terms of learning performance, the experimental group outperformed the control group in Tasks 1, 2, and 3 of the behavioral test, but performed worse in Task 4. The analysis of learners' operation data revealed three types of learning behaviors, indicating that instructors need to adopt suitable instructional designs for each type to achieve superior learning effectiveness.
+The study found that the game-based experiential learning method was superior in terms of learning motivation, specifically in the areas of Attention, Relevance, and Satisfaction according to the ARCS model. However, there was no significant difference in Confidence scores between the game-based and e-learning methods. There was no significant difference between the two groups in declarative knowledge test scores. In the behavioral test, the experimental group outperformed the control group in Tasks 1, 2, and 3, but performed worse in Task 4. The analysis of learners' operation data showed three types of learning behaviors, indicating that instructors need to adopt suitable instructional designs for each type to achieve superior learning effectiveness.
 
-The implications of this study suggest that game-based experiential learning can be more effective in enhancing learning motivation and performance in university library instruction compared to traditional e-learning methods. The findings highlight the importance of considering the type of learning behavior when designing instructional strategies. The study also emphasizes the need for adaptive learning environments that can accommodate different types of learners and their varying needs.
+The implications of this study suggest that game-based experiential learning can enhance learning motivation and performance on physical tasks in university library instruction compared to e-learning methods. The findings indicate the importance of considering the type of learning behavior when designing instructional strategies.
 
 # Subjective Metadata
 
@@ -171,7 +172,14 @@ No substantial incongruence identified; no "other" schema values were assigned. 
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited against the full source text because Service_Conditions_Addressed was coded medium. Re-decided that field: all three values (skilled_facilitation_required, community_assessment_needed, evaluation_or_reflection) are explicitly supported by source statements ("an instructor needs to adopt suitable instructional design to each type"; "LEARNER 7 needed helpful support in instruction"; the Hyodo 2011 attitude study plus librarian observations behind the persona model; the multi-measure evaluation and call for data-derived feedback), so Confidence was raised medium -> high and Evidence/Reason fields were rewritten with verbatim support. Added pervasive_game to Game_Format alongside gamification (location-based play distributed through the real library building); documented the tension with the authors' own "gamification rather than Serious Game" framing in Reason_Against and Productive Incongruences. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Intended_Outcome, Evidence_Confidence, and Conceptual_Theme as coded, strengthening Evidence and Reason_Against lines. Corrected factual details: Task 4 time difference is marginal (Z = -1.667, p < 0.1), not significant at .05; added exact test statistics; noted two internal reporting inconsistencies in the published paper (ANOVA error df of 102 versus 32 analyzed students; identical Satisfaction means with divergent medians) in Findings, Evidence_Confidence, and the "Game Evaluations are Not Without Concern" contribution. Removed the unverifiable issue number "(6)" from the citation line, since the source text shows only volume 44 and pages 569-581. Summary revised for accuracy (marginal Task 4 result, delayed-test decline, persona origin, log-data method, explicit GBLS relevance) and expanded coverage of method and limitations; it now meets 5/4/5 on the rubric. All three Target_Sections verified as exact manuscript headings. No human review flag needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 2
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The most significant problem was the invented implication about 'adaptive learning environments' and the unqualified claim of superior learning performance, which the source contradicts for declarative knowledge (no significant group difference).

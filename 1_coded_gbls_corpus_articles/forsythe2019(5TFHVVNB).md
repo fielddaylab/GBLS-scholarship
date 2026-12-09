@@ -38,19 +38,20 @@ Confidence: medium
 
 # Summary
 
-Roll for Initiative: A Player’s Guide to Tabletop Role-Playing Games in Libraries is an independent study conducted by Carlie Forsythe under the supervision of Dr. Heather Hill. The purpose of this study is to explore the history, benefits, and practical considerations for collecting and programming tabletop role-playing games (TTRPGs) in libraries. The study aims to provide guidance for librarians on how to effectively incorporate TTRPGs into their collections and programs to engage patrons and promote learning.
+
+Roll for Initiative: A Player’s Guide to Tabletop Role-Playing Games in Libraries is an independent study conducted by Carlie Forsythe under the supervision of Dr. Heather Hill. The purpose of this study is to explore the history, benefits, and practical considerations for collecting and programming tabletop role-playing games (TTRPGs) in libraries. The study aims to provide guidance for librarians on how to incorporate TTRPGs into their collections and programs to engage patrons and promote learning.
 
 The study begins by defining what TTRPGs are and their various forms, including live action role-play (LARP), play-by-post RPG (PRPG), video RPGs (VRPG), and pen-and-paper RPGs (TTRPGs). It highlights the unique aspects of TTRPGs, such as their collaborative nature and the role of the Game Master (GM) in facilitating the game. The study emphasizes the educational and social benefits of TTRPGs, including the development of creativity, problem-solving, and empathy skills.
 
 A brief history of TTRPGs is provided, focusing on the origins of Dungeons & Dragons (D&D) and its impact on the development of other TTRPGs. The study notes that D&D has been a significant influence in the TTRPG landscape, with various editions and publishers contributing to its evolution. It also discusses the financial and market aspects of TTRPGs, noting the growth of the hobby games market and the role of publishers like Wizards of the Coast (WotC) in shaping the industry.
 
-The study then delves into the benefits of TTRPGs for players, citing research that highlights their role in developing social and technical skills. It discusses the importance of TTRPGs in fostering inclusivity and collaboration, as well as their potential to enhance literacy and engagement with library collections. The study also touches on the role of TTRPGs in promoting empathy and self-awareness, particularly when players take on characters that differ from themselves.
+The study then delves into the benefits of TTRPGs for players, citing research that reports their role in developing social and technical skills. It discusses the importance of TTRPGs in fostering inclusivity and collaboration, as well as their potential to enhance literacy and engagement with library collections. The study also touches on the role of TTRPGs in promoting empathy and self-awareness, particularly when players take on characters that differ from themselves.
 
-The study then shifts focus to the collection of TTRPG materials in libraries. It notes that while TTRPGs offer many benefits, very few libraries currently collect them. The study cites research indicating that roughly nine out of ten libraries do not carry TTRPG materials in their circulating collections. It discusses the reasons for this, including concerns about theft and the cost of materials, and provides recommendations for libraries looking to start collecting TTRPGs. These recommendations include starting with core rulebooks, considering the use of PDFs, and allocating a prominent display area for TTRPG materials.
+The study then shifts focus to the collection of TTRPG materials in libraries. It notes that while TTRPGs offer many benefits, very few libraries currently collect them. The study cites research indicating that roughly nine out of ten libraries do not carry TTRPG materials in their circulating collections. It discusses the reasons for this, including concerns about theft, and provides recommendations for libraries looking to start collecting TTRPGs. These recommendations include starting with core rulebooks, considering the use of PDFs, and allocating a prominent display area for TTRPG materials.
 
 The study also addresses the issue of accessibility in TTRPGs, noting that many rulebooks and materials are not accessible for players with disabilities. It discusses the need for libraries to adapt gameplay elements to ensure that TTRPG collections and programming are accessible to all patrons. The study provides practical recommendations for making TTRPGs more accessible, such as using large-print character sheets, screen-reading software, and 3D-printed braille dice.
 
-Finally, the study concludes with recommendations for TTRPG programming in libraries, emphasizing the importance of creating a welcoming and inclusive environment for players. It suggests that libraries can use TTRPGs to promote literacy and engagement with library collections by linking in-game settings and lore to literature. The study also provides a list of selected TTRPG titles and recommendations for librarians looking to start a TTRPG collection or program.
+Finally, the study concludes with recommendations for TTRPG programming in libraries, emphasizing the importance of providing players a safe space. It suggests that libraries can use TTRPGs to promote literacy and engagement with library collections by linking in-game settings and lore to literature. The study also provides a list of selected TTRPG titles and recommendations for librarians looking to start a TTRPG collection or program.
 
 # Subjective Metadata
 
@@ -183,6 +184,13 @@ Three mismatches with the schema are worth recording. First, Source_Type: the do
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications, revised summary
 Audit_Notes: Audited for uncertain (low/medium confidence) fields against the source text. Title line corrected: the prior citation asserted "Simmons University," which the source does not state (the title page names only LIS 9410 and supervisor Dr. Heather Hill, and the reference list contains both Simmons and UWO proxy links); the institution claim was removed r
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 2
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful; the main issue was attributing libraries' non-collection of TTRPGs to material cost, which the source does not claim (it names only theft concerns).

@@ -28,18 +28,19 @@ Confidence: medium
 
 # Summary
 
-By Jami Schwarzwalder  
-Teaching Through Play: Cooperative Games in the Classroom  
 
-In school, teachers often used games to help students review for tests. However, the quiz-like nature of these games limited their usefulness as teaching tools and led to aggressive play and the early elimination of players. On the other hand, cooperative tabletop games and those in which players compete to attain a specific score promote participation and teamwork, are challenging, and encourage players to have fun.  
+By Jami Schwarzwalder
+Teaching Through Play: Cooperative Games in the Classroom
 
-Cooperative games can simulate history, spark ideas for writing, explore complex problems, deal with math concepts, and more. These games often involve planning, decision making, and peaceful conflict resolution while providing a low-cost, social experience for students, emphasizing play and encouraging teamwork.  
+When the author was in school, teachers often used games to help students review for tests. However, the quiz-like nature of these games limited their usefulness as teaching tools and led to aggressive play and the early elimination of players. On the other hand, cooperative tabletop games and those in which players compete to attain a specific score promote participation and teamwork, are challenging, and encourage players to have fun.
 
-There are many different types of tabletop games for middle- and high-school students. Board games use a cardboard playing field with pieces that can be placed on, moved across, and/or removed from the board. There are also board games, generally called tile placement games, where the board isn't a fixed surface but changes during game play. Traditional board games can simulate real life (Monopoly, Clue), require strategy (Chess), involve vocabulary (Scrabble), and more.  
+Cooperative games can simulate history, spark ideas for writing, explore complex problems, deal with math concepts, and more. These games often involve planning, decision making, and peaceful conflict resolution while providing a low-cost, social experience for students, emphasizing play and encouraging teamwork.
 
-Two other similar types of tabletop games are miniatures, which use small figurines to represent soldiers engaged in battle, and role-playing, which uses paper, pencil, dice, and the player's imagination to venture through a fictional world as one player becomes the Game Master or storyteller. Players take on the persona of a character within the game world and make life-affecting decisions. Teachers have been integrating role-play into the classroom for decades through mock trials, debates, reenactments, and drama. Role-playing has often been described as interactive storytelling, and many players write their character's experience in the form of fan fiction. Be supportive of gamers by encouraging them to write fan fiction, and highlight it in the library.  
+There are many different types of tabletop games for middle- and high-school students. Board games use a cardboard playing field with pieces that can be placed on, moved across, and/or removed from the board. There are also board games, generally called tile placement games, where the board isn't a fixed surface but changes during game play. Traditional board games can simulate real life (Monopoly, Clue), require strategy (Chess), involve vocabulary (Scrabble), and more.
 
-Games developed in the past 10 years in Germany and by independent game designers combine these elements in non-competitive ways and build other skills as well. Traditional card games use a deck of cards for game play, but today the cards can be specialized to represent people, places, or objects. A sub-genre of card games are collectable/customized card games (CCG), like Magic the Gathering. Players trade cards with other players to get the strongest decks, which is how they developed the nickname, tradable card games (TCG).  
+Two other similar types of tabletop games are miniatures, which use small figurines to represent soldiers engaged in battle, and role-playing, which uses paper, pencil, dice, and the player's imagination to venture through a fictional world as one player becomes the Game Master or storyteller. Players take on the persona of a character within the game world and make life-affecting decisions. Teachers have been integrating role-play into the classroom for decades through mock trials, debates, reenactments, and drama. Role-playing has often been described as interactive storytelling, and many players write their character's experience in the form of fan fiction. Be supportive of gamers by encouraging them to write fan fiction, and highlight it in the library.
+
+Many games developed in the past 10 years in Germany and by independent game designers combine these elements in non-competitive ways and build other skills as well. Traditional card games use a deck of cards for game play, but today the cards can be specialized to represent people, places, or objects. A sub-genre of card games are collectable/customized card games (CCG), like Magic the Gathering. Players trade cards with other players to get the strongest decks, which is how they developed the nickname, tradable card games (TCG).
 
 # Subjective Metadata
 
@@ -155,7 +156,14 @@ Two schema fields required single values where the original coding supplied two,
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Audited against the source text because Coding_Confidence was medium with low/medium fields (Service_Conditions_Addressed, Conceptual_Theme). Corrections to classifications: Library_Context public_library + school_library -> multiple_library_types (single-value field); Audience teens + students -> students; Intended_Outcome learning_and_literacy + engagement_and_participation -> learning_and_literacy; Game_Format dropped game_creation; Service_Area added discovery_and_advisory; Service_Conditions_Addressed skilled_facilitation_required confidence medium -> high (three explicit facilitation mentions); Conceptual_Theme educational_psychology + conditional_benefits -> not_identified (no theory named or cited); overall Coding_Confidence medium -> high. Factual fixes verified against source: publication month November -> December 2007; *Chrononauts* grade level 5 -> 6; *Nanofictionary* price removed (OCR ambiguous); *SET* publisher rendered as Set Enterprises with transparencies noted. Summary expanded to include the CCG/miniatures typology, *Early American Chrononauts*, *Once Upon a Time*, *Beyond Balderdash*, *Go*/*Blokus*, and the explicit absence of outcome evidence. Contributions restructured: withdrew "Games as Cultural Media and Heritage" (unsupported) and added "Game Modalities in Library Contexts," "Description, Discovery, and Games Advisory," and "Instruction, Orientation, and Information Literacy"; all four targets verified verbatim against manuscript headings.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary is a near-verbatim reproduction of the source's opening sections with no unsupported claims; the only correction was restoring the author's personal framing ('When I was in school') rather than presenting the test-review anecdote as a general fact, and restoring 'Many' to the claim about

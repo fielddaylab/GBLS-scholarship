@@ -28,17 +28,18 @@ Confidence: medium
 
 # Summary
 
-This guide, created by the Scottish Book Trust, explores the benefits of using tabletop roleplaying games (TTRPGs) in classrooms and libraries. It is designed to help teachers and librarians understand what TTRPGs are and how they can be used as a form of teaching and learning. The guide also shows how running TTRPGs can support the delivery of key areas of Curriculum for Excellence and offers advice on how to get started and run a game.
+
+This guide, created by the Scottish Book Trust, explores the benefits of using tabletop roleplaying games (TTRPGs) in classrooms and libraries. It is designed to help teachers and librarians understand what TTRPGs are and how they can be used as a form of teaching and learning. The guide also outlines how running TTRPGs can support the delivery of key areas of Curriculum for Excellence and offers advice on how to get started and run a game.
 
 TTRPGs are a type of game where players take on the role of a character they have created who must navigate a fictional world. Through communal storytelling, players work together to create a narrative, promoting social interaction, creative literacy, and problem-solving. The most popular TTRPG is Dungeons and Dragons (D&D), which uses a medieval-style fantasy world. However, there are many other TTRPGs that offer different types of characters, gameplay, and worlds to explore, including historical settings, sci-fi settings, or modern-day scenarios.
 
 To play a TTRPG, players need paper and pens or pencils, a set of dice or a dice-rolling app, and a space where they can talk as a group, ideally with a table. Gameplay typically involves a Game Master (GM) who describes the setting and helps set up the scenario the players will enter. Players then take turns to describe what their character is doing. Each game will have a goal, whether that's finding a specific item or solving a mystery or puzzle. Most games will require players to work together, each utilizing their specific skills to achieve the goal together.
 
-The guide provides a list of games appropriate for use with children and in schools, including information on the equipment needed, the number of players, the time required, and tips for game masters. It also recommends an article on "Setting Up a D&D Group in School" by Frances Sinclair from Stromness Academy Library.
+The guide provides a list of games appropriate for use with children and in schools, and notes that each game will include information on the equipment needed, the number of players, the time required, and tips for game masters. It also recommends an article on "Setting Up a D&D Group in School" by Frances Sinclair from Stromness Academy Library.
 
 TTRPGs can be aligned with various aspects of Curriculum for Excellence. For example, they can be used to teach history by having players role-play as key historical figures, modern languages by basing a puzzle in the game around vocabulary in the language being learned, and literacy and English by using character creation or character sheets to develop skills in creative writing.
 
-TTRPGs also develop communication and speech skills, writing and note-taking skills, and character creation skills. They can be used to teach mathematics through dice rolling, which involves addition, subtraction, and probability. They also support health and wellbeing by promoting empathy and escapism. TTRPGs encourage expressive arts by having players embody characters and consider their manner, voice, behavior, motivations, skills, and weaknesses.
+The guide outlines that TTRPGs also develop communication and speech skills, writing and note-taking skills, and character creation skills. They can be used to teach mathematics through dice rolling, which involves addition, subtraction, and probability. They also support health and wellbeing by promoting empathy and escapism. TTRPGs encourage expressive arts by having players embody characters and consider their manner, voice, behavior, motivations, skills, and weaknesses.
 
 Further learning opportunities include running games with other local schools, inviting parents or community members to participate, working with local libraries to create displays of books that link into the game, and applying for funding to bring in a games writer to help pupils write their own game or run a game for them.
 
@@ -46,7 +47,7 @@ Examples of games include "Dungeons on a Dime," "Scurry!," "Inspirisles," "Omote
 
 Further resources include gaming learning activities, book recommendations for gamers, information on supporting reading and writing through games, and games created for Book Week Scotland celebrations. For older pupils, there is an article on writing games by Gavin Inglis, which suggests activities and ideas for learning about how to write both the narrative and codes for video games.
 
-A glossary is included to explain key terms related to TTRPGs, such as "Campaign," "Character sheet," "D&D or Dungeons and Dragons," "D6, D10, D12, D20," "DM or GM," "NPC," and "TTRPG."
+A glossary is included to explain key terms related to TTRPGs, such as "Campaign," "Character sheet," "D&D or Dungeons and Dragons," "D6, D10, D12, D20," "DM or GM," and "NPC," and "TTRPG."
 
 # Subjective Metadata
 
@@ -166,7 +167,14 @@ Not out of scope. Although primarily a curriculum resource, the document explici
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Re-decided all medium-confidence fields against the source. Library_Context unspecified_library_context -> school_library (CfE Second to Fourth Level framing, librarians addressed with classroom teachers, Stromness Academy Library exemplar); residual ambiguity from "your local library" noted. Service_Area: added outreach_and_partnerships (stay-and-play, inter-school games, library displays, Live Literature), confidence medium -> high. Service_Conditions_Addressed: added access_infrastructure_required ("What do I need to play?" equipment/space list); kept skilled_facilitation_required and community_assessment_needed with inference flagged. Conceptual_Theme: educational_psychology + conditional_benefits -> not_identified, since no learning-science framework is invoked and benefit claims are largely unqualified. Evidence_Type: dropped theoretical_or_conceptual (no model, framework, or critique advanced). Audience: children + educators -> students, and Intended_Outcome: three values -> learning_and_literacy, to comply with the template's single-value specification for those fields; alternatives recorded in Reason_Against. Summary revised for two factual errors (twelve example games -> eleven, verified by count; invented "ages 7-14" gloss removed) and expanded to cover equipment, GM preparation, the glossary, and signposted resources; game count also corrected in the contribution text. Added an "Outreach, Participation, and New Audiences" contribution and sharpened the "Games for Learning, Health and Well Being" contribution to mark the claims as asserted rather than evidenced. All contribution targets verified verbatim against the manuscript headings. Overall confidence raised to high; no human review needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 1
+Downgraded_Attributions: 2
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful; the main issues were the over-strong 'shows' for a document that merely states its aims, and presenting the guide's asserted skill benefits as established fact rather than as the guide's own claims.

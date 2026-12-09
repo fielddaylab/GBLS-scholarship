@@ -38,6 +38,7 @@ Confidence: medium
 
 # Summary
 
+
 Geocaching is a treasure hunting game that uses GPS technology to locate hidden containers. The first geocache was hidden near Portland, Oregon in May 2000, and since then, the activity has grown in popularity with over 200,000 active caches in 218 countries. A standard cache contains a logbook, writing tools, and small trinkets, and users are encouraged to leave something in exchange for taking a token. The activity is family-friendly, and cache owners are expected to make their caches appropriate for all ages and to obtain permission if necessary.
 
 Finding a cache begins with logging on to the geocaching website and selecting a cache to locate. Each geocache is described by a webpage that gives latitude/longitude coordinates, a description of the type of cache, clues to its location, a difficulty rating, terrain rating, and a map of the local area. The difficulty rating reflects factors such as how long it will take to locate the cache and if specialized equipment is required. The terrain rating reflects physical factors such as wheelchair accessibility or trail steepness. Also included on the webpage are links to nearby caches, landmarks, hiking trails, etc. Enthusiasts can record their comments about the cache and even upload photos of their hunt.
@@ -170,7 +171,14 @@ Game_Format relies on the pervasive_game category, which the source does not use
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications
 Audit_Notes: Full re-read of source text against all labels. Confirmed Source_Type, Evidence_Type, Library_Context, Service_Area, and Evidence_Confidence. Raised Game_Format (pervasive_game) from medium to high on the strength of the author's own "treasure hunting game" framing plus real-world navigation. Collapsed Audience to the single template-permitted value (general_public, with "students" documented as secondary) and Intended_Outcome to engagement_and_participation (with learning_and_literacy and belonging_and_community documented as secondary). Recoded Service_Conditions_Addressed from community_assessment_needed + skilled_facilitation_required to access_infrastructure_required + sustainable_operations, since the source discusses GPS equipment limits and low-cost continuity but never staff training or needs assessment. Recoded Conceptual_Theme from service_ecology + conditional_benefits to not_identified, as the chapter is descriptive with only passing citation of OCLC/CLIR and Kelley. Retained Primary_Methodology as case_or_design_study at medium, documenting "none" as the defensible alternative. Raised Population and Data extraction confidence to high. Summary lightly revised for completeness and accuracy (book-shaped container, collections rationale and 2003 first book, cache etiquette and terrain/difficulty ratings, open-house prize and activity detail, direct quotation of the concluding Kelley passage); no inaccuracies were found in the original summary. Added "## Instruction, Orientation, and Information Literacy" as a contribution target and verified all four targets against manuscript headings. Overall Coding_Confidence kept at medium because methodology framing and the single-value audience/outcome compression remain judgment calls. No human review flag needed.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary is an almost verbatim extraction of the source's opening sections with no invented facts, no attribution verbs stronger than the author's own assertions, and no analytic section headings; it omits the EMS Library case study and conclusions but omission is not an error.
