@@ -79,6 +79,98 @@ def main():
     print("STRATEGIES FOR STRONG CLAIMS WITHOUT MORE HUMAN DATA")
     print("=" * 76)
 
+    # ------------------------------------------- 0. what a rater-load costs
+    print("\n" + "-" * 76)
+    print("0. The unit: what one 'rater-load' actually costs")
+    print("-" * 76)
+
+    import datetime
+
+    by_rater = collections.defaultdict(list)
+    with open(
+        os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "raw", "summary_reviews.csv"),
+        newline="",
+        encoding="utf-8",
+    ) as fh:
+        for row in csv.DictReader(fh):
+            if row["is_ai"] == "1":
+                continue
+            by_rater[row["rater_id"]].append(
+                datetime.datetime.strptime(row["created_at"], "%Y-%m-%d %H:%M:%S")
+            )
+
+    # gaps between consecutive reviews by the same rater, within one sitting
+    gaps = []
+    for stamps in by_rater.values():
+        stamps.sort()
+        for earlier, later in zip(stamps, stamps[1:]):
+            minutes = (later - earlier).total_seconds() / 60
+            if 0.5 <= minutes <= 60:  # same sitting; drop breaks over an hour
+                gaps.append(minutes)
+    gaps.sort()
+    median_minutes = statistics.median(gaps)
+    load_hours = 20 * median_minutes / 60
+
+    print(
+        f"""
+   Measured from consecutive review timestamps (n={len(gaps)} gaps, breaks over
+   an hour excluded):
+      lower quartile {gaps[len(gaps) // 4]:.1f} min
+      median         {median_minutes:.1f} min
+      upper quartile {gaps[3 * len(gaps) // 4]:.1f} min
+
+   A "rater-load" = one 20-article queue (QUEUE_INITIAL) = {load_hours:.1f} hours.
+
+   The two asks below needing new human ratings:
+      25-30 seeded negative controls                 30 ratings
+      blinded rating of the 20 human-written summaries  20 ratings
+      TOTAL                                          50 ratings = 2.5 loads
+                                                     = {50 * median_minutes / 60:.1f} h for one person
+
+   Spread across the raters who already contributed 10+ reviews:"""
+    )
+    active = [
+        r for r, n in collections.Counter(x["rater"] for x in reviews).items() if n >= 10
+    ]
+    for k in [5, len(active), 10]:
+        per = 50 / k
+        print(
+            f"      across {k:2d} raters: {per:.0f} ratings each "
+            f"\u2248 {per * median_minutes:.0f} min each"
+        )
+    print(
+        f"\n   => the real ask is ~{50 / len(active) * median_minutes:.0f} minutes each from the "
+        f"{len(active)} people who already did the work."
+    )
+    rows.append(
+        {
+            "strategy": "effort_unit",
+            "quantity": "median_minutes_per_review",
+            "value": round(median_minutes, 1),
+            "note": f"n={len(gaps)} within-sitting gaps; one 20-article load = {load_hours:.1f} h",
+        }
+    )
+
+    # the adjudication "meeting"
+    spreads = {
+        a: max(v) - min(v)
+        for a, v in review_units(reviews).items()
+        if len(v) > 1
+    }
+    high = [a for a, s in spreads.items() if s >= 2]
+    print(
+        f"\n   'A meeting' = adjudicating the {len(high)} articles with a rater spread\n"
+        f"   of >=2 points. At ~10 min each that is ~{len(high) * 10} min, one sitting."
+    )
+    rows.append(
+        {
+            "strategy": "effort_unit",
+            "quantity": "articles_needing_adjudication",
+            "value": len(high),
+            "note": "primary set, rater spread >=2 points",
+        }
+    )
+
     acceptable = [1 if r["overall"] >= 4 else 0 for r in reviews]
     n_accept = sum(acceptable)
     base_rate = statistics.mean(acceptable)

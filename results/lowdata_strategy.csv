@@ -1,4 +1,6 @@
 strategy,quantity,value,note
+effort_unit,median_minutes_per_review,12.6,n=88 within-sitting gaps; one 20-article load = 4.2 h
+effort_unit,articles_needing_adjudication,4,"primary set, rater spread >=2 points"
 ai_human_sample_asymmetry,n_ai_human_comparisons,154,vs 33 human-human articles; no new human cost
 substitution_benchmark,human_substitute_accuracy,0.8108,60/74 held-out human verdicts; the bar for the AI
 negative_controls,controls_recommended,30,15-20 suffices for detection; 28 gives +-0.15 on sensitivity

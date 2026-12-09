@@ -13,6 +13,24 @@ data backs them.
 Every figure here is computed by `analysis/05_power_and_design.py` and
 `analysis/06_lowdata_strategies.py`.
 
+### Units used in this document
+
+**"Rater-load" means one 20-article queue** — the batch the app assigns a new
+rater (`QUEUE_INITIAL = 20`). It is a unit of *work*, not of people.
+
+Measured from the real timestamps in `data/raw/summary_reviews.csv` (88
+consecutive review gaps within a sitting, excluding breaks over an hour):
+
+| | minutes per review |
+| --- | --- |
+| lower quartile | 7.2 |
+| **median** | **12.6** |
+| upper quartile | 21.1 |
+
+So one rater-load ≈ **4.2 hours** of one person's time. All human-effort
+estimates below are quoted in rater-loads and converted to hours at the
+measured median.
+
 ---
 
 ## 1. The asymmetry that rescues Phase 2
@@ -249,10 +267,10 @@ genuinely strong claims live entirely there:
 
 Three things cost analysis time only:
 
-**Adjudicate the disagreements.** 8 double-rated articles have a spread of ≥2
-points. Resolving those few by discussion both improves the reference standard
-and documents *why* raters diverged. That is a handful of decisions, not a
-recruitment round.
+**Adjudicate the disagreements.** On the primary set, 4 double-rated articles
+have a spread of ≥2 points (7 including the flagged reviews). Resolving those
+few by discussion both improves the reference standard and documents *why*
+raters diverged. That is ~40 minutes of conversation, not a recruitment round.
 
 **Double-code the comment themes.** All 73 notes were themed by one reader, so
 that layer currently carries no reliability estimate — the only part of the
@@ -276,14 +294,39 @@ Ordered by claim strength per unit of human effort:
 | 2 | AI ratings on all 198 articles, 6 models × 5 reps × 3 prompts | **zero** | Phase 2 at n = 154, self-consistency, cross-model, ensemble |
 | 3 | Substitution analysis vs the 81.1% human benchmark | **zero** | the defensible replacement claim |
 | 4 | Bayesian posteriors for all headline claims | **zero** | positive statements instead of wide intervals |
-| 5 | 25–30 seeded negative controls | ~1.5 rater-loads | sensitivity, the one high-powered finding |
-| 6 | Blinded quality rating of the existing 20 human summaries | ~1 rater-load | bounded Phase 3 quality claim |
-| 7 | Adjudicate the 8 high-spread articles | a meeting | better reference standard |
+| 5 | 25–30 seeded negative controls | 30 ratings (1.5 loads) | sensitivity, the one high-powered finding |
+| 6 | Blinded quality rating of the existing 20 human summaries | 20 ratings (1.0 load) | bounded Phase 3 quality claim |
+| 7 | Adjudicate the high-spread articles | ~40 min, one sitting | better reference standard |
 | 8 | Second coder on the 73 comment notes | ~2 hours | closes the unmeasured error term |
-| 9 | 3 summaries each from 2 more authors | small ask | blunts the single-author objection |
+| 9 | 3 summaries each from 2 more authors | 6 summaries | blunts the single-author objection |
 
-**Total new human effort: roughly 2.5 rater-loads plus a meeting** — against
-five of the nine items costing nothing at all.
+### What "about 2.5 rater-loads plus a meeting" means concretely
+
+Items 5 and 6 are the only ones needing new human *ratings*: 30 + 20 = **50
+ratings**, which is 2.5 × the 20-article queue — hence "2.5 rater-loads", or
+**10.5 hours if one person did all of it**.
+
+It should not be one person. Item 6 needs several raters per summary anyway,
+and spreading item 5 guards against one rater's idiosyncrasy. Across the
+**7 raters who already contributed 10+ reviews each** in the primary set:
+
+| spread across | ratings each | time each |
+| --- | --- | --- |
+| 5 raters | 10 | ~126 min |
+| **7 raters** | **7** | **~90 min** |
+| 10 raters | 5 | ~63 min |
+
+**So the real ask is roughly 90 minutes from each of the seven people who
+already did the work** — about a third of the 20-article queue they completed
+the first time.
+
+"A meeting" is item 7. On the primary set, **4 articles** have a rater spread
+of ≥2 points (7 if the flagged reviews are included). Talking those through at
+~10 minutes each is **about 40 minutes with two or three people** — one
+sitting, not a work package.
+
+Items 1–4 are free, and item 2 is where the statistical weight actually comes
+from.
 
 ### What this plan can claim
 
