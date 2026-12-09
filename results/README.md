@@ -2,6 +2,11 @@
 
 How the online ratings of summary quality and taxonomy coding turned out.
 
+**The study design is in [`METHOD.md`](METHOD.md)** — three phases, what each
+one can and cannot claim, and the sample sizes each claim requires. Read that
+first if you want the shape of the argument; read this file for Phase 1's
+findings.
+
 Reproduce everything here from the committed raw export:
 
 ```sh
@@ -11,6 +16,7 @@ python3 01_summary_quality_reliability.py
 python3 02_taxonomy_reliability.py
 python3 03_comment_themes.py
 python3 04_sampling_and_coverage.py
+python3 05_power_and_design.py            # sample sizes for phases 2 and 3
 ```
 
 **Dataset.** 189 summary reviews and 414 codings exported from production
@@ -630,7 +636,9 @@ In cost order, cheapest first:
 
 | file | contents |
 | --- | --- |
+| **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
 | `sampling_and_coverage.csv` | assignment model test, rating-count ladder, IRR-set bias check |
 | `summary_quality_reliability.csv` | α, ICC and AC1 for the overall score, each dimension, every binary cut and every collapse scheme |
 | `taxonomy_reliability.csv` | per-facet α_set / α_nom / AC1, single-label comparison, AI-vs-human |
 | `comment_themes.csv` | per-theme n, mean score, delta and permutation p |
+| `power_and_design.csv` | key quantities for planning Phases 2 and 3 |

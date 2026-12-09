@@ -1,0 +1,9 @@
+quantity,value,note
+phase1_double_rated_articles,33,current
+phase1_acceptability_ac1,0.7567,"CI [0.53,0.91]"
+acceptable_base_rate,0.8896,the degenerate-agreement hazard
+articles_at_1_rating,80,cheapest recruitment pool
+reviews_for_N100,67,CI width 0.39 -> 0.22
+phase3_summaries_recommended,40,"forced-choice, +-0.08 margin at 15 raters"
+phase3_authors_minimum,3,"below this, author is confounded with condition"
+phase3_authors_recommended,5,David + 4 existing raters at 10 each

@@ -42,6 +42,7 @@ results/       coefficients and the written report
 | `02_taxonomy_reliability.py` | Per-facet reliability, multi-select vs single-label test, AI coder vs humans, `had_issues` validity. |
 | `03_comment_themes.py` | Theme-score association, fabrication vs omission, genre effect, and what the exclusions removed. |
 | `04_sampling_and_coverage.py` | Assignment mechanism vs a random-draw model, rating-count ladder, and whether the double-rated subset is representative. |
+| `05_power_and_design.py` | Forward-looking: what the trivial baselines score, how much more human review is worth collecting, and the sample sizes Phases 2 and 3 require. Reproduces every figure in `results/METHOD.md`. |
 
 ## Exclusion rules
 
