@@ -1,0 +1,24 @@
+measure,variant,value,n,note
+self_consistency_ac1,v1_direct,0.9785,198,reps identical on 191/198 articles
+self_consistency_ac1,v2_reviewer_persona,0.9564,198,reps identical on 186/198 articles
+self_consistency_ac1,v3_check_first,0.9395,198,reps identical on 185/198 articles
+control_sensitivity,v1_direct,1.0,150,control mean 1.81 vs clean 4.01
+control_sensitivity,v2_reviewer_persona,1.0,150,control mean 1.71 vs clean 3.86
+control_sensitivity,v3_check_first,1.0,150,control mean 1.74 vs clean 3.47
+discriminant_strong_minus_weak,v1_direct,0.378,82,"higher on 38/82, paired permutation p=0.00005"
+discriminant_strong_minus_weak,v2_reviewer_persona,0.5073,82,"higher on 50/82, paired permutation p=0.00005"
+discriminant_strong_minus_weak,v3_check_first,0.2854,82,"higher on 41/82, paired permutation p=0.00005"
+human_human_ceiling_ac1,,0.7567,33,"95% CI [0.53, 0.91]"
+ai_human_ac1,v1_direct,0.6325,154,raw agreement 72.1%
+ai_human_pearson_r,v1_direct,-0.0108,154,correlation of AI score with human score
+ai_score_on_human_rejected_vs_accepted,v1_direct,-0.115,154,permutation p=0.490; positive means the AI tracks humans
+ai_human_ac1,v2_reviewer_persona,0.5313,154,raw agreement 66.9%
+ai_human_pearson_r,v2_reviewer_persona,0.0114,154,correlation of AI score with human score
+ai_score_on_human_rejected_vs_accepted,v2_reviewer_persona,-0.146,154,permutation p=0.397; positive means the AI tracks humans
+ai_human_ac1,v3_check_first,-0.0339,154,raw agreement 42.9%
+ai_human_pearson_r,v3_check_first,-0.065,154,correlation of AI score with human score
+ai_score_on_human_rejected_vs_accepted,v3_check_first,-0.2222,154,permutation p=0.327; positive means the AI tracks humans
+baseline_ac1,constant 'acceptable',0.8768,154,raw agreement 89.0%
+baseline_ac1,constant 'not acceptable',-0.7578,154,raw agreement 11.0%
+baseline_ac1,base-rate weighted coin,0.6772,154,raw agreement 75.3%
+genre_only_screen_ac1,source_genre,0.4701,154,raw agreement 66.9%; never reads the summary

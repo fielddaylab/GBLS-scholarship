@@ -123,6 +123,89 @@ requests. Observed end-to-end throughput at 8 workers is **2.4 calls/s against
 retries it with exponential backoff **and jitter** — without jitter, parallel
 workers that all hit the limit together retry in lockstep and hit it again.
 
+## FINAL RESULTS (run completed 2026-12-09)
+
+**5,880 calls, 0 failures.** All three prompt variants complete at 5 reps over
+392 items. Reproduce with `python3 analysis/10_analyse_ai_ratings.py`; figures
+in `results/ai_audit_results.csv`.
+
+### What the auditor does well
+
+| measure | v1_direct | v2_persona | v3_check_first |
+| --- | --- | --- | --- |
+| self-consistency (AC1 across reps) | **0.978** | 0.956 | 0.940 |
+| seeded corruptions detected | **100%** | **100%** | **100%** |
+| control mean vs clean mean | 1.81 / 4.01 | 1.71 / 3.86 | 1.74 / 3.47 |
+| discriminant: strong − weak | +0.378 | **+0.507** | +0.285 |
+| discriminant p (paired) | 0.00005 | 0.00005 | 0.00005 |
+
+It is a **stable** instrument (96% identical verdicts across repetitions), it
+catches **every** seeded corruption with zero false negatives across 450
+control ratings, and it separates a weak draft from a frontier revision of the
+same article at p = 0.00005 in all three phrasings.
+
+### What it cannot do: reproduce human judgement
+
+| rater | AC1 | raw | r | AI score on human-rejected | on human-accepted | p |
+| --- | --- | --- | --- | --- | --- | --- |
+| v1_direct | 0.632 | 72.1% | **−0.011** | 4.15 | 4.04 | 0.490 |
+| v2_reviewer_persona | 0.531 | 66.9% | +0.011 | 4.00 | 3.85 | 0.397 |
+| v3_check_first | **−0.034** | 42.9% | −0.065 | 3.65 | 3.42 | 0.327 |
+| **constant "acceptable"** | **0.877** | 89.0% | — | — | — | — |
+| **base-rate weighted coin** | **0.677** | 75.3% | — | — | — | — |
+| constant "not acceptable" | −0.758 | 11.0% | — | — | — | — |
+| *human-human ceiling* | *0.757* | *81.3%* | — | — | — | — |
+
+Three findings, in order of importance:
+
+1. **Correlation with human scores is zero** (r = −0.011 to −0.065), and the
+   AI scores summaries humans *rejected* **slightly higher** than ones they
+   accepted, in all three variants, none significant. It cannot tell them apart.
+2. **Every variant is beaten by a constant "acceptable" answer (0.877) and
+   matched by a weighted coin (0.677).** The best variant's AC1 of 0.632 would
+   have looked like near-equivalence against the 0.757 human ceiling. The
+   baselines are the only reason this was caught.
+3. **Asking the model to check harder made it worse.** `v3_check_first`
+   explicitly instructs it to verify every claim against the source; it dropped
+   to AC1 −0.034 and 42.9% raw agreement — worse than chance. It became
+   uniformly harsher (clean mean 4.01 → 3.47) without becoming more
+   discriminating. Severity is not accuracy.
+
+### Why: the auditor rewards what humans penalise
+
+Human rejection is predicted by **source genre**, not by the summary:
+
+- scholarly sources: mean 4.60, rejection rate **4%**
+- everything else: mean 4.18, rejection rate **22%** (p = 0.0018)
+
+A **genre-only screen that never reads the summary** scores AC1 0.470 — the
+same order as the frontier model's own rating. Reading the 17 human rejections
+explains it: *"creating a grandiose version of this paper — the paper is a two
+page resource link list"*, *"the source is a news report but the summary leads
+the reader to assign a higher degree of epistemic value"*. The AI rated every
+one of those 4.0–5.0. **It reads the imposed Purpose/Methods/Findings scaffold
+as good structure and rewards it**, which is precisely the defect.
+
+### Consequences
+
+- **The auditor is an integrity screen, not a quality gate.** 100% corruption
+  detection at ~$2 per corpus pass is genuinely useful for truncation, entity
+  errors, fabricated numbers and wrong-article substitutions.
+- **The Phase 2 claim ("LLM audits agree with humans, therefore can replace
+  them") cannot be made.** The honest finding is the inverse and is more
+  interesting.
+- **Fix the generator, not the gate.** Make the summary scaffold conditional on
+  source type; that removes the defect rather than detecting it.
+- See [`TRUST_AND_SYNTHESIS.md`](TRUST_AND_SYNTHESIS.md) for what replaces the
+  gate.
+
+### Methodological lesson
+
+The degenerate baselines *were* the experiment. Pre-registering them is what
+turned a false positive into a real finding, and three independent validity
+checks disagreed with each other — controls strong, discriminant strong, human
+agreement absent. **Any one of them alone would have given the wrong answer.**
+
 ## After it finishes
 
 1. `glm-5.3` at 1 rep on `--items clean,controls` as the cross-family check.
