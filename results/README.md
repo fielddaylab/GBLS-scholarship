@@ -1,5 +1,10 @@
 # Reviewer study results
 
+**GENERATOR CHOICE: [`GENERATOR_DECISION.md`](GENERATOR_DECISION.md)** — why
+Qwen3-14B-AWQ stays the generator until a human round or a validated judge
+exists, and why the acceptance rate is conditional on corpus genre mix as well
+as on the model.
+
 **WHAT TO DO NEXT: [`NEXT_STEPS_2026-12-09.md`](NEXT_STEPS_2026-12-09.md)** —
 ordered by dependency: what can start today, the one decision that gates
 everything else, and what is already settled.
@@ -697,6 +702,7 @@ In cost order, cheapest first:
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
 | **`MODEL_STRATEGY.md`** | **which model for summaries, audits, the exhaustive review and RAG** |
+| **`GENERATOR_DECISION.md`** | **which generator for the next round, and the genre-mix caveat** |
 | **`STATUS_SUMMARY.md`** | **where the project stands: the four answers, and what to do next** |
 | **`TRUST_AND_SYNTHESIS.md`** | **trusting the summaries, and verifying the review built from them** |
 | **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
