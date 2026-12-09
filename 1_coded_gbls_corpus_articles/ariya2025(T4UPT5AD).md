@@ -38,6 +38,7 @@ Confidence: high
 
 # Summary
 
+
 This study explores the effectiveness of mixed reality (MR) technology in enhancing library tours for first-year students at a university academic library. The research specifically investigates whether MR tours can reduce library anxiety, improve knowledge acquisition, and increase motivation when compared to traditional library tours. The study uses a quasi-experimental research design, comparing two groups of first-year students (n = 96). One group (n = 48) experiences a MR library tour using the HoloLens 2 device, while the other group (n = 48) participates in a traditional library tour led by library staff. The participants’ library anxiety, knowledge acquisition, and motivation are measured using relevant questionnaires before and after the tours.
 
 The sample for this study consists of first-year students who have never used the university library before, ensuring that both groups had no prior experience or familiarity with the library. Participants were recruited through announcements on social media platforms, primarily Facebook, with an offer of financial compensation of 50 baht (approximately US $2) for their participation. A total of 115 students expressed interest in participating. To ensure an equal distribution of age and gender between the two groups, 96 students were randomly selected. The participants were then divided into two groups, each consisting of 48 students. The MR Group included 48 participants who experienced the library tour through a MR application using the HoloLens 2 device. The Traditional Group also comprised 48 participants who experienced the library tour led by library staff.
@@ -160,7 +161,14 @@ Two reporting inconsistencies in the source also limit how firmly its numbers ca
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications
 Audit_Notes: Audited for uncertain fields. Game_Format (medium confidence) resolved: removed `gamification`, keeping only `virtual_or_augmented_reality`, because no game mechanics are documented in the implemented HoloLens application and the authors present gamification as a future recommendation; confidence raised to high with the incongruence documented. Intended_Outcome collapsed from two values to the single template-permitted value `learning_and_literacy` (engagement_and_participation recorded as the rival in Reason_Against), set to medium confidence. Added `sustainable_operations` to Service_Conditions_Addressed based on the conclusion's discussion of specialized expertise, maintenance burden, and scalable content development. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Evidence_Confidence, and Conceptual_Theme against the source. Expanded Method, Population and Data, Findings, and Implications extractions with details verified in the text (exclusion of 19 volunteers, ethics approval, group sizes of 5–10 for traditional tours, four MR design outcomes). Summary revised for factual accuracy: corrected the claim that all three instruments were administered before and after the tours, and added the source's two reporting inconsistencies (paired-sample t-tests used for between-group comparisons; inverted group labels in Tables 3 and 5). Contribution targets verified as exact manuscript headings. Not flagged for human review.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: clean
+Removed_Claims: 0
+Downgraded_Attributions: 0
+Forbidden_Sections: none
+Audit_Note: The summary reproduces the source's abstract and participant description nearly verbatim; all figures (n = 96, 48/48, 115 recruited, 50 baht, HoloLens 2) and findings are traceable, with the final paragraph restating the authors' own value claims in their own wording rather than inventing new ones.

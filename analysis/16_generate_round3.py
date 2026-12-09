@@ -187,33 +187,40 @@ def enforce_length(prose, source_words, hard_cap=900):
     first smoke test the model returned a summary 80% as long as its source
     despite an explicit cap, so a stated limit is not a limit.
 
-    Truncation is at a paragraph boundary where possible so the result stays
-    readable rather than ending mid-sentence.
+    Truncation keeps whole paragraphs where possible, then falls back to whole
+    sentences, and never returns less than a readable minimum -- an earlier
+    version kept a 9-word title line and discarded the entire body, because the
+    loop stopped as soon as the next paragraph would exceed the limit and
+    `kept` was already non-empty.
     """
     limit = max(120, min(hard_cap, source_words // 3))
     words = prose.split()
     if len(words) <= limit:
         return prose, False
 
-    paragraphs = prose.split("\n\n")
-    kept, total = [], 0
-    for para in paragraphs:
-        n = len(para.split())
-        if total + n > limit and kept:
-            break
-        kept.append(para)
-        total += n
-    if not kept:  # single huge paragraph: cut at a sentence
-        sentences = re.split(r"(?<=[.!?])\s+", prose)
+    def by_units(units, joiner):
         kept, total = [], 0
-        for sentence in sentences:
-            n = len(sentence.split())
-            if total + n > limit and kept:
-                break
-            kept.append(sentence)
+        for unit in units:
+            n = len(unit.split())
+            # keep going while we are under the limit; accept the unit that
+            # crosses it so a long first paragraph is not dropped wholesale
+            kept.append(unit)
             total += n
-        return " ".join(kept), True
-    return "\n\n".join(kept), True
+            if total >= limit:
+                break
+        return joiner.join(kept), total
+
+    paragraphs = [p for p in prose.split("\n\n") if p.strip()]
+    if len(paragraphs) > 1:
+        candidate, total = by_units(paragraphs, "\n\n")
+        # a result this short means the paragraph split was misleading (e.g. a
+        # bare title line); fall through to sentences instead
+        if len(candidate.split()) >= min(limit, 60):
+            return candidate, True
+
+    sentences = re.split(r"(?<=[.!?])\s+", prose)
+    candidate, _ = by_units(sentences, " ")
+    return candidate, True
 
 
 def load_harness():
@@ -379,6 +386,24 @@ def main():
         if match:
             prose = match.group(1).strip()
             body = body[: match.start()].strip()
+        else:
+            # No marker: the model sometimes writes the summary under a plain
+            # "# Summary" heading or appends it after the last Confidence line.
+            # Falling through with prose="" silently wrote a one-line summary,
+            # so recover it rather than shipping an empty section.
+            tail = re.split(r"^#+\s*Summary\s*$", body, maxsplit=1, flags=re.M)
+            if len(tail) == 2 and len(tail[1].strip()) > 200:
+                prose = tail[1].strip()
+                body = tail[0].strip()
+
+        # A summary shorter than this is a generation failure, not a short
+        # source: one article came back as nothing but its own title.
+        if len(prose.split()) < 40:
+            return key, (
+                f"degenerate summary ({len(prose.split())} words) -- "
+                "left previous version in place"
+            ), None
+
         prose, truncated = enforce_length(prose, len(source.split()))
 
         document = f"""# {citation}

@@ -34,19 +34,18 @@ Confidence: high
 
 # Summary
 
-Gaming Programs for All Ages at the Library: A Practical Guide for Librarians by Tom Bruno is a comprehensive resource for librarians looking to introduce and implement gaming programs in their libraries. The book is part of the Practical Guides for Librarians series, which provides authoritative, practical information and guidance on a wide spectrum of library processes and operations. This particular guide is aimed at both beginning and experienced librarians who need guidance on implementing new programs and services.
 
-The book begins with a preface that recounts the author's personal journey with gaming, highlighting how his reacquaintance with the classic board game Fireball Island led to the development of a robust library gaming program. The author emphasizes that libraries should be fun and that gaming can serve as a valuable tool for engaging patrons and fostering creativity, social interaction, and critical thinking skills.
+Gaming Programs for All Ages at the Library: A Practical Guide for Librarians by Tom Bruno is a resource for librarians looking to introduce and implement gaming programs in their libraries. The book is part of the Practical Guides for Librarians series, which provides authoritative, practical information and guidance on a wide spectrum of library processes and operations. This particular guide is aimed at both beginning and experienced librarians who need guidance on implementing new programs and services.
 
-In the first chapter, the author provides a historical overview of gaming in libraries, tracing its roots back to the 18th century. He discusses the evolution of gaming from a tool for moral improvement to a form of recreation and social engagement. The chapter also highlights successful examples of libraries that have incorporated gaming into their collections and programming, such as the Bucks County Library System, which has a circulating board game collection, and the Mentor Public Library, which offers retro video game events.
+The book begins with a preface that recounts the author's personal journey with gaming, highlighting how his reacquaintance with the classic board game Fireball Island led to the development of a robust library gaming program. The author emphasizes that libraries should be fun and that gaming can serve as a tool for engaging patrons and fostering creativity and social interaction.
 
-The second chapter focuses on making the case for gaming programming to stakeholders. The author discusses the changing landscape of public libraries and the increasing mainstream acceptance of gaming. He emphasizes the importance of understanding the cultural and financial implications of introducing gaming programs and provides strategies for defending the notion that libraries should be safe places for play.
+In the first chapter, the author provides a historical overview of gaming in libraries, tracing its roots back to the 19th century. He discusses the evolution of gaming from a tool for moral improvement to a form of recreation and outreach. The chapter also highlights examples of libraries that have incorporated gaming into their collections and programming, such as the Bucks County Library System, which has a circulating board game collection, and the Mentor Public Library, which offers retro video game events.
+
+The second chapter focuses on making the case for gaming programming to stakeholders.
 
 The book continues with chapters that provide practical guidance on acquiring games, circulating gaming collections, creating and evaluating gaming programming, and implementing specific types of gaming activities such as board games, video games, and role-playing games. The author also discusses the potential for collaboration between library gaming programs and MakerSpaces, highlighting the creative possibilities that arise from such partnerships.
 
-Throughout the book, the author provides real-world examples and practical advice, drawing on his own experiences and those of other librarians who have successfully implemented gaming programs. He also includes references to relevant literature and resources, making it a valuable tool for librarians looking to expand their services and engage a wider range of patrons.
-
-In conclusion, Gaming Programs for All Ages at the Library is a practical and informative guide that provides librarians with the tools and strategies needed to successfully implement gaming programs in their libraries. The book emphasizes the importance of viewing libraries as fun and engaging spaces that can provide a wide range of benefits to patrons of all ages.
+The author provides examples and practical advice, drawing on his own experiences and those of other librarians who have implemented gaming programs, and includes references to relevant literature and resources. The book emphasizes the importance of viewing libraries as fun and engaging spaces for patrons of all ages.
 
 # Subjective Metadata
 
@@ -181,7 +180,14 @@ Three mismatches with the schema are worth recording. First, the Audience field 
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications; revised summary
 Audit_Notes: Quality-sample audit of a high-confidence article; verified against source text (preface through opening of chapter 6, plus table of contents). Revisions: (1) Game_Format — removed `gamification` (unsupported; the book never applies game elements to non-game activities) and added `virtual_or_augmented_reality` (chapter 8 is dedicated to Pokémon GO and augmented reality games). (2) Audience — revised `educators` to `general_public`, since the schema field describes the audience of the service described and the book is explicitly all-ages; the prior reading is documented as a genuine ambiguity under Productive Incongruences. (3) Conceptual_Theme — added `service_ecology`, well supported by chapter 5's holistic-integration argument and the book's cross-departmental stakeholder model. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Intended_Outcome, Evidence_Confidence, Service_Conditions_Addressed, and all Structured Extraction fields; strengthened several Evidence lines with verbatim source quotations and sharpened Reason_Against statements. Corrected the Findings extraction to name the four circulation models accurately and the moral-improvement-to-outreach shift. Summary revised for factual precision (corrected "informal mediated" to "mediated" in the circulation continuum via the contribution text, added the Bucks County budget and gateway-title detail, the Lady Knights and Golden Gamers examples, the gram-scale provenance, and the author's own disclaimer that the book is not a scholarly treatise) and for honesty of scope (added an explicit note that the available text ends early in chapter 6 and that chapters 7–11 are characterized from the table of contents and the author's roadmap). All contribution Target_Sections verified as exact manuscript headings. Not flagged for human review.
 Sampled_For_Quality: yes
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 8
+Downgraded_Attributions: 0
+Forbidden_Sections: Concluding evaluation paragraph ('In conclusion...') functioning as an unlabeled assessment section; reduced to a supported statement of the book's stated emphasis
+Audit_Note: The most significant problem was the fabricated description of chapter 2's content, which does not appear anywhere in the source, along with the factual error dating library gaming to the 18th century.

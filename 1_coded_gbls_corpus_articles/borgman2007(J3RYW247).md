@@ -31,13 +31,14 @@ Confidence: high
 
 # Summary
 
-Scholarship in the Digital Age: Information, Infrastructure, and the Internet by Christine L. Borgman explores the profound changes occurring in the landscape of scholarly communication and research due to the advent of digital technologies. The book is grounded in the developments of the twenty-first century, set within a social and historical context. It examines the convergence of technological advances with economic and institutional restructuring, highlighting the need for a new scholarly information infrastructure that can support the growing volume of digital data and the changing dynamics of scholarly practices.
 
-The author begins by discussing the current state of scholarly communication, noting that while the system remains relatively stable, the publishing system is in a state of flux. She emphasizes the importance of data in scholarship, pointing out that data have become an essential form of research capital, enabling new questions to be asked and new forms of research to be conducted. The book also explores the challenges of managing and sharing data, including the need for new frameworks and the impact of intellectual property laws on access to scholarly resources.
+Scholarship in the Digital Age: Information, Infrastructure, and the Internet by Christine L. Borgman explores the changes occurring in the landscape of scholarly communication and research due to digital technologies. The book is grounded in the developments of the twenty-first century, set within a social and historical context. It examines the convergence of technological advances with economic and institutional restructuring, highlighting the need for a scholarly information infrastructure that can support the growing volume of digital data and changing scholarly practices.
 
-Borgman discusses the role of the Internet in scholarly communication, noting that it has become an integral component of academic life. She highlights the need for new social, legal, and technical frameworks to support the dissemination and use of information on the Internet. The book also addresses the issue of net neutrality, the importance of open access, and the need for new business models to support the sustainable development of scholarly infrastructure.
+The author begins by discussing the current state of scholarly communication, noting that while the system remains relatively stable, the publishing system is in an unstable state. She emphasizes the importance of data in scholarship, arguing that data have become an important form of research capital, enabling new questions to be asked by leveraging extant resources. The book also explores the challenges of managing and sharing data, including the lack of a social framework for data comparable to that for publishing and the impact of intellectual property laws on access to scholarly resources.
 
-The author argues that the development of a new scholarly information infrastructure must be guided by an understanding of the social, legal, and economic contexts in which it operates. She suggests that the integration of technology, policy, and social aspects is essential for creating a sustainable and effective infrastructure. The book concludes with a research agenda that addresses the integration of technology, policy, and social aspects in the development of scholarly infrastructure, emphasizing the need for a rich and robust scholarly environment that can support the evolving needs of scholars and researchers.
+Borgman discusses the role of the Internet in scholarly communication, noting that it has become an integral component of academic life. She notes that new social, legal, and technical frameworks for access to scholarly content are arising but have yet to find long-term business models. The book also addresses the issue of net neutrality and the open-access movement.
+
+The author argues that scholarly infrastructure must be understood in the context of social, legal, policy, and economic arrangements, and that social research on scholarly practices is needed to inform the design of tools, services, and policies. She proposes an integrative and interdisciplinary analysis of the interaction of technical, legal, economic, social, and political factors, which she argues few stakeholders are taking. The book concludes by synthesizing the issues and laying out a research agenda, framed as a provocation to conversation among parties whose interests depend on a rich and robust scholarly environment.
 
 # Subjective Metadata
 
@@ -153,7 +154,14 @@ The book contains no discussion of games, play, or gamification, so several sche
 # Audit Provenance
 
 Audited: yes
-Audited_By: claude-opus-5
+Audited_By: class:code.paid.advanced
 Audit_Action: revised classifications, revised summary
 Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, and Evidence_Confidence at high. Revised Audience from `educators` to `not_applicable` (the field codes service participants, not a book's readership; the book describes no service). Revised Service_Area by dropping `cultural_heritage_and_research` (its schema definition is games-specific) and adding `space_and_infrastructure`; retained `collections_and_access`. Raised Library_Context (`academic_library`) from medium to high, Service_Conditions_Addressed and Conceptual_Theme from medium to high, each with direct quotation added. Retained `Intended_Outcome: institutional_capacity` at medium with the tension documented. Game_Format left at `unspecified_game_format`/low as the only available value and flagged as a schema gap. Verified the article is in scope as contextual background rather than out of scope. Added a closing paragraph to the Summary stating explicitly that the book contains no game content and defining its contextual relevance, so the summary cannot be misread as GBLS evidence. Added one contribution block ("Infrastructure, Metadata, Licensing, and Preservation Gaps") and strengthened the three existing blocks with verbatim source quotation; all four Target_Sections verified as exact manuscript headings. Qualified the "Challenges to Cataloging Games" contribution as analogical. Overall Coding_Confidence left at medium because the game-oriented fields remain forced fits. No human review required.
 Sampled_For_Quality: no
+Audited_Round: round3
+Audited_On: 2026-12-09
+Audit_Verdict: repaired
+Removed_Claims: 6
+Downgraded_Attributions: 4
+Forbidden_Sections: none
+Audit_Note: The summary was largely faithful to the preface and chapter 1, but padded several claims with unsupported qualifiers (sustainable, effective, evolving needs) and invented the content of the closing research agenda.
