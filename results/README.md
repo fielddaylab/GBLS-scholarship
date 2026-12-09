@@ -1,5 +1,10 @@
 # Reviewer study results
 
+**START HERE: [`STATUS_SUMMARY.md`](STATUS_SUMMARY.md)** — four answers in one
+place: can the Qwen3 summaries be trusted, is there a working AI stand-in for
+human review, can the rater comments be used as data, and what models to use
+for new articles.
+
 ## Model provenance — read before citing anything here
 
 | what | model | human-rated? |
@@ -687,6 +692,7 @@ In cost order, cheapest first:
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
 | **`MODEL_STRATEGY.md`** | **which model for summaries, audits, the exhaustive review and RAG** |
+| **`STATUS_SUMMARY.md`** | **where the project stands: the four answers, and what to do next** |
 | **`TRUST_AND_SYNTHESIS.md`** | **trusting the summaries, and verifying the review built from them** |
 | **`METHOD.md`** | **the three-phase study design: claims, threats, and required sample sizes** |
 | **`LOW_DATA_STRATEGY.md`** | **what is claimable with no further human data, and the recommended plan** |
