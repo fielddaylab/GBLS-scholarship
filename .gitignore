@@ -30,3 +30,4 @@ data/raw/negative_controls/*.md
 data/raw/ai_ratings/*.jsonl
 data/raw/ai_ratings/ai_ratings_long.csv
 data/raw/judge_sweep/*.jsonl
+data/raw/fewshot_scaling/*.jsonl
