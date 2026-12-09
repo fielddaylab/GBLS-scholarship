@@ -1,3 +1,12 @@
+> **SUPERSEDED 2026-12-09** by
+> [`NEXT_STEPS_2026-12-09.md`](NEXT_STEPS_2026-12-09.md). This document predates
+> the AI audit run. Two of its central assumptions turned out to be wrong: it
+> treats the AI auditor as a usable quality gate (it is not — r = −0.011 with
+> human judgement) and it describes the scaffold fix as a prompt change (it is
+> control flow; the escape hatch already exists and is ignored 90% of the time
+> on non-scholarly sources). Kept for the asset inventory and the cost
+> measurements, which still hold.
+
 # What is required from here
 
 Taken from the top: what exists, what has to be collected, and what can be

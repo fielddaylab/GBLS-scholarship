@@ -1,5 +1,9 @@
 # Reviewer study results
 
+**WHAT TO DO NEXT: [`NEXT_STEPS_2026-12-09.md`](NEXT_STEPS_2026-12-09.md)** —
+ordered by dependency: what can start today, the one decision that gates
+everything else, and what is already settled.
+
 **START HERE: [`STATUS_SUMMARY.md`](STATUS_SUMMARY.md)** — four answers in one
 place: can the Qwen3 summaries be trusted, is there a working AI stand-in for
 human review, can the rater comments be used as data, and what models to use
@@ -688,7 +692,8 @@ In cost order, cheapest first:
 
 | file | contents |
 | --- | --- |
-| **`NEXT_STEPS.md`** | **what is required from here: asset inventory, critical path, total cost** |
+| **`NEXT_STEPS_2026-12-09.md`** | **current next steps, by dependency — supersedes `NEXT_STEPS.md`** |
+| `NEXT_STEPS.md` | earlier inventory and critical path (pre-audit-run; kept for history) |
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
 | **`MODEL_STRATEGY.md`** | **which model for summaries, audits, the exhaustive review and RAG** |
