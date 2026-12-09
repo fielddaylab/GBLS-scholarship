@@ -45,6 +45,21 @@ coverage can be computed against the real corpus. `queueable=1` marks the **198
 articles eligible for assignment** (both a `.json` and a `.pdf` present, the
 condition `listQueueableArticles()` enforces); all 198 have a summary.
 
+### Generated subdirectories under `raw/`
+
+| directory | committed? | contents |
+| --- | --- | --- |
+| [`ai_ratings/`](raw/ai_ratings/README.md) | **yes, compressed** | 5,880 machine audit ratings — **not reproducible**, they are paid API calls |
+| `negative_controls/` | manifest only | 30 seeded corruptions; regenerate with `analysis/08_make_negative_controls.py --seed 7` |
+| `paired_summaries/` | manifest only | 82 weak/strong pairs; regenerate with `analysis/07_extract_paired_summaries.py` from git history |
+
+The asymmetry is deliberate. The controls and pairs are deterministic — a fixed
+seed and git history reproduce them exactly, so committing the text would be
+duplication. The AI ratings cannot be reproduced: they are calls against a
+hosted model that will change, so the recorded responses are the only durable
+record of what was measured. See
+[`raw/ai_ratings/README.md`](raw/ai_ratings/README.md).
+
 ## `clean/` — the analysis dataset
 
 | file | rows | notes |

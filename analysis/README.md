@@ -5,11 +5,27 @@ standard library — no numpy, pandas or scipy.
 
 ```sh
 cd analysis
+
+# Phase 1 -- human ratings. Run 00 first; the rest read data/clean.
 python3 00_clean_data.py                  # REQUIRED FIRST: data/raw -> data/clean
 python3 01_summary_quality_reliability.py
 python3 02_taxonomy_reliability.py
 python3 03_comment_themes.py
 python3 04_sampling_and_coverage.py
+
+# Design and planning -- no new data needed
+python3 05_power_and_design.py
+python3 06_lowdata_strategies.py
+python3 11_model_provenance.py
+
+# Phase 2 -- machine audit. 07 and 08 build the stimuli, 09 calls the model,
+# 10 analyses the result. 09 is the only script that costs money.
+python3 07_extract_paired_summaries.py
+python3 08_make_negative_controls.py --n 30 --seed 7
+python3 09_ai_rate_summaries.py --base-url http://10.130.0.208:8000/v1 \
+    --model class:code.paid.deepseek --items all --reps 5 --variant all \
+    --workers 8 --max-tokens 4000
+python3 10_analyse_ai_ratings.py
 ```
 
 `00_clean_data.py` is not optional — the other scripts read `../data/clean` and
@@ -44,6 +60,7 @@ results/       coefficients and the written report
 | `04_sampling_and_coverage.py` | Assignment mechanism vs a random-draw model, rating-count ladder, and whether the double-rated subset is representative. |
 | `08_make_negative_controls.py` | Builds seeded corruptions with known ground truth, so sensitivity can be measured at all. Deterministic, no model in the loop. |
 | `09_ai_rate_summaries.py` | Rates summaries with an LLM auditor through the human rubric verbatim. OpenAI-compatible; repetitions and prompt variants are first-class. |
+| `10_analyse_ai_ratings.py` | Analyses the audit run in four steps, deliberately ordered: self-consistency, control sensitivity, discriminant validity, then human agreement **beside the degenerate baselines**. |
 | `11_model_provenance.py` | Recovers which model generated each arm and flags auditors that share a family with it. |
 | `05_power_and_design.py` | Forward-looking: what the trivial baselines score, how much more human review is worth collecting, and the sample sizes Phases 2 and 3 require. Reproduces every figure in `results/METHOD.md`. |
 | `06_lowdata_strategies.py` | What is claimable when no more human data is available: the AI-human sample asymmetry, the leave-one-out substitution benchmark, negative-control power, the Phase 3 pivot, and Bayesian posteriors. Reproduces `results/LOW_DATA_STRATEGY.md`. |
@@ -105,6 +122,30 @@ hashing per process, so an unsorted set would feed the permutation test a
 different pool order on each run and the p-value would wobble. Verified: the
 scripts produce byte-identical statistics under `PYTHONHASHSEED` 0, 1, 42 and
 999.
+
+## The baselines are not optional
+
+`10_analyse_ai_ratings.py` reports every agreement coefficient next to three
+degenerate raters: constant "acceptable", constant "not acceptable", and a
+base-rate-weighted coin. **This is the single most important thing in the
+analysis**, and it is why the Phase 2 result is trustworthy.
+
+On this corpus 89% of human ratings are "acceptable", so:
+
+| rater | AC1 vs humans |
+| --- | --- |
+| constant "acceptable" | **0.877** |
+| base-rate weighted coin | **0.677** |
+| best real auditor variant | **0.632** |
+| human-human ceiling | 0.757 |
+
+Reported alone, 0.632 against a 0.757 ceiling reads as near-equivalence.
+Reported beside the baselines it is a failure. **Never quote a chance-corrected
+agreement coefficient from a skewed corpus without the degenerate comparators.**
+
+Three independent validity checks disagreed with each other here — control
+sensitivity strong, discriminant validity strong, human agreement absent. Any
+one of them alone would have given the wrong answer.
 
 ## Data caveats that bound every number here
 

@@ -23,4 +23,9 @@ data/*.db-wal
 # analysis/07_extract_paired_summaries.py -- regenerate, do not commit the text
 data/raw/paired_summaries/*/
 data/raw/negative_controls/*.md
-data/raw/ai_ratings/
+# AI ratings: commit the compressed JSONL. Unlike the other generated data
+# these are NOT reproducible -- they are paid API calls against a hosted model
+# that will change or be retired, so the raw responses are the only durable
+# record of what was measured. Uncompressed copies stay local.
+data/raw/ai_ratings/*.jsonl
+data/raw/ai_ratings/ai_ratings_long.csv
