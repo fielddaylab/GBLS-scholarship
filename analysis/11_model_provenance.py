@@ -53,6 +53,12 @@ FAMILY_PATTERNS = [
     ("gemma", "Google"),
     ("gemini", "Google"),
     ("deepseek", "DeepSeek"),
+    ("glm", "Zhipu"),
+    # Fleet paid-relay model names, so the checker recognises them.
+    ("fable", "Anthropic"),
+    ("luna", "OpenAI"),
+    ("terra", "OpenAI"),
+    ("astra", "OpenAI"),
 ]
 
 
@@ -194,13 +200,18 @@ def main():
                 fams.add(family)
         arm_families[name] = fams
 
+    # Defaults are the auditors actually reachable on the fleet gateway,
+    # verified 2026-12-08.  Note there is no model named "sol": the
+    # OpenAI-family models on the paid relay are Luna, Terra and Astra.
     auditors = args.auditor or [
         "Qwen3-14B-AWQ",
         "qwen4-35b-a3b-w4a16",
+        "claude-fable-5-1",
         "claude-opus-5",
-        "claude-sonnet-4",
-        "gpt-5",
-        "llama-4-70b",
+        "claude-sonnet-5-5",
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-1017",
+        "glm-5.3",
     ]
 
     print(

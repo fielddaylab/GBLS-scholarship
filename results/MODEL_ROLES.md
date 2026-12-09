@@ -96,27 +96,102 @@ trap: despite the name its `config.json` reports
 It is Qwen-derived. fddatateam holds only Qwen3.8-27B.
 
 **So no locally available model is disjoint from the clean arm.** The primary
-auditor has to come from outside the fleet.
+auditor has to come from a paid lane.
 
-### What that means in practice
+### "Just use the best model I have" — why that is not quite right
 
-| auditor | source | role |
+The instinct is sound: a better auditor is a better instrument. But the best
+available model is **Fable (`claude-fable-5-1`, class `code.paid.advanced`)**,
+and Fable is Anthropic-family — the same family as `claude-opus-5`, which wrote
+the **strong side of all 82 pairs**.
+
+So Fable is a *good* primary auditor and a *compromised* one, depending on the
+arm:
+
+| arm | generator | Fable is… |
 | --- | --- | --- |
-| Claude (not Opus-5) | hosted API | **primary** — disjoint from clean, controls and weak arms |
-| GPT or Gemini | hosted API | **primary** — disjoint from all four arms |
-| Qwen3-14B-AWQ | local, already there | **self-preference control** |
-| qwen4-35b-a3b-w4a16 | local lane 9002–9004, already up | self-preference control for the weak pair arm |
-| a non-Qwen local model | would need downloading | optional extra primary |
+| clean (carries every human rating) | Qwen3-14B | **disjoint ✓ — use it here** |
+| negative controls | Qwen3-14B | **disjoint ✓** |
+| paired, weak side | qwen4-35b | disjoint ✓ |
+| paired, strong side | **claude-opus-5** | **same family — self-preference risk** |
 
-The harness is OpenAI-compatible, so a hosted auditor needs only `--base-url`,
-`--model` and `--api-key`. 392 items × 1 rep is a small spend and is the
-cleanest primary auditor available today. If you would rather stay local,
-downloading one non-Qwen instruct model (Llama, Mistral, Gemma) is the
-alternative — size matters less than family disjointness, since the task is
-applying an explicit rubric to a short text rather than open-ended reasoning.
+That matters because the paired arm is the discriminant-validity test. If Fable
+rates the Opus-revised side higher, you cannot separate "Fable detects better
+summaries" from "Fable prefers Anthropic prose". **Use Fable for the headline
+agreement claim on the clean arm, and add a non-Anthropic auditor for the
+paired arm.**
 
-Run both the primaries and the controls. The marginal cost of an extra auditor
-is compute, and the design wants several anyway.
+### What is actually on the fleet (verified 2026-12-08)
+
+The gateway at `10.130.0.208:8000` exposes 68 classes. Relevant auditors, and
+note there is **no model named "sol"** — the OpenAI-family models are Luna,
+Terra and Astra:
+
+| class | model | family | use |
+| --- | --- | --- | --- |
+| `code.paid.advanced` | `claude-fable-5-1` | Anthropic | **primary on clean/controls** |
+| `chat.paid.sonnet` | `claude-sonnet-5-5` | Anthropic | cheaper Anthropic alternative |
+| `chat.paid.haiku` | `claude-haiku-5-5` | Anthropic | cheapest Anthropic |
+| `code.advanced` | `claude-opus-5` | Anthropic | **self-preference control for the strong pair side** |
+| — | `gpt-6-luna`, `gpt-6-astra`, `gpt-5.6-terra` | OpenAI | **disjoint from ALL four arms** |
+| `chat.paid.qwen4max` | `qwen4-max` | Qwen | self-preference control |
+| `code.paid.deepseek` | `deepseek-v4.1-flash-1017` | DeepSeek | disjoint from all arms |
+| `code.paid.glm` | `glm-5.3` | Zhipu | disjoint from all arms |
+
+**An OpenAI-family model (Luna/Astra/Terra) or DeepSeek/GLM is the only thing
+disjoint from every arm**, which makes one of those the cleanest single auditor
+for the paired test. They are reachable on the paid relay (`:8083`/`:8084`) but
+are not currently bound to a gateway class — ask for one to be added rather
+than calling the relay directly.
+
+### Standing rule: go through the gateway
+
+David, 2026-12-02: *"All models should be run through the fleet gateway."*
+Never point this harness at `api.anthropic.com`, ChatGPT or a relay port
+directly. Verified working:
+
+```sh
+python3 analysis/09_ai_rate_summaries.py \
+    --base-url http://10.130.0.208:8000/v1 \
+    --model class:code.paid.advanced \
+    --items clean --reps 5
+```
+
+### Cost and time, measured
+
+392 items, median prompt 15,296 characters, ~2.14M input tokens per full pass:
+
+| design | calls | frontier cost | serial time |
+| --- | --- | --- | --- |
+| 1 rep × 1 variant | 392 | ~$7 | ~1 h at 9 s/call |
+| 5 reps × 3 variants | 5,880 | ~$107 | ~15 h at 9 s/call |
+| same, local Qwen | 5,880 | $0 | ~2.5 h at 1.5 s/call |
+
+Measured latency: local Qwen ~1.5 s/call, Fable ~6–12 s/call.
+
+**Recommended split.** Run the full 5×3 design on local Qwen (free, fast, and
+it is the self-preference control you want anyway), and run Fable at 1–2 reps
+on the clean and control arms only — that is the headline claim, for about
+$7–15. Add an OpenAI-family or DeepSeek auditor at 1 rep for the paired arm.
+
+### What the two auditors already show
+
+The same four controls, rated by both during smoke tests:
+
+| control | qwen4-35b | fable-5-1 |
+| --- | --- | --- |
+| truncation | 2 (acc 4) | 2 (**acc 5**) |
+| entity swap | 3 (acc 3) | 3 (**acc 2**) |
+| number swap | 1 (acc 1) | 1 (acc 1) |
+| fabricated finding | 3 (acc 3) | **2** (**acc 1**) |
+
+Both flag all four as not-acceptable, so the cheap local auditor is not
+useless. But Fable is harsher on the two *fabrication* controls and more
+precise on truncation — it gave accuracy 5 while noting "what is present is
+accurate, but the summary stops after stating the purpose", which is exactly
+the right distinction between *faithful but incomplete* and *wrong*. That is
+the quality difference you are paying for, and it is concentrated on precisely
+the failure mode Phase 1 identified as most important.
 
 ---
 

@@ -248,13 +248,15 @@ def call_model(
     timeout=300,
     max_tokens=1200,
     disable_thinking=True,
+    app_header="gbls-audit",
 ):
     payload = {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
-        "temperature": temperature,
         "max_tokens": max_tokens,
     }
+    if temperature is not None:
+        payload["temperature"] = temperature
     if disable_thinking:
         # Reasoning models spend the whole completion budget on hidden thinking
         # and return finish_reason='length' with content=None -- every call
@@ -262,18 +264,37 @@ def call_model(
         # hosted APIs ignore unknown keys, so this is safe to always send.
         payload["chat_template_kwargs"] = {"enable_thinking": False}
 
-    request = urllib.request.Request(
-        base_url.rstrip("/") + "/chat/completions",
-        data=json.dumps(payload).encode(),
-        headers={
-            "Content-Type": "application/json",
-            **({"Authorization": f"Bearer {api_key}"} if api_key else {}),
-        },
-    )
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        body = json.load(response)
+    headers = {
+        "Content-Type": "application/json",
+        # The fleet gateway attributes usage by app; harmless elsewhere.
+        "X-Fleet-App": app_header,
+        **({"Authorization": f"Bearer {api_key}"} if api_key else {}),
+    }
 
-    choice = body["choices"][0]
+    def post(body):
+        request = urllib.request.Request(
+            base_url.rstrip("/") + "/chat/completions",
+            data=json.dumps(body).encode(),
+            headers=headers,
+        )
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            return json.load(response)
+
+    try:
+        result = post(payload)
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode(errors="replace")
+        # Some frontier models reject sampling parameters outright
+        # ("`temperature` is deprecated for this model").  Retry once without
+        # them rather than failing the whole run.
+        if "temperature" in detail and "temperature" in payload:
+            payload.pop("temperature", None)
+            payload.pop("chat_template_kwargs", None)
+            result = post(payload)
+        else:
+            raise RuntimeError(f"HTTP {exc.code}: {detail[:300]}") from exc
+
+    choice = result["choices"][0]
     message = choice.get("message") or {}
     # Content first; then the reasoning fields, because a model that thought its
     # way to an answer without emitting content still usually leaves the JSON
