@@ -6,17 +6,20 @@ with no further human recruitment available.
 
 **The two direct answers:**
 
-- **New human-written summaries?** Only the 20 David has already written, and
-  they are **not in the repo** — committing them is step 1. No new authoring is
-  required for the core claim. Six more summaries from two colleagues is a
-  cheap, optional hardening step.
-- **New human ratings of summaries?** **Yes, but only ~50 of them**, and not
-  for the reason you would expect. They are not needed to improve the existing
-  acceptability estimate — they are needed because two things cannot be
-  measured at all with the current data: whether raters detect *bad* summaries,
-  and how machine summaries compare with human-written ones.
+- **New human-written summaries?** **None exist.** The "20 by David" referenced
+  in earlier drafts of this plan were never written — confirmed 2026-12-08.
+  There are zero human-written summaries anywhere in the project. Phase 3 as
+  originally conceived (machine vs researcher writing) **cannot be run**, and
+  authoring 40 summaries from scratch is not realistic. §4 gives the
+  replacement, which needs no authoring at all.
+- **New human ratings of summaries?** **Yes, but only ~50–70**, and not to
+  improve the existing acceptability estimate — that is already strong. They
+  are needed because three things cannot be measured at all with current data:
+  whether raters detect *bad* summaries, whether they detect *better* ones, and
+  whether the acceptability rate means anything in comparison to an
+  alternative.
 
-Everything else — the whole of Phase 2 — needs no human effort.
+Everything in Phase 2 still needs no human effort whatsoever.
 
 ---
 
@@ -29,14 +32,17 @@ Everything else — the whole of Phase 2 — needs no human effort.
 | double-rated articles | **33** |
 | AI taxonomy codings | **227** (Qwen3.7b, all 8 shared facets) |
 | **AI summary ratings** | **2** — effectively zero; Phase 2 is unbuilt |
-| **human-written summaries** | **0 in the repo** — David's 20 exist but are uncommitted |
-| author abstracts | 20 usable, but a different genre (see §4) |
+| **human-written summaries** | **0 — none were ever written** |
+| author abstracts | 20 usable, but a different genre — not a substitute |
+| **paired weak/strong machine summaries** | **82 recoverable from git — the Phase 3 replacement (§4)** |
 | seeded negative controls | **0** |
 | rater demographics | **0 of 28 accounts** |
 | raters with ≥10 reviews | **7** |
 
-The gaps that block claims are the four bolded rows. Two of them (AI ratings,
-negative controls) cost no human time. One is a file commit. One is an email.
+The gaps that block claims are the bolded rows. AI ratings and negative
+controls cost no human time at all. The human-written-summary gap is
+unfixable, so §4 replaces it with the paired machine tiers already in the
+repository. Demographics are one email.
 
 ---
 
@@ -45,11 +51,13 @@ negative controls) cost no human time. One is a file commit. One is an email.
 Ordered by what blocks what. Human cost is quoted in ratings, and in minutes at
 the measured median of 12.6 min per review.
 
-### Step 1 — commit the 20 human-written summaries *(no new work)*
+### Step 1 — extract the paired weak/strong summaries *(no human work)*
 
-They are not in the repository. Until they are, Phase 3 has no data at all.
-Add them under `data/raw/human_written_summaries/`, one file per article, with
-the author recorded. **Cost: a commit.**
+The Phase 3 comparison arm has to be built from git history rather than
+written. Extract the 82 pre-audit (qwen) and post-audit (Opus-revised)
+versions into `data/raw/paired_summaries/`, recording the model for each side.
+`git show c7a0efd2^:<path>` gives the pre-audit text. **Cost: a script, no
+human ratings.**
 
 ### Step 2 — rater demographics *(one email, no ratings)*
 
@@ -89,13 +97,16 @@ pass through the app.
 | task | ratings | what it unlocks |
 | --- | --- | --- |
 | rate the 25–30 negative controls | 30 | sensitivity — can raters detect bad summaries at all |
-| rate the 20 human-written summaries, blind, mixed in among machine ones | 20 | the Phase 3 quality comparison |
-| **total** | **50** | |
+| rate ~20 weak/strong pairs, blind and counterbalanced | 40 | discriminant validity — can the rubric detect *better* summaries |
+| **total** | **70** | |
 
-50 ratings is 2.5 × the 20-article queue — **10.5 hours for one person**, but it
-should not be one person. Spread across the **7 raters who already contributed
-10+ reviews**, it is **7 ratings and about 90 minutes each**, roughly a third of
+70 ratings is 3.5 × the 20-article queue — **about 15 hours for one person**,
+but it should not be one person. Spread across the **7 raters who already
+contributed 10+ reviews**, it is **10 ratings and roughly 2 hours each**, half
 the queue they already completed.
+
+No rater may see both versions of the same article, so the pairs must be split
+across raters — which the counterbalancing requires anyway.
 
 ### Step 6 — adjudicate the disagreements *(one sitting)*
 
@@ -108,11 +119,13 @@ All 73 free-text notes were themed by one reader, so that layer carries no
 reliability estimate — the only part of the analysis with an unmeasured error
 term. **Cost: ~2 hours of one person.**
 
-### Step 8 — optional: 6 more human-written summaries
+### Step 8 — optional: a handful of human-written summaries
 
-Three each from two colleagues. Will not support an author random effect, but
-lets Phase 3 report that the result holds in the same direction across three
-authors instead of one. **Cost: 6 summaries.**
+If anyone can write even 6–10 (three each from two or three people), it
+restores a weak version of the original machine-versus-human arm — reportable
+as a bounded observation rather than a statistical claim. Entirely optional;
+the §4 contrast is the real replacement. **Cost: 6–10 summaries if available,
+otherwise skip.**
 
 ---
 
@@ -133,31 +146,82 @@ genres. **This is the strongest reason for the human round, and the cheapest
 finding in the design** — corruptions produce effects of d > 2.5, so 15–20
 controls suffice to establish detection.
 
-**A comparison condition.** "Acceptable" means little in isolation. Rating the
-20 human-written summaries blind, on the same rubric, converts an absolute
-percentage into a relative claim — the far more defensible result.
+**Discriminant validity.** "Acceptable" means little in isolation, and a rubric
+that rates everything acceptable cannot be shown to measure quality at all.
+Rating the paired weak/strong machine summaries (§4) blind tests whether the
+instrument detects a *known* quality difference. If it cannot separate a 14B
+draft from an Opus revision of the same article, the 89% figure is close to
+meaningless; if it can, that is direct positive evidence the instrument works.
+This test does not exist in the study today and is the single biggest gap.
 
 ---
 
-## 4. Things that look like shortcuts but are not
+## 4. Phase 3 replacement: the model-tier contrast
 
-**Author abstracts as the human-written arm.** The repo holds 2,305 harvested
-reference abstracts, but only **20** match a queueable article with a
-substantive abstract, and just 10 of those are already rated. Worse, an author
-abstract is a *different genre*: written pre-publication, promotional in
-intent, and never critical of its own methods. Comparing machine summaries to
-author abstracts measures something other than what the paper claims. **Not a
-substitute.**
+Phase 3 needed a comparison condition. Human-written summaries were going to
+supply it and do not exist. **The project already contains a better one, by
+accident.**
 
-**More ratings of machine summaries.** Tempting because it is the familiar
-task, but it is the lowest-value human work available here. It refines an
-estimate that is already strong and does nothing for the two real gaps.
+Three machine-written tiers exist over the same corpus:
 
-**A forced-choice "which is human" task as the headline.** With 20 summaries it
-can only detect accuracy above 0.611, so a near-chance result cannot be
-reported as equivalence. Run it as a cheap secondary measure; do not build the
-claim on it. Blinded quality rating on the Phase 1 rubric is strictly better at
-this sample size.
+| tier | model | articles |
+| --- | --- | --- |
+| weak | `Qwen3-14B-AWQ` | 227 |
+| strong | `qwen4-35b-a3b-w4a16`, then revised by `claude-opus-5` | 109 |
+| **paired pre/post** | Opus revision of a qwen draft, both versions in git history | **84 (82 with genuinely different text)** |
+
+Extracted and verified by `analysis/07_extract_paired_summaries.py`, which
+writes `data/raw/paired_summaries/<key>/{weak,strong}.md` plus a manifest:
+
+- **82 usable pairs** (84 audited files, 2 dropped because the revision left
+  the prose unchanged)
+- median text similarity **0.489**, range 0.033–0.907
+- median length **8,330 → 11,096 characters**
+- **80 of 82 are genuine rewrites**, not append-only: a median of only 56% of
+  the weak text survives verbatim
+
+Inspecting the diffs confirms the revisions are substantive rather than
+cosmetic — Opus replaces "None. This is a practitioner-oriented review" with a
+specific methodology description, swaps vague evidence citations for
+quoted ones, and removes incorrect "not applicable" judgements.
+
+**This is a free, paired, within-article comparison arm: same source document,
+weak model versus frontier model, 82 items, no authoring required.** It costs
+only rating time.
+
+### What it lets you claim instead
+
+The original Phase 3 claim ("indistinguishable from a researcher") is gone.
+These are available in its place, and two are stronger:
+
+1. **Discriminant validity — the important one.** If the rubric cannot separate
+   a 14B summary from an Opus-revised one, it is not measuring quality, and
+   the 89% acceptability rate means much less than it appears to. If it *can*,
+   that is positive evidence the instrument works. **This is the test the study
+   currently lacks entirely**, and it is the strongest available replacement
+   for Phase 3.
+2. **A quality ceiling.** How much better does a frontier model get on this
+   task? That bounds how much of the remaining gap is fixable by model choice.
+3. **AI-auditor validation with real variance.** Phase 2's central weakness is
+   that 89% of items are acceptable, so "always acceptable" scores 86% raw
+   agreement. A paired weak/strong set has *built-in* quality variation, so an
+   AI auditor that cannot rank the pairs is exposed immediately.
+
+### The honest limitation
+
+**Every arm is machine-written.** This cannot support any claim about
+machine-versus-human writing quality. The paper's framing has to change from
+"as good as a researcher" to "acceptable to librarians, and the instrument
+demonstrably separates quality tiers". That is a narrower claim, but it is
+supportable, whereas the original is not.
+
+### The one critical caveat
+
+**Zero of the 84 Opus-revised articles overlap with the 113 humans have rated.**
+That is not a flaw — it means the ratings would be fresh rather than
+contaminated by prior exposure — but it does mean this arm requires its own
+ratings. Budget: ~20 pairs × 2 versions = **40 ratings**, blind and
+counterbalanced so no rater sees both versions of the same article.
 
 ---
 
@@ -166,17 +230,18 @@ this sample size.
 ```
 NOW
  |
- +-- commit the 20 human summaries .............. a commit        [blocks Phase 3]
+ +-- extract 82 paired weak/strong summaries .... a script        [replaces Phase 3]
  +-- email the 14 raters for demographics ....... one email       [blocks Phase 1 claim]
  +-- pre-register margins + analysis plan ....... a document      [blocks 2 and 3]
  |
  +-- RUN THE AI RATINGS ......................... zero human cost [all of Phase 2]
  |     6 models x 5 reps x 3 prompts x 198 articles
+ |     plus both sides of the 82 pairs
  |
  +-- build 25-30 negative controls .............. generation
  |
- +-- ONE HUMAN ROUND, 50 ratings ................ ~90 min x 7 people
- |     30 controls + 20 blinded human-written
+ +-- ONE HUMAN ROUND, 70 ratings ................ ~2 h x 7 people
+ |     30 controls + 40 on 20 blinded pairs
  |
  +-- adjudicate 4 high-spread articles .......... ~40 min, one sitting
  +-- second coder on 73 notes ................... ~2 hours
@@ -193,9 +258,9 @@ claim of this shape gets rejected.
 
 ## 6. Total cost, and what it buys
 
-**Human effort: ~90 minutes each from 7 existing raters, one 40-minute
-adjudication sitting, 2 hours of theme coding, one email, and one commit.**
-Everything else is compute and analysis.
+**Human effort: ~2 hours each from 7 existing raters, one 40-minute
+adjudication sitting, 2 hours of theme coding, and one email.** Everything else
+is compute and analysis.
 
 With that, the supportable claims are:
 
@@ -208,13 +273,16 @@ With that, the supportable claims are:
 - Both human and machine raters detect seeded corruptions at measured
   sensitivity, so the acceptability judgment reflects quality rather than
   acquiescence.
-- Blind raters score machine summaries no more than ~0.6 points below
-  researcher-written ones (n = 1–3 authors, scope stated in the claim).
+- The rubric separates a weak-model summary from a frontier-model revision of
+  the same article, so the acceptability judgment tracks quality rather than
+  rating everything acceptable by default.
 - Results hold across model families, repetitions and prompt phrasings.
 
 Still out of reach regardless of effort: per-article quality scores
-(α = 0.19), the Good-versus-Excellent distinction (AC1 = 0.184), and any claim
-that LLM audits replace human judgment in general. The defensible
+(α = 0.19), the Good-versus-Excellent distinction (AC1 = 0.184), any claim that
+LLM audits replace human judgment in general, and — now permanently — any
+claim comparing machine summaries to researcher-written ones, since no
+human-written summaries exist. The defensible
 recommendation remains the hybrid — **AI audits everything, humans adjudicate
 disagreements and a random audit sample.**
 
