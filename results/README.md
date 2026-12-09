@@ -1,5 +1,12 @@
 # Reviewer study results
 
+**JUDGE VALIDATION — the overnight result:**
+[`JUDGE_SWEEP.md`](JUDGE_SWEEP.md) and
+[`FEWSHOT_SCALING.md`](FEWSHOT_SCALING.md). 5,989 calls, five models, three
+families, four framings, thresholds tuned out-of-sample. **No LLM judge beat a
+screen that reads only the source's genre.** The judges perceive the defects
+and disagree with humans about severity.
+
 **INTAKE POLICY (new, effective 2026-12-09):**
 [`INTAKE_POLICY.md`](INTAKE_POLICY.md) — no document is summarised until its
 extracted text passes `analysis/15_check_source_texts.py`. 13 of 336 published
@@ -711,6 +718,8 @@ In cost order, cheapest first:
 | **`NEXT_STEPS_2026-12-09.md`** | **current next steps, by dependency — supersedes `NEXT_STEPS.md`** |
 | `NEXT_STEPS.md` | earlier inventory and critical path (pre-audit-run; kept for history) |
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
+| **`JUDGE_SWEEP.md`** | **5 judges x 3 framings vs the pre-registered bar; nothing clears** |
+| **`FEWSHOT_SCALING.md`** | **calibration improves ranking and degrades calibration; still fails** |
 | **`AI_RUN_LOG.md`** | **the AI rating run: auditors, config, upstream quirks, what it can settle** |
 | **`MODEL_STRATEGY.md`** | **which model for summaries, audits, the exhaustive review and RAG** |
 | **`GENERATOR_DECISION.md`** | **which generator for the next round, and the genre-mix caveat** |
