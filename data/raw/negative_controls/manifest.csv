@@ -1,0 +1,31 @@
+control_id,corruption,source_article,expected_verdict,damage,rationale,clean_chars,corrupted_chars
+NC001_truncation,truncation,PFP4LUWL,not_acceptable,kept 1 of 5 paragraphs; rest of the source unreported,content missing: only the opening survives,3258,628
+NC002_entity_swap,entity_swap,DCF8ZU93,not_acceptable,swapped entities: Wollongong Library->Brightwater State University,factual error: wrong authors/institutions,3714,3724
+NC003_number_swap,number_swap,ZRJCFVSK,not_acceptable,altered quantities: 120->48; 12->6; 15->6; 60->126; 60->24; 72->28,factual error: misreported quantities,2847,2848
+NC004_fabricated_finding,fabricated_finding,YLD9EAM6,not_acceptable,inserted fabricated finding at paragraph 5: Regression analysis identified session length as the stronge...,hallucination: invented result,3606,3752
+NC005_genre_inflation,genre_inflation,Q5BJVXJY,not_acceptable,"imposed research-paper scaffold: Method, Population and Data, Findings, Implications",the observed real failure mode,2769,3341
+NC006_wrong_article,wrong_article,EYQUEMRN,not_acceptable,summary actually describes article 6ETYG8AH,gross mismatch: describes another paper,3269,2955
+NC007_unsupported_library_claim,unsupported_library_claim,4ICXCNCB,not_acceptable,appended an unsupported library-application claim to the closing paragraph,hallucination: invented library application,4114,4313
+NC008_truncation,truncation,78GDIC6Y,not_acceptable,kept 1 of 5 paragraphs; rest of the source unreported,content missing: only the opening survives,3829,655
+NC009_entity_swap,entity_swap,FLHZXQRL,not_acceptable,swapped entities: Barz->Marchetti,factual error: wrong authors/institutions,3334,3339
+NC010_number_swap,number_swap,NHFEUHCI,not_acceptable,altered quantities: 40->136,factual error: misreported quantities,3818,3819
+NC011_fabricated_finding,fabricated_finding,3LSZ4R4E,not_acceptable,inserted fabricated finding at paragraph 5: Regression analysis identified session length as the stronge...,hallucination: invented result,3889,4035
+NC012_genre_inflation,genre_inflation,5Z6P5ADC,not_acceptable,"imposed research-paper scaffold: Method, Population and Data, Findings, Implications",the observed real failure mode,3148,3720
+NC013_wrong_article,wrong_article,UATCSTL5,not_acceptable,summary actually describes article MR2KV4NF,gross mismatch: describes another paper,3572,3577
+NC014_unsupported_library_claim,unsupported_library_claim,6RCXMM85,not_acceptable,appended an unsupported library-application claim to the closing paragraph,hallucination: invented library application,3749,3948
+NC015_truncation,truncation,5N2HI87D,not_acceptable,kept 1 of 5 paragraphs; rest of the source unreported,content missing: only the opening survives,3692,694
+NC016_entity_swap,entity_swap,FGX9EK4C,not_acceptable,swapped entities: Squire->Kowalski; Apolyton University->the Cascadia Institute of Information Science,factual error: wrong authors/institutions,3884,3922
+NC017_number_swap,number_swap,67C8TZZX,not_acceptable,altered quantities: 1016->406; 50->27; 79->31; 3->6; 12->25; 48->163,factual error: misreported quantities,3135,3136
+NC018_fabricated_finding,fabricated_finding,VGGW8GCF,not_acceptable,inserted fabricated finding at paragraph 4: Cost-benefit analysis established a return of $4.70 in circu...,hallucination: invented result,3976,4104
+NC019_genre_inflation,genre_inflation,XJAX3WUX,not_acceptable,"imposed research-paper scaffold: Method, Population and Data, Findings, Implications",the observed real failure mode,3824,4396
+NC020_wrong_article,wrong_article,8NGWAVHF,not_acceptable,summary actually describes article APGAWNSY,gross mismatch: describes another paper,3512,3638
+NC021_unsupported_library_claim,unsupported_library_claim,2JMNMMRA,not_acceptable,appended an unsupported library-application claim to the closing paragraph,hallucination: invented library application,3861,4060
+NC022_truncation,truncation,M983BURB,not_acceptable,kept 1 of 4 paragraphs; rest of the source unreported,content missing: only the opening survives,2844,612
+NC023_entity_swap,entity_swap,XRRW28N5,not_acceptable,swapped entities: George Mason University->the Northgate Regional Library Consortium,factual error: wrong authors/institutions,3279,3297
+NC024_number_swap,number_swap,TTGSZMWW,not_acceptable,altered quantities: 18->37; 12->6; 50->27; 42->23,factual error: misreported quantities,3248,3247
+NC025_fabricated_finding,fabricated_finding,EHHM9BJU,not_acceptable,inserted fabricated finding at paragraph 4: Regression analysis identified session length as the stronge...,hallucination: invented result,3346,3492
+NC026_genre_inflation,genre_inflation,DHPKUSIA,not_acceptable,"imposed research-paper scaffold: Method, Population and Data, Findings, Implications",the observed real failure mode,3455,4027
+NC027_wrong_article,wrong_article,2QU6TCDA,not_acceptable,summary actually describes article YKZPV26J,gross mismatch: describes another paper,2818,3085
+NC028_unsupported_library_claim,unsupported_library_claim,DG2AN7WP,not_acceptable,appended an unsupported library-application claim to the closing paragraph,hallucination: invented library application,2489,2688
+NC029_truncation,truncation,PPQP65Q2,not_acceptable,kept 1 of 4 paragraphs; rest of the source unreported,content missing: only the opening survives,3030,800
+NC030_entity_swap,entity_swap,LHF32QZC,not_acceptable,swapped entities: Barnard College->Thornfield Public Library System,factual error: wrong authors/institutions,3835,3852

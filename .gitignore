@@ -22,3 +22,5 @@ data/*.db-wal
 # Extracted paired summaries are derived from git history by
 # analysis/07_extract_paired_summaries.py -- regenerate, do not commit the text
 data/raw/paired_summaries/*/
+data/raw/negative_controls/*.md
+data/raw/ai_ratings/
