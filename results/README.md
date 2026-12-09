@@ -1,5 +1,12 @@
 # Reviewer study results
 
+**A QUALITY CHECK THE HUMAN REVIEW DISCOVERED:**
+[`QUALITY_CHECK_DISCOVERY.md`](QUALITY_CHECK_DISCOVERY.md) — the reviewers'
+free-text comments, not any metric, surfaced 11 summaries fabricated from
+unreadable PDF bytes. The AI audit had scored nine of them 5.0. Includes the
+replication showing that prompt instructions do not reliably prevent this, and
+what changed in the pipeline as a result.
+
 **LIMITATIONS AND FUTURE WORK:**
 [`LIMITATIONS_AND_FUTURE_WORK.md`](LIMITATIONS_AND_FUTURE_WORK.md) — nine
 limitations and six future directions. The construct-validity problem (the
@@ -726,6 +733,7 @@ In cost order, cheapest first:
 | **`NEXT_STEPS_2026-12-09.md`** | **current next steps, by dependency — supersedes `NEXT_STEPS.md`** |
 | `NEXT_STEPS.md` | earlier inventory and critical path (pre-audit-run; kept for history) |
 | **`MODEL_ROLES.md`** | **generator vs auditor: which model goes where, and self-preference** |
+| **`QUALITY_CHECK_DISCOVERY.md`** | **how the human review found the fabrication defect, and why no automated check could** |
 | **`LIMITATIONS_AND_FUTURE_WORK.md`** | **what the data does not support, and what would extend it** |
 | **`JUDGE_SWEEP.md`** | **5 judges x 3 framings vs the pre-registered bar; nothing clears** |
 | **`FEWSHOT_SCALING.md`** | **calibration improves ranking and degrades calibration; still fails** |
