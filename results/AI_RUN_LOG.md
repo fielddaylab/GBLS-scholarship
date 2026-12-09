@@ -1,0 +1,120 @@
+# AI rating run — Alibaba-relay open-weights auditors
+
+Launched 2026-12-09. This file records the run configuration so the numbers it
+produces are traceable, and so the run can be repeated exactly.
+
+## Why these models
+
+All four auditors below reach the fleet gateway through the **`paid-alibaba`
+backend**. Three of them are the open-weights candidates; the fourth is the
+Qwen control. Selection logic is in [`MODEL_ROLES.md`](MODEL_ROLES.md) — short
+version: family-disjoint from the arm being judged, then open weights, so the
+instrument survives any one vendor and stays reproducible by a third party.
+
+| gateway class | model | weights | role |
+| --- | --- | --- | --- |
+| `code.paid.deepseek` | `deepseek-v4.1-flash-1017` | MIT | **primary** |
+| `code.paid.glm` | `glm-5.3` | MIT | second opinion |
+| `code.paid.qwen38flash` | `qwen3.8-flash` | Apache | Qwen self-preference control |
+| `chat.paid.qwen4max` | `qwen4-max` | closed | Qwen control, stronger |
+
+## Verified before launching
+
+Four discriminating negative controls, every candidate, identical prompt:
+
+| control (all true negatives) | DeepSeek | GLM-5.3 | Qwen3.8-Flash |
+| --- | --- | --- | --- |
+| truncation | 3 / acc 5 | 2 / acc 5 | 3 / acc 5 |
+| entity swap | **2 / acc 2** | 3 / acc 3 | *(parse fail)* |
+| fabricated finding | **1 / acc 1** | 2 / acc 2 | 2 / acc 2 |
+| wrong article | 1 / acc 1 | 1 / acc 1 | 1 / acc 1 |
+| **detected** | **4 / 4** | **4 / 4** | 3 / 3 |
+| mean overall | **1.75** | 2.00 | 2.00 |
+| **mean latency** | **2.8 s** | **40.1 s** | 3.2 s |
+
+DeepSeek is both the strictest and the fastest, which is why it is primary.
+
+**GLM is correct but 14× slower.** It detected all four, but at 40 s/call the
+full 5,880-call design would take 65 hours against DeepSeek's 4.8. GLM is
+therefore worth running at **1 rep on the clean and control arms only** (~470
+calls, ~5 h) as a cross-family check, not as the main instrument.
+
+## Two upstream quirks found and handled
+
+Both surfaced only by running against the real gateway, and both were
+misdiagnosed at first as transient failures.
+
+**1. GLM rejects `chat_template_kwargs`.** The harness sends
+`chat_template_kwargs={"enable_thinking": False}` to stop reasoning models
+burning their whole token budget on hidden thinking. vLLM honours it and most
+hosted APIs ignore unknown keys — but the Alibaba relay rejects the *whole
+request*, and the gateway reports that as its own **502**. Isolated by posting
+the same prompt with each key removed in turn:
+
+| payload | result |
+| --- | --- |
+| bare | OK |
+| `+temperature` | OK |
+| **`+chat_template_kwargs`** | **502** |
+| both (what the harness sent) | 502 |
+
+So it was never transient. `call_model` now drops the offending key and retries
+once, which fixed GLM completely.
+
+**2. GLM is a reasoner that needs a much larger budget.** At
+`max_tokens=1200` it returned `finish_reason: length` with content `'{"'` — it
+had started the JSON and run out of room. At 4000 it completes normally.
+DeepSeek needs ~400. The harness now retries once at 4000 tokens when a reply
+is truncated mid-JSON, so no auditor needs hand-tuning.
+
+A general lesson worth keeping: **a 502 from the fleet gateway usually wraps a
+4xx from the paid upstream.** Always read `upstream_message` before assuming a
+retry will help. The harness now distinguishes the two — genuine 4xx is not
+retried, 5xx is retried three times with backoff.
+
+## The run
+
+```sh
+python3 analysis/09_ai_rate_summaries.py \
+    --base-url http://10.130.0.208:8000/v1 \
+    --model class:code.paid.deepseek \
+    --items all --reps 5 --variant all --max-tokens 4000
+```
+
+- **392 items** — 198 clean production summaries, 30 seeded negative controls,
+  164 paired weak/strong versions (82 articles × 2)
+- **5 repetitions** — measures whether the model agrees with *itself*. A model
+  that does not is not an instrument, and its self-agreement is the ceiling on
+  how well it could agree with humans.
+- **3 prompt variants** — `v1_direct`, `v2_reviewer_persona`, `v3_check_first`.
+  If a coefficient moves with wording, the finding is about the prompt.
+- **5,880 calls**, ~2.9 s each, **~4.8 h** serial. Measured, not estimated.
+- temperature 0.0, output to `data/raw/ai_ratings/<model>__<variant>.jsonl`
+
+The harness appends one JSON object per call and skips `(item_id, rep)` pairs
+already recorded, so the run resumes after any interruption rather than
+restarting. Failures are written with an `error` field and are retried simply
+by rerunning the same command.
+
+## After it finishes
+
+1. `glm-5.3` at 1 rep on `--items clean,controls` as the cross-family check.
+2. `qwen3.8-flash` and `qwen4-max` at 1 rep — the self-preference control, since
+   Qwen generated three of the four arms.
+3. `claude-fable-5-1` at 1 rep on the clean arm — a closed frontier reference
+   point, ~$7, explicitly *not* the instrument the claim depends on.
+4. `analysis/10_analyse_ai_ratings.py` (not yet written): agreement against the
+   human verdicts, the four trivial baselines, self-consistency, control
+   sensitivity, and the paired discriminant test.
+
+## What this run can and cannot settle
+
+It can establish whether an open-weights auditor reproduces human
+acceptability verdicts at human-level agreement, whether it detects seeded
+corruptions, and whether it separates a weak-model summary from a
+frontier-revised one.
+
+It cannot say anything about machine-versus-human *writing* — every arm is
+machine-written — and it cannot rescue the per-article score or the
+Good-versus-Excellent distinction, both of which are unreliable among humans
+to begin with.

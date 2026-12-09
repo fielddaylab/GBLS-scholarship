@@ -144,6 +144,20 @@ SOURCE_HEAD = 18000
 SOURCE_TAIL = 6000
 
 
+class _RequestRejected(Exception):
+    """An HTTP error carrying the upstream body, for retry decisions.
+
+    The fleet gateway wraps a paid upstream's 400 in its own 502, so the
+    status code alone does not say whether a retry is worthwhile -- the
+    upstream message does.
+    """
+
+    def __init__(self, code, detail):
+        super().__init__(f"HTTP {code}")
+        self.code = code
+        self.detail = detail
+
+
 def clip_source(text):
     text = (text or "").strip()
     if len(text) <= SOURCE_HEAD + SOURCE_TAIL:
@@ -280,19 +294,53 @@ def call_model(
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.load(response)
 
+    def post_with_retry(body, attempts=3):
+        """Retry transient upstream failures.
+
+        The fleet gateway returns 502 when a paid upstream hiccups, and some
+        backends (GLM via the Alibaba relay) do this intermittently on an
+        otherwise valid request.  Retrying with backoff turns a spurious run
+        failure into a short pause; a genuine 400 is re-raised immediately by
+        the caller's handler instead.
+        """
+        last = None
+        for attempt in range(attempts):
+            try:
+                return post(body)
+            except urllib.error.HTTPError as exc:
+                detail = exc.read().decode(errors="replace")
+                # 4xx is a real problem with the request; do not retry it here
+                if exc.code < 500:
+                    raise _RequestRejected(exc.code, detail) from exc
+                last = _RequestRejected(exc.code, detail)
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                last = RuntimeError(f"{type(exc).__name__}: {exc}")
+            if attempt < attempts - 1:
+                time.sleep(2 * (attempt + 1))
+        raise last if last else RuntimeError("request failed with no error")
+
     try:
-        result = post(payload)
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode(errors="replace")
-        # Some frontier models reject sampling parameters outright
-        # ("`temperature` is deprecated for this model").  Retry once without
-        # them rather than failing the whole run.
-        if "temperature" in detail and "temperature" in payload:
-            payload.pop("temperature", None)
-            payload.pop("chat_template_kwargs", None)
-            result = post(payload)
-        else:
-            raise RuntimeError(f"HTTP {exc.code}: {detail[:300]}") from exc
+        result = post_with_retry(payload)
+    except _RequestRejected as exc:
+        # Two known upstream rejections, both recoverable by dropping a key:
+        #   * "`temperature` is deprecated for this model" (Anthropic Fable)
+        #   * chat_template_kwargs unsupported (GLM via the Alibaba relay,
+        #     which rejects the whole request rather than ignoring the key)
+        # Retry once with the offending extras removed rather than failing the
+        # run.  Note the gateway reports both as its own 502, so the upstream
+        # message is the only way to tell them apart.
+        retry = dict(payload)
+        dropped = []
+        if "temperature" in exc.detail and "temperature" in retry:
+            retry.pop("temperature")
+            dropped.append("temperature")
+        if "chat_template_kwargs" in retry:
+            retry.pop("chat_template_kwargs")
+            dropped.append("chat_template_kwargs")
+        if not dropped:
+            raise RuntimeError(f"HTTP {exc.code}: {exc.detail[:300]}") from exc
+        payload = retry
+        result = post_with_retry(payload)
 
     choice = result["choices"][0]
     message = choice.get("message") or {}
@@ -302,6 +350,26 @@ def call_model(
     for field in ("content", "reasoning_content", "reasoning"):
         text = message.get(field)
         if text:
+            # A reasoning model can stop mid-JSON when the budget runs out.
+            # Retry once with a much larger budget before calling it a failure:
+            # GLM-5.3 needs ~4000 tokens where DeepSeek needs ~400.
+            if (
+                choice.get("finish_reason") == "length"
+                and not parse_scores(text)
+                and max_tokens < 4000
+            ):
+                payload["max_tokens"] = 4000
+                return call_model(
+                    base_url,
+                    model,
+                    prompt,
+                    api_key=api_key,
+                    temperature=temperature,
+                    timeout=timeout,
+                    max_tokens=4000,
+                    disable_thinking=disable_thinking,
+                    app_header=app_header,
+                )
             return text
     if choice.get("finish_reason") == "length":
         raise RuntimeError(
