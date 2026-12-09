@@ -107,7 +107,7 @@ ratings (about 2 h each from 7 raters) to say anything about.
 class:text.summarize    # routes to the local lane; override to Qwen3-14B-AWQ
 
 # before generating, always
-python3 analysis/15_check_source_texts.py      # 13 of 336 published summaries
+python3 analysis/15_check_source_texts.py      # 11 of 336 published summaries
                                                # were invented from unreadable
                                                # PDF bytes; free to prevent
 

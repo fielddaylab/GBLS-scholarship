@@ -17,7 +17,7 @@ and disagree with humans about severity.
 
 **INTAKE POLICY (new, effective 2026-12-09):**
 [`INTAKE_POLICY.md`](INTAKE_POLICY.md) — no document is summarised until its
-extracted text passes `analysis/15_check_source_texts.py`. 13 of 336 published
+extracted text passes `analysis/15_check_source_texts.py`. 11 of 336 published
 summaries were invented from unreadable PDF bytes, and the summary-level AI
 audit missed 10 of them.
 

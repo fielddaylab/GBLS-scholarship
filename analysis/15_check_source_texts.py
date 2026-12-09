@@ -48,6 +48,10 @@ QUARANTINE = os.path.join(REPO, "0_human_sources", "source_texts_rejected")
 MIN_CHARS = 500
 MAX_NONTEXT_RATIO = 0.08
 MIN_SPACE_RATIO = 0.08
+# Real prose is mostly word-like tokens even when oddly separated; encoded
+# garbage is not. Used together with the separator ratio so that tab- or
+# nbsp-delimited extractions are not mistaken for binary.
+MIN_WORD_DENSITY = 0.45
 PDF_OBJECT_MARKERS = re.compile(r"/(Type|Pages|Catalog|Font|XObject|Linearized)\b")
 ZOTERO_KEY = re.compile(r"\(([A-Z0-9]{8})\)")
 
@@ -79,9 +83,23 @@ def check(text):
         if ratio > MAX_NONTEXT_RATIO:
             reasons.append(f"{ratio:.0%} non-text characters")
 
-        spaces = sample.count(" ") / len(sample)
-        if spaces < MIN_SPACE_RATIO and len(sample) > 2000:
-            reasons.append(f"only {spaces:.1%} spaces -- encoded, not prose")
+        # Normalise tabs and non-breaking spaces before measuring word
+        # separation: some PDF extractors emit tab- or nbsp-separated text that
+        # is perfectly readable prose. Counting only " " flagged three such
+        # files as encoded when they were fine.
+        normalised = sample.replace("\t", " ").replace("\xa0", " ")
+        separators = normalised.count(" ") / len(normalised)
+        words = [w for w in normalised.split() if w.isalpha() and len(w) > 2]
+        word_density = len(words) / max(len(normalised.split()), 1)
+        if (
+            separators < MIN_SPACE_RATIO
+            and len(sample) > 2000
+            and word_density < MIN_WORD_DENSITY
+        ):
+            reasons.append(
+                f"only {separators:.1%} separators and {word_density:.0%} "
+                "word-like tokens -- encoded, not prose"
+            )
 
     return reasons
 

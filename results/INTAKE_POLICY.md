@@ -22,11 +22,11 @@ The integrity screen on the newly published articles found summaries built on
 a binary stream, and it produced fluent, detailed summaries asserting specific
 market figures and enrollment numbers that exist nowhere in the input.
 
-Sweeping the whole corpus found **13 of 336 published articles (3.9%)** in that
-state, plus 3 of 336 extracted `.txt` files that are encoded rather than prose.
+Sweeping the whole corpus found **11 of 336 published articles (3.3%)** in that
+state — 10 of them raw PDF binaries, 1 with 12% non-text characters.
 
-**The decisive fact: the AI summary audit missed 10 of the 13.** It scored nine
-of them **5.0** and a tenth 4.0. That is not a failure of the auditor — it is
+**The decisive fact: the AI summary audit missed most of them.** It scored nine
+at **5.0** and a tenth at 4.0. That is not a failure of the auditor — it is
 structural. The *summary* reads well, and a summary-level judge grades the
 summary. Invention from no input produces clean prose.
 
@@ -78,13 +78,21 @@ substitute for the gate, as the 10 missed cases demonstrate.
 
 ## Outstanding remediation
 
-The 13 affected articles are already published. None has a human rating, so no
+The 11 affected articles are already published. None has a human rating, so no
 existing finding is affected, but they should be re-extracted or withdrawn
 before anyone rates them:
 
 ```
-6AY5Q2NZ  6PDP6XKA  A3MMB7BI  CQK5X98J  EWFRJ3U8  M4BHEU53  NV656ZFJ
-NXAMPNBZ  PQUI4EBZ  Q5AX7AWD  XNUZD28J  ZIM2KBT6  ZTU5FAVS
+6AY5Q2NZ  6PDP6XKA  A3MMB7BI  CQK5X98J  EWFRJ3U8  M4BHEU53
+Q5AX7AWD  XNUZD28J  ZIM2KBT6  ZTU5FAVS      (raw PDF binaries)
+NV656ZFJ                                      (12% non-text characters)
 ```
+
+**Correction 2026-12-09:** an earlier run reported 13. The space-ratio check
+counted only `" "`, so three files whose extractor emitted tab- or
+nbsp-separated prose (`NXAMPNBZ`, `PQUI4EBZ`, and partly `NV656ZFJ`) were
+flagged as encoded when they are readable. The check now normalises tabs and
+non-breaking spaces and additionally requires low word-like-token density
+before failing a file.
 
 Full detail with per-article reasons in `results/source_text_gate.csv`.

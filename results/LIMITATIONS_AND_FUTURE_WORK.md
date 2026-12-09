@@ -189,6 +189,7 @@ a way the cross-sectional acceptance rate cannot.
 - **LLM auditors reliably detect source-checkable defects** — 100% of seeded
   corruptions, 252 unsupported claims removed from the round-3 summaries — and
   are therefore usable as an integrity screen, not a quality gate.
-- **An input gate is necessary and cheap**: 13 of 336 published summaries were
-  generated from unreadable source text, and the summary-level audit missed 10
-  of the 13 because invention from no input produces clean prose.
+- **An input gate is necessary and cheap**: 11 of 336 published summaries were
+  generated from unreadable source text (10 raw PDF binaries), and the
+  summary-level audit missed most of them because invention from no input
+  produces clean prose.

@@ -112,7 +112,7 @@ source_text,FE73J8WI,0_human_sources/source_texts/gamesplay2023(FE73J8WI).txt,18
 source_text,5H5X7HLS,0_human_sources/source_texts/gamingandgamificationinacademi2015(5H5X7HLS).txt,53415,1,
 source_text,3I7IB983,0_human_sources/source_texts/gao2024(3I7IB983).txt,148068,1,
 source_text,B4MZ6RWR,0_human_sources/source_texts/garry(B4MZ6RWR).txt,13942,1,
-source_text,NV656ZFJ,0_human_sources/source_texts/gibson2009(NV656ZFJ).txt,106240,0,"12% non-text characters; only 3.6% spaces -- encoded, not prose"
+source_text,NV656ZFJ,0_human_sources/source_texts/gibson2009(NV656ZFJ).txt,106240,0,12% non-text characters
 source_text,2UNMWUYY,0_human_sources/source_texts/gick2008(2UNMWUYY).txt,46058,1,
 source_text,EWFRJ3U8,0_human_sources/source_texts/giles2015(EWFRJ3U8).txt,35285,1,
 source_text,G4QURU9H,0_human_sources/source_texts/giles2019(G4QURU9H).txt,30668,1,
@@ -228,7 +228,7 @@ source_text,A7GUZTZH,0_human_sources/source_texts/nelson2023(A7GUZTZH).txt,9970,
 source_text,EXWIYDKK,0_human_sources/source_texts/nelson2025(EXWIYDKK).txt,62912,1,
 source_text,6AY5Q2NZ,0_human_sources/source_texts/newzoo2025(6AY5Q2NZ).txt,71503,1,
 source_text,JQCMD6SS,0_human_sources/source_texts/nguyen2019(JQCMD6SS).txt,115504,1,
-source_text,NXAMPNBZ,0_human_sources/source_texts/nguyen2021(NXAMPNBZ).txt,83699,0,"only 1.0% spaces -- encoded, not prose"
+source_text,NXAMPNBZ,0_human_sources/source_texts/nguyen2021(NXAMPNBZ).txt,83699,1,
 source_text,TRYWDQ2Z,0_human_sources/source_texts/nicholson2013(TRYWDQ2Z).txt,67673,1,
 source_text,A95N9V7K,0_human_sources/source_texts/ninaus2023(A95N9V7K).txt,80778,1,
 source_text,AM8XXKKV,0_human_sources/source_texts/noorda2021(AM8XXKKV).txt,29942,1,
@@ -330,7 +330,7 @@ source_text,8NGWAVHF,0_human_sources/source_texts/wouters2013(8NGWAVHF).txt,1027
 source_text,HIPF995D,0_human_sources/source_texts/wu2012(HIPF995D).txt,67289,1,
 source_text,EU8B37X2,0_human_sources/source_texts/wyatt2024(EU8B37X2).txt,65427,1,
 source_text,CB4XQXNR,0_human_sources/source_texts/yap2020(CB4XQXNR).txt,44169,1,
-source_text,PQUI4EBZ,0_human_sources/source_texts/young2018(PQUI4EBZ).txt,82767,0,"only 0.7% spaces -- encoded, not prose"
+source_text,PQUI4EBZ,0_human_sources/source_texts/young2018(PQUI4EBZ).txt,82767,1,
 source_text,ZIM2KBT6,0_human_sources/source_texts/zambrano2026(ZIM2KBT6).txt,133861,1,
 source_text,D6N5Q9E4,0_human_sources/source_texts/zheng2024(D6N5Q9E4).txt,102795,1,
 source_text,KHNCR2EU,0_human_sources/source_texts/zhou2023(KHNCR2EU).txt,44264,1,
@@ -385,11 +385,11 @@ published,5Z6P5ADC,site/public/data/articles/5Z6P5ADC.json,2678,1,
 published,67C8TZZX,site/public/data/articles/67C8TZZX.json,51293,1,
 published,69BM44UM,site/public/data/articles/69BM44UM.json,420294,1,
 published,6AN6EE2H,site/public/data/articles/6AN6EE2H.json,23670,1,
-published,6AY5Q2NZ,site/public/data/articles/6AY5Q2NZ.json,2349149,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (12 object markers); 52% non-text characters; only 1.7% spaces -- encoded, not prose"
+published,6AY5Q2NZ,site/public/data/articles/6AY5Q2NZ.json,2349149,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (12 object markers); 52% non-text characters; only 1.9% separators and 2% word-like tokens -- encoded, not prose"
 published,6EJVPA4N,site/public/data/articles/6EJVPA4N.json,16979,1,
 published,6ETYG8AH,site/public/data/articles/6ETYG8AH.json,45213,1,
 published,6G4UFF6N,site/public/data/articles/6G4UFF6N.json,64977,1,
-published,6PDP6XKA,site/public/data/articles/6PDP6XKA.json,637776,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (9 object markers); 40% non-text characters; only 2.7% spaces -- encoded, not prose"
+published,6PDP6XKA,site/public/data/articles/6PDP6XKA.json,637776,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (9 object markers); 40% non-text characters; only 3.0% separators and 7% word-like tokens -- encoded, not prose"
 published,6RCXMM85,site/public/data/articles/6RCXMM85.json,1693,1,
 published,73R85CQR,site/public/data/articles/73R85CQR.json,28359,1,
 published,74IQKC3C,site/public/data/articles/74IQKC3C.json,23587,1,
@@ -418,7 +418,7 @@ published,9UCTXT7P,site/public/data/articles/9UCTXT7P.json,69163,1,
 published,9VKUZV88,site/public/data/articles/9VKUZV88.json,73381,1,
 published,9X6JSCYG,site/public/data/articles/9X6JSCYG.json,57761,1,
 published,A28988GV,site/public/data/articles/A28988GV.json,57171,1,
-published,A3MMB7BI,site/public/data/articles/A3MMB7BI.json,72689,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (10 object markers); 33% non-text characters; only 5.6% spaces -- encoded, not prose"
+published,A3MMB7BI,site/public/data/articles/A3MMB7BI.json,72689,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (10 object markers); 33% non-text characters; only 5.9% separators and 2% word-like tokens -- encoded, not prose"
 published,A4T69V37,site/public/data/articles/A4T69V37.json,68455,1,
 published,A7GUZTZH,site/public/data/articles/A7GUZTZH.json,9970,1,
 published,A95N9V7K,site/public/data/articles/A95N9V7K.json,80778,1,
@@ -549,9 +549,9 @@ published,NKFASIAW,site/public/data/articles/NKFASIAW.json,12118,1,
 published,NM2D9FVK,site/public/data/articles/NM2D9FVK.json,18583,1,
 published,NS345IZN,site/public/data/articles/NS345IZN.json,34784,1,
 published,NT3EMT7Q,site/public/data/articles/NT3EMT7Q.json,29923,1,
-published,NV656ZFJ,site/public/data/articles/NV656ZFJ.json,106240,0,"12% non-text characters; only 3.6% spaces -- encoded, not prose"
+published,NV656ZFJ,site/public/data/articles/NV656ZFJ.json,106240,0,12% non-text characters
 published,NWIEBHQE,site/public/data/articles/NWIEBHQE.json,64738,1,
-published,NXAMPNBZ,site/public/data/articles/NXAMPNBZ.json,83699,0,"only 1.0% spaces -- encoded, not prose"
+published,NXAMPNBZ,site/public/data/articles/NXAMPNBZ.json,83699,1,
 published,NZ5ZLFV2,site/public/data/articles/NZ5ZLFV2.json,27482,1,
 published,P8EW3DI4,site/public/data/articles/P8EW3DI4.json,15091,1,
 published,P93KWXJR,site/public/data/articles/P93KWXJR.json,59176,1,
@@ -563,12 +563,12 @@ published,PNVXZLYB,site/public/data/articles/PNVXZLYB.json,44527,1,
 published,PP33B5N9,site/public/data/articles/PP33B5N9.json,70522,1,
 published,PPQP65Q2,site/public/data/articles/PPQP65Q2.json,82967,1,
 published,PQJ96YIY,site/public/data/articles/PQJ96YIY.json,15963,1,
-published,PQUI4EBZ,site/public/data/articles/PQUI4EBZ.json,82767,0,"only 0.7% spaces -- encoded, not prose"
+published,PQUI4EBZ,site/public/data/articles/PQUI4EBZ.json,82767,1,
 published,PX3RT98L,site/public/data/articles/PX3RT98L.json,48554,1,
 published,PYRWUV4V,site/public/data/articles/PYRWUV4V.json,15833,1,
 published,Q3CLR63Q,site/public/data/articles/Q3CLR63Q.json,17520,1,
 published,Q44D8QIG,site/public/data/articles/Q44D8QIG.json,71357,1,
-published,Q5AX7AWD,site/public/data/articles/Q5AX7AWD.json,31254865,0,"raw PDF: extraction failed, text begins %PDF; 41% non-text characters; only 2.6% spaces -- encoded, not prose"
+published,Q5AX7AWD,site/public/data/articles/Q5AX7AWD.json,31254865,0,"raw PDF: extraction failed, text begins %PDF; 41% non-text characters; only 3.0% separators and 4% word-like tokens -- encoded, not prose"
 published,Q5BJVXJY,site/public/data/articles/Q5BJVXJY.json,44355,1,
 published,Q6FMLEH4,site/public/data/articles/Q6FMLEH4.json,59666,1,
 published,Q9CUHJCI,site/public/data/articles/Q9CUHJCI.json,45463,1,
@@ -668,6 +668,6 @@ published,ZJ82E652,site/public/data/articles/ZJ82E652.json,71446,1,
 published,ZR2YUQ6G,site/public/data/articles/ZR2YUQ6G.json,494644,1,
 published,ZR7WBBYF,site/public/data/articles/ZR7WBBYF.json,18734,1,
 published,ZRJCFVSK,site/public/data/articles/ZRJCFVSK.json,72904,1,
-published,ZTU5FAVS,site/public/data/articles/ZTU5FAVS.json,182203,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (9 object markers); 48% non-text characters; only 1.7% spaces -- encoded, not prose"
+published,ZTU5FAVS,site/public/data/articles/ZTU5FAVS.json,182203,0,"raw PDF: extraction failed, text begins %PDF; PDF container leaked through (9 object markers); 48% non-text characters; only 2.0% separators and 5% word-like tokens -- encoded, not prose"
 published,ZWIYQSYV,site/public/data/articles/ZWIYQSYV.json,23509,1,
 published,ZYRV8L4E,site/public/data/articles/ZYRV8L4E.json,51482,1,
