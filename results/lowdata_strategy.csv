@@ -1,0 +1,8 @@
+strategy,quantity,value,note
+ai_human_sample_asymmetry,n_ai_human_comparisons,154,vs 33 human-human articles; no new human cost
+substitution_benchmark,human_substitute_accuracy,0.8108,60/74 held-out human verdicts; the bar for the AI
+negative_controls,controls_recommended,30,15-20 suffices for detection; 28 gives +-0.15 on sensitivity
+phase3_blinded_quality,detectable_gap_cohens_d,0.8,20 per arm; ~0.6 points on the 5-point scale
+bayesian_reporting,P_acceptability_above_75pct,1.0,"Beta(1,1) prior on the primary set"
+bayesian_reporting,P_acceptability_above_80pct,0.998,"Beta(1,1) prior on the primary set"
+bayesian_reporting,P_acceptability_above_85pct,0.9057,"Beta(1,1) prior on the primary set"

@@ -195,6 +195,13 @@ discipline: per-facet, per-model, with the failures named.
 
 ## Phase 3 — human-written summaries as the comparison condition
 
+> **Constraint added after this section was written:** no further human
+> recruitment is available, so the 40-summary / 5-author design below is not
+> reachable. See [`LOW_DATA_STRATEGY.md`](LOW_DATA_STRATEGY.md) §4 for the
+> version that works with the existing 20 summaries — the short answer is to
+> replace the forced-choice detection task with blinded quality rating on the
+> already-validated Phase 1 rubric.
+
 **Claim, as initially framed.** Neither humans nor machines can distinguish
 summaries written by `qwen3.7b` — an old, small model — from summaries written
 by a researcher.

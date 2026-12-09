@@ -43,6 +43,7 @@ results/       coefficients and the written report
 | `03_comment_themes.py` | Theme-score association, fabrication vs omission, genre effect, and what the exclusions removed. |
 | `04_sampling_and_coverage.py` | Assignment mechanism vs a random-draw model, rating-count ladder, and whether the double-rated subset is representative. |
 | `05_power_and_design.py` | Forward-looking: what the trivial baselines score, how much more human review is worth collecting, and the sample sizes Phases 2 and 3 require. Reproduces every figure in `results/METHOD.md`. |
+| `06_lowdata_strategies.py` | What is claimable when no more human data is available: the AI-human sample asymmetry, the leave-one-out substitution benchmark, negative-control power, the Phase 3 pivot, and Bayesian posteriors. Reproduces `results/LOW_DATA_STRATEGY.md`. |
 
 ## Exclusion rules
 
