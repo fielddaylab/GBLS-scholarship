@@ -1,0 +1,3 @@
+article_id,genre,verdict,n_removed_claims,n_downgraded,forbidden_sections,words_before,words_after,note
+XYIU6QUY,theoretical_or_conceptual,clean,0,0,,786,786,"The summary is drawn almost verbatim from the source's abstract and opening sections, uses genre-appropriate verbs ('argues', 'suggests', 'notes'), cites Halverson and Squires exactly as the source does, and contains no unsupported claims or forbidden analytic sections."
+GYFCTAQW,literature_review,repaired,0,1,,782,779,The summary is a near-verbatim reproduction of the source abstract and body with no invented content; the only issue was the over-strong 'revealed' for a literature-review/opinion piece that asserts rather than empirically establishes its claims.
