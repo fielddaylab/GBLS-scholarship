@@ -7,51 +7,50 @@ Year: n.d.
 Zotero_Item_Key: B4MZ6RWR
 Better_BibTeX_Citation_Key: 
 Attachment_Key: JH9XAWL6
+Source_Genre: toolkit_or_guidance
 
 # Structured Extraction
 
 ## Purpose
-The resource aims to help teachers and librarians understand what TTRPGs are, how they function as a form of teaching and learning, how running TTRPGs can support delivery of key areas of Curriculum for Excellence (CfE), and how to get started running a game.
-Evidence: "This resource has been designed to: help teachers and librarians understand what TTRPGs are and how they work as a form of teaching and learning; show how running TTRPGs can support the delivery of key areas of Curriculum for Excellence; offer advice on how to get started and run a game."
+The purpose of this resource is to help teachers and librarians understand what tabletop roleplaying games (TTRPGs) are and how they can be used as a form of teaching and learning. It also aims to show how running TTRPGs can support the delivery of key areas of Curriculum for Excellence and to offer advice on how to get started and run a game.
+Evidence: "This resource has been designed to: • help teachers and librarians understand what TTRPGs are and how they work as a form of teaching and learning • show how running TTRPGs can support the delivery of key areas of Curriculum for Excellence • offer advice on how to get started and run a game"
 Confidence: high
 
-## Method
-Practical guide and resource development. The content was developed in consultation with teachers, librarians, and writers who have created or used TTRPGs with children, including a focus group of named practitioners. No empirical study or data collection is reported.
-Evidence: "This resource has been developed in consultation with teachers, librarians and writers who have created or used TTRPGs with the children they work with. Many thanks are due to the members of our focus group…"
-Confidence: high
-
-## Population and Data
-Not applicable. The resource is a practitioner guide; no empirical study, sample, or data set is presented. The intended readers are teachers and librarians working with learners at CfE Second to Fourth Level in Scotland; the only "corpus" is the curated list of eleven recommended games.
-Evidence: "Suitable for CFE Second to Fourth Level" (cover page); "These games have been chosen as they are short, and easy to set up and run, as well as appropriate for learners."
-Confidence: high
-
-## Findings
-The resource asserts that TTRPGs promote social interaction, collaborative working, listening, creative literacy, and problem-solving. It maps TTRPG activities to specific Curriculum for Excellence Experiences and Outcomes across Literacy and English, Mathematics, Health and Wellbeing, and Expressive Arts: communication and speech skills through communal storytelling; writing and note-taking through character creation and event tracking; numeracy and probability through dice rolling; empathy and escapism under health and wellbeing; and character embodiment under expressive arts. These are presented as assertions and pedagogical recommendations rather than measured outcomes.
-Evidence: "TTRPGs are a brilliant and fun way to engage pupils with many aspects of Curriculum for Excellence across subjects." Multiple CfE outcome codes are cited (e.g., LIT 2-02a, MNU 2-03a, HWB 2-01a, EXA 2-12a) but no empirical evidence or research data is provided to support the mappings.
+## Contents
+The contents of this resource include sections on what TTRPGs are, how they align with Curriculum for Excellence, further learning opportunities, examples of games, further resources, and a glossary. It also provides information on the equipment needed to play, the number of players, the time required, and tips for game masters.
+Evidence: "Contents • About this resource • What are TTRPGs? • TTRPGs and Curriculum for Excellence • Further learning opportunities • Examples of games • Further resources • Glossary"
 Confidence: high
 
 ## Implications
-The resource recommends that teachers and librarians use TTRPGs as a flexible learning tool, starting from desired learning outcomes and working backward to game selection. It suggests cross-curricular applications (history role-play, modern language vocabulary puzzles, creative writing through character sheets), community engagement (joint games with other schools, primary-to-secondary transition projects, parent "stay and play" sessions, library book displays linked to game genres), and bringing in games writers through Scottish Book Trust's Live Literature database.
-Evidence: "our advice is to start from what you want the game to teach and use them as a form of learning – just as you would with a class text"; "Work with your local library to create a display of books that link into your game."
-Confidence: high
+The implications of using TTRPGs in classrooms and libraries include promoting social interaction, creative literacy, problem-solving, and engagement with various aspects of Curriculum for Excellence. They also offer opportunities for connecting with the local community and exploring further learning through games and literature.
+Evidence: "TTRPGs are a brilliant and fun way to engage pupils with many aspects of Curriculum for Excellence across subjects. Because TTRPGs cover so many different types of games and learning experiences, our advice is to start from what you want the game to teach and use them as a form of learning – just as you would with a class text."
+Confidence: medium
 
 # Summary
 
-Scottish Book Trust produced this practical guide to help teachers and librarians understand and run tabletop roleplaying games (TTRPGs) as a teaching and learning tool aligned with Curriculum for Excellence (CfE), Scotland's curriculum framework. The resource is addressed to practitioners working with learners at CfE Second to Fourth Level — broadly upper-primary through lower-secondary pupils — and states three aims: explaining what TTRPGs are and how they work as a form of teaching and learning, showing how running TTRPGs supports delivery of key areas of CfE, and offering advice on how to get started and run a game.
+This guide, created by the Scottish Book Trust, explores the benefits of using tabletop roleplaying games (TTRPGs) in classrooms and libraries. It is designed to help teachers and librarians understand what TTRPGs are and how they can be used as a form of teaching and learning. The guide also shows how running TTRPGs can support the delivery of key areas of Curriculum for Excellence and offers advice on how to get started and run a game.
 
-The guide opens by defining TTRPGs as games in which players take on the role of a character they have created and navigate a fictional world, working together through "communal storytelling" to agree what to investigate or which problems to solve. On that basis it claims the format promotes social interaction, working together and listening, creative literacy, and problem-solving. It notes that while Dungeons and Dragons is the most popular TTRPG, many other systems exist across historical, science-fiction, and modern-day settings. Practical requirements are described plainly: paper and pens or pencils, a set of dice or a dice-rolling app, and a space where a group can talk, ideally with a table. A short worked example shows a Game Master narrating a spaceship scene and a player describing their character's action, and the guide stresses that "the best way to learn what a TTRPG looks like is to play one." It also advises new Game Masters to use starter sets and online videos, to keep GM-only information secret from players, and points readers to an article on "Setting Up a D&D Group in School" by Frances Sinclair of Stromness Academy Library.
+TTRPGs are a type of game where players take on the role of a character they have created who must navigate a fictional world. Through communal storytelling, players work together to create a narrative, promoting social interaction, creative literacy, and problem-solving. The most popular TTRPG is Dungeons and Dragons (D&D), which uses a medieval-style fantasy world. However, there are many other TTRPGs that offer different types of characters, gameplay, and worlds to explore, including historical settings, sci-fi settings, or modern-day scenarios.
 
-The central section maps TTRPG activities to specific CfE Experiences and Outcomes in four curriculum areas, citing outcome codes for each. In Literacy and English, communal storytelling is linked to communication and speech skills; note-taking and record-keeping during play to writing skills; and character creation and character sheets to developing backstory, motivation, skills, and flaws. In Mathematics, dice rolling is presented as practice in addition, subtraction, and probability (for example, estimating the chance of rolling 15 or higher on a d20). Under Health and Wellbeing, the guide points to empathy — thinking about how one's own and others' characters would feel in a situation — and to escapism, framed explicitly as parallel to reading. Under Expressive Arts, embodying a character's manner, voice, and behaviour is linked to drama outcomes. The guide frames all of this flexibly, advising practitioners to "start from what you want the game to teach and use them as a form of learning – just as you would with a class text."
+To play a TTRPG, players need paper and pens or pencils, a set of dice or a dice-rolling app, and a space where they can talk as a group, ideally with a table. Gameplay typically involves a Game Master (GM) who describes the setting and helps set up the scenario the players will enter. Players then take turns to describe what their character is doing. Each game will have a goal, whether that's finding a specific item or solving a mystery or puzzle. Most games will require players to work together, each utilizing their specific skills to achieve the goal together.
 
-The resource was developed in consultation with teachers, librarians, and writers who have created or used TTRPGs with children, and it names the focus group members who shaped it. It includes a curated table of eleven example games selected for being short, easy to set up and run, and appropriate for learners, each with a brief description. These range from *Little But Fierce*, which adapts fifth-edition D&D for players as young as six, to *Inspirisles*, a cooperative game that teaches British and American sign language, short heist games such as *Honey Heist* and *Trash Bandits*, and *Omotenashi*, inspired by the Japanese concept of hospitality. A glossary defines campaign, character sheet, D&D, dice notation, DM/GM, NPC, and TTRPG for new players.
+The guide provides a list of games appropriate for use with children and in schools, including information on the equipment needed, the number of players, the time required, and tips for game masters. It also recommends an article on "Setting Up a D&D Group in School" by Frances Sinclair from Stromness Academy Library.
 
-Beyond curriculum mapping, the guide proposes broader uses: running games with other local schools or as a primary-to-secondary transition project; inviting parents or community members to a "stay and play"; working with the local library to create displays of books that link to a game's genre or subject; and applying for funding to bring a games writer from the Live Literature database to run a game or help pupils write their own. It also signposts further Scottish Book Trust resources, including gaming learning activities, a "Brilliant books for gamers" list, an article on gaming as a gateway to literacy, and two ready-made games created for Book Week Scotland.
+TTRPGs can be aligned with various aspects of Curriculum for Excellence. For example, they can be used to teach history by having players role-play as key historical figures, modern languages by basing a puzzle in the game around vocabulary in the language being learned, and literacy and English by using character creation or character sheets to develop skills in creative writing.
 
-The resource makes no claim to present research findings. Its assertions about the benefits of TTRPGs are pedagogical guidance grounded in practitioner consultation rather than measured outcomes, and no assessment of whether the mapped outcomes occur is reported. For games-based library services the document is useful chiefly as an example of national-charity guidance that positions librarians alongside teachers as TTRPG facilitators, supplies concrete selection criteria and a vetted beginner game list, and links play to adjacent library work — reading-adjacent framing of escapism, book displays tied to game genres, and partnership with writers and other institutions.
+TTRPGs also develop communication and speech skills, writing and note-taking skills, and character creation skills. They can be used to teach mathematics through dice rolling, which involves addition, subtraction, and probability. They also support health and wellbeing by promoting empathy and escapism. TTRPGs encourage expressive arts by having players embody characters and consider their manner, voice, behavior, motivations, skills, and weaknesses.
+
+Further learning opportunities include running games with other local schools, inviting parents or community members to participate, working with local libraries to create displays of books that link into the game, and applying for funding to bring in a games writer to help pupils write their own game or run a game for them.
+
+Examples of games include "Dungeons on a Dime," "Scurry!," "Inspirisles," "Omotenashi," "Little But Fierce," "Numbskulls," "Monster of the Week," "Honey Heist," "Trash Bandits," and "16 Mice Make Soup." These games are short, easy to set up and run, and appropriate for learners.
+
+Further resources include gaming learning activities, book recommendations for gamers, information on supporting reading and writing through games, and games created for Book Week Scotland celebrations. For older pupils, there is an article on writing games by Gavin Inglis, which suggests activities and ideas for learning about how to write both the narrative and codes for video games.
+
+A glossary is included to explain key terms related to TTRPGs, such as "Campaign," "Character sheet," "D&D or Dungeons and Dragons," "D6, D10, D12, D20," "DM or GM," "NPC," and "TTRPG."
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.2
 
 ## Source_Type

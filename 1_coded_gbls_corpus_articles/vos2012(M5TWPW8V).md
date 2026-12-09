@@ -7,56 +7,38 @@ Year: 2012
 Zotero_Item_Key: M5TWPW8V
 Better_BibTeX_Citation_Key: 
 Attachment_Key: KFAV9RVM
+Source_Genre: toolkit_or_guidance
 
 # Structured Extraction
 
 ## Purpose
-The article aims to introduce librarians to tabletop role-playing games (specifically Dungeons & Dragons) as an inexpensive library programming option, and to provide a practical guide for setting up and running a D&D campaign in a library setting. The author seeks to "spread the word about the easy, fun, and inexpensive programming potential tabletop gaming has to offer."
-
+The purpose of this document is to provide guidance on incorporating tabletop role-playing games, specifically *Dungeons & Dragons* (D&D), into library programming. It aims to help librarians set up and run D&D campaigns and highlights the benefits of such activities for patrons.
 Evidence: "In an effort to spread the word about the easy, fun, and inexpensive programming potential tabletop gaming has to offer, here's a basic overview of how to set up a D&D campaign at your own library."
 Confidence: high
 
-## Method
-None. This is a practitioner-oriented how-to article based on the author's personal experience running a D&D program at Perris Library, CA. It provides recommendations and practical tips rather than reporting systematic research.
-
-Evidence: The article is structured as a practical guide with sections on materials needed ("At the very least, you'll need...", "A more robust setup", "Additional resources"), "Strategies and tips," "Other tabletop gaming options," and "Links." The author writes from first-person experience: "For over a year, D&D has been incorporated into Perris Library's programming. I serve as DM..."
-Confidence: high
-
-## Population and Data
-Not applicable. The article references the author's own open-to-the-public program at Perris Library, CA, where D&D was offered for over a year with some participants returning weekly. No systematic data collection, attendance counts, or participant characteristics are reported.
-
-Evidence: "For over a year, D&D has been incorporated into Perris Library's programming. I serve as DM, using adventures found online... and inviting the public to attend. While the program started slowly, some participants returned week after week for months. Eventually, word of mouth caused the program to grow to the point where we expanded to two weekly sessions, and several players started their own games."
-Confidence: high
-
-## Findings
-The author reports that the D&D program at Perris Library grew from slow initial attendance to two weekly sessions through word of mouth, and that several patrons went on to start their own games. The article asserts (without formal assessment) that D&D encourages socialization, camaraderie, literacy, inventiveness, and storytelling. It also reports practical operating parameters drawn from experience: party size of 4–6 players, roughly three-hour sessions, episodic rather than continuous adventures, and pre-made blank characters to speed entry. The author explicitly notes that "success won't be measured by large attendance figures — large parties actually become more of a problem than a boon."
-
-Evidence: "D&D encourages socialization, the development of camaraderie among players, literacy, inventiveness, and storytelling." / "Eventually, word of mouth caused the program to grow to the point where we expanded to two weekly sessions, and several players started their own games—an encouraging indicator of the program's popularity." / "Success won't be measured by large attendance figures."
+## Contents
+The document outlines the basics of D&D gameplay, provides a list of necessary materials and resources, and offers practical strategies and tips for librarians looking to implement D&D programs. It also mentions alternative tabletop games and includes links to additional resources.
+Evidence: "At the very least, you'll need... The Dungeons & Dragons Starter Set... If you plan to have more than a few sessions... you'll want to invest in the full rule books."
 Confidence: high
 
 ## Implications
-The article implies that tabletop gaming is an accessible, low-cost library program that can attract regular attendees and empower patrons to continue gaming independently. It recommends that libraries add the rulebooks to their circulating collections and keep a reference set on hand so patrons can run their own games at the library, that the DM role can be delegated to another staff member or library page, and that growing groups be split into additional programs rather than allowed to become unwieldy.
-
-Evidence: "Finally, add the books to the circulating collection and keep a reference set on hand for patrons to run their own games at the library." / "If you aren't comfortable acting as the DM yourself, ask another staff member or library page." / "If and when patron interest causes the party to become unwieldy, consider splitting the group and adding another program."
-Confidence: high
+The document implies that incorporating tabletop gaming into library programs can be a successful and engaging way to attract and retain patrons. It also suggests that such programs can foster socialization, creativity, and storytelling among participants.
+Evidence: "While the program started slowly, some participants returned week after week for months. Eventually, word of mouth caused the program to grow to the point where we expanded to two weekly sessions..."
+Confidence: medium
 
 # Summary
 
-Thomas Vos, branch manager at Perris Library in California, wrote this practical guide for *School Library Journal* to introduce librarians to tabletop role-playing games (RPGs) as a viable and inexpensive library program. The article focuses primarily on Dungeons & Dragons (D&D), which Vos describes as having been available for 37 years and as still "the standard for tabletop role-playing games," but it also briefly reviews Pathfinder, Call of Cthulhu, and Rifts as alternatives. Vos opens by explaining the form itself: play "largely exists in the imaginations of its participants," aided by maps, tokens, and dice, with a Dungeon Master (DM) who plans, organizes, and describes the action while each of four to six players controls a character.
+*Dungeons & Dragons* (D&D) has been around for 37 years and remains the standard for tabletop role-playing games (RPGs). The game relies heavily on imagination, with limited physical aids such as maps, tokens, and dice used to enhance the experience. The Dungeon Master (DM) is responsible for planning and describing the action, while each player controls a character, responding to challenges presented by the DM. D&D encourages socialization, camaraderie, literacy, inventiveness, and storytelling, and has inspired many authors to write books set in its worlds.
 
-Vos writes from direct experience. At the time of writing he had served as DM for a D&D program at Perris Library for over a year, using adventures found online and inviting the public to attend. He describes a program that "started slowly" but in which some participants returned week after week for months; word of mouth eventually caused it to grow to two weekly sessions, and several players started their own games—which Vos presents as "an encouraging indicator of the program's popularity."
+For over a year, D&D has been incorporated into the programming at Perris Library, with the author serving as the DM. The program started slowly but grew in popularity, eventually expanding to two weekly sessions and inspiring some players to start their own games. The document provides a basic overview of how to set up a D&D campaign at a library, including a list of necessary materials and resources. It recommends the Dungeons & Dragons Starter Set, which includes dice, basic rules, tokens, maps, and character sheets. For more in-depth play, the core rulebooks are suggested, along with additional resources such as the Monster Vault and graph paper for map-making.
 
-The article's core contribution is a tiered, practical guide for librarians interested in launching a similar program. Vos outlines a minimal setup (the D&D Starter Set, or "Red Box," retailing at $19.99, which includes dice, basic rules, tokens, maps, and character sheets) and a more robust setup including the core rulebooks (roughly $65–$105), dice, pencils and paper, reproducible or graph-paper maps, printed tokens made from online images, and character sheets available free as PDFs. He also recommends optional resources: the Monster Vault for pre-made die-cut tokens, an easel pad of one-inch graph paper for drawing maps, a camera to photograph the table layout between sessions, and a Wizards of the Coast Insider subscription ($5.95–$9.95 per month) offering a character builder, monster generator, and pre-generated adventures—"not essential, but it can be very helpful for busy librarians."
+The author also offers practical strategies and tips for librarians, such as reading the books thoroughly, ensuring that adventures are episodic, and creating a variety of pre-made characters to get the campaign started quickly. D&D is recommended for groups of 4-6 players, and the author notes that large parties can be problematic. Additional resources, such as an Insider subscription from Wizards of the Coast, are mentioned as helpful but not essential.
 
-Vos offers several operational strategies drawn from his experience. First and foremost, the DM should read the books, and should remember that "the Dungeon Master is in charge and can interpret the rules however he or she sees fit"; librarians uncomfortable in the role can ask another staff member or a library page to take it on. He recommends keeping party size between four and six players, noting that larger parties "will steamroll through most encounters" while fewer than four may require the DM to role-play additional characters. Notably, he warns that "success won't be measured by large attendance figures," and advises splitting an unwieldy group into an additional program rather than expanding the table. Sessions should be allotted three hours, since the current edition is "very combat intensive." Adventures should be episodic rather than a single continuous campaign, so that players can join or leave without the DM having to invent narrative reasons; pre-creating a stock of blank characters likewise lets newcomers start quickly. Finally, he recommends adding the books to the circulating collection and keeping a reference set on hand so patrons can run their own games at the library.
-
-Beyond D&D, Vos describes three alternative RPGs, all rated for ages 12 and up. Pathfinder is presented as an alternative for players disenchanted with D&D's combat-heavy fourth edition, built on an updated version of the 3.5 edition rules. Call of Cthulhu is described as grim but "much more scholarly," downplaying combat in favor of investigation, and notable for including "Library Use" as a useful in-game skill. Rifts is characterized as a flexible if unbalanced post-apocalyptic game mixing magic, technology, aliens, and more. Vos also credits Ian McKinney of the Allen County Public Library as "a pioneer in the use of tabletop gaming in libraries" and points readers to his resources and to free adventures, character sheets, and RPG news sites.
-
-The article makes several asserted claims about benefits: that D&D "encourages socialization, the development of camaraderie among players, literacy, inventiveness, and storytelling," that the games are inexpensive to offer, and that the related novels (by R. A. Salvatore and Margaret Weis) have a devoted following among players—an implicit link between gaming and reading. Overall this is a practitioner's how-to piece rather than a research study. It reports no systematic outcome data, attendance figures, or participant demographics, relying on the author's experience and recommendations. Its value for a review of games-based library services lies in documenting low-cost, low-infrastructure tabletop RPG programming in a public library, the facilitation demands of the DM role, and the connection between program and collection.
+The document also highlights alternative tabletop games, such as *Pathfinder*, *Call of Cthulhu*, and *Rifts*, and includes links to resources and websites for further assistance. The author concludes by encouraging librarians to add D&D books to their circulating collection and to keep a reference set on hand for patrons who wish to run their own games.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

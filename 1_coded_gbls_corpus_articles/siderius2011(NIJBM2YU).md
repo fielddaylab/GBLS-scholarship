@@ -7,51 +7,50 @@ Year: 2011
 Zotero_Item_Key: NIJBM2YU
 Better_BibTeX_Citation_Key: 
 Attachment_Key: G9A45FTV
+Source_Genre: practitioner_report
 
 # Structured Extraction
 
-## Purpose
-The article aims to help school librarians design and implement non-technological, library-skills games that engage students in mastering information skills. It provides a rationale for why games are effective instructional and assessment tools and offers practical steps plus ready-to-adapt examples.
-Evidence: The article opens with a personal anecdote about learning library skills through play, then asks "how does one go about designing a library-skills game to engage students?" and supplies step-by-step guidance and game examples; the title reads "Developing Library Games Can Help Students Master Information Skills."
-Confidence: high
+## Purpose  
+The purpose of this report is to explore how library games can be used to help students master information skills. The author emphasizes the value of integrating play into library instruction to engage students and support learning.  
+Evidence: "Developing Library Games Can Help Students Master Information Skills"  
+Confidence: high  
 
-## Method
-None. This is a practitioner-oriented feature article offering rationale, advice, and examples rather than reporting an empirical study.
-Evidence: Structured as professional guidance ("Why Games?", "How Do You Create A Game?") followed by game descriptions; the author is identified as "media specialist for New Market Elementary School" writing "From my professional experience as an elementary school librarian."
-Confidence: high
+## Method  
+The author describes a practical approach to designing library-skills games, including steps such as determining the end goal, knowing the students, establishing a time frame, deciding the game format, writing game questions or tasks, preparing an assessment chart, and playing the game with students for review.  
+Evidence: "So, how does one go about designing a library-skills game to engage students? From my professional experience as an elementary school librarian, I have found the following steps to be useful."  
+Confidence: medium  
 
-## Population and Data
-Not applicable. No data are collected or analyzed. The article refers to elementary school students as the intended participants in the games and to school librarians as its readers.
-Evidence: "From my professional experience as an elementary school librarian, I have found the following steps to be useful."
-Confidence: high
+## Population and Data  
+The report is based on the author's professional experience as an elementary school librarian. Specific data on participants or sample sizes is not provided.  
+Evidence: "From my professional experience as an elementary school librarian, I have found the following steps to be useful."  
+Confidence: low  
 
-## Findings
-The article asserts three benefits of library-skills games: (1) they allow the school librarian to deliver differentiated instruction by engaging multiple learning styles; (2) they promote student inquiry and curiosity; and (3) they permit formative assessment before or after a unit of study. It then supplies a seven-step design process and six concrete game adaptations (Book Bowling, Hot Potato, Stump the School Librarian, Bloom and Grow with Call Numbers, Sensational Shamrocks, and a Treasure Hunt Game). These are asserted practitioner claims, supported by citations to other professional authors, not measured results.
-Evidence: The "Why Games?" section enumerates "First... Second... Third..."; "How Do You Create A Game?" lists the design steps; the final pages describe each game adaptation with materials and rules; supporting claims are attributed to Smith (2007), Harris (2009, 2010), Adcock (2008), and Ward-Crixell (2007).
-Confidence: high
+## Findings  
+The report finds that games can be used to differentiate instruction, promote student inquiry, and allow for formative assessment. It also provides examples of games such as "Book Bowling," "Hot Potato," and "Sensational Shamrocks" that can be adapted to teach library skills.  
+Evidence: "Active learning during games offers other benefits for students, in addition to benefits for school librarians."  
+Confidence: medium  
 
-## Implications
-School librarians should incorporate low-tech, movement- and interaction-based games into instruction to engage students, teach information skills, and assess learning. The article urges adapting familiar games rather than inventing new ones, insisting on authentic play rather than "worksheets with dice," and advises iterating on or abandoning games that do not work.
-Evidence: "Gaming does not necessarily have to involve technology and can be integrated into many of the library's existing programs and services" (quoting Ward-Crixell 2007); "Do not feel as if you have to reinvent the wheel!"; "Lastly, do not be afraid to let go of an idea that does not work out."
-Confidence: high
+## Implications  
+The implications of the report suggest that school librarians can use games to enhance student engagement and learning. It also implies that games can be adapted to fit different instructional needs and student preferences.  
+Evidence: "Gaming does not necessarily have to involve technology and can be integrated into many of the library's existing programs and services."  
+Confidence: medium
 
 # Summary
 
-Jennifer A. Siderius, media specialist for New Market Elementary School, contributes a practitioner feature to *Knowledge Quest* (2011) advocating non-technological, library-skills games as a means of teaching information skills in school libraries. Drawing on her own professional practice, she offers both a rationale for game-based library instruction and a practical framework for librarians who want to build their own games.
+"Developing Library Games Can Help Students Master Information Skills" by Jennifer A. Siderius explores the use of games in library instruction to support student learning. The author recalls a childhood experience in the school library, where a game helped her and her classmates learn library skills without realizing it. She notes that modern school libraries have evolved to include technology-based games, but there is still room for non-technological games that involve movement, peer interaction, and the use of library resources.  
 
-The article opens with the author's memory of a single word—"GAUCHO"—from a childhood encyclopedia race in her elementary school library, where she and her classmates competed to find the right term for an "Argentine cowboy." The anecdote establishes her premise: the children experienced the activity as "anything but just fun," yet their librarian used it to teach library skills in an engaging way. Siderius acknowledges that school libraries today "boast computer- and video-based games, as well as geocaching, big games, or large-scale scavenger hunts" and video-game-night programs, but she argues that "room still exists for library-skills games that require movement, interaction among peers, and use of library resources," quoting Ward-Crixell (2007) that "gaming does not necessarily have to involve technology and can be integrated into many of the library's existing programs and services."
+Siderius argues that games offer multiple benefits for students, including differentiated instruction, promotion of inquiry, and formative assessment. She explains that games allow students to use different learning styles, such as kinesthetic or auditory, to demonstrate mastery of information or library skills. Additionally, games can help students identify their information needs and develop the skills necessary to answer those queries.  
 
-She then articulates three benefits. First, active learning through games lets the school librarian deliver differentiated instruction, since "the nature of games enables students to use different learning styles, such as kinesthetic or auditory modes, to be successful in demonstrating mastery of information or library skills"; she cites Smith (2007) on accommodating changing learning-style preferences to improve student attitudes and performance. Second, games promote student inquiry: citing Harris (2010), she notes that games amplify students' interest in a topic and make them ask questions, and that "in the library you can follow your own interests, make new social networks." Games thus "allow students to identify their information needs while equipping them with the skills necessary for answering those queries." Third, games allow formative assessment—deployed at the start of a unit to surface gaps and strengths, or at its end to gauge retention and application before moving on in scaffolded instruction.
+The author provides a step-by-step guide for designing library-skills games, including determining the end goal, knowing the students, establishing a time frame, deciding the game format, writing game questions or tasks, preparing an assessment chart, and playing the game with students for review. She emphasizes the importance of using real games rather than worksheets with dice, and suggests adapting familiar games like basketball, football, or board games to fit the needs of the library and its students.  
 
-The bulk of the article is a seven-step design process drawn from the author's experience: determine your end goal (including whether the game is a pre- or post-assessment and whether students work individually or in teams); know your students, their learning styles and personalities; establish your time frame, recognizing that "most games need to be set up, learned, and played in about 40 minutes"; decide the format and rules for play by adapting games students already know—basketball, football, board games—so that "learners will have to concentrate only on implementing the library skills"; write the game questions or tasks according to whether recall or application is being assessed, or let students write review questions; prepare a chart for assessment with space for checkmarks or anecdotal notes; and play the game with students and review it, noting where students struggled, soliciting their input, and being willing "to let go of an idea that does not work out." Authenticity is stressed via Harris (2009): "it's critical that you provide real games—and not some worksheets with dice masquerading as 'educational games.'"
+Several game examples are provided, such as "Book Bowling," where students bowl and answer questions related to the current unit or library skills, and "Hot Potato," a fast-paced game that can be used for quick assessments or reviews. Other games include "Stump the School Librarian," where students assess the librarian's knowledge of the library, and "Bloom and Grow with Call Numbers," which teaches students how to arrange call numbers in alphabetical order.  
 
-Six adaptations illustrate the approach. Book Bowling uses a borrowed plastic bowling set; each pin knocked down earns the bowler's team one unit-, library-skill-, or literature-related question, with points for correct answers. Hot Potato passes a book (or, in the author's Caldecott/Newbery unit, a medal) around a circle to music, with the holder answering a review question when the music stops. Stump the School Librarian reverses roles: students write a question and its answer on an index card, quiz the librarian, and the cards are later collected to check whether students answered their own questions correctly. Bloom and Grow with Call Numbers pairs a read-aloud of Anita Lobel's *Alison's Zinnia* with a timed group race to alphabetize die-cut flowers bearing fiction call numbers. Sensational Shamrocks hides paper shamrocks in books throughout the library and sends pairs to locate them by call number—reshelving correctly—for a prize. A Treasure Hunt Game lists three student tasks: search the catalog by title, author, or subject; locate the call number; and retrieve the book from the shelves.
-
-The article presents no systematic data and makes no measured outcome claims; its authority is practitioner experience and citations to other professional authors. Its value for games-based library services lies in its concrete, low-cost program models tied to specific information-literacy competencies (catalog searching, call-number order, resource location, award literature), its insistence that effective library games need not be digital, and its linkage of play to both instruction and assessment within the constraints of short school class periods.
+Siderius concludes that games can be a valuable tool for librarians to engage students and support learning. She encourages librarians to be flexible and willing to modify or abandon games that do not work, and to start with existing games and adapt them to fit their instructional goals. The report is grounded in the author's professional experience and highlights the potential of games to enhance library instruction in a fun and effective way.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

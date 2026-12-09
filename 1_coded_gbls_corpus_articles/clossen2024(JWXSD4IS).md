@@ -5,53 +5,40 @@
 Citation_Key: clossen2024
 Year: 2024
 Zotero_Item_Key: JWXSD4IS
-Better_BibTeX_Citation_Key:
+Better_BibTeX_Citation_Key: 
 Attachment_Key: IVHTSCVX
+Source_Genre: theoretical_or_conceptual
 
 # Structured Extraction
 
-## Purpose
-The article addresses the persistent instructional challenge of teaching the concept of bias in a required one-credit information literacy course for freshmen, and presents a novel assignment—the "Bias Character Sheet"—inspired by tabletop role-playing games and fandom original-character culture, designed to let students explore bias through fictional characters rather than their own identities and beliefs.
-Evidence: "This editorial addresses those challenges and presents a novel solution to teach bias in class: by having students examine the private lives of fictional characters."
-Confidence: high
+## Purpose  
+The purpose of this work is to address the challenges of teaching emotionally sensitive concepts like bias in a for-credit information literacy class and to propose a novel approach to make this concept more accessible to students.  
+Evidence: "This editorial addresses those challenges and presents a novel solution to teach bias in class: by having students examine the private lives of fictional characters."  
+Confidence: medium  
 
-## Method
-Guest editorial / reflective practice account. The author narrates the development and classroom implementation of an instructional assignment based on professional experience, without a research design, comparison condition, or systematic data collection.
-Evidence: The piece is labeled "Guest Editorial" and is written in first-person narrative throughout ("I began my position as the Head of Teaching and Learning…", "In my experience…", "After attending a teaching retreat in the summer of 2023, it struck me…").
-Confidence: high
+## Argument  
+The author argues that teaching bias is particularly difficult in information literacy classes due to the emotional and cognitive complexity of the concept, and that students often struggle with the idea that bias does not automatically make a perspective incorrect. To address this, the author proposes using the "Bias Character Sheet" assignment, which allows students to explore bias through the lens of fictional characters, thereby reducing the emotional stakes and enabling more open discussion.  
+Evidence: "The Bias Character Sheet allows students to select a character, any character, and fill out a series of questions about that character’s personality, values, and other elements that could affect personal bias."  
+Confidence: high  
 
-## Population and Data
-Students enrolled in Duquesne University's required one-credit information literacy course (originally UCOR 100, later BRDG 100), taught by a two-person library department across five versions of the course over roughly five years. No sample size, demographic breakdown, assessment instrument, or quantitative measure is reported; the only data referenced are informal classroom observations and student course surveys.
-Evidence: "In a for-credit information literacy class required by all freshmen students, regardless of major"; "Nearly five years later, the course has changed names to BRDG (Bridges, the name of our core curriculum) 100 and my department has designed (and taught) five versions of it."
-Confidence: high
-
-## Findings
-The author reports that the Bias Character Sheet produced unusually strong engagement in a course where engagement is "hard-won": students shared their character sheets with peers and instructors, held frank conversations about character traits (SpongeBob's sexuality, whether Taylor Swift is accurately described as a billionaire), discussed how their characters would react to TikTok videos, and "started to reflect on how personal beliefs and involvement can affect their assessment of the things they read." She also reports a less judgmental classroom climate, in contrast to earlier attempts to teach bias directly, which drew defensive reactions and student surveys containing threats to instructors' jobs. No learning-outcome measures, pre/post comparisons, or quantitative results are reported; all findings are observational and anecdotal.
-Evidence: "Student engagement during a required one-credit information literacy course is hard-won, but with this assignment, students were generally excited, sharing what they'd done with the groups they sat in, as well as with their instructors… Most of all, they were talking to each other without fear, building a classroom community much less judgement."
-Confidence: high
-
-## Implications
-The author argues that displacing bias analysis onto a fictional or distant character lets students examine how personal characteristics shape information evaluation without feeling personally threatened, which she frames as developmentally appropriate for freshmen who have not yet moved past "black and white thinking." She rejects the "toughen up or fail" stance toward first-year students and positions the activity as a primer that prepares students for more complex argument and research in their major coursework.
-Evidence: "Our activity instead is a primer, allowing them to safely explore different perspectives and how these perspectives play out in the information ecosystem. It is not meant to exist in a vacuum, but instead to support students as they approach more complicated ideas in their major-specific classes, giving them the capacity to research, write, and debate in a respectful and productive way."
-Confidence: high
+## Implications  
+The implications of this approach are that it fosters a classroom environment where students can engage with the concept of bias in a less threatening way, promoting reflection on how personal beliefs influence information evaluation. It also supports the development of respectful discourse and critical thinking skills, which are essential for students as they progress in their academic and personal lives.  
+Evidence: "This assignment also allows students who espouse conflicting beliefs to understand and respect both their own biases, as well as the biases of others, allowing them to confront each other in a measured and respectful way both in the information they encounter, and in conversation."  
+Confidence: medium
 
 # Summary
 
-Amanda Clossen, Head of Teaching and Learning at Duquesne University's Gumberg Library, offers a guest editorial in *College & Research Libraries* describing a persistent instructional challenge she and her two-person department encountered while teaching Duquesne's required one-credit information literacy course for freshmen: the concept of bias. Drawing on nearly five years of course development at Duquesne and seven prior years at Penn State, Clossen identifies bias as the single topic her department has "struggled with the most," citing student discomfort, defensive reactions, and student surveys that included threats to instructors' jobs and attacks on their character when bias was taught in relation to students' own beliefs.
+In a for-credit information literacy class required for all freshmen, regardless of major, teaching emotionally sensitive concepts like bias has proven to be a significant challenge. This editorial explores those difficulties and presents a novel approach to teaching bias: by having students examine the private lives of fictional characters. The author, Amanda Clossen, began her role as the Head of Teaching and Learning at Duquesne University’s Gumberg Library in July 2019 and has since worked on multiple versions of the required information literacy course, UCOR 100, which was later renamed BRDG 100. Over the years, the course has evolved to accommodate changing student needs, including the rise of AI in academic work and the influence of platforms like TikTok on student research habits.  
 
-The article situates this challenge within rapid change in information literacy instruction. Clossen notes that curriculum can no longer be designed once and retaught: a widely cited survey indicating that many students draw research from TikTok prompted revisions, and the arrival of generative AI in student coursework forced further adaptation of assignments. Her department has produced five versions of the course—traditional in-person, online, HyFlex during the pandemic, and post-pandemic revisions—to keep it relevant.
+Teaching bias has been particularly difficult, as students often struggle with the idea that bias does not automatically make a perspective incorrect. They may also find it challenging to accept that confirmation bias is a universal human tendency, not a personal failing. This resistance is partly due to the developmental stage of many students, who are still in a phase of "black and white thinking," where concepts are viewed in simplistic terms of right or wrong. This cognitive stage, known as "lower formal operational thought," is common among first-year college students and can persist throughout their college careers.  
 
-Clossen identifies several layers of difficulty in teaching bias. Students arrive with the erroneous idea, carried over from early lessons on subjective versus objective information, that anything carrying a bias is automatically wrong. Asked to compare opinion pieces from differently positioned outlets—she offers the centrist *Wall Street Journal* and the liberal *Slate*—students tend to assume that if neither is automatically incorrect, one must be "correct." Confirmation bias is especially fraught, since accepting it challenges the worldview students have built from social media, parents, and other trusted sources. Rather than blaming social media or declining high-school rigor, Clossen attributes much of this resistance to developmental "black and white thinking," citing Piagetian research from the 1970s indicating that large portions of first-year college students have not reached full formal operational thought. Expecting a freshman to develop four years' worth of nuance in a one-credit class, she argues, is unrealistic.
+To address these challenges, the author developed the "Bias Character Sheet" assignment, inspired by role-playing games like Dungeons and Dragons and the creative culture of social media fandoms. This assignment allows students to explore bias through the lens of fictional characters, reducing the emotional stakes of discussing personal beliefs. Students are encouraged to create or select a character and answer questions about their personality, values, and other factors that could influence bias. This approach fosters open discussion and reflection on how personal beliefs affect information evaluation, without requiring students to reveal their own political or religious views.  
 
-The solution she presents is the "Bias Character Sheet," conceived at a 2023 teaching retreat and inspired chiefly by *Dungeons and Dragons* and similar role-playing games, in which players create a character and solve problems as that character, and secondarily by original character (OC) creation in social media fandoms, which Clossen describes as a respected creative and social practice. The assignment asks students to select any character—an existing fictional figure (SpongeBob is popular), one they invent, or a real person they are unlikely ever to meet—and complete a series of questions about that character's life, values, and personality, including education level, sexuality, and immigration status (Shrek, she notes, is not a citizen of the land where he lives). Instructors tell students there is no "right" or "wrong" answer. Because the analysis is projected onto a character rather than the student, students can examine how personal characteristics shape information assessment while keeping their own political, religious, and identity commitments private. Clossen explicitly frames character creation in a role-playing game as "a safer sphere than revealing your own political party to an entire college classroom."
-
-Clossen reports that engagement—normally hard-won in a required one-credit course—was strong: students shared their sheets with tablemates and instructors, debated what it would mean for SpongeBob not to be straight or whether Taylor Swift is accurately called a billionaire, and began reflecting on how personal beliefs affect both the information they read and the information they produce. Late in the session, students watched a set of humorous and serious TikToks and discussed how their characters would react; across the remaining lessons of the fourteen-lesson course, instructors could return to the character sheets to revisit bias "without feeling threatened." The broader aim, she writes, extends past the course: to bring together students with differing beliefs who might otherwise shut each other down, and to help them confront their own and others' biases respectfully. She rejects the idea that freshmen should "toughen up or fail," presenting the activity instead as a primer that supports students as they meet more complicated ideas in major-specific classes.
-
-The editorial reports no learning-outcome measures, sample sizes, or comparative analysis; its claims rest on practitioner observation across several course iterations. Its value for games-based library services lies in its demonstration that role-playing game and fandom practices—character creation, perspective-taking through a persona, and play-based psychological safety—can be adapted as a low-barrier instructional technique in academic library information literacy teaching, even without running an actual game.
+The assignment also promotes respectful discourse among students with differing beliefs, allowing them to understand and respect both their own and others’ biases. This is particularly important in an educational environment where such discussions are often lacking. The author emphasizes that forcing students to "toughen up" or exit their comfort zones is not effective, and instead, the activity serves as a primer for exploring complex ideas in a safe and engaging way. Ultimately, the approach not only helps students develop critical thinking and information evaluation skills but also creates a more inclusive and supportive classroom environment.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.2
 
 ## Source_Type

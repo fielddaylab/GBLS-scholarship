@@ -7,54 +7,42 @@ Year: 2022
 Zotero_Item_Key: 47V7DNXX
 Better_BibTeX_Citation_Key: 
 Attachment_Key: P82GFC3K
+Source_Genre: literature_review
 
 # Structured Extraction
 
 ## Purpose
-This article is a book review of *Game History and the Local*, edited by Melanie Swalwell (Palgrave Macmillan, 2021). Tobin's purpose is to assess the collection's contribution to game history by examining how its contributors define and deploy the concepts of "game history" and "the local," to comment on each chapter, and to recommend the book to appropriate audiences.
-
-Evidence: "In order to make sense of this important book, readers need to understand what its authors mean by and do with the terms 'game history' and 'the local.'"; "Who should read this book? Every game historian should have this book in their library."
-Confidence: high
+The purpose of this literature review is to examine the concept of "game history" and its relationship with "the local," highlighting how the field can expand beyond traditional centers of game culture and production such as the United States and Japan. The review aims to provide a conceptual framework for understanding the diversity of regional and local influences in game history.
+Evidence: "In order to make sense of this Important Book, readers need to understand what its authors mean by and do with the terms 'game history' and 'the local.'"
+Confidence: medium
 
 ## Method
-None. This is a book review — an evaluative essay rather than an empirical study. Tobin offers overall assessment followed by chapter-by-chapter commentary.
-
-Evidence: The article appears under the journal's "BOOK REVIEWS" heading and proceeds as critical reading and evaluation ("allow me to briefly address each chapter directly"); no research design, data collection, or analytic procedure is described.
-Confidence: high
+The method involves a critical review and analysis of the collection of essays edited by Melanie Swalwell, which explores various aspects of game history with a focus on local and regional contexts. The review synthesizes the arguments and findings presented in the collection, highlighting its conceptual contributions and suggesting future directions for the field.
+Evidence: "This book successfully shows what can happen if we start to bring new places, regions, and locales into our thinking about the history of games."
+Confidence: medium
 
 ## Population and Data
-Not applicable. Tobin studies nothing empirically; his object is a single edited volume. The chapters he describes address Poland, Sweden, Finland, small towns in the UK, Oakhurst, California, PSP cracking scenes, indie game discourse, and localization history, but Tobin conducts no original research on them.
-
-Evidence: "Local can mean national (e.g., Finland, Poland, or Sweden). It can also refer to situated interconnected sites of communication, play, or production (e.g., small towns around the UK or disparate members of networks of users, crackers, and designers)."
-Confidence: high
+The population and data discussed in the review are not explicitly defined in terms of participants or specific datasets. Instead, the review focuses on the conceptual and thematic contributions of the collection, which includes case studies from various regions such as Poland, Sweden, and others, as well as discussions on topics like localization, topobiography, and indie games.
+Evidence: "The collection assumes that game history is digital game history, computer game history, or video game history."
+Confidence: low
 
 ## Findings
-Tobin reports that the collection assumes "game history" means digital, computer, or video game history, and that "local" is defined variously across chapters — a diversity he judges "a strength, however, not a weakness." He argues the volume's main achievement is displacing the United States and Japan as assumed centers of game culture and production, showing "how the United States has been assumed to be a kind of monolith in previous game histories." He finds the book "successfully shows what can happen if we start to bring new places, regions, and locales into our thinking about the history of games," while adding that "it is, however, just a start," since the comparative work it invites remains for readers to do. He singles out Suominen and Sivula's topobiography chapter and Vanderhoef's chapter on the "transnational indie imaginary" as standouts, quotes Nooney's line that "location remains more like an asset than a core mechanic in game history," welcomes Sandqvist's quantitative treatment of the Swedish industry workforce, and notes that most chapters attend to production rather than to play and players. He also judges the collection "heterodox," such that some readers may be better served by individual chapters than by the whole.
-
-Evidence: "This diversity is a strength, however, not a weakness."; "This book successfully shows what can happen if we start to bring new places, regions, and locales into our thinking about the history of games. It is, however, just a start."; "That this chapter is about histories of play and players is noteworthy, as many others in the collection focus on production."
-Confidence: high
+The findings of the review indicate that the collection successfully introduces new perspectives on game history by emphasizing the importance of local and regional contexts. It highlights the diversity of approaches to the concept of "the local," which can refer to national, regional, or interconnected sites of communication and play. The review also notes the value of quantitative data in understanding the game industry and the need for more comparative and connected approaches to game history.
+Evidence: "This book successfully shows what can happen if we start to bring new places, regions, and locales into our thinking about the history of games."
+Confidence: medium
 
 ## Implications
-Tobin recommends the book for every game historian and for scholars of computing history, "particularly those interested in informal or hobbyist networks," while suggesting other readers and syllabus makers may draw on selected chapters. He endorses Swalwell's call for comparative, "connected" histories as a promising direction for the field, and calls for more quantitative work on game industry demographics.
-
-Evidence: "Every game historian should have this book in their library."; "What might come next could be comparative, as Swalwell argues in her conclusion. This is a promising direction for the field."; "We need more quantitative work like this."
-Confidence: high
+The implications of the review suggest that the field of game history should move toward more comparative and connected approaches, as argued by the editor, Melanie Swalwell. The review also implies that future research should focus on the diversity of regional and local influences in game history and the need to challenge the assumption of the United States and Japan as the central hubs of game culture and production.
+Evidence: "What might come next could be comparative, as Swalwell argues in her conclusion."
+Confidence: medium
 
 # Summary
 
-Samuel Tobin's two-page review in *Information & Culture* (2022) evaluates *Game History and the Local*, an edited volume by Melanie Swalwell published by Palgrave Macmillan in 2021. Tobin frames the review as a conceptual clarification: to make sense of "this important book," readers must understand what its authors mean by, and do with, the terms "game history" and "the local."
-
-"Game history," Tobin observes, is never explicitly defined in the collection, but its contours emerge in reading: the volume assumes that game history means digital game history, computer game history, or video game history, and it acknowledges the relative youth of the subfield. "Local" receives more direct definition, though it is "never exactly the same thing from chapter to chapter," and sometimes varies within a single chapter. For some contributors local means national — Finland, Poland, Sweden — while for others it denotes "situated interconnected sites of communication, play, or production," such as small towns around the UK or dispersed networks of users, crackers, and designers. Swalwell herself describes her aim as "something . . . conceptual, a sort of collective term for the concern with location." Tobin treats this definitional looseness as a strength rather than a weakness. What the local is *not*, he stresses, is the United States and Japan as imagined centers of game culture and production; the United States appears only through a small American town (Oakhurst, California, in Laine Nooney's chapter), and the volume's regional diversity "highlights deftly how the United States has been assumed to be a kind of monolith in previous game histories."
-
-Tobin's overall assessment is positive but measured. The book "successfully shows what can happen if we start to bring new places, regions, and locales into our thinking about the history of games," yet "it is, however, just a start." The comparative and connecting work the collection invites must, for now, be done by readers themselves, though the volume supplies good material with which to begin. Because the collection is heterodox, Tobin suggests that while every game historian — and anyone working on histories of computing, especially informal or hobbyist networks — should own it, other readers and syllabus makers may be better served by individual chapters chosen for their regions or topics.
-
-The review then treats each chapter. Maria B. Garda and Paweł Grabarczyk's chapter on 8-bit games in Poland deploys the concept of "lateness" against technology history's habitual focus on "firstness," with attention to the medium specificity of cassette tapes. Ulf Sandqvist uses interviews and employment data to portray the Swedish game industry of the 1990s, notable for using quantitative data on gender, education, and generation among employees working between 1997 and 2010 — "we need more quantitative work like this," Tobin writes. Jaakko Suominen and Anna Sivula's chapter on discourse about locale and players' topobiographical identity in the late 1980s and early 1990s is a "standout" whose topobiography framework captures easily overlooked sites of play; Tobin notes that its focus on play and players is itself noteworthy, since most chapters concern production. Nooney supplies "the best line in the book": "location remains more like an asset than a core mechanic in game history, a file that can be swapped around to create environmental diversity without harming the underlying structure of player experience." Michael Borthwick and Swalwell, writing on "Around the World with the Sorcerer of Exidy," show that early computing networks, even when "online," were localized and regional and accessed differently depending on where users were, with due attention to overlapping communication systems including the postal service. David Murphy applies scene theory to PSP cracking and gives welcome attention to firmware, "largely ignored in accounts of platforms." John Vanderhoef's "Indie Games of No Nation" is praised as an example of how the local may be eschewed by subjects of study while remaining analytically useful to researchers. Stephen Mandiberg pushes the history of game localization back from the 1970s to the early 1960s and problematizes the discursive and practical invisibility of translation. Graeme Kirkpatrick's "Welcoming All Gods and Embracing All Places" centers gameplay in a game history that, he argues, was never and cannot be local, since computer games coalesce as generically global objects. Swalwell's concluding chapter, "Heterodoxy in Game History: Towards More 'Connected Histories,'" invokes debates about micro and macro history to argue for connecting the local to the global through comparison — "a forward-looking conclusion to an important collection."
-
-For games-based library services, the review's relevance is peripheral. It documents an active turn in game historiography toward local, regional, and hobbyist contexts, and toward overlooked material substrates such as cassette tapes, firmware, and postal networks — the kinds of artifacts and records that collecting institutions hold. But Tobin addresses game historians and historians of computing, not librarians; the review makes no claims about library collections, programming, patrons, or services, and its one mention of a "library" refers to a scholar's personal bookshelf.
+This review of *Game History and the Local*, edited by Melanie Swalwell, explores the conceptual and methodological implications of focusing on local and regional contexts in the study of game history. The collection challenges the assumption that game history is primarily centered on the United States and Japan, instead bringing attention to diverse regions such as Poland, Sweden, and others. The term "game history" is implicitly defined as encompassing digital, computer, or video game history, while "the local" is interpreted in multiple ways, including national, regional, and interconnected sites of play and production. The review highlights the value of quantitative data in understanding the game industry and the need for more comparative and connected approaches to the field. Several chapters stand out for their innovative use of concepts like "lateness," topobiography, and scene theory to explore the relationship between location and game history. The review also emphasizes the importance of considering localization efforts dating back to the 1960s and the role of firmware in platform studies. The collection presents a forward-looking perspective, suggesting that future research should focus on connecting local and global narratives in game history. While the book is recommended for game historians and those interested in the history of computers and informal networks, some readers may find specific chapters more valuable depending on their interests. Overall, the review presents a compelling case for expanding the scope of game history to include a broader range of local and regional influences.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

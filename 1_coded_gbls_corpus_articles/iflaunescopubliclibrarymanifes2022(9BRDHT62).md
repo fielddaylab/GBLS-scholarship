@@ -7,53 +7,41 @@ Year: 2022
 Zotero_Item_Key: 9BRDHT62
 Better_BibTeX_Citation_Key: 
 Attachment_Key: 53WXPFCU
+Source_Genre: theoretical_or_conceptual
 
 # Structured Extraction
 
-## Purpose
-The Manifesto proclaims UNESCO's belief in the public library as a living force for education, culture, inclusion, and information, and encourages national and local governments to support and actively engage in the development of public libraries. It sets out principles and missions for public library services worldwide.
-Evidence: "This Manifesto proclaims UNESCO's belief in the public library as a living force for education, culture, inclusion and information, as an essential agent for sustainable development" and "UNESCO therefore encourages national and local governments to support and actively engage in the development of public libraries."
-Confidence: high
+## Purpose  
+The purpose of the document is to assert the role of public libraries as essential institutions for education, culture, inclusion, and information, and to encourage governments to support their development.  
 
-## Method
-None. This is a policy declaration/manifesto, not an empirical study. It states principles, missions, and recommendations for public libraries.
-Evidence: The document is structured as a declarative manifesto with sections on "The Public Library," "Missions of the Public Library," "Funding, legislation and networks," "Operation and management," "Partnerships," and "Implementing the Manifesto."
-Confidence: high
+Evidence: "UNESCO therefore encourages national and local governments to support and actively engage in the development of public libraries."  
+Confidence: high  
 
-## Population and Data
-Not applicable. No empirical study is conducted. The document addresses public libraries universally, referencing all nations and communities, with particular attention to developing countries and marginalized groups.
-Evidence: "In every nation, but especially in the developing world, libraries help ensure that the rights to education and participation in knowledge societies…"
-Confidence: high
+## Argument  
+The argument is that public libraries are vital for fostering informed citizens, enabling lifelong learning, and promoting cultural and social development. They should be universally accessible, free from censorship, and equipped with modern technologies to meet the needs of diverse communities.  
 
-## Findings
-The Manifesto asserts that public libraries are essential components of knowledge societies and sustainable development. It identifies eleven key missions, including: providing access to information free from censorship, supporting formal, informal, and lifelong learning, stimulating creativity and empathy, building reading habits from birth to adulthood, facilitating media, information, and digital literacy, providing in-person and remote services, ensuring community access to information and opportunities for community organising, providing access to scientific and health knowledge, serving local enterprises and associations, preserving local and Indigenous knowledge and heritage, fostering intercultural dialogue, and promoting access to cultural expressions and heritage. It states that access should in principle be free of charge, that libraries must be financed by national and local governments, and that professional standards and adequate human and material resources are indispensable.
-Evidence: The bulleted list under "Missions of the Public Library" enumerates eleven key missions; the "Funding, legislation and networks" section states "Access to the public library building and services shall in principle be free of charge."
-Confidence: high
+Evidence: "The public library is the local centre of information, making all kinds of knowledge and information readily available to its users."  
+Confidence: high  
 
-## Implications
-The Manifesto urges decision makers at national and local levels and the library community worldwide to implement its principles. It calls for specific updated legislation, government financing, copyright regimes that permit libraries to license digital content on terms comparable to physical resources, national library networks, professional librarian development, ongoing research to evaluate library impact, and partnerships with schools, NGOs, businesses, and other stakeholders.
-Evidence: "Decision makers at national and local levels and the library community at large, around the world, are hereby urged to implement the principles expressed in this Manifesto."
+## Implications  
+The implications include the need for updated legislation, adequate funding, and the integration of public libraries into national strategies for education, culture, and information. It also implies the importance of partnerships and outreach to ensure libraries serve all members of society, including marginalized groups.  
+
+Evidence: "It must be supported by specific and updated legislation aligned to international treaties and agreements. It must be financed by national and local governments."  
 Confidence: high
 
 # Summary
 
-The IFLA-UNESCO Public Library Manifesto 2022, dated 18 July 2022, is a joint policy declaration that establishes foundational principles for public libraries worldwide. It articulates the values, missions, funding expectations, and operating conditions that IFLA and UNESCO hold should be at the core of public library service in every nation.
+The IFLA-UNESCO Public Library Manifesto 2022 emphasizes the critical role of public libraries in promoting education, culture, inclusion, and information access. It argues that public libraries are essential for the development of knowledge societies, enabling individuals and communities to participate in democratic processes and lifelong learning. These institutions provide universal access to information, free from censorship, and support the creation and sharing of knowledge across all forms of media and technologies.  
 
-The document opens by framing freedom, prosperity, and individual and societal development as fundamental human values attainable only through well-informed citizens who can exercise democratic rights and participate actively in society. It positions the public library as "the local gateway to knowledge" that provides a basic condition for lifelong learning, independent decision-making, and cultural development of individuals and social groups. The Manifesto states that libraries underpin healthy knowledge societies by providing access to and enabling the creation and sharing of knowledge of all sorts — including scientific and local knowledge — "without commercial, technological or legal barriers," and notes that in every nation, but especially in the developing world, libraries help make rights to education and cultural participation accessible to as many people as possible.
+The Manifesto highlights the importance of ensuring that all individuals, regardless of age, ethnicity, gender, religion, or social status, have equal access to library services. It calls for specific provisions for users who may face barriers, such as linguistic minorities, people with disabilities, or those with limited digital skills. Collections and services must reflect the cultural diversity of the community and include both traditional and modern materials.  
 
-The Manifesto defines the public library as the local centre of information, an essential component of knowledge societies that continuously adapts to new means of communication in order to provide universal access to and enable meaningful use of information. It emphasizes that libraries are "creators of community" that proactively reach out to new audiences and use effective listening to design services meeting local needs. Services must be provided on the basis of equality of access for all, regardless of age, ethnicity, gender, religion, nationality, language, social status, or any other characteristic. Specific services and materials must be provided for users who cannot use the regular offerings, including linguistic minorities, people with disabilities, those with poor digital or computer skills, people with limited literacy, and people in hospital or prison. Collections must include "all types of appropriate media and modern technologies as well as traditional materials," must be relevant to local needs and reflective of community language and cultural diversity, and must be free from ideological, political, religious, or commercial censorship.
+The document outlines key missions of public libraries, including supporting literacy, fostering creativity, preserving local and Indigenous knowledge, and promoting cultural diversity. It also stresses the need for adequate funding, updated legislation, and the integration of public libraries into national and local strategies for education, culture, and information. In the digital era, libraries must have the same capacity to procure and provide access to digital content as they do for physical resources.  
 
-A central section enumerates eleven key missions relating to information, literacy, education, inclusivity, civic participation, and culture, through which public libraries are said to contribute to the Sustainable Development Goals. These include providing access to a broad range of information and ideas free from censorship and supporting education at all levels; providing opportunities for personal creative development while "stimulating imagination, creativity, curiosity, and empathy"; creating and strengthening reading habits in children from birth to adulthood; supporting literacy activities and the development of media, information, and digital literacy for people of all ages; providing services both in person and remotely through digital technologies; ensuring access to community information and opportunities for community organising; providing access to scientific knowledge, research results, and health information; providing information services to local enterprises, associations, and interest groups; preserving and providing access to local and Indigenous data, knowledge, and heritage, including oral tradition, with the local community taking an active role in identifying what is captured and shared; fostering inter-cultural dialogue and cultural diversity; and promoting preservation of and meaningful access to cultural expressions and heritage in traditional, digitised, and born-digital forms.
-
-On funding and legislation, the Manifesto states that access to the public library building and services shall in principle be free of charge, that the public library is the responsibility of local and national authorities, and that it must be supported by specific, updated legislation aligned to international treaties and financed by government. It argues that in the digital era copyright and intellectual property legislation must give libraries the same capacity to procure and provide access to digital content on reasonable terms as they have for physical resources, and it calls for a national library network based on agreed standards of service, designed in relation to research, special, school, college, and university libraries.
-
-On operation and management, the Manifesto calls for a clear policy defining objectives, priorities, and services in relation to local community needs, with local communities included in decision-making. It emphasizes professional standards of operation; physically and digitally accessible services; well situated and equipped buildings, good study facilities, relevant technologies, and convenient opening hours; and outreach to those unable to visit. Services must be adapted to rural and urban communities, marginalized groups, users with special needs, multilingual users, and Indigenous Peoples. The librarian is described as "an active intermediary between users and resources," requiring sufficient human and material resources and continuing professional education. The document also calls for ongoing research evaluating library impact and long-term statistical data collection to demonstrate societal benefit to policy makers, and names partnerships with user groups, schools, NGOs, library associations, businesses, and other professionals as essential for reaching a broader and more diverse public. It closes by urging decision makers and the library community worldwide to implement its principles.
-
-The Manifesto does not mention games, play, gamification, or game-based learning anywhere in its text. Its relevance to games-based library services is therefore indirect but real: its mandate that collections include "all types of appropriate media and modern technologies," its mission of stimulating "imagination, creativity, curiosity, and empathy," and its conditions of equitable access, skilled professional mediation, community-informed policy, inclusive provision, adequate funding, and impact evaluation together supply the policy framework within which game collections and game programming can be justified as consistent with core public library purposes.
+Furthermore, the Manifesto underscores the importance of partnerships with schools, non-governmental organizations, businesses, and other professionals to ensure libraries reach a broader and more diverse public. It urges decision-makers and the library community to implement the principles outlined in the document to support the development of equitable, humane, and sustainable societies.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

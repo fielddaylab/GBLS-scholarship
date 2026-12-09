@@ -7,55 +7,42 @@ Year: 2024
 Zotero_Item_Key: LF54SG6L
 Better_BibTeX_Citation_Key: 
 Attachment_Key: D7ETXSWN
+Source_Genre: research_study
 
 # Structured Extraction
 
 ## Purpose
-The presentation aims to address the challenges of cataloging tabletop role-playing games (TTRPGs), specifically how to improve their description and discovery in library catalogs. It seeks to move beyond treating TTRPGs as ordinary books and to propose practical cataloging approaches that accommodate the unique characteristics of TTRPG collections.
-Evidence: Title "Cataloging Tabletop Role Playing Games: Leveling Up Their Description & Discovery"; outline section "Aren't They Just Books?" followed by "No. Definitely not just books."
+The purpose of this research is to explore the challenges and opportunities in cataloging tabletop role-playing games (TTRPGs) to improve their description and discovery.  
+Evidence: "Cataloging tabletop role playing games: Leveling up their description & discovery"  
 Confidence: high
 
 ## Method
-Conference presentation with illustrative examples; no formal research study design. The presenters draw on Smith (2024) for controlled vocabulary analysis and demonstrate cataloging practices from the UNT Games Library as a case example.
-Evidence: References Smith (2024) controlled vocabulary study; slide "UNT Games Library as Example" with sample MARC 655 fields.
-Confidence: high
+The method involved assessing various controlled vocabularies such as LCSH, LCGFT, AAT, GTTG, and Wikidata to determine their suitability for describing TTRPGs. The researchers also examined practical examples from the UNT Games Library.  
+Evidence: "Assessed: LCSH, LCGFT, AAT, Genre Forms for Tabletop Games (GTTG), Wikidata"  
+Confidence: medium
 
 ## Population and Data
-Not applicable in a formal research sense. The materials discussed are cataloging artifacts rather than participants: controlled vocabularies and classification schemes (LCSH, LCGFT, AAT, Genre Forms for Tabletop Games, Wikidata, LCC, Dewey) as assessed by Smith (2024), the RPGGeek.com system list, and TTRPG items and accessories held in the UNT Games Library.
-Evidence: "Assessed: LCSH / LCGFT / AAT / Genre Forms for Tabletop Games (GTTG) / Wikidata" (Smith, 2024 slide); "UNT Games Library as Example" slide listing LCGFT and local 655 headings; "System (RPGGeek.com)."
-Confidence: high
+The study does not specify a population or data set, but it references examples from the UNT Games Library and includes a review of existing controlled vocabularies.  
+Evidence: "UNT Games Library as Example"  
+Confidence: low
 
 ## Findings
-The presenters assert that no single controlled vocabulary is a perfect fit for all TTRPGs, that definitions provide insufficient scope, and that structures often conflate TTRPGs with other game types and blur subject and form. They find that game systems are most akin to genre/form and that RPGGeek.com is a sufficient starting resource for system-based headings, though it was designed for enthusiasts and lacks detail compared to BoardGameGeek. They also note that LCC and Dewey classification both experience issues similar to LCSH structure (LCC replicating LCSH subheadings, Dewey conflating TTRPGs under "Adventure games"), and that the format boundaries of TTRPGs extend beyond books and boxes to solo games, GMless systems, and digital or hybrid products.
-Evidence: "No controlled vocabulary is a perfect fit for all TTRPGs"; "Ambiguity between descriptions of subject and form"; "Systems are most akin to genre/form"; "RPGGeek is sufficient starting resource"; "LCC and Dewey both experience similar issues to the structure in LCSH"; "Beyond 'Typically': Solo games... GMless... Neither book nor box."
-Confidence: high
+The findings indicate that no single controlled vocabulary is a perfect fit for all TTRPGs due to issues with definitions, structure, and ambiguity. The researchers also noted that systems used in TTRPGs are most akin to genre or form classifications.  
+Evidence: "No controlled vocabulary is a perfect ﬁt for all TTRPGs... Systems are most akin to genre/form"  
+Confidence: medium
 
 ## Implications
-The presenters recommend that catalogers look to the International Cataloguing Principles, prioritizing "convenience of the user" first and "interoperability" second, with remaining principles applied according to local needs. They suggest local call numbers, system-based local genre/form headings, and spine labels noting the game system as possible solutions, with collocation by system as the organizing aim. They frame their work as "the beginning of the conversation" and suggest deeper intricacies can be developed over time.
-Evidence: "Look to the International Cataloguing Principles!"; "'Convenience of the user' first above all"; "The rest are depending on your needs!"; "Local call numbers?"; "This is the beginning of the conversation."
-Confidence: high
+The implications suggest that the cataloging of TTRPGs is an evolving conversation and that local call numbers and system-specific headings may be necessary. The study also highlights the importance of user convenience and interoperability in cataloging practices.  
+Evidence: "This is the beginning of the conversation... The deeper intricacies can be developed in time"  
+Confidence: medium
 
 # Summary
 
-This conference presentation by Mackenzie Johnson (Cataloguing Librarian, University of Saskatchewan) and Diane Robson (Games and Education Librarian, University of North Texas) addresses the practical and conceptual challenges of cataloging tabletop role-playing games (TTRPGs) in library settings. Delivered at the OLAC Coffee Talk on November 20, 2024, it is a practitioner-oriented talk rather than a formal research study, offering observations, local examples, and recommendations drawn from the presenters' work with TTRPG collections. No outcome evaluation of the proposed practices is presented.
-
-The presenters begin by establishing what TTRPGs are, citing the Oxford English Dictionary definition: a game in which players take on the roles of imaginary characters and engage in adventures, typically in a particular fantasy setting and overseen by a referee. They then draw on Smith's (2024) study "A Dicey Situation," which assessed how five controlled vocabularies—LCSH, LCGFT, AAT, Genre Forms for Tabletop Games (GTTG), and Wikidata—describe TTRPGs. As presented, Smith's findings indicate that no single controlled vocabulary is a perfect fit for all TTRPGs: definitions provide insufficient scope, structures often conflate TTRPGs with other types of games, and there is ambiguity between descriptions of subject and form.
-
-A central rhetorical move of the presentation is to reject the assumption that TTRPGs are "just books." The presenters argue emphatically that they are not, and that cataloging them requires attention to their distinctive material and systemic characteristics. The stated aim is collocation—grouping materials by game system, including third-party supplements and system-agnostic products—while also addressing practical concerns such as shelving of mixed formats (books, boxes, and the like) and accommodating collection growth.
-
-The presentation then turns to classification. Both Library of Congress Classification (LCC) and Dewey Decimal Classification experience issues similar to those in LCSH structure: LCC replicates LCSH's subheadings, while Dewey conflates TTRPGs under "Adventure games." The presenters raise open questions rather than settled answers: should spine labels note the game system? Should call numbers be cuttered by author or by system? Are local call numbers a viable solution?
-
-To illustrate their approach, the presenters offer the UNT Games Library as an example. They show sample MARC 655 fields that combine LCGFT headings for form ("Role-playing games," "Handbooks and manuals") with local genre/form headings for game systems drawn from RPGGeek.com (e.g., "D&D 5E game system," "Fate core system," "2d20 system"). They also demonstrate a variation in LC call numbering, cuttered on theme and title rather than author, using *Fallout: The Roleplaying Game. Settler's Guide* (GV1469.62.F34 S48 2023) as the worked example.
-
-The presentation acknowledges the complexity introduced by TTRPG accessories—dice, cards, maps, miniatures, GM screens, sheets and forms, and storage—and notes that the category extends beyond "typical" formats to include solo games (*Thousand Year Old Vampire*), GMless systems (the Belonging Outside Belonging system), and products that are neither book nor box (*CBR+PNK Augmented*). These edge cases complicate assumptions embedded in both vocabularies and physical housing.
-
-The presenters offer several takeaways. First, game systems are most akin to genre/form in cataloging terms. Second, RPGGeek.com is a sufficient starting resource for identifying systems, though it was designed for enthusiasts and lacks the detail of BoardGameGeek. Third, their work represents "the beginning of the conversation," with deeper intricacies to be developed in time. Finally, they recommend that catalogers look to the IFLA Statement of International Cataloguing Principles (2016), prioritizing "convenience of the user" above all and "interoperability" second when principles conflict, with the remaining principles applied according to local needs.
-
-For games-based library services, the presentation documents a concrete infrastructure gap: the description and discovery layer for TTRPGs is not yet adequately supported by standard vocabularies or classification schemes, and practitioners are currently filling that gap with local, user-convenience-driven workarounds. It contributes a practitioner's account of what those workarounds look like in an academic games library, while explicitly treating the problem as unresolved and open to further professional development.
+This presentation by Mackenzie Johnson and Diane Robson explores the challenges of cataloging tabletop role-playing games (TTRPGs). The authors assess various controlled vocabularies, finding that none perfectly capture the complexity of TTRPGs due to issues with definitions and structure. They argue that systems used in TTRPGs are most akin to genre or form classifications and suggest that local call numbers and system-specific headings may be necessary. The UNT Games Library is used as an example to illustrate practical applications. The authors emphasize the importance of user convenience and interoperability in cataloging practices, noting that this is the beginning of an ongoing conversation. They recommend using RPGGeek as a starting resource, though it lacks the detail of BoardGameGeek.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

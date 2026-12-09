@@ -7,63 +7,72 @@ Year: 2007
 Zotero_Item_Key: H393P9Q4
 Better_BibTeX_Citation_Key: 
 Attachment_Key: NBU5XS8V
+Source_Genre: research_study
 
 # Structured Extraction
 
 ## Purpose
-The article aims to present the author's experiences and ideas about indigenous library services in Latin America, arguing that libraries can serve as tools for cultural recovery, identity consolidation, and social inclusion of indigenous peoples. It seeks to demonstrate how library services—particularly sound collections and oral tradition recovery—can support endangered languages and help overcome centuries of social exclusion faced by aboriginal communities.
-
-Evidence: "The conference presents a summary of the author's experiences and ideas about indigenous libraries, as well as a brief panorama of this kind of work in other parts of Latin America." (Abstract, p. 2)
-
-Confidence: high
+The purpose of the study is to explore the role of libraries in supporting indigenous peoples in Latin America by addressing issues of identity, cultural preservation, and social inclusion. The author emphasizes the need for libraries to adapt to the specific needs of indigenous communities, helping them recover their cultural heritage and promote bilingual education and social integration.
+Evidence: "The conference presents a summary of the author’s experiences and ideas about indigenous libraries, as well as a brief panorama of this kind of work in other parts of Latin America."
+Confidence: medium
 
 ## Method
-The article is a conference paper combining theoretical reflection with description of practical experiences. Its first sections build a conceptual argument about culture, identity, prejudice, discrimination, and social exclusion drawing on Giddens, Kleymeyer, Honneth, and UNESCO documents. It then enumerates indigenous library initiatives across Latin America and describes the author's own project ("Bibliotecas Indígenas"), implemented in northeastern Argentina since 2001. The approach is descriptive, conceptual, and experiential rather than systematically empirical; no formal data-collection or analysis procedure is reported.
-
-Evidence: "In Argentina, the author has developed, since 2001, the implementation and evaluation of a model of his own, aimed at meeting the needs of native populations in north-eastern areas..." (p. 8); "A set of well known experiences are enumerated below" (p. 5)
-
-Confidence: high
+The method involves a descriptive and analytical approach, drawing on the author's experiences and observations in indigenous communities in northeastern Argentina, as well as a review of similar initiatives across Latin America. The author discusses the implementation of sound collections, mobile libraries, and other culturally adapted services.
+Evidence: "The author has developed, since 2001, the implementation and evaluation of a model of his own, aimed at meeting the needs of native populations in north-eastern areas, where Qom, Moqoit, Pit´laxá and Wichi peoples live."
+Confidence: medium
 
 ## Population and Data
-The author's own project worked with Qom, Moqoit, Pit'laxá, and Wichi peoples in northeastern Argentina, with the oral-recovery work carried out between 2002 and 2005. The regional panorama covers indigenous library initiatives in Argentina, Bolivia, Brazil, Colombia, Chile, Mexico, Peru, and Venezuela, serving communities including Mapuche, Wayuu, Ticuna, Quechua, Aymara, Ashäninka, Guaraní, and others. The project's materials consisted of one-hour magnetic cassette recordings in four indigenous languages, later partially transcribed and digitized.
-
-Evidence: "Voices in four indigenous languages were recorded in simple one-hour magnetic cassettes... The materials collected covered a wide range of knowledge, from genesis myths, to legends, epic tales, personal stories, oral history, medicine, cooking, chants, riddles, games and much more." (p. 9)
-
-Confidence: high
+The population includes indigenous communities in various regions of Latin America, specifically mentioning the Qom, Moqoit, Pit´laxá, and Wichi peoples in northeastern Argentina. The data consists of qualitative observations, community feedback, and the development of sound collections and written materials in indigenous languages.
+Evidence: "The author has developed, since 2001, the implementation and evaluation of a model of his own, aimed at meeting the needs of native populations in north-eastern areas, where Qom, Moqoit, Pit´laxá and Wichi peoples live."
+Confidence: medium
 
 ## Findings
-The author reports that libraries adapted to indigenous communities' circumstances—particularly through sound collections in indigenous languages—recovered oral traditions, supplied practice materials for bilingual teaching and learning, and contributed to community welfare. The library model had to be radically modified from traditional forms: "divested of shelves and walls, of catalogues and labels," adapted to severe weather and building conditions, and in some cases consisting of a cage in a classroom corner or a bag made of caraguatá fibres. Recording also revived narration practices and enabled "living books" (narrators and tale-tellers) as a service. The regional panorama finds that indigenous library models have been slowly implemented and evaluated across Latin America since 2000, mostly as very small-scale projects run by individuals or small research groups, drawing on Scandinavian multicultural and Australian aboriginal library precedents. The author also reports persistent gaps: few trained librarians, inadequate thesauri and classification codes, and scarce theoretical literature. Claims of benefit are asserted on the basis of the author's experience rather than measured.
-
-Evidence: "The library has demonstrated, through various and varied small experiences, that it can make a very positive contribution to improve the welfare and the growth of those communities, by being adapted to the particular circumstances (not the other way round)." (p. 9)
-
-Confidence: high
+The findings indicate that libraries can play a crucial role in preserving indigenous cultural heritage, revitalizing endangered languages, and promoting bilingual education. The author reports that the implementation of sound collections and culturally adapted library services has helped in recovering oral traditions and connecting them with educational curricula. These efforts have contributed to the social inclusion of indigenous peoples by fostering a sense of identity and belonging.
+Evidence: "The library has demonstrated, through various and varied small experiences, that it can make a very positive contribution to improve the welfare and the growth of those communities, by being adapted to the particular circumstances (not the other way round)."
+Confidence: medium
 
 ## Implications
-The article argues that librarians should not view themselves as "heroes or saviours" but as "helping hands supporting the long way to the recovery of identities and strengths." It emphasizes that indigenous library services must begin by listening to and working with communities (grass-root development), and that new, continuously adaptable models—potentially using action-research and qualitative tools borrowed from other disciplines—are needed rather than transplanted standard models. The author calls for continued development of services for language recovery, oral tradition, and spoken heritage, arguing these allow indigenous peoples to "retrieve, appropriate and value their own culture, their identity and their dignity," creating conditions for intercultural exchange and social inclusion.
-
-Evidence: "Librarians should not think of ourselves as heroes or saviours, but as helping hands supporting the long way to the recovery of identities and strengths." (p. 4); "It is about creating a new, unique, imaginative model, likely to be continuously adapted... by using action-research." (p. 5)
-
-Confidence: high
+The implications suggest that libraries should be reimagined as cultural and social institutions that support indigenous communities by adapting to their specific needs and contexts. This includes the development of new models of library services that incorporate interdisciplinary approaches and prioritize the voices and needs of indigenous users. The author implies that such efforts can help overcome social exclusion and promote intercultural dialogue.
+Evidence: "It is necessary to begin a more realistic approach to Latin American indigenous peoples’ real problems."
+Confidence: medium
 
 # Summary
 
-This 2007 conference paper by Edgardo Civallero, presented at the 73rd IFLA General Conference and Council in Durban, South Africa, examines the role of libraries in supporting indigenous peoples' cultural recovery, identity consolidation, and social inclusion in Latin America. The paper combines conceptual reflection on identity and exclusion with a description of the author's own work implementing indigenous library services in northeastern Argentina and a panorama of comparable initiatives across the region.
+Libraries, indigenous peoples, identity & inclusion
 
-Civallero begins by establishing the situation of indigenous peoples in Latin America, noting that although they constitute demographic majorities in many areas, they remain social minorities who have been discriminated against and "left behind by almost every government," losing mother tongues, culture, and—because memory is transmitted orally—history itself. He draws on sociological definitions of culture and identity from Giddens and Kleymeyer to explain how shared cultural practices generate ethnic identity, and traces a progression from prejudice to discrimination to exclusion, citing the "Social Exclusion in the United Kingdom" report, Honneth's concept of the "struggle for recognition," and UNESCO's World Report on Culture and 1966 Declaration of Principles of International Cultural Cooperation. Libraries, as "managers of memories and heritages," are positioned as potential tools for cultural recovery, identity consolidation, and social inclusion.
+Indigenous people represent a demographic majority – as well as a social minority – in Latin America. They form the basis for the cultural diversity of the continent, a diversity made up by hundreds of different languages, customs, religions, literatures and oral traditions. Hardly included in social development – even if they have achieved a great success in several of their struggles – these human groups have been discriminated and left behind by almost every government. Their losses include their mother tongues as well as much of their original culture. And, since they have always transmitted their memories through oral tradition, their history is also being lost.
 
-The theoretical section argues that any collaboration must begin by listening to the "final users," since communities know their own problems and solutions better than outsiders; librarians should avoid paternalism and charity-like help and act as "helping hands," not "heroes or saviours." Civallero insists that an existing library model cannot simply be adapted to special circumstances—"strange transplants are meant to fail"—and that what is needed is a new, imaginative, continuously adaptable model developed through action-research and interdisciplinary work with anthropology, history, linguistics, education, and law.
+Library services for aboriginal populations are scarcely developed in Latin America, though several interesting proposals exist. Among these ones, the author’s work in NE Argentina included the development of sound collections in little libraries placed at schools, inside native communities. These collections recovered oral tradition and connected it with the curriculum of the school. By means of this recorded material and its full transcription, both in their mother tongue and in Spanish, an important part of the community’s cultural heritage was saved from oblivion and was employed – using the original language – for bilingual intercultural education. Other services – such as “living books” – were also implemented in order to revitalize ancient information channels.
 
-The core of the paper describes the author's "Bibliotecas Indígenas" (Indigenous Libraries) project, developed since 2001 among Qom, Moqoit, Pit'laxá, and Wichi peoples in northeastern Argentina. Initial approaches to the communities identified their priorities: recovering communitarian memory, revitalizing traditional cultural expressions and oral tradition, helping younger generations claim that heritage, inserting local culture into school activities (which in the region include bilingual education programmes), and circulating practical information on health, rights, employment, sustainable development, and technology by joining indigenous information channels with writing and ICTs. Because materials published in indigenous languages were almost entirely lacking, Civallero designed a library model based primarily on sound collections, housed in small, fully adaptable units located at schools where the community—especially children—would gather, so that the documents could double as practice materials for bilingual teaching and learning.
+Through this kind of services, libraries can recover vanishing identities and support them in order to push indigenous people to believe in themselves, forgetting social exclusion. And by supporting education – for adults as well as for children – libraries can avoid the perpetuation of ignorance and misinformation, a misinformation that have kept aboriginal communities in the shade for centuries.
 
-The library was accordingly "divested of shelves and walls, of catalogues and labels," adapted to extremely difficult weather and building conditions: in some communities it was a simple cage in a classroom corner, in others an uneven shelf or an indigenous bag made of caraguatá vegetal fibres. Oral recovery work ran from 2002 to 2005 with the active participation of community members, recording voices in four indigenous languages onto one-hour magnetic cassettes—the easiest support to buy, use, and reproduce locally. The collected material ranged across genesis myths, legends, epic tales, personal stories, oral history, medicine, cooking, chants, riddles, and games, though accompanying expressions such as dance, body language, and music were not always captured by the available instruments. Recording prompted memory recollection and created spaces where "the art of speaking was practiced again," enabling the inclusion of "living books"—narrators and tale-tellers—among library activities. Selected tales and legends were transcribed using an adaptation of the Latin alphabet, illustrated by children, and became the first volumes of the emerging libraries and texts for practicing reading and writing in the original languages. The project also recovered local history, genealogy, and geography, compared indigenous pharmacology with western medical knowledge in collaboration with local health services, and added work on human rights, labour training, and natural resources management. From 2004–5 some materials began to be digitized on government-provided school computers; ownership of all materials remains with the communities that codified them.
+The conference presents a summary of the author’s experiences and ideas about indigenous libraries, as well as a brief panorama of this kind of work in other parts of Latin America.
 
-A substantial section surveys indigenous library initiatives elsewhere in Latin America, including Argentina (CIFMA, Qomlaqtaq, Ñimi Quimün), Bolivia (CIDOB and its branches, APCOB, the REDETBO network, Aymara Uta, THOA), Brazil (the Ticuna Magüta museum library, escolas da floresta, internet access via missions and rural schools), Colombia (Wayuu municipal libraries, Sierra de Santa Marta), Chile (the UFro/DIBAM bookmobile and mapudungu sound collection, the Centro de Documentación Indígena, indigenous radio archives), Mexico (CESDER community information centres in Puebla), Peru (the Rural Libraries Network, Ashäninka Net, Biblioteca Quechua, fluvial libraries on the Marañón), and Venezuela (boat-libraries and travelling boxes on the Orinoco, the Bolivarian Schools network with "living books").
+Identity, exclusion and libraries
 
-Civallero concludes that this work "just starts," sustained by enthusiasm rather than institutional support, and that much remains underdeveloped: trained indigenous librarians, thesauri and classification codes that do not label natives as "primitive peoples," and theoretical studies of indigenous users, anthropological methods, sound-collection management, and cataloguing in indigenous languages. Services for language and oral-tradition recovery are of special importance because they let speakers "retrieve, appropriate and value their own culture, their identity and their dignity," opening the intercultural exchange on which social inclusion depends, since "exclusion is based upon prejudice, that is, in ignorance." For a review of games-based library services, the paper's direct relevance is minimal: games appear only once, as one item in the list of oral-tradition content recorded ("riddles, games and much more"), and are nowhere described as a collection, programme, or service modality. Its transferable value lies instead in its account of community-led needs assessment, radical adaptation of library structures to local conditions, and the argument that benefits depend on fit with community circumstances rather than on a universal model.
+In his classic work of introduction to sociology, Giddens (1994: 15) provides a well-aimed definition of “culture”:
+
+“… [T]he values shared by the members of a group, the rules through which they act and the material goods they produce”.
+
+Culture is a complex, thick frame that connects individuals and establishes different kinds of relationships among them. The assumption of the own cultural traits leads to the creation of an identity, a set of features identifying a person and providing him/her a feeling of belonging to his/her group. According to Kleymeyer (1993: 18):
+
+“Culture helps to determine who we are, what we think about ourselves and how we act in front of the rest, both inside and outside the groups we belong to”.
+
+The cultural practices and the views owned by every people constitute the many pieces of an ethnicity, an ethnic identity. The members of a group consider themselves as culturally different from the rest, and so are they perceived by others. The differences among the same ethnic groups (concerning traits like language, history, lineage, religion, dressing, etc.) are rarely neutral. They are usually associated with antagonisms among societies or sectors, with wealth and power inequalities, or with a way – the most common one – of building the own image by contrasting it with the image of the “other”.
+
+The opinions maintained by the members of a group in relation to others, generally supporting pre-conceived points of view, are called prejudices. When this opinions move from the ideal to the real arena and become an attitude towards a determined human sector, we spoke of discrimination: a series of actions that disqualify the members of a group in relation with the opportunities given to others. Disqualification may become exclusion, i.e. the annulment of all chances, the total closing of doors to certain persons or to entire populations.
+
+According to “Social Exclusion in the United Kingdom” Report, social exclusion…
+
+“… is about the inability of our society to keep all groups and individuals within reach of what we expect as a society … [or] to realize their full potential”.
+
+Philosopher Alex Honneth (1996) speaks about “struggle for recognition”; he explains that, by being socially excluded, a person is dispossessed of all recognition and social value. UNESCO underlines, in its World Report on Culture (2000), the increasing global levels of those problems concerning human relationships: identity losses, racism, xenophobia, discrimination… Such problems are intrinsically related to a people’s identity, with its culture, its learning ways, its vision of the “other” and its position towards it. The same international organization pointed out, in the “Declaration of principles of international cultural cooperation” (1966), that “every culture has an entity and a value that should be respected and protected” (art. 1.1) and that “every people has the right and the duty to develop its culture” (art. 1.2).
+
+The problems of identity loss, cultural pressure, discrimination and exclusion are spread all around the world. In the case of Latin America, maybe the indigenous peoples are the ones who must stand the stronger crisis.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.2
 
 ## Source_Type

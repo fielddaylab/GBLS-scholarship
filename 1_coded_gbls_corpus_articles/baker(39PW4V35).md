@@ -7,58 +7,42 @@ Year: unknown
 Zotero_Item_Key: 39PW4V35
 Better_BibTeX_Citation_Key: 
 Attachment_Key: TMM6EMUJ
+Source_Genre: practitioner_report
 
 # Structured Extraction
 
 ## Purpose
-The article describes how the University of Oregon Science Library created a circulating videogame collection and shares the lessons learned from that process. The authors aimed to attract new library users, improve library usage, and demonstrate the library's willingness to engage with popular culture while maintaining academic credibility.
-
+The purpose of the project was to create a circulating videogame collection at the University of Oregon’s Science Library in order to generate goodwill among student users and encourage them to view the library as a positive, helpful space. The authors also hoped that the presence of a games collection would improve overall library usage.
 Evidence: "Our hope was that by demonstrating our willingness to delve into an area that might be perceived as fun and not academic, we would generate good will in our student users, causing them to see the library as a positive, helpful space."
-Confidence: high
+Confidence: medium
 
 ## Method
-Descriptive case study / practitioner account. The authors describe their own library's process for establishing a videogame collection, covering circulation policies, acquisitions workflows, cataloging decisions, and system setup. No formal research methodology is employed.
-
-Evidence: "What follows is an account of how we set up a collection at the University of Oregon's Science Library."
+The method involved purchasing four popular gaming systems (Wii, PlayStation 3, XBox 360, and Nintendo DS) and a selection of games for these systems. The authors developed circulation policies, including a three-day loan period with steep daily overdue fines, and created a system for managing the checkout and return of consoles and games. They also addressed cataloging and acquisition challenges, including creating order records and developing field-by-field guidelines for cataloging.
+Evidence: "We purchased four popular gaming systems: Wii, PlayStation 3, and XBox 360 units, and the hand-held Nintendo DS, and games that could be used on these consoles."
 Confidence: high
 
 ## Population and Data
-The project took place at the University of Oregon Science Library. The initial collection included four gaming systems (Wii, PlayStation 3, Xbox 360, and Nintendo DS) and forty games. The library's permanent staff average age was forty-five. Patrons were primarily students.
-
-Evidence: "We purchased four popular gaming systems: Wii, PlayStation 3, and XBox 360 units, and the hand-held Nintendo DS" and "Initially we purchased forty games."
-Confidence: high
+The population involved was the student users of the University of Oregon’s Science Library. The data discussed includes the initial purchase of forty games, the implementation of a three-day loan period, and the challenges faced in managing the collection, including issues with the booking system and staff resistance to circulating gaming materials.
+Evidence: "We purchased forty games, of which some are available for multiple platforms, and some of which are unique to one gaming system."
+Confidence: medium
 
 ## Findings
-The collection was "incredibly popular and well-received." All four consoles and many games were checked out "fairly constantly," frustrating patrons who could not reserve them easily; staff also found the interaction between the circulation and booking modules confusing. The original three-day loan period proved too long for high demand, and the library changed it to sixty hours during the editing of the chapter, explicitly noting that "no conclusions regarding effectiveness have been drawn." Staff resistance emerged unexpectedly, particularly among staff unfamiliar with gaming formats and equipment. Cataloging revealed the absence of Library of Congress practice for videogames and a lack of controlled genre vocabulary. The authors claim videogames were cost-effective compared to underused expensive resources, and note academic connections, such as the interactive multimedia department using a videogame to develop a learning object for an anatomy class.
-
-Evidence: "Many games—and all four consoles—have been checked out fairly constantly, frustrating patrons who wanted them"; "the per item cost per use of videogames has been relatively inexpensive"; "Success of this new loan policy remains to be seen."
-Confidence: high
+The findings include the consistent checkout of many games and all four consoles, which frustrated patrons due to the difficulty of using the booking system. The authors also noted staff resistance to circulating gaming materials, which they addressed by carefully labeling all parts of the game kits and reassuring staff that following checklists would ensure they received all necessary items. Additionally, the authors found that the absence of secured storage space in Acquisitions was an unexpected problem, and they incurred higher shipping costs due to the urgency of the project.
+Evidence: "Many games—and all four consoles—have been checked out fairly constantly, frustrating patrons who wanted them and found the system for reserving the games and consoles (the booking system) difficult to use."
+Confidence: medium
 
 ## Implications
-The authors argue that videogame collections can lure non-library users into the library and foster engagement with other services. They suggest that more academic disciplines will use videogames for teaching and that libraries should acknowledge and respond to the cultural relevance of videogames. They recommend planning for secure storage, close cross-departmental collaboration, planning for console replacement, and revisiting genre classification as collections grow. They also advocate for the academic study and criticism of videogames.
-
-Evidence: "It is actually an inexpensive way to lure people who might otherwise not be library users into the library." and "We also think that more and more disciplines will use videogames to teach other things."
-Confidence: high
+The implications include the need for flexibility in managing loan rules, the importance of working closely with colleagues in other departments, and the potential for videogames to be used in academic disciplines for teaching and learning. The authors also suggest that future projects involving the acquisition of tempting items such as videogame systems should include secured storage space.
+Evidence: "We paid extra to have the games shipped quickly from Amazon.com. As a result, we incurred significantly higher shipping costs than we would have had we had time to use the free shipping option."
+Confidence: medium
 
 # Summary
 
-This practitioner account, authored by six library staff members at the University of Oregon, describes the process and lessons learned from establishing a circulating videogame collection in the university's Science Library. The project was motivated by three converging factors: the library had very little to offer in a subject area with pervasive social interest, use of the existing collection was consistently falling, and other libraries were beginning to develop similar collections. The authors hoped that by offering videogames, they would attract students who had never used the library, generating goodwill and ultimately improving overall library usage.
-
-The collection began with four gaming platforms—Wii, PlayStation 3, Xbox 360, and Nintendo DS—and forty games selected for currency, popularity, and variety of genre. The authors detail the practical challenges of circulating gaming equipment in an academic library setting. For circulation, they purchased commercially available kits to hold each console along with necessary cables, controllers, and manuals, and bought extra controllers specifically to foster social or group play. They developed a check-out process requiring borrowers to verify all components and sign an agreement covering damage, loss, and overdue penalties. The initial loan period was three days with steep overdue fines, but demand quickly exceeded supply. All consoles and many games were checked out constantly, patrons found the booking system difficult to use, and staff found the interaction between the circulation and booking modules confusing. During the editing of the chapter itself, the loan period was shortened to sixty hours in an effort to maximize use, though the authors state plainly that no conclusions about the effectiveness of this change had been drawn.
-
-Storage and security presented additional challenges. The library separated game discs (stored in cloth sleeves behind the circulation desk in a locked cabinet) from instruction booklets (barcoded and displayed publicly in plastic sleeves), allowing patrons to browse available titles while keeping expensive hardware secure. The authors noted that as the collection grew, they would need a more sophisticated organizational system.
-
-The acquisitions workflow required the library to purchase hardware—consoles and peripherals—alongside software, which was unusual for an academic library acquisitions department. The team created a generic bibliographic record titled "Science Gaming Materials" with attached order records for non-game purchases, and used Amazon wish lists to streamline game ordering and avoid duplication across platforms. They emphasized the importance of close collaboration with Metadata Services and Digital Projects, Library Systems, and other departments, noting that collecting videogames was "uncharted territory" whose challenges "transcend any one department." Practical lessons included the need for secure, convenient storage space for expensive equipment during processing and the cost penalty of expedited shipping under a compressed timeline.
-
-Cataloging decisions included developing local field-by-field guidelines to supplement AACR2 and the LC Rule Interpretations, since the Library of Congress had not begun cataloging videogames and practice therefore varied widely among libraries. Catalogers needed console access to view titles for original cataloging, but found full-level WorldCat copy sufficient for most titles. The authors used accession numbers rather than LC classification for practical shelving reasons and applied a single genre term, "Videogames," to all game records, acknowledging that more specific genre terms would be needed as the collection expanded and that videogame genre vocabulary is "ripe for development within LCSH." They also developed standardized platform terminology (used in system requirements notes and the MARC 753 field) to facilitate searching and included links to a Game and Equipment Policies page in all records.
-
-System setup involved balancing user experience with security. Password-protected parental controls were enabled on all consoles before checkout to prevent patrons from locking out library staff, and consoles were configured to retain as little patron data as possible—though the authors concluded that consoles should simply be treated like publicly accessible workstations. The Xbox 360's "Live" feature had to be disabled for security reasons, which created a frustrating experience for users who expected online play. They found that technically savvy patrons generally knew how to set up the equipment themselves.
-
-The authors report that the collection was "incredibly popular and well-received" and argue that videogames are a cost-effective addition compared to expensive resources that go unused. These claims rest on practitioner observation of demand rather than any formal assessment. They highlight academic connections, such as the interactive multimedia department's use of a videogame to develop learning objects for an anatomy class, and anticipate that more disciplines will incorporate games and simulations into teaching. They also address skepticism from within the university, comparing videogame collections to film collections and arguing that both are culturally relevant media that academic libraries should support. The authors conclude by advocating for the academic study and criticism of videogames, stating that if the library can help provide the tools for such understanding, "of course we should do so."
+The purpose of this project was to create a circulating videogame collection at the University of Oregon’s Science Library in order to generate goodwill among student users and encourage them to view the library as a positive, helpful space. The authors hoped that the presence of a games collection would improve overall library usage. To achieve this, they purchased four popular gaming systems (Wii, PlayStation 3, XBox 360, and Nintendo DS) and a selection of games for these systems. They developed circulation policies, including a three-day loan period with steep daily overdue fines, and created a system for managing the checkout and return of consoles and games. They also addressed cataloging and acquisition challenges, including creating order records and developing field-by-field guidelines for cataloging. The initial purchase of forty games, some of which are available for multiple platforms, was part of this effort. However, the authors found that many games—and all four consoles—have been checked out fairly constantly, which frustrated patrons who wanted them and found the system for reserving the games and consoles (the booking system) difficult to use. The authors also noted staff resistance to circulating gaming materials, which they addressed by carefully labeling all parts of the game kits and reassuring staff that following checklists would ensure they received all necessary items. Additionally, the authors found that the absence of secured storage space in Acquisitions was an unexpected problem, and they incurred higher shipping costs due to the urgency of the project. The authors suggest that future projects involving the acquisition of tempting items such as videogame systems should include secured storage space. They also highlight the potential for videogames to be used in academic disciplines for teaching and learning, and suggest that the collection could be used to foster the Learning Commons ideals in the Science Library. The authors also note that the comparison between the gaming collection and the film collection is useful, as both are relatively new media whose relevance is largely pushed by consumer demand and are subject to format changes and price wars. They argue that it is necessary for academic institutions to acknowledge and react to the cultural growth that happens around them and outside them, and that they should provide the tools to help people discuss and critique videogames.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

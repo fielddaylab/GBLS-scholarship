@@ -176,8 +176,12 @@ def main():
             text = fh.read()
         if "round3" not in field(text, "Coded_By"):
             continue  # only audit round-3 output
-        if "claude" in field(text, "Audited_By").lower():
-            continue  # already audited
+        # Do NOT skip on Audited_By alone: the preserved tail still carries the
+        # audit stamp from the round-2 pass over the old qwen4 text, so every
+        # regenerated file looks "already audited". The current summary is new
+        # and unaudited. Skip only when the stamp post-dates this round.
+        if field(text, "Audited_Round") == "round3":
+            continue
         source = os.path.join(SOURCES, os.path.basename(path)[:-3] + ".txt")
         if not os.path.exists(source):
             continue
@@ -255,8 +259,15 @@ def main():
         else:
             updated = updated.rstrip() + (
                 f"\n\n# Audit Provenance\n\nAudited_By: {args.model}\n"
-                f"Audited_On: {stamp}\n"
             )
+        # Audited_Round is what makes a rerun idempotent: Audited_By alone is
+        # inherited from the previous round's stamp in the preserved tail.
+        if re.search(r"^Audited_Round:", updated, re.M):
+            updated = re.sub(
+                r"^Audited_Round:.*$", "Audited_Round: round3", updated, count=1, flags=re.M
+            )
+        else:
+            updated = updated.rstrip() + f"\nAudited_Round: round3\nAudited_On: {stamp}\n"
         provenance = (
             f"Audit_Verdict: {parsed.get('verdict', '')}\n"
             f"Removed_Claims: {len(parsed.get('removed_claims') or [])}\n"

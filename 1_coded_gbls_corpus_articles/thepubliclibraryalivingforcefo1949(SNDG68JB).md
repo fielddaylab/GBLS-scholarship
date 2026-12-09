@@ -7,52 +7,35 @@ Year: 1949
 Zotero_Item_Key: SNDG68JB
 Better_BibTeX_Citation_Key: 
 Attachment_Key: WFUNS46V
+Source_Genre: theoretical_or_conceptual
 
 # Structured Extraction
 
-## Purpose
-The document is a UNESCO manifesto intended to describe the potentialities of the public library as a democratic agency for popular education, lifelong learning, and international understanding, and thereby for the promotion of peace.
-Evidence: "This manifesto... by describing the potentialities of the public library., proclaims Unesco•s belief in the public library as a living force for popular education and for the growth of international under­standing., e.nd thereby for the promotion of peace."
-Confidence: high
+## Purpose  
+The purpose of this document is to assert the public library's role as a vital institution for popular education and international understanding, thereby contributing to peace and social welfare.  
 
-## Method
-None. The document is a policy manifesto and advocacy statement rather than an empirical study.
-Evidence: The text is structured as a declaration of principles ("The public library should be...", "What you can do") with no research design, data, or methodology section.
-Confidence: high
+Evidence: "This manifesto, by describing the potentialities of the public library, proclaims Unesco’s belief in the public library as a living force for popular education and for the growth of international understanding, and thereby for the promotion of peace."  
+Confidence: high  
 
-## Population and Data
-Not applicable. The document addresses public libraries as institutions and community members as both beneficiaries and agents of library advocacy; it studies nothing empirically.
-Evidence: "Open for free use on equal terms to all members of the community# regardless of occupation, creed, class or race." and "What can you do to help?"
-Confidence: high
+## Argument  
+The public library is framed as a democratic institution that supports lifelong learning, provides free and equal access to information, and fosters social and political engagement. It should be supported by public funds, open to all, and actively involved in the community through collaboration with other educational and cultural institutions.  
 
-## Findings
-The document asserts, rather than measures, a set of normative claims: that the public library is "a product of modern democracy," that it should be established under law, publicly funded, and freely open to all; that a complete library provides books, pamphlets, magazines, newspapers, maps, pictures, films, music scores and recordings along with guidance in their use; that it should be an active "vital community force" that helps people "decide what to think about" rather than telling them what to think; and that, adequately staffed and funded, it can become "a university of the people offering a liberal education to all comers."
-Evidence: "a public library oan beoane what it should be - a university of the people offering a liberal education to all comers." and "It should not tell people what to think, but it should help them.­ decide what to think about."
-Confidence: high
+Evidence: "The public library is a product of modern democracy and a practical demonstration of democracy's faith in universal education as a life-long process."  
+Confidence: high  
 
-## Implications
-The manifesto calls for libraries to link their activities with schools, universities, museums, labour unions, study clubs and adult education groups, to cooperate with other libraries and library associations, to use open shelves and efficient technical processes, and to bring service close to homes and workplaces through branches and mobile units. It also places responsibility on citizens: to organize for library service where none exists, and to use, support, and advocate for the standard of service it endorses where a library already operates.
-Evidence: "The public library should link its activities with the work of other eduofltional, cultural and social agencies"; "by means of b~anches and mobile units"; "Work with the librarian to promote local support and demand for the standard of service endorsed in this manifesto."
+## Implications  
+The implications of this document emphasize the need for public libraries to be accessible, well-funded, and integrated into the broader educational and cultural landscape. It also suggests that individuals should take an active role in ensuring their communities have and utilize public library services.  
+
+Evidence: "Citizens of a democracy have need of such opportunities for self-education at all times. The complexity and instability of life today make the need an urgent one."  
 Confidence: high
 
 # Summary
-"The Public Library: A Living Force for Popular Education" is a manifesto issued by UNESCO (United Nations Educational, Scientific and Cultural Organization) on 16 May 1949. The document is a declaration of the organization's belief in the public library as a fundamental instrument of democracy and popular education and, through the growth of international understanding, as a contributor to peace. It opens by situating UNESCO itself — "created by the wi·ll of 46 countries" — and identifying its creative power as "the force of knowledge and international understanding."
 
-The text defines the public library as a "Democratic Agency for Education," describing it as a product of modern democracy and "a practical demonstration of democracy's faith in universal education as a life-long process." While primarily intended to serve the educational needs of adults, the manifesto asserts that the library should also supplement the work of the schools in developing the reading tastes of children and young people, "helping them to beoane adults who can use books with appreciation and profit." To function as a truly democratic institution, the document sets out three conditions: the library must be established and maintained under clear authority of law, supported wholly or mainly from public funds, and open for free use on equal terms to all members of the community, regardless of occupation, creed, class, or race.
-
-The manifesto then details what a "complete" public library should provide: books, pamphlets, magazines, newspapers, maps, pictures, films, music scores and recordings — together with guidance in their use. It frames the purpose of these resources as a list of opportunities and encouragements offered to children, young people, men and women: to educate themselves continuously, to keep abreast of progress in all fields of knowledge, to maintain freedom of expression and a "con­structively critical attitude towards all public issues," to be better social and political citizens of their country and of the world, to be more efficient in day-to-day activities, to develop creative capacities and powers of appreciation in arts and letters, to aid generally in the advancement of knowledge, and to "use their leisure time to promote personal happiness and social well-being."
-
-A section titled "A vital community force" argues that the library should be "active and positive in its policy and a dyna.J.Bie part of' camm.nd ty lite." It should not tell people what to think, but should help them "decide what to think about," throwing a spotlight on significant issues through exhibitions, booklists, discussions, lectures, courses, films, and individual reading guidance. Reading interests should be stimulated and services publicized through a continuous public relations programme. The library should link its activities with other educational, cultural and social agencies — schools, universities, museums, labour unions, study clubs, adult education groups — and cooperate with other libraries in lending and with library associations for the advancement of public librarianship. Operationally, books should be accessible on open shelves and through efficient technical processes, and services should be brought close to homes and workplaces by means of branches and mobile units.
-
-The culminating image is "The People's University": with a well-trained, resourceful and imaginative staff, an adequate budget, and public support, a public library "oan beoane what it should be - a university of the people offering a liberal education to all comers." Citizens of a democracy need such opportunities for self-education at all times, and "the complexity and instability of life today make the need an urgent one."
-
-The manifesto closes with "What you can do," shifting from institutional prescription to civic action. Where no public library service exists, readers are urged to interest friends, neighbours and local organizations, to ask their national library association or Ministry of Education what steps to take, and to follow through. Where a library exists, readers are told to get acquainted with the librarian, find out what services are offered, use them, and work with the librarian to promote local support and demand for the standard of service the manifesto endorses.
-
-The document makes no mention of games, play as an activity, or game collections; its only adjacent language is the aspiration that patrons "use their leisure time to promote personal happiness and social well-being." Its relevance to games-based library services is therefore historical and conceptual rather than evidentiary: it documents a mid-century international articulation of the public library's mission — universal and free access, guidance in the use of varied media formats beyond print, active community programming, partnership with other cultural and educational agencies, adequate staffing and funding, and outreach beyond the library building — that later arguments for games as library media and games-based programming extend and must contend with.
+This document, issued by UNESCO in 1949, affirms the public library as a cornerstone of popular education and a driver of international understanding, essential for promoting peace. It describes the public library as a democratic institution, established by the people for the people, and emphasizes its role in providing free and equal access to a wide range of materials, including books, films, and music. The library should support lifelong learning, help individuals become informed citizens, and foster creativity and appreciation for the arts. It should also be an active, dynamic part of the community, collaborating with schools, universities, museums, and other organizations. The document calls for public libraries to be accessible through open shelves, branches, and mobile units, and urges individuals to engage with and support their local libraries. Ultimately, the public library is envisioned as a "university of the people," offering a liberal education to all.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.1
 
 ## Source_Type

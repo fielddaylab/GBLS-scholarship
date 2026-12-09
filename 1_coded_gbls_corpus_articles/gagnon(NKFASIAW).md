@@ -7,55 +7,41 @@ Year: 2012
 Zotero_Item_Key: NKFASIAW
 Better_BibTeX_Citation_Key: 
 Attachment_Key: JA5TFDFI
+Source_Genre: news_or_promotional
 
 # Structured Extraction
 
-## Purpose
-The article argues that the video game industry's stagnation and lack of innovation can be addressed by hiring librarians into information and knowledge management roles. Ludgate contends that poor information exchange infrastructure is a root cause of inefficiency and stifled creativity in game studios, and that librarians, as information professionals, are uniquely qualified to solve this problem.
-Evidence: "I'm suggesting that game companies should hire librarians" and "if we want to see more creative and innovative games, game companies need to be willing to tap into their entire workforce of creative minds… and that sort of creative collaboration… is simply impossible without a solid information exchange infrastructure operated by – you guessed it – librarians."
-Confidence: high
+## Purpose  
+The purpose of the text is to argue that hiring librarians could help the video game industry improve its information management and foster creativity.  
+Evidence: "I’m suggesting that game companies should hire librarians."  
+Confidence: medium (strongly implied)
 
-## Method
-None. This is an opinion/commentary blog post. The author draws on personal experience in the games industry, a quoted passage from librarian Francesca Frati, and a published post-mortem of Final Fantasy XIII to support his argument.
-Evidence: The article is labeled "Featured Blog" and "Game Platforms Commentary" on the Gamasutra/Game Developer site ("This community-written post highlights the best of what the game industry has to offer"); no research methodology is described.
-Confidence: high
-
-## Population and Data
-Not applicable. No empirical study is conducted. The author references his own work experience at game companies (Strategy First, Electronic Arts, Gameloft), a quote from librarian Francesca Frati about information reform in the medical sector, and a post-mortem of Final Fantasy XIII from Game Developer Magazine Volume 17 Issue 9 (October 2010).
-Evidence: "I've experienced a hostile opposition to change, a crushing oppression of creativity" (personal experience); "Consider this example from Volume 17 Issue 9, October 2010's post-mortem of Final Fantasy XIII" (cited source).
-Confidence: high
-
-## Findings
-The article asserts rather than measures. Key claims include: (1) the games industry has become stagnant, with large companies producing clones and sidelining innovation while indies pursue novelty; (2) game studios are hostile to change and unconventional solutions, unlike librarians and health professionals, who are described as creative and risk-tolerant; (3) game companies suffer from poor information management—disorganized shared drives, misconfigured permissions, redundant software—without expert oversight; (4) the Final Fantasy XIII post-mortem illustrates how faulty communication flow and unshared information caused duplicated and wasted work; (5) good information exchange is a "complex science" governed by the principle "store more, find less," which librarians are trained to implement; (6) proper knowledge management enhances rather than impedes creativity by enabling contributions from the whole workforce without overloading lead designers.
-Evidence: "The biggest problem was that the project became bloated with the increase in staff within each department. And because roles were so specific, the communication flow became faulty and information was not being shared properly." (FFXIII post-mortem quote); "The key to good information exchange is 'store more, find less.'"
-Confidence: high
-
-## Implications
-Ludgate recommends that game companies hire librarians holding a Master's degree in Library or Information Science (MLIS, MLS, MI, or equivalent from an ALA-accredited university) for Knowledge Management positions. He argues this would reduce wasted work, save time and money, improve productivity, and—most importantly—enable broader creative collaboration across large teams, ultimately yielding more innovative games.
-Evidence: "So if you're working for a video game company and you feel the need for better creativity in your workplace, take a moment and pass on this suggestion to your boss: Hire a Librarian!"
-Confidence: high
+## What is announced  
+The text announces that librarians, with their expertise in information management, could be valuable additions to game companies to improve internal communication and creativity.  
+Evidence: "I’m suggesting that game companies should hire librarians."  
+Confidence: high (stated explicitly)
 
 # Summary
 
-In this 2012 Featured Blog post for Gamasutra (now Game Developer), Simon Ludgate—a games-industry veteran who has worked at Strategy First, Electronic Arts, and Gameloft and who holds a Master of Information from the University of Toronto iSchool with a focus on Knowledge and Information Management—argues that the video game industry's creative stagnation can be remedied by hiring librarians into knowledge management roles.
+The Solution to Stagnant Games? Librarians!  
 
-Ludgate opens by acknowledging a widely shared sentiment in the games industry: that big publishers have become risk-averse, producing "clone after clone" while innovation is left to indies and small studios. He notes that sales are down, customers are increasingly fickle, and the future of "the triple-A game" is in peril. His proposed quick fix is unconventional: game companies should add a requirement to their job ads for a Master's degree in Library or Information Science from an ALA-accredited university.
+Clearly, the best way to improve the game industry is to hire more librarians. This article argues that the video game industry, despite its reputation for creativity, has become stagnant and overly focused on safe business ventures. While independent developers and small studios continue to push for novelty, the larger companies have become resistant to change and innovation. This resistance is evident in the way they handle information, often failing to organize and share it effectively.  
 
-To support this claim, Ludgate draws a contrast between the games industry and the medical/library sector. He quotes librarian Francesca Frati, who observed that health professionals and librarians are among the most creative and unconventional thinkers she had encountered, "amazingly willing to take risks," and who stressed that such work is only possible where change is welcomed and unconventional solutions are encouraged. Ludgate contrasts this with his own experience in game studios, where he met "a hostile opposition to change, a crushing oppression of creativity, and downright refusals to consider unconventional solutions." He wonders whether these sentiments are pervasive enough to guide hiring decisions that "merely recycle the same employees over and over."
+The author draws inspiration from a librarian who successfully implemented information reform in the medical industry, highlighting the creative and unconventional thinking of librarians and health professionals. In contrast, the games industry is described as hostile to change and uninterested in unconventional solutions. This mindset, the author suggests, may influence hiring practices, leading to a lack of diversity in skill sets and a tendency to recycle the same employees.  
 
-Ludgate then defines what librarians actually do, insisting they are not merely people who "shuffle books around on shelves" but information professionals: experts in organizing, maintaining, and facilitating the use of information repositories, central to information and knowledge management, frequently skilled in project management and digital records management, and often the core of corporate learning centers. "Wherever there is information, there should be a librarian." He argues the games industry is deeply reliant on information yet manages it poorly, offering examples from his experience: companies running four different information management software suites with IT staff struggling to interconnect them; content management deployments handing out Superuser status indiscriminately until nearly every document is set to "public"; and disorganized shared network drives (he cites one case of 906 folders) addressed by adding yet more drives and giving everyone access to everything.
+The author proposes that game companies should consider hiring librarians, who are experts in information management, project management, and digital records. Librarians are described as facilitators who ensure the right information reaches the right people at the right time. The games industry, which relies heavily on information, is criticized for not knowing how to use it effectively. Examples are given of companies struggling with information management, such as having multiple software suites without proper integration or poor access controls on shared drives.  
 
-To illustrate the consequences, Ludgate quotes the published post-mortem of Final Fantasy XIII from Game Developer Magazine (October 2010). The post-mortem describes how the project became bloated as staff grew, how highly specific roles made the communication flow faulty, how spec updates failed to reach all team members, and how staff continued producing data without knowing the current status—so that agreements between artists and game designers silently shifted. Ludgate argues that hiring just one more person, a librarian, "would have alleviated their problems tremendously and would have saved them thousands of hours of wasted work due to poor information exchange."
+The author argues that the lack of librarians in the games industry is evident in post-mortems of failed projects, where communication breakdowns and poor information exchange are frequently cited as problems. The example of *Final Fantasy XIII* is used to illustrate how a librarian could have helped streamline communication and prevent wasted effort.  
 
-He then addresses a common counterargument: that information exchange is a personal communication problem rather than a structural one. Ludgate counters that simply communicating more produces information overload—too many emails, forum posts, and comments for anyone to digest. Good information exchange, he argues, is "a more complex science of information collection, information transmission, information filtering, information delivery, and information storage and retrieval." Its key principle is "store more, find less": where casual Googling rewards generic queries and skimmed results, a librarian's goal is a system complete enough that a properly formulated query returns very few results—ideally the one thing sought. Modern document and content management systems in companies with Knowledge Management offices already work this way, he notes, letting employees "know everything they need to know and nothing else."
+The article emphasizes that good information exchange is not simply about better communication but involves a complex system of information collection, transmission, filtering, delivery, and storage. Librarians are described as key to building such systems, allowing employees to access the information they need efficiently. This, in turn, enhances productivity and creativity.  
 
-Ludgate concludes that good information exchange enhances rather than impinges upon creativity, making it possible for everyone in a workforce of hundreds or thousands to make meaningful contributions without overloading designers with overlapping feedback. His closing recommendation is direct: pass the suggestion to your boss and "Hire a Librarian!"
+The author questions why game companies do not seek librarians for knowledge management roles, suggesting that they may believe existing IT staff can handle the task or that information management would hinder creativity. However, the author argues that good information exchange actually enhances creativity by allowing all employees to contribute meaningfully without overwhelming designers with feedback.  
 
-The piece is an advocacy essay rather than an empirical study. Its case rests on the author's professional observations, one quoted librarian, and a single published industry post-mortem; it presents no systematic data on the effects of hiring librarians in game studios. For a review of games-based library services, its relevance is tangential and boundary-marking: it argues for the transferability of library and information science expertise into the commercial games industry rather than describing, evaluating, or proposing any library service that uses games. It is most useful as evidence of the professional discourse connecting librarianship and game production, and as an illustration of where the review's scope ends.
+In conclusion, the author urges game companies to consider hiring librarians to improve information management and foster a more creative and innovative work environment.
 
 # Subjective Metadata
 
-Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Coded_By: class:gbls-summary (round3 genre-aware)
 Version: 1.2
 
 ## Source_Type
