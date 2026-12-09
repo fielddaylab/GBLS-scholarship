@@ -1,0 +1,15 @@
+theme,coder1_n,coder2_n,both_n,ac1,raw_agreement,too_rare_for_coefficient
+attribution_authorship_error,1,2,1,0.9822,0.9831,1
+citation_metadata_not_summary,2,0,0,0.9649,0.9661,1
+factual_error_numbers,4,6,3,0.9198,0.9322,0
+formatting_latex_artifacts,3,4,3,0.9809,0.9831,1
+inflation_false_scholarliness,13,11,9,0.8496,0.8983,0
+omission_missing_content,12,16,12,0.8937,0.9322,0
+overstatement_of_claims,11,19,11,0.7816,0.8644,0
+praise_accurate_captures_source,16,20,16,0.8823,0.9322,0
+praise_saves_reading_time,3,2,2,0.9816,0.9831,1
+resource_list_genre_mismatch,12,9,8,0.8802,0.9153,0
+source_defect_truncated_or_untouched,0,2,0,0.9649,0.9661,1
+verbosity_length,8,10,8,0.9543,0.9661,0
+wording_style_nit,5,7,3,0.8756,0.8983,0
+ANY_NEGATIVE,49,47,47,0.9513,0.9661,0
