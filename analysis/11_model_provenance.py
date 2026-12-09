@@ -219,6 +219,54 @@ def main():
         if not overlap:
             print("   none -- no article appears in both arms, so the arms are independent")
 
+    # --------------------------------------------------- provenance assertion
+    # This has been got wrong repeatedly in drafts: the summaries librarians
+    # rated were written by Qwen3-14B-AWQ, and qwen4-35b was not used until
+    # 2026-12-08, AFTER collection closed.  Assert it rather than trusting
+    # anyone to remember.
+    print("\n" + "=" * 78)
+    print("WHICH GENERATORS HAVE HUMAN RATINGS?")
+    print("=" * 78)
+    rated_generators = collections.Counter(
+        provenance.get(a, "UNKNOWN") for a in rated
+    )
+    all_generators = collections.Counter(provenance.values())
+    print(f"\n{'generator':52s} {'in corpus':>10s} {'rated':>7s}")
+    for model, total in all_generators.most_common():
+        if not model or model.startswith("["):
+            continue
+        print(f"{str(model)[:52]:52s} {total:10d} {rated_generators.get(model, 0):7d}")
+        rows.append(
+            {
+                "arm": "generator_rating_coverage",
+                "n": total,
+                "generator": model,
+                "family": "/".join(family_of(model) or []),
+                "count": rated_generators.get(model, 0),
+            }
+        )
+
+    unrated = [
+        m
+        for m, total in all_generators.items()
+        if m and not m.startswith("[") and rated_generators.get(m, 0) == 0
+    ]
+    if unrated:
+        print(
+            "\n   *** GENERATORS WITH ZERO HUMAN RATINGS ***\n"
+            "   No human-derived finding transfers to these models. A trust\n"
+            "   claim about their output needs its own human ratings.\n"
+        )
+        for model in unrated:
+            print(f"      {model}")
+    if len(rated_generators) == 1:
+        only = next(iter(rated_generators))
+        print(
+            f"\n   Every rated summary was written by {only}.\n"
+            f"   State the generator in any published claim; "
+            f'"machine summaries are\n   acceptable" generalises beyond the evidence.'
+        )
+
     # ------------------------------------------------- auditor disjointness
     print("\n" + "=" * 78)
     print("AUDITOR vs GENERATOR: self-preference check")

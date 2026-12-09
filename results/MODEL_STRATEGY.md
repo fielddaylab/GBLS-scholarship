@@ -19,11 +19,34 @@ where accuracy matters, and judgement is a tiny fraction of the tokens.
 
 ## 1. The next round of summaries
 
-**Use `qwen4-35b-a3b-w4a16` locally, through `class:text.summarize`.**
+**Use `qwen4-35b-a3b-w4a16` locally, through `class:text.summarize`** — but
+read the caveat below, because the evidence for this is weaker than it looks.
 
 It is already the sole route for `text.summarize`, `text.extract`,
 `cap.text.write.academic` and `batch.bulk`, across three t6000 lanes at
 131,072-token context — which comfortably holds the median 13,198-token source.
+
+### Caveat: no human has ever rated a qwen4-35b summary
+
+**All 113 rated articles were summarised by `Qwen3-14B-AWQ`.** qwen4-35b was
+first used on 2026-12-08, after data collection closed, and **zero of its 109
+summaries carry a human rating.**
+
+So the 89%-acceptable result is evidence about **Qwen3-14B**, not about the
+model recommended here. The case for qwen4-35b rests on two weaker legs:
+
+1. it is a larger, newer model in the same family, and
+2. the paired arm shows an Opus revision of a **qwen4-35b** draft scoring only
+   ~+0.40 above the draft itself — but that comparison was judged by the AI
+   auditor, which has since been shown not to track human judgement
+   (r = −0.011), so it bounds the gap only in the auditor's terms.
+
+**What this means practically:** generating with qwen4-35b is reasonable and
+probably an improvement, but it is **not** covered by the validated 89% claim.
+If you publish a trust claim about the next round's summaries, it needs its own
+human ratings on qwen4-35b output — which is one more reason the validated
+judge is the critical path. With a working judge this question becomes cheap to
+answer; without one it needs another human round per generator.
 
 The case for not paying for this is now empirical rather than a guess. The
 paired arm of the audit run compares a weak local draft against a

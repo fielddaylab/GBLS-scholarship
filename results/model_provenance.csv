@@ -3,6 +3,8 @@ clean (humans rated),113,Qwen3-14B-AWQ,Qwen,113
 negative controls,30,Qwen3-14B-AWQ,Qwen,30
 "paired, weak side (sampled 20 of 82)",82,qwen4-35b-a3b-w4a16 / joshua,Qwen,20
 "paired, strong side",82,claude-opus-5 (revision),Anthropic,82
+generator_rating_coverage,227,Qwen3-14B-AWQ,Qwen,113
+generator_rating_coverage,109,qwen4-35b-a3b-w4a16 / joshua / claude-opus-5,Qwen/Anthropic,0
 clean (humans rated),,auditor:Qwen3-14B-AWQ,Qwen,SAME FAMILY
 negative controls,,auditor:Qwen3-14B-AWQ,Qwen,SAME FAMILY
 "paired, weak side (sampled 20 of 82)",,auditor:Qwen3-14B-AWQ,Qwen,SAME FAMILY

@@ -24,12 +24,25 @@ without Phase 1's rubric reliability.
 **Claim.** Machine-generated summaries of games-in-libraries scholarship are of
 acceptable quality to librarians and library scientists.
 
-**What was done.** 198 corpus articles summarised by `qwen4-35b-a3b-w4a16` and
-`qwen3.7b`, then rated in a purpose-built web app on a five-point ordinal
+**What was done.** 198 corpus articles summarised by **`Qwen3-14B-AWQ`**, then
+rated in a purpose-built web app on a five-point ordinal
 rubric (Unusable / Poor / Adequate / Good / Excellent) plus three 1–5
 dimensions. Articles were assigned to raters by uniform random sampling without
 replacement, 20 per rater to start and 5 per top-up. 154 usable reviews from
 14 raters over 113 articles.
+
+**Generator provenance — read this before citing any result.** Every one of the
+113 rated articles was summarised by **`Qwen3-14B-AWQ`**, verified from the
+`Coded_By` field of `1_coded_gbls_corpus_articles/*.md`. No other model
+contributed a single rated summary. `qwen4-35b-a3b-w4a16` was first used on
+**2026-12-08**, after this data collection closed, and **zero of its 109
+summaries have ever been rated by a human.** Earlier drafts of this document
+attributed the rated corpus to qwen4-35b and qwen3.7b; both were wrong.
+
+The consequence is a hard scope limit: **every human-derived finding here
+describes Qwen3-14B-AWQ output and nothing else.** It does not transfer to
+qwen4-35b, to the Opus-revised summaries, or to any future generator without
+new human ratings on that generator's output.
 
 **Result.** Mean 4.44 / 5; 89% of ratings Good or Excellent; zero Unusable.
 Raters agree substantially on the acceptable/not distinction (Gwet's

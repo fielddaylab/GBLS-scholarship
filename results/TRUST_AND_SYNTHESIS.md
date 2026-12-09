@@ -10,9 +10,17 @@ actually matters.
 
 **Yes, with a known and bounded exception. The honest statement is:**
 
-> 89% of machine summaries clear the acceptability bar librarians agree on, and
-> the failures are concentrated in one predictable place: non-scholarly sources,
-> where the pipeline imposes a research-paper frame on documents that have none.
+> 89% of **Qwen3-14B-AWQ** summaries clear the acceptability bar librarians
+> agree on, and the failures are concentrated in one predictable place:
+> non-scholarly sources, where the pipeline imposes a research-paper frame on
+> documents that have none.
+
+**The generator must be named in the claim.** All 113 rated articles were
+summarised by `Qwen3-14B-AWQ`, verified from `Coded_By` provenance.
+`qwen4-35b-a3b-w4a16` was first used 2026-12-08, after collection closed, and
+**zero of its summaries have a human rating.** A claim phrased as "machine
+summaries are acceptable" silently generalises across generators and is not
+supported.
 
 That is not a hedge; it is the strongest claim the evidence supports, and it is
 reportable today. Three independent lines back it:

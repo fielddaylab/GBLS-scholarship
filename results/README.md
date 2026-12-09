@@ -1,5 +1,24 @@
 # Reviewer study results
 
+## Model provenance — read before citing anything here
+
+| what | model | human-rated? |
+| --- | --- | --- |
+| the **113 rated summaries** | **`Qwen3-14B-AWQ`** | yes — 154 reviews, 14 raters |
+| 109 newer summaries (2026-12-08) | `qwen4-35b-a3b-w4a16` | **no — zero human ratings** |
+| the paired arm's revised side | `claude-opus-5` | no |
+| the 227 taxonomy codings | `Qwen3.7b` (`AI_QWEN37B`) | compared against humans |
+| the 5,880 audit ratings | `deepseek-v4.1-flash-1017` | n/a — it is the judge |
+
+**Every human-derived finding in this directory describes `Qwen3-14B-AWQ`
+output.** `qwen4-35b-a3b-w4a16` was first used on 2026-12-08, after data
+collection closed. Phrasing a result as "machine summaries are acceptable"
+generalises across generators and is **not supported** — name the model.
+
+Verified from the `Coded_By` field of `1_coded_gbls_corpus_articles/*.md`;
+reproduce with `python3 analysis/11_model_provenance.py`.
+
+
 How the online ratings of summary quality and taxonomy coding turned out.
 
 **The study design is in [`METHOD.md`](METHOD.md)** — three phases, what each
