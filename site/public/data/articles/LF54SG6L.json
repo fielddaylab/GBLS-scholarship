@@ -1,0 +1,96 @@
+{
+ "id": "LF54SG6L",
+ "citation": "Johnson, M., & Robson, D. (2024). *Cataloging tabletop role playing games: Leveling up their description & discovery* [Conference presentation]. OLAC Coffee Talk, November 20, 2024.",
+ "summary": "# Summary\n\nThis conference presentation by Mackenzie Johnson (Cataloguing Librarian, University of Saskatchewan) and Diane Robson (Games and Education Librarian, University of North Texas) addresses the practical and conceptual challenges of cataloging tabletop role-playing games (TTRPGs) in library settings. Delivered at the OLAC Coffee Talk on November 20, 2024, it is a practitioner-oriented talk rather than a formal research study, offering observations, local examples, and recommendations drawn from the presenters' work with TTRPG collections. No outcome evaluation of the proposed practices is presented.\n\nThe presenters begin by establishing what TTRPGs are, citing the Oxford English Dictionary definition: a game in which players take on the roles of imaginary characters and engage in adventures, typically in a particular fantasy setting and overseen by a referee. They then draw on Smith's (2024) study \"A Dicey Situation,\" which assessed how five controlled vocabularies—LCSH, LCGFT, AAT, Genre Forms for Tabletop Games (GTTG), and Wikidata—describe TTRPGs. As presented, Smith's findings indicate that no single controlled vocabulary is a perfect fit for all TTRPGs: definitions provide insufficient scope, structures often conflate TTRPGs with other types of games, and there is ambiguity between descriptions of subject and form.\n\nA central rhetorical move of the presentation is to reject the assumption that TTRPGs are \"just books.\" The presenters argue emphatically that they are not, and that cataloging them requires attention to their distinctive material and systemic characteristics. The stated aim is collocation—grouping materials by game system, including third-party supplements and system-agnostic products—while also addressing practical concerns such as shelving of mixed formats (books, boxes, and the like) and accommodating collection growth.\n\nThe presentation then turns to classification. Both Library of Congress Classification (LCC) and Dewey Decimal Classification experience issues similar to those in LCSH structure: LCC replicates LCSH's subheadings, while Dewey conflates TTRPGs under \"Adventure games.\" The presenters raise open questions rather than settled answers: should spine labels note the game system? Should call numbers be cuttered by author or by system? Are local call numbers a viable solution?\n\nTo illustrate their approach, the presenters offer the UNT Games Library as an example. They show sample MARC 655 fields that combine LCGFT headings for form (\"Role-playing games,\" \"Handbooks and manuals\") with local genre/form headings for game systems drawn from RPGGeek.com (e.g., \"D&D 5E game system,\" \"Fate core system,\" \"2d20 system\"). They also demonstrate a variation in LC call numbering, cuttered on theme and title rather than author, using *Fallout: The Roleplaying Game. Settler's Guide* (GV1469.62.F34 S48 2023) as the worked example.\n\nThe presentation acknowledges the complexity introduced by TTRPG accessories—dice, cards, maps, miniatures, GM screens, sheets and forms, and storage—and notes that the category extends beyond \"typical\" formats to include solo games (*Thousand Year Old Vampire*), GMless systems (the Belonging Outside Belonging system), and products that are neither book nor box (*CBR+PNK Augmented*). These edge cases complicate assumptions embedded in both vocabularies and physical housing.\n\nThe presenters offer several takeaways. First, game systems are most akin to genre/form in cataloging terms. Second, RPGGeek.com is a sufficient starting resource for identifying systems, though it was designed for enthusiasts and lacks the detail of BoardGameGeek. Third, their work represents \"the beginning of the conversation,\" with deeper intricacies to be developed in time. Finally, they recommend that catalogers look to the IFLA Statement of International Cataloguing Principles (2016), prioritizing \"convenience of the user\" above all and \"interoperability\" second when principles conflict, with the remaining principles applied according to local needs.\n\nFor games-based library services, the presentation documents a concrete infrastructure gap: the description and discovery layer for TTRPGs is not yet adequately supported by standard vocabularies or classification schemes, and practitioners are currently filling that gap with local, user-convenience-driven workarounds. It contributes a practitioner's account of what those workarounds look like in an academic games library, while explicitly treating the problem as unresolved and open to further professional development.",
+ "sourceText": "Cataloging Tabletop Role Playing \nGames\nLeveling Up Their Description & Discovery\nMackenzie Johnson, University of Saskatchewan\nDiane Robson, University of North Texas\nOLAC Coffee Talk, November 20th, 2024\n\nWho We Are\nMackenzie Johnson (he/him)\nCataloguing Librarian, \nUniversity of Saskatchewan\nCataloguing Alignment: Neutral Good\nDiane Robson (she/her)\nGames and Education Librarian\nUniversity of North Texas\nCataloging Alignment: Chaotic Neutral\n\n\nOutline\n● A Primer on TTRPGs\n● “Aren’t They Just Books?”\n● Stepping Into the Dungeon\n● UNT Games Library as Example\n\nA Primer on \nTTRPGs:\nA game in which:\n● Players take on the roles of imaginary characters\n● Engage in adventures\n● Typically:\n○ In a particular fantasy setting\n○ Overseen by a referee\n(OED, 2023)\n\n\nA Dicey Situation \n(Smith, 2024)\n● Assessed:\n○ LCSH\n○ LCGFT\n○ AAT\n○ Genre Forms for Tabletop Games (GTTG)\n○ Wikidata\n● No controlled vocabulary is a perfect ﬁt for all \nTTRPGs\n○ Deﬁnitions provide insuﬃcient scope\n○ Structures often conﬂate with other types of \ngames\n○ Ambiguity between descriptions of subject and \nform\n\n“Aren’t They Just Books?”\n\n\nNo. Deﬁnitely not just books.\n\n\nStepping Into the Dungeon\n\n\nThe aim is \ncollocation\n● Grouping by system\n○ Third Party Supplements\n○ System-Agnostic\n● Shelving\n○ Books, boxes, etc.\n● Accommodating collection growth\n\n\nCall numbering\n● LCC and Dewey both experience similar issues \nto the structure in LCSH\n● LCC replicates LCSH’s subheadings\n● Dewey conﬂates under “Adventure games”\n● Spine label noting the system?\n● To cutter by author or cutter by system?\n● Local call numbers?\n\n\nUNT Games Library as Example\nLCGFT Headings\n655 7  Role-playing games.|2lcgft\n655 7  Handbooks and manuals.|2lcgft\nSystem (RPGGeek.com)\n655 7  D&D 5E game system.|2local\n655 7  Fate core system.|2local\n655 7  2d20 system.|2local\nLC Call number (variation)\nLC call number cuttered on theme and title\nFallout: the roleplaying game. Setter’s guide.\nGV1469.62.F34 S48 2023\n\n\nAccessories!\n● Dice\n● Cards\n● Maps\n● Miniatures\n● GM Screen\n● Sheets & Forms\n● Storage\n\n\nAccessories\n\n\nBeyond “Typically”\n● Solo games\n○ Thousand Year Old Vampire\n● GMless\n○ Belonging Outside Belonging system\n● Neither book nor box\n○ CBR+PNK Augmented\n\n\nSome Takeaways\n● Systems are most akin to genre/form\n● RPGGeek is suﬃcient starting resource\n○ Note: designed for enthusiasts\n○ Lacks detail compared to BoardGameGeek\n● This is the beginning of the conversation\n○ The deeper intricacies can be developed in time\n\nLook to the \nInternational \nCataloguing \nPrinciples!\n● “Convenience of the user” ﬁrst above all\n● “Interoperability” second when the remaining \nprinciples conﬂict\n● The rest are depending on your needs!\n(IFLA Cataloguing Section et al., 2016) \n\nQ&A!\n\n\nContact us:\nMackenzie:\nmackenzie.johnson@usask.ca\nDiane:\ndiane.robson@unt.edu\n\n\nReferences\nIFLA Cataloguing Section, IFLA Meetings of Experts on an International Cataloguing Code, Galeﬃ, A., Bertolini, M. V., \nBothmann, R. L., Escolano Rodríguez, E., & McGarry, D. (2017). Statement of International Cataloguing \nPrinciples (ICP) (2016 edition with minor revisions). International Federation of Library Associations and \nInstitutions. https://repository.iﬂa.org/handle/20.500.14598/80\nOxford University Press. (2023). Role playing game, n. In Oxford English Dictionary. \nhttps://doi.org/10.1093/OED/8235096956\nSmith, T. S. (2024). A dicey situation: A study of how controlled vocabularies describe tabletop roleplaying games. \nCataloging & Classiﬁcation Quarterly, 62(2), 99-123. https://doi.org/10.1080/01639374.2024.2308117\n",
+ "evidence": {
+  "Purpose": [
+   {
+    "quote": "Title \"Cataloging Tabletop Role Playing Games: Leveling Up Their Description & Discovery\"; outline section \"Aren't They Just Books?\" followed by \"No. Definitely not just books.\""
+   }
+  ],
+  "Method": [
+   {
+    "quote": "References Smith (2024) controlled vocabulary study; slide \"UNT Games Library as Example\" with sample MARC 655 fields."
+   }
+  ],
+  "Population and Data": [
+   {
+    "quote": "\"Assessed: LCSH / LCGFT / AAT / Genre Forms for Tabletop Games (GTTG) / Wikidata\" (Smith, 2024 slide); \"UNT Games Library as Example\" slide listing LCGFT and local 655 headings; \"System (RPGGeek.com).\""
+   }
+  ],
+  "Findings": [
+   {
+    "quote": "\"No controlled vocabulary is a perfect fit for all TTRPGs\"; \"Ambiguity between descriptions of subject and form\"; \"Systems are most akin to genre/form\"; \"RPGGeek is sufficient starting resource\"; \"LCC and Dewey both experience similar issues to the structure in LCSH\"; \"Beyond 'Typically': Solo games... GMless... Neither book nor box.\""
+   }
+  ],
+  "Implications": [
+   {
+    "quote": "\"Look to the International Cataloguing Principles!\"; \"'Convenience of the user' first above all\"; \"The rest are depending on your needs!\"; \"Local call numbers?\"; \"This is the beginning of the conversation.\""
+   }
+  ],
+  "Source_Type": [
+   {
+    "quote": "Title slide reads \"OLAC Coffee Talk, November 20th, 2024\"; slide-deck format with \"Q&A!\" and contact slides, no accompanying paper."
+   }
+  ],
+  "Evidence_Type": [
+   {
+    "quote": "\"UNT Games Library as Example\" with local 655 headings and a call-number variation; \"Some Takeaways: Systems are most akin to genre/form; RPGGeek is sufficient starting resource\"; \"This is the beginning of the conversation.\""
+   }
+  ],
+  "Primary_Methodology": [
+   {
+    "quote": "The presentation is a practitioner talk with illustrative examples and recommendations; no research design, data collection, or systematic analysis is described."
+   }
+  ],
+  "Library_Context": [
+   {
+    "quote": "Presenters are affiliated with the University of Saskatchewan (Cataloguing Librarian) and the University of North Texas (Games and Education Librarian); the worked example is the UNT Games Library."
+   }
+  ],
+  "Game_Format": [
+   {
+    "quote": "\"A Primer on TTRPGs: A game in which players take on the roles of imaginary characters, engage in adventures\"; entire deck concerns TTRPG description."
+   }
+  ],
+  "Service_Area": [
+   {
+    "quote": "Title pairs \"Description & Discovery\"; slides on call numbering, shelving, collocation, LCGFT and local 655 headings."
+   }
+  ],
+  "Audience": [
+   {
+    "quote": "Delivered at an OLAC Coffee Talk to cataloging professionals; presenters are a cataloguing librarian and a games and education librarian addressing peers; \"Look to the International Cataloguing Principles!\""
+   }
+  ],
+  "Intended_Outcome": [
+   {
+    "quote": "\"Leveling Up Their Description & Discovery\"; \"The aim is collocation\"; \"'Convenience of the user' first above all.\""
+   }
+  ],
+  "Evidence_Confidence": [
+   {
+    "quote": "Recommendations rest on UNT Games Library practice and professional judgment; \"This is the beginning of the conversation\"; no assessment of whether the approach improved discovery."
+   }
+  ],
+  "Service_Conditions_Addressed": [
+   {
+    "quote": "\"'Convenience of the user' first above all\"; \"The rest are depending on your needs!\"; \"Local call numbers?\"; \"No controlled vocabulary is a perfect fit for all TTRPGs.\""
+   }
+  ],
+  "Conceptual_Theme": [
+   {
+    "quote": "The deck's only cited frameworks are the OED definition of role-playing games, Smith (2024), and the IFLA Statement of International Cataloguing Principles; no theoretical tradition is invoked."
+   }
+  ]
+ },
+ "referenceMetadata": {
+  "Citation_Key": "johnson2024",
+  "Year": "2024",
+  "Zotero_Item_Key": "LF54SG6L"
+ },
+ "generator": "qwen4-35b-a3b-w4a16 / joshua / claude-opus-5",
+ "auditedBy": "claude-opus-5",
+ "publishedAt": "2026-12-09"
+}
