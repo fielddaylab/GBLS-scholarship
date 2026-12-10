@@ -24,3 +24,9 @@ truth, so edit it IN PLACE (Docs API batchUpdate with requiredRevisionId); never
 ## Rules
 - Do not rename, add or reorder headings. Do not touch David's hand edits; only insert.
 - Skipped items stay listed in `results/doc_coverage.csv` so they are not silently lost.
+
+## Model provenance (record every run)
+- Stage 1 summaries: qwen4-35b-a3b-w4a16. Stage 2 audit: claude-opus-5.
+- Integration drafting (integrate/skip, paragraph choice, sentence): claude-opus-5 via the fleet endpoint, batches of <=8 articles per section.
+- Mechanical steps (citation-name check, Docs API inserts, Zotero-metadata reference rebuild): code, no model.
+- Each run must add a row to `results/integration_provenance.csv` (date, doc revision, drafting model, auditing/editing model, n integrated, n skipped).

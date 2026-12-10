@@ -1,0 +1,3 @@
+date,doc_revision_note,drafting_model,audit_edit_model,integrated,skipped,notes
+2026-12-10,hand batch of 11 (9 sentences + 9 refs),claude-session-model (hand-written from Opus-audited summaries),none,9,2,bogost2007 and midget2025 not added
+2026-12-10,phase06 batch via draft13.py,claude-opus-5,none yet (sentences not read in full; ~25 skimmed),118,10,30 references rebuilt from Zotero metadata by code
