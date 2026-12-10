@@ -42,15 +42,16 @@ Confidence: high
 
 # Summary
 
-This article by Baltezarević and Baltezarević (2025) investigates the perceived effects of Digital Game-Based Learning (DGBL) on students' academic performance. The primary objective is to gather empirical data on stakeholder attitudes toward DGBL to inform educators, policymakers, and game developers. The study operates under four hypotheses: that combining digital games with educational content increases learning efficiency; that dynamic DGBL environments boost motivation and participation; that incorporating rewards, feedback, and competition improves learning outcomes; and that AI-supported personalization allows for dynamic adaptation to individual student performance.
 
-The methodology involves a quantitative survey distributed via email to 350 individuals at Megatrend University in Belgrade, Serbia. The final valid sample comprised 328 respondents, including students across various study levels, faculty members, and administrative staff. The demographic profile of the participants was predominantly male (56.7%) and aged between 18 and 35 years (58% combined). Educational attainment varied, with significant representation from those holding high school/college degrees (41.5%) and master’s degrees (20.4%). Data were analyzed using IBM SPSS Statistics, employing descriptive statistics, Pearson’s and Spearman’s correlation coefficients, Chi-square tests, and Cronbach’s alpha for reliability assessment. The instrument used a five-point Likert scale, demonstrating high internal consistency (α = .913).
+This article by Baltezarević and Baltezarević (2025) investigates participants' perspectives on the effects of Digital Game-Based Learning (DGBL) on students' academic performance. The stated objective is to gather data on attitudes toward DGBL to assist educators, students, legislators, and creators of digital games. The study sets out one main and three supporting hypotheses: that combining digital games with educational content increases learning efficiency; that dynamic and engaging DGBL environments increase motivation and participation; that incorporating rewards, feedback, and competition improves learning outcomes; and that AI-supported personalization allows learning to adapt dynamically to each student's performance.
 
-The findings confirm all four hypotheses with statistical significance (p < 0.01). First, there is a strong positive correlation between the integration of digital games into learning content and perceived learning effectiveness (Pearson’s r = 0.571). Second, participants strongly associate dynamic and engaging DGBL environments with increased student motivation and participation (Pearson’s r = 0.624). Third, the inclusion of game mechanics such as rewards, feedback, and competition is positively correlated with improved learning outcomes (Pearson’s r = 0.445). Fourth, AI-enabled personalization in DGBL is strongly linked to the dynamic adaptation of learning materials to individual student performance (Pearson’s r = 0.582).
+The methodology involves a questionnaire emailed to 350 addresses belonging to students at all three study levels, professors, and administrative staff at Megatrend University in Belgrade, Serbia. The final sample comprised 328 completed questionnaires. Respondents were 56.7% male and 43.3% female; 34.8% were aged 26-35 and 23.2% aged 18-25. Educational attainment varied, with 41.5% having completed high school/college and 20.4% a master's degree. Data were processed in IBM SPSS Statistics using descriptive statistics, Spearman's rho and Pearson's r correlations, Chi-square tests of independence, and Gamma; scale reliability was assessed with Cronbach's alpha. Eight of fifteen statements formed a subscale with α = .913, rated on a five-point Likert scale.
 
-The discussion contextualizes these findings within broader literature, noting that DGBL offers immediate feedback, fosters collaboration, and enhances problem-solving skills compared to traditional instruction. However, the authors acknowledge critical limitations and challenges. These include the potential for digital game addiction, cybersecurity risks (such as phishing and data breaches), high resource costs for implementation, and the risk of distraction if games are not properly monitored. Furthermore, the study relies on self-reported attitudes rather than direct measures of academic performance, limiting causal inference regarding actual learning gains.
+The authors report that all four hypotheses were confirmed, with Chi-square tests significant at p < 0.01. For H0, a positive correlation was reported between agreement that digital gaming should be part of learning content and agreement that digital games contribute to learning effectiveness (Pearson's r = 0.571). For H1, agreement that DGBL provides a dynamic and engaging environment correlated with agreement that it positively affects motivation (r = 0.624). For H2, agreement that DGBL should include rewards, feedback, and competition correlated with agreement that these positively affect learning outcomes (r = 0.445). For H3, agreement that AI-supported DGBL enables personalization correlated with agreement that personalization contributes to dynamically adapting learning to each student's performance (r = 0.582).
 
-The implications suggest that DGBL holds significant potential for enhancing educational engagement and efficiency, particularly when supported by AI for personalization. The authors recommend future research explore immersive technologies like Virtual Reality (VR) and Augmented Reality (AR), including haptic interfaces, to deepen student involvement. They also emphasize the need for robust cybersecurity measures and pedagogical alignment to mitigate risks. While the study provides strong evidence of positive stakeholder perceptions regarding DGBL, it calls for further empirical investigation into long-term impacts and broader demographic applications to fully realize the approach's potential in educational settings.
+The discussion situates these results within prior literature, asserting that DGBL offers immediate feedback, fosters cooperation, and lets students improve problem-solving abilities by learning from failures, in contrast to textbooks and conventional instruction. The authors also note drawbacks: students spending excessive time in front of computers, disruption of other daily activities, games not always aligning with study objectives, cybersecurity threats (phishing, data breaches, credential stuffing, social engineering), the need for costly materials and support, and distraction if games are not properly monitored.
+
+The conclusions state that participants believe DGBL can increase learning efficiency, motivation, and participation, and that rewards, feedback, competition, and AI-enabled personalization can further improve outcomes. The authors describe DGBL as being in its initial phases of application and call for additional studies on how DGBL affects students, instructors, and the educational sector, as well as research with other respondent demographics and implementation and evaluation techniques. They suggest future studies examine immersive technologies (AR/VR), including haptic gloves and suits, to increase students' involvement, interest, and motivation. The authors also state that extra care must be taken to safeguard students' cybersecurity and that game mechanics must be aligned with learning objectives.
 
 # Subjective Metadata
 
@@ -159,7 +160,7 @@ Contribution_Text: The article discusses the potential drawbacks of digital game
 ## Service Purposes and Library Functions
 Contribution_Text: Although the study does not focus on libraries, it provides insights into the use of digital games in educational settings, which can inform discussions on the purposes and functions of library services.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study contributes to the discussion on learning and literacy by demonstrating the positive impact of digital game-based learning on students' academic performance.
 
 ## Game Evaluations are Not Without Concern
@@ -173,8 +174,14 @@ This article is out of scope for the GBLS review as it focuses on the impact of 
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary inserts a methodological limitation (self-report vs. direct performance measures limiting causal inference) that the authors never state, and overstates the evidence as 'strong evidence' and adds 'long-term impacts' not present in the source.
+

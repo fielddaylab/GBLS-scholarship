@@ -42,17 +42,16 @@ Confidence: high
 
 # Summary
 
-This quasi-experimental study investigates the efficacy of a knowledge check-based concept map-guided gaming (KC-CMG) strategy in secondary chemistry education. The primary objective was to compare this novel approach against a conventional concept map-guided gaming (CMG) strategy, assessing impacts on learning achievement, problem-solving awareness, critical thinking tendency, germane cognitive load, and specific learning behaviors.
 
-The study involved 48 seventh-grade students divided into an experimental group (n=24) and a control group (n=24). Both groups utilized a self-developed digital game focused on the classification of substances. The control group engaged with concept maps and answered first-tier factual questions. The experimental group followed the same structure but additionally completed second-tier conceptual questions designed to probe reasoning and correct misconceptions, constituting the "knowledge check" mechanism. The intervention spanned approximately five weeks, including pre- and post-tests, questionnaires, behavioral logging, and interviews.
+This quasi-experimental study investigates a knowledge check-based concept map-guided gaming (KC-CMG) strategy in secondary chemistry education. The objective was to compare this approach against a conventional concept map-guided gaming (CMG) strategy, assessing impacts on learning achievement, problem-solving awareness, critical thinking tendency, germane cognitive load, and learning behaviors.
 
-Quantitative results demonstrated that the KC-CMG strategy significantly outperformed the CMG strategy across all measured variables. ANCOVA analyses revealed significant differences in learning achievement (F = 7.17, p < 0.01), problem-solving awareness (F = 6.49, p < 0.01), and critical thinking tendency (F = 5.10, p < 0.05) favoring the experimental group. Furthermore, independent samples t-tests indicated that the KC-CMG group experienced significantly higher germane cognitive load (t = 2.73, p < 0.05), suggesting more effective mental model construction.
+The study involved 48 seventh-grade students divided into an experimental group (n=24) and a control group (n=24). Both groups used a self-developed digital game focused on the classification of substances, with the same content, teacher, and classroom tasks. The control group engaged with concept maps and answered first-tier factual questions. The experimental group followed the same structure but additionally completed second-tier conceptual questions, constituting the knowledge check mechanism, which was developed based on two-tier testing. Before the formal course, both groups had one week of digital game instruction and one week of pre-questionnaire and pretest; the formal course ran for 2 weeks with classes twice a week. Post-questionnaires, posttests, interviews, and behavior log analysis followed.
 
-Behavioral analysis provided insight into these outcomes. Sequential analysis of game logs showed that students in the experimental group who failed second-tier conceptual checks were significantly more likely to revisit and re-read concept maps (F2→RE behavior) compared to the control group. This iterative process allowed learners to identify gaps in their understanding and reinforce conceptual connections. Consequently, the experimental group demonstrated higher success rates in subsequent learning challenges.
+Quantitative results showed that the KC-CMG group outperformed the CMG group on all four measured variables. ANCOVA analyses showed significant differences in learning achievement (F = 7.17, p < 0.01), problem-solving awareness (F = 6.49, p < 0.01), and critical thinking tendency (F = 5.10, p < 0.05) favoring the experimental group. An independent samples t-test indicated that the KC-CMG group reported significantly higher germane cognitive load (t = 2.73, p < 0.05).
 
-Qualitative data from interviews supported these findings. Experimental group students reported that the two-tier testing forced them to reflect on *why* answers were correct or incorrect, enhancing their motivation and conceptual clarity. In contrast, control group students appreciated the engagement and efficiency of the game but did not report the same depth of reflective practice. The authors conclude that the knowledge check mechanism serves as a critical scaffold, transforming passive consumption of concept maps into active validation of understanding.
+Sequential analysis of game logs showed that, in the experimental group, learners who answered second-tier conceptual questions incorrectly tended to read the concept map again (F2→RE), which the authors interpret as the second tier achieving the effect of a knowledge check. The authors also note that the LO→CS (learning objective completed → challenge success) sequence appeared in the experimental group but not the control group, and infer from this that learners who went through the knowledge check had a higher chance of success in the challenge. The C1→F2 sequence (first-tier correct, second-tier incorrect) led the authors to infer that students still need knowledge-validating questions to consolidate concepts after reading concept maps and answering factual questions.
 
-The study acknowledges several limitations. The sample size was small (N=48), limiting generalizability. The findings are specific to chemistry and may not transfer to other subjects. The intervention duration was relatively short (approximately five weeks). Additionally, the development of such integrated game systems is resource-intensive. The authors recommend creating basic templates to facilitate broader adoption by educators. Overall, the study provides empirical evidence that combining concept maps with rigorous knowledge checks in digital games can significantly enhance cognitive engagement and learning outcomes in science education.
+Interviews with five randomly selected learners from each group were coded using grounded theory. Experimental group responses were summarized as improving motivation to learn, enhancing learning outcomes, and cultivating learning reflection; interviewees said the knowledge check helped them see the relationships between concepts in the concept map more carefully and reflect on whether those relationships were understood correctly. Control group responses were summarized as promoting engagement, enhancing learning outcomes, and learning efficiency; learners said the lessons were more interesting than normal lessons and that the concept maps helped them see the big picture of the unit. The abstract states that the study implies teachers can adjust their teaching scaffolds and provide strategies according to learners' learning behaviors in digital game-based learning.
 
 # Subjective Metadata
 
@@ -148,7 +147,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study demonstrates that integrating knowledge checks into concept map-guided digital games can significantly enhance students' learning achievement, problem-solving awareness, critical thinking tendency, and germane cognitive load in chemistry education. The findings support the use of such strategies to improve learning outcomes and conceptual understanding in science education.
 
 ## Service_Conditions_Addressed
@@ -162,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary fabricates an entire limitations/recommendations paragraph and an invented 'five-week' intervention length that do not appear anywhere in the source, and misstates the F2→RE behavioral finding as a between-group comparison.
+

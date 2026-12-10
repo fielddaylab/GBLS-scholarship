@@ -154,15 +154,14 @@ The study is conducted entirely outside library settings, examining TTRPG play i
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence fields (Service_Area, Intended_Outcome, Service_Conditions_Addressed, Conceptual_Theme). Confirmed against source: Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Evidence_Confidence, Service_Area, and Conceptual_Theme (all values verbatim schema terms; added direct quotations as evidence and strengthened Reason_For/Reason_Against). Revised Intended_Outcome from two values (wellness_and_resilience + belonging_and_community) to the single value wellness_and_resilience for template compliance, documenting the co-prominent belonging outcome under Productive Incongruences. Added participant-quotation evidence to Service_Conditions_Addressed (Pyra on play-style mismatch and "forever DMs"; Adrik on game-mastering fatigue) and explained why sustainable_operations was not applied. Corrected unverifiable claims: the Evidence_Confidence evidence line no longer cites specific Chapter 5 limitations, and the summary's former closing claims about acknowledged limitations and future-research recommendations were replaced with claims supported by the Abstract, Section 1.2, and the table of contents. Lowered Structured Extraction / Implications confidence to medium for the same reason; enriched Population and Data (game systems played, incentive, part-time employment entry in Table 4.1) and Findings (participant quotations). Summary rewritten for Factual Accuracy and Coverage: removed unsupported detail, added the theoretical-framework comparison (Erikson / Bronfenbrenner / resiliency), information-power sampling rationale, member-checking outcome, verbatim participant quotations, and an explicit GBLS-relevance paragraph noting the non-library setting and evidentiary limits. Contribution targets verified as exact manuscript headings and tightened to distinguish inference from evidence. Not flagged: classifications are well supported despite the truncated source file, which ends mid-Section 4.1; Chapter 5 content was coded only to the extent the Abstract and table of contents support it.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 9
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The third paragraph fabricated the specific content of the strengths, limitations, implications and future-research discussion, none of which appears in the source beyond the abstract's statement that such a discussion exists.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary closely paraphrases the thesis abstract; the one detail not in the abstract (semi-structured interviews) is supported by the table of contents entry for Appendix D, 'Semi-Structured Interview Guide'.
+

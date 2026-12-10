@@ -155,7 +155,7 @@ Contribution_Text: This article contributes to the understanding of how games an
 ## Service Purposes and Library Functions
 Contribution_Text: The study's findings on the effectiveness of games and simulations for learning can inform library functions related to educational programming and services. Libraries can use this evidence to justify the integration of games and simulations into their educational offerings.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article's focus on cognitive gains and learning outcomes through games and simulations directly supports the section on learning and literacy. It provides a meta-analysis that highlights the benefits of game-based learning for various age groups and learning contexts.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -169,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary's core numbers and findings are accurate, but it presents the learner-control moderator result as a confident, decisive conclusion when the source explicitly flags insufficient sample size and low fail-safe numbers for that analysis.
+

@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-Jared Alexander Seay’s 2018 commentary, "Considering Games and Gamification in Libraries & Associated Entities — In Praise of Real People," published in *Against the Grain*, argues for the pedagogical superiority of immersive, analog games over digital alternatives in library and educational contexts. The article is not an empirical study but a synthesis of psychological theory, educational trends, and library practice observations. Its primary objective is to demonstrate how collaborative, face-to-face gaming formats can mitigate the cognitive challenges of learning, specifically short attention spans and rapid memory decay.
 
-Seay begins by referencing Hermann Ebbinghaus’s "forgetting curve," noting that learners forget approximately 50% of new information within an hour and 90% within a month. He couples this with estimates that average attention spans in lecture settings last only seven to ten minutes. Given these constraints, Seay posits that traditional instruction is inherently limited. While acknowledging the popularity of digital games, he critiques them for often isolating learners ("everyone being together in the same room alone") and focusing primarily on rote memorization or dexterity rather than deep social engagement. He argues that digital interfaces fail to capture the "visceral difference" provided by real-time, non-verbal, and verbal cues inherent in physical proximity.
+Jared Alexander Seay's 2018 commentary, "Considering Games and Gamification in Libraries & Associated Entities — In Praise of Real People," published in *Against the Grain*, argues for the pedagogical superiority of immersive, analog games over digital alternatives in library and educational contexts. The article is not an empirical study but a column drawing on psychological theory, educational trends, and library practice observations. Its primary objective is to argue that collaborative, face-to-face gaming formats can mitigate the cognitive challenges of learning, specifically short attention spans and rapid memory decay.
 
-To address these limitations, Seay introduces the term "collaborative multi-player immersive games" to describe analog formats that place groups of players into shared problem-solving scenarios. He identifies three primary examples relevant to library services: escape rooms, Educational Live Action Role-Playing Games (Edu-LARPs), and megagames. Escape rooms are described as a form of problem-based learning that enhances engagement and subject recall. Edu-LARPs involve participants physically role-playing characters within historical or theoretical scenarios (e.g., the French Revolution or Salem Witch Trials), engaging cognitive, affective, and behavioral levels of learning through experiential methods similar to drama pedagogy. Megagames are characterized as large-scale hybrid formats involving hundreds of players divided into factions, combining elements of board games, LARPs, and escape rooms to simulate complex social dynamics.
+Seay begins by referencing Hermann Ebbinghaus's "forgetting curve," noting that learners forget approximately 50% of new information within an hour and 90% within a month. He couples this with estimates that average attention spans in lecture settings last only seven to ten minutes. Given these constraints, Seay posits that traditional instruction is inherently limited. While acknowledging the popularity of digital games, he critiques them for often isolating learners ("everyone being together in the same room alone") and focusing primarily on rote memorization or dexterity rather than social engagement. Citing a Games and Learning article, he points to the "visceral difference" provided by real-time verbal and non-verbal cues inherent in physical proximity.
 
-The core argument rests on the premise that human beings are fundamentally social creatures whose learning potential is maximized through collaborative interaction. Seay cites secondary literature suggesting that analog game players expect a "slower-paced and chatty group experience," which fosters communication skills that digital games cannot codify. By leveraging these social dynamics, libraries can create learning environments that are not only more engaging but also more effective at retaining information. The article highlights specific library innovations, such as those at the University of Wollongong Library, as evidence of this growing trend.
+To address these limitations, Seay coins the term "collaborative multi-player immersive games" to describe analog formats that place groups of players into shared problem-solving scenarios. He identifies three examples being adopted by educators and librarians: escape rooms, Educational Live Action Role-Playing Games (Edu-LARPs), and megagames. Escape rooms are described as a form of problem-based learning that enhances engagement and subject recall. Edu-LARPs involve participants physically role-playing characters within historical or contemporary scenarios (e.g., the French Revolution or Salem Witch Trials), engaging cognitive, affective, and behavioral levels of learning through experiential methods similar to drama pedagogy. Megagames are characterized as large-scale hybrid formats involving sometimes hundreds of players divided into factions, combining elements of board games, LARPs, and escape rooms in a social-dynamics exercise.
 
-Seay concludes by advocating for a "high tech high touch" approach, where libraries embrace analog interactivity to complement digital resources. He suggests that the future of library instruction lies in immersive, socially rich activities that allow patrons and students to collaborate creatively. While the article does not provide quantitative data on learning outcomes, it offers a strong theoretical framework for why analog games may outperform digital ones in fostering deep, retained understanding through social engagement. The piece serves as a persuasive call for librarians to integrate these collaborative formats into their service models to enhance educational impact.
+The core argument rests on the premise that human beings are fundamentally social creatures whose learning potential is maximized through collaborative interaction. Seay cites secondary literature suggesting that analog game players expect a "slower-paced and chatty group experience," and quotes a game designer on a level of communication that has not been codified and does not come through in video games. He asserts that immersive group problem-solving activities are conducive to greater engagement and retention.
+
+Seay closes by suggesting that bringing out the full learning potential of students and library patrons means taking advantage of the creative power of collaborative social groups. While the article does not provide quantitative data on learning outcomes, it offers a rationale for why analog games may outperform digital ones in fostering engagement and retention through social interaction. The piece serves as a persuasive call for librarians to consider these collaborative formats.
 
 # Subjective Metadata
 
@@ -166,8 +167,14 @@ Contribution_Text: The article contributes to the discussion on game evaluations
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 4
+Audit_Note: The summary imports content from a different column printed on the same page (University of Wollongong Library innovations) and attributes it to Seay, and fabricates a 'high tech high touch' conclusion the article does not draw.
+

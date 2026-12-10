@@ -154,15 +154,14 @@ The intervention is a university course rather than a library service, which str
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against source text for medium-confidence fields (Service_Area, Service_Conditions_Addressed, Conceptual_Theme) and for consistency of the evidence-strength coding. Changes: Evidence_Type empirical_study + implementation_case -> implementation_case + practitioner_reflection (no systematic analysis of reflections; author defers that to future research). Evidence_Confidence promising_evidence -> practitioner_knowledge (claims rest on instructor observation and informal reflection, not measures or comparison). Service_Area learning_and_literacy + professional_capacity -> learning_and_literacy only (no staff training or organizational capacity content). Conceptual_Theme educational_psychology + game_literacy -> educational_psychology + conditional_benefits (explicit, repeated conditioning of benefits on design quality, facilitation, and reflection; games are used as policy models, not read as media). Service_Conditions_Addressed values confirmed and confidence raised medium -> high on the strength of the direct quote about scenario design and facilitator expertise; a weak community_assessment_needed signal (students' prior technology exposure) documented in Reason_Against rather than coded. Library_Context value confirmed as library_school but confidence lowered high -> medium because enrollees are ICT/engineering/CS majors, not future library workers. Source_Type, Primary_Methodology, Game_Format, Audience, Intended_Outcome confirmed. Structured Extraction expanded in Method, Population and Data, Findings, and Implications to record the asynchronous online mode, the ungraded-for-content status of reflections, and the instructor's observation about students' technology exposure. Summary revised for coverage and accuracy: added the FOIA origin of CIA: Collect It All, the week-14 placement after stakeholder analyses, the in-game scoring trade-off between speed and context, the literature review's facilitation/design caveat, an explicit statement of the evidentiary basis and its limits, and a closing note on relevance to games-based library services. Contributions: both original targets confirmed as exact manuscript headings and retained; added "Analog, Digital, and Hybrid Affordances" and "Evidence Quality and Outcome Gaps," both exact headings. Overall Coding_Confidence raised medium -> high; no human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The main problem was attributing literature-review claims about motivation and theoretical reinforcement to the study itself, implying findings the case study did not measure.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements in the summary trace to the source's abstract, literature review, methods, discussion, or conclusions, and attributions (argues, suggests, states, concludes) match the author's own framing.
+

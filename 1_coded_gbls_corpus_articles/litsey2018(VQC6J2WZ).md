@@ -153,7 +153,7 @@ Contribution_Text: The study illustrates how gaming peripherals can serve as a t
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: The article discusses the use of gaming peripherals in the context of processing interlibrary loan requests, which is a key aspect of collections and circulation. It provides insights into how technology can be used to improve access and efficiency in library operations.
 
-## Professional Capacity
+## Professional Practice, Education, and Training Gaps
 Contribution_Text: The study contributes to the discussion on professional capacity by showing how the integration of gaming peripherals can improve staff efficiency, reduce physical strain, and enhance job satisfaction. This has implications for staff training and the development of sustainable service models.
 
 ## Ground Services in Purpose, Audience, and Institutional Context
@@ -164,8 +164,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful to this practitioner case-study article, but it supplies an unstated publication year and characterizes the intervention as 'cost-effective', which the source never claims.
+

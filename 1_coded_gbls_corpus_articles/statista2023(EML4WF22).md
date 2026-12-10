@@ -56,22 +56,20 @@ Confidence: medium
 
 # Summary
 
-This Statista report (2023) provides a detailed statistical analysis of the global and United States markets for board games and card games. The primary objective is to quantify market size, growth trajectories, leading products, and consumer demographics through aggregated market data, platform metrics, and survey results.
 
-**Methodology and Data Sources**
-The report synthesizes data from multiple sources: Statista Market Insights for revenue forecasts (2018–2028), YouGov surveys for consumer preferences and demographics (sample sizes ranging from ~1,000 to 60,327 respondents depending on the quarter and region), BoardGameGeek for user-generated ratings and play counts, and Kickstarter for crowdfunding metrics. The population includes adults aged 18 and older globally, with specific breakdowns for the U.S., China, Japan, Germany, the UK, Belgium, Sweden, Australia, India, Saudi Arabia, and Indonesia.
+This Statista dossier compiles statistics on the global and United States markets for board games and card games, covering market revenue, leading products, and player demographics.
 
-**Key Findings: Market Economics**
-The global board game market demonstrated significant growth, peaking at $8.3 billion in revenue in 2023. Forecasts indicate continued expansion, with revenue expected to reach $9.9 billion by 2028. Average revenue per capita rose from $0.84 in 2018 to $1.08 in 2023, projected to hit $1.24 by 2028. The United States dominates this sector with $2.61 billion in revenue, followed by China ($1.175 billion) and Japan ($465 million). Similarly, the card game market is expanding, with global revenue forecasted to reach $3.27 billion by 2028. The U.S. leads this segment as well, generating $817.7 million in 2023, significantly outpacing China ($408.16 million) and other nations.
+**Data Sources**
+The charts draw on Statista Market Insights for revenue figures and forecasts (2018–2028), YouGov surveys for consumer preferences and demographics (approx. 1,000–1,215 respondents, 18 years and older), Statista Consumer Insights for the U.S. hobby series (15,040 to 60,327 respondents per quarter, ages 18–64), BoardGameGeek for user ratings and play counts, and Kickstarter for crowdfunding metrics. Country-level figures cover the U.S., China, Japan, Germany, the UK, Belgium, Sweden, Australia, India, Saudi Arabia, and Indonesia.
 
-**Key Findings: Product Popularity**
-Platform data from BoardGameGeek (as of September 2024) identifies *Brass: Birmingham* as the highest-rated board game (8.41/10), while *Ark Nova* was the most played, with over 100,000 recorded plays between January and September 2024. In the crowdfunding space, *Frosthaven* raised approximately $13 million on Kickstarter, and *Exploding Kittens* secured nearly 220,000 backers. In the U.S., Solitaire remains the most popular card game, with 89% of respondents expressing positive sentiment and 83% reporting prior play experience.
+**Market Economics**
+Global board game market revenue peaked at $8.3 billion in 2023, with forecasts reaching $9.9 billion by 2028. Average revenue per capita rose from $0.84 in 2018 to $1.08 in 2023, forecast to reach $1.24 by 2028. The United States led this sector with $2.61 billion in revenue, followed by China ($1.175 billion) and Japan ($465 million). Card game revenue worldwide is forecast to reach $3.27 billion by 2028. The U.S. led this segment as well, at $817.7 million in 2023, ahead of China ($408.16 million).
 
-**Key Findings: Demographics and Engagement**
-Demographic analysis reveals that board gaming is a widely distributed hobby. Globally, interest is highest in Belgium (31%) and the U.S. (23%). The gender split among global enthusiasts is nearly even (51% female, 49% male). However, age distribution is skewed younger: 47% of enthusiasts are aged 18–34, compared to only 18% aged 55+. In the U.S., women report higher affinity for board games (72%) than men (59%). Millennials (66%) and Gen X (68%) show slightly higher interest than Baby Boomers (65%). Despite this popularity, only 24% of U.S. adults classified board/card games as a hobby in Q1 2024, ranking it 10th among all hobbies. Furthermore, active participation in card games is low: 49% of U.S. respondents play in-person card games "not very often," and 22% "never."
+**Product Popularity**
+BoardGameGeek data (as of September 2024) lists *Brass: Birmingham* as the highest-rated board game (8.41/10), while *Ark Nova* was the most played, with over 100,000 recorded plays between January and September 2024. On Kickstarter, *Frosthaven* raised approximately $13 million, and *Exploding Kittens* had nearly 220,000 backers. In a May 2023 U.S. survey, Solitaire was the most popular card game, with 89% of respondents saying they loved or liked it and 83% reporting having played it.
 
-**Implications for Library Services**
-The data underscores a large, growing market with a diverse demographic base, particularly strong among younger adults and women. The discrepancy between high familiarity (e.g., Solitaire) and low active participation suggests that libraries may need to focus on lowering barriers to entry or creating social structures to convert passive interest into active play. The dominance of the U.S. market and the success of specific titles like *Ark Nova* and *Exploding Kittens* provide concrete recommendations for collection development.
+**Demographics and Engagement**
+In a 2023 survey, interest in board games or cards was highest in Belgium (31%) and the U.S. (23%). Among global board game enthusiasts, 51% were female and 49% male; 47% were aged 18–34 and 18% aged 55+. In the U.S. (Q3 2023), 72% of women and 59% of men said they liked board games; 65% of Baby Boomers, 68% of Gen X, and 66% of Millennials said the same. As of Q1 2024, 24% of U.S. adults considered board and card games one of their hobbies, placing 10th in the Statista hobby ranking. In May 2023, 49% of U.S. respondents said they played in-person card games 'not very often' and 22% 'never.'
 
 # Subjective Metadata
 
@@ -186,8 +184,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 8
+Audit_Note: The numerical content is accurate, but the summary fabricates an entire library-implications section and misattributes Statista Consumer Insights sample sizes to YouGov.
+

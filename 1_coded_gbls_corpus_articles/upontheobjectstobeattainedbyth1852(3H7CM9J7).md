@@ -39,11 +39,12 @@ Confidence: medium
 # Summary
 
 
-The report, authored by the Trustees of the Public Library of the City of Boston in 1852, outlines the rationale for establishing a public library and the objects it aims to achieve. The Trustees emphasize that the role of a public library extends beyond formal education, serving as a means of intellectual advancement for the entire community. They argue that while Boston has an admirable system of public education, it stops short of providing the necessary resources for continued learning and self-culture after formal schooling. The report highlights the historical development of libraries, noting that the invention of printing and the subsequent proliferation of books have made it possible for libraries to serve a broader public. However, existing libraries, whether private or public, are insufficient in meeting the needs of the general population, particularly those who cannot afford to purchase books themselves.
 
-The Trustees propose a classification system for library materials, distinguishing between books that should remain in the library, those that can be circulated freely, and those that should be made available for consultation in a reading room. They suggest that the library should be accessible to all, with minimal restrictions on access, and that it should be supported by both public funds and private contributions. The report also asserts that the establishment of a public library would be a natural step in the intellectual advancement of the community and that Boston is uniquely suited for such an endeavor due to its population density and existing cultural institutions.
+The report, authored by the Trustees of the Public Library of the City of Boston in 1852, outlines the rationale for establishing a public library and the objects it aims to achieve. The Trustees emphasize that the role of a public library extends beyond formal education, serving as the next natural step for the intellectual advancement of the whole community. They argue that while Boston has an admirable system of public education, it stops short of providing the necessary resources for continued learning and self-culture after formal schooling. The report highlights the historical development of libraries, noting that the invention of printing and the subsequent proliferation of books have made it possible for libraries to serve a broader public. However, existing libraries, whether belonging to private corporations or otherwise, are insufficient in meeting the needs of the general population, particularly those who cannot afford to purchase books themselves.
 
-The Trustees acknowledge that the initial establishment of the library should be modest, avoiding unnecessary expenditure on grand buildings or extensive collections. Instead, they advocate for a gradual approach, starting with a small collection of books and expanding as needed. They also suggest that the library could be housed in the ground floor of the Adams school house in Mason street, which would provide adequate space for the initial collection and allow for future expansion. The report concludes with the hope that the public library will become a cornerstone of Boston's educational and cultural life, supported by the city government and the generosity of its citizens.
+The Trustees foresee that the library would fall into four classes of books: those that cannot be taken out (cyclopaedias, dictionaries, public documents, rare or costly works); books few will wish to read, kept in a single copy but circulated freely; popular books of the time, to be bought in multiple copies so that many may read them while they are new; and periodicals, to be kept in a reading room open to everybody. They suggest that the library should be accessible to all, with no restrictions on its use except those demanded by the nature or safety of individual books, and that it should be supported by moderate city expenditure together with donations from citizens, authors, and publishers. The report also asserts that Boston is peculiarly fitted for such an endeavor because its population of one hundred and fifty thousand lies compactly enough to resort to one library, and because the demand for popular reading already outstrips the city's many existing libraries.
+
+The Trustees acknowledge that the initial establishment of the library should be modest, erecting no new building and making no show, and spending appropriated money chiefly on books that are known to be really wanted. They advocate a gradual approach, beginning without a sharply defined plan and governed by circumstances as they arise. They propose that the library be housed on the ground floor of the Adams school house in Mason street, which would accommodate four or five thousand volumes and admit of easy enlargement. The report concludes by expressing the Trustees' aim to make the library the crowning glory of the city's system of schools, with its future left to the judicious liberality of the city government and the public spirit of the community.
 
 # Subjective Metadata
 
@@ -154,15 +155,14 @@ The article is out of scope for the games-based library services literature prop
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Quality-sample audit. Verified all twelve classification fields against the source text and lexicon. Corrected Game_Format from `not_applicable` (not a permitted Game_Format value) to `unspecified_game_format` at low confidence, and documented the schema gap under Productive Incongruences. Added `community_assessment_needed` to Service_Conditions_Addressed, supported by "means better adapted to our peculiar condition and wants" and the refusal to fix a plan "until experience shall show what is practically useful." Strengthened Evidence, Reason_For, and Reason_Against lines throughout; all remaining values confirmed. Expanded the Structured Extraction evidence quotations and corrected the Method section to name the actual commissioning bodies. Revised the Summary: it had miscast class IV as including newspapers (the report says "probably excluding newspapers, except such as may be given by their proprietors"), described access as unconditionally free without noting the deposit requirement and the enumerated free-borrowing classes, and asserted that the report "successfully argued" its case — an outcome claim not supportable from the document. Added the report's own survey of why circulating and social libraries failed as equitable provision, and an explicit note on its limited, historical relevance to GBLS. Added a second contribution under the exact manuscript heading "Collections, Circulation, and Equitable Access," which the four-class collection scheme and borrowing terms support directly, and retained the Out of Scope note since the source contains no games content.
-Sampled_For_Quality: yes
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is substantively faithful to the source; the only adjustment was changing 'notes' to 'asserts' for the Trustees' claim that a public library is the natural next step, since the source argues rather than observes this.
+Audit_Severity: minor
+Audit_Removed_Claims: 2
+Audit_Note: The summary is faithful overall; its only slips are two paraphrases that slightly broaden the source ('cultural institutions', 'cultural life') and a three-way collapse of the Trustees' four classes of books that omits the multiple-copy popular-books class.
+

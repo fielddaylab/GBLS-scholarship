@@ -173,15 +173,14 @@ Source_Type sits at a genuine boundary and was revised during audit from peer_re
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against source text because of medium-confidence fields (Library_Context, Audience, Conceptual_Theme) and overall medium Coding_Confidence. Revisions: Source_Type peer_reviewed_journal_article (high) -> professional_publication (medium), based on the explicit "Opinion Article" designation and the journal's practitioner orientation; conflict documented in Productive Incongruences. Library_Context confirmed as unspecified_library_context, confidence medium -> high (no library type named anywhere in text; multiple_library_types ruled out). Audience confirmed as general_public, confidence medium -> high, anchored in "users of all ages" and the younger-user/adult-learner contrast. Service_Conditions_Addressed: added community_assessment_needed (user-group needs/preferences tailoring), with its weakness noted in Reason_Against. Evidence_Type confidence high -> medium given the non-systematic, opinion-piece character of the "literature review." Conceptual_Theme confirmed with stronger evidence (intrinsic/extrinsic motivation; information literacy definition), confidence held at medium. Primary_Methodology, Game_Format, Service_Area, Intended_Outcome, Evidence_Confidence confirmed. Method and Findings extraction subsections amended to flag the opinion-article designation and the assertion-based nature of the "findings." Summary revised for accuracy and completeness: notes the Opinion Article designation, adds the intrinsic/extrinsic balance point, the tailoring-to-user-groups guidance, and clarifies that evaluation methods are recommended rather than conducted. Contribution blocks verified against manuscript headings (all exact); added "## Comparative, Longitudinal, and Implementation Research" for the article's explicit long-term and comparative research gaps. Overall Coding_Confidence left at medium because the Source_Type and evidence-status boundary cases remain genuinely contestable; no human review required.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is a near-verbatim reproduction of the source abstract and body with no invented content; the only issue was the over-strong 'revealed' for a literature-review/opinion piece that asserts rather than empirically establishes its claims.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the abstract, introduction and 'Understanding gamification in libraries' section nearly verbatim; every statement traces to the source, and the only deviation is that attributions to cited authors (e.g., Gil-Aciron 2022, Salman et al. 2024) are dropped so their opinions read a
+

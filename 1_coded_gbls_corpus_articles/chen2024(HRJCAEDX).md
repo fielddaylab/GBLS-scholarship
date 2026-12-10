@@ -137,7 +137,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study demonstrates that integrating game-based learning with augmented reality (AR) technology can significantly enhance learning outcomes in makerspace user education. The study compares the effectiveness of an AR-based navigation system (ARNS) with traditional methods like web-based navigation and librarian-guided tours, finding that the ARNS outperforms the web-based system in terms of learning effectiveness. This contributes to the review by providing empirical evidence on the efficacy of gamified AR tools in educational settings within academic libraries.
 
 ## Collections, Circulation, and Equitable Access

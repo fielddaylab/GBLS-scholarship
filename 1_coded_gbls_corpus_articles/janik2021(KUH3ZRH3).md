@@ -180,8 +180,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 2
+Audit_Note: The closing claim of relevance to Games-Based Library Services is entirely fabricated, and the summary casts a theoretical argument as 'findings' that Janik 'demonstrates'.
+

@@ -42,13 +42,14 @@ Confidence: high
 
 # Summary
 
-This article presents the development of a user-centered metadata schema designed specifically for video games and interactive media, addressing the limitations of existing bibliographic standards such as FRBR and LCSH. The authors argue that current systems often rely on vague terms or text-based models that fail to capture the complex, interactive nature of games. To address this, the research team from the University of Washington and the Seattle Interactive Media Museum (SIMM) conducted a two-phase study combining domain analysis, persona-based design, and user interviews.
 
-The methodology began with Phase I, where 61 existing metadata elements were collected from various commercial and library sources. These were evaluated against six personas representing different user groups (e.g., players, parents, curators) to establish a core set of 16 elements (CORE16). Phase II expanded this list to 135 potential elements through further domain analysis and facet analysis of genre terms. Crucially, the team conducted in-depth interviews with 24 gamers (predominantly male, aged 20s–40s) to understand their information needs and seeking behaviors. The final schema was refined by evaluating these elements against criteria such as objectivity, stability, and ease of acquisition, resulting in a recommended set of 46 metadata elements.
+This article presents the development of a user-centered metadata schema designed specifically for video games and interactive media, addressing the limitations of existing bibliographic standards such as FRBR, RDA, and LCSH. The authors argue that current systems often rely on vague or undefined terms or schemas designed for textual bibliographic resources that fail to capture the nature of games. To address this, the research team from the University of Washington and the Seattle Interactive Media Museum (SIMM) conducted a two-phase study combining domain analysis, persona-based design, and user interviews.
 
-Key findings from the user interviews revealed that standard genre labels were often insufficient for discovery. Users distinguished between structural gameplay mechanics and thematic content, requesting detailed access points for plot, narrative, theme, setting, and mood. Visual information, including artistic style, screenshots, and gameplay videos, was highly valued for assessing immersion and aesthetic appeal. Additionally, users placed significant importance on developer, publisher, and franchise information as indicators of quality and brand loyalty. Conversely, despite some users relying on ratings and reviews, the authors excluded these subjective elements from the schema to maintain authority and accuracy, aligning with SIMM’s preservation goals.
+The methodology began with Phase I, where 61 existing metadata elements were collected from various commercial and library sources. These were evaluated against six personas representing different user groups (e.g., players, parents, curators) to establish a core set of 16 elements (CORE16). Phase II expanded this list to 135 potential elements through further domain analysis and facet analysis of genre terms. The team conducted in-depth interviews with 24 gamers (predominantly male, aged 20s–40s) to understand their information needs and seeking behaviors. The final schema was refined by evaluating these elements against criteria such as source of information, ease of acquisition, cost-benefit, objectivity, and stability, resulting in a recommended set of 46 metadata elements.
 
-The study highlights several challenges in metadata creation for games. Defining controlled vocabularies for complex concepts like "plot/narrative" and "character names" proved difficult due to varying levels of granularity and narrative integration across different game types. Furthermore, the shift toward digital distribution complicates source identification, as physical packaging is often absent, and hardware obsolescence threatens long-term access to authentic metadata sources. The authors acknowledge that constructing a "complete" schema is not feasible in one iteration; rather, this work serves as a foundational framework for ongoing collaboration between libraries, museums, and the gaming community. Future work includes refining the schema’s structure, developing detailed cataloging instructions, and conducting large-scale user surveys to further validate the model. This research underscores the necessity of specialized metadata standards for digital cultural artifacts to ensure effective organization, discovery, and preservation.
+Findings from the user interviews indicated that standard genre labels were often insufficient for discovery. Users distinguished between structural gameplay mechanics and thematic content, and the authors added access points for plot/narrative, theme, setting, style, and mood/affect. Visual information, including artistic style, screenshots, trailers, and gameplay videos, was highly valued for assessing games. Users also placed importance on developer, publisher, and franchise information as indicators of quality and familiarity. Although some users relied on ratings and reviews, the authors excluded these subjective elements from the schema because of their high subjectivity, which does not align with SIMM's goal of providing highly authoritative and accurate information.
+
+The authors discuss several challenges in metadata creation for games. Defining controlled vocabularies for elements such as "plot/narrative" and "character names" proved difficult due to questions of granularity and the varying role of plot across different game types. The shift toward digital distribution complicates the source of information, as physical packaging and manuals are often absent, and hardware obsolescence threatens long-term access to authentic metadata sources. The authors acknowledge that constructing a schema is neither a trivial nor a one-time task and that their goal is not a "complete" schema; rather, the work is offered as a starting point for discussion in the game research community and a basic framework the community can collaboratively build upon. Planned work includes continued iteration with SIMM, a systematic evaluation by applying the schema to SIMM sample collections, Phase III research on administrative metadata requirements, and a forthcoming publication of the full encoding schemes. The authors argue for the need for standardized, media-specific metadata for video games to support effective organization, discovery, and preservation.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ The article discusses the need for a standardized metadata schema for video game
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary invents future-work items (detailed cataloging instructions, large-scale user surveys) that the source does not state; the stated plans are continued iteration with SIMM, systematic evaluation by cataloging SIMM sample collections, Phase III work on administrative metadata, and a forthco
+

@@ -29,15 +29,16 @@ Confidence: high
 # Summary
 
 
+
 The Atlas of New Librarianship by R. David Lankes is a conceptual and theoretical exploration of the evolving role of librarianship. The book presents itself as a topical map of ideas, relationships, and agreements that form the foundation of a new approach to librarianship. This approach is centered on the idea that knowledge is created through conversation, and that librarians are facilitators of knowledge creation in their communities.
 
-The Atlas is structured as a series of threads, each representing a key concept or theme in the field of librarianship. These threads are interconnected through relationships that provide context to the agreements. The book is intended to be a textbook, conversation guide, and inspirational sermon for librarians, scholars, and students, offering a framework for understanding the evolving nature of librarianship and the challenges and opportunities it presents.
+The Atlas is structured as a series of threads, each representing a key concept or theme in the field of librarianship. These threads are interconnected through relationships that provide context to the agreements. The book is intended to be a textbook, conversation guide, platform for social networking, and inspirational sermon for librarians, scholars, and students, seeking to show the way forward for librarians in a time of challenge, change, and opportunity.
 
-The central argument of the Atlas is that the mission of librarians is to improve society through facilitating knowledge creation in their communities. This mission requires a shift in focus from cataloging, books, and buildings to a more dynamic, participatory approach that emphasizes conversation, learning, knowledge, and social action. The book also argues for creating a new social compact.
+The central argument of the Atlas is that the mission of librarians is to improve society through facilitating knowledge creation in their communities. This mission requires a shift in focus from cataloging, books, and buildings to a more dynamic, participatory approach that emphasizes conversation, learning, knowledge, and social action. The Atlas also includes an agreement on creating a new social compact.
 
 The Atlas also highlights the importance of theory, deep concepts, and a worldview in shaping the future of librarianship. It proposes that the field must move beyond an obsession with things, processes, and defining boundaries toward a focus on knowledge, community, and advancing the human condition. Its threads also address conversation, credibility, intellectual honesty, and ethics.
 
-The implications of this argument are that librarians must rethink their skills, values, and practices to align with the mission of facilitating knowledge creation. This involves a shift from a focus on collections and buildings to a focus on people, communities, and social change.
+The Atlas holds that librarians must rethink their skills, values, and practices to align with the mission of facilitating knowledge creation. This involves a shift from a focus on collections and buildings to a focus on people, communities, and social change.
 
 The Atlas is presented as incomplete rather than a definitive answer, and as an invitation to a broader conversation. It is intended to inspire positive change and to encourage librarians to take a more active role in shaping the future of their profession and to recognize the value of their work in improving society through knowledge creation and social action.
 
@@ -153,15 +154,14 @@ The principal incongruence is that this book is not about games-based library se
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain (low/medium confidence) fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, and Evidence_Confidence as coded (all high). Revised: Game_Format (digital_game only, low -> digital_game + unspecified_game_format, medium) after locating the book's dedicated "Gaming" agreement in the table of contents and Map under Facilitating -> Knowledge, which the original coding missed; Service_Area (medium -> high) with added evidence from the Core Skills and LIS Education threads; Audience (medium -> high, value unchanged — the schema's "educators" definition names librarians explicitly, so the fit is exact rather than approximate); Intended_Outcome (medium -> high) with added funding/assessment evidence; Service_Conditions_Addressed (medium -> high, values unchanged) with specific quotes supplied for each of the three conditions; Conceptual_Theme (medium -> high, value unchanged) with per-theme evidence. Coding_Confidence held at medium because the full "Gaming" agreement text is absent from the available source excerpt, leaving the game-specific coding inferential. Summary revised: added the Agreement Supplements layer, the Halo/L0-L1 argument and its stated limits, the "Gaming" agreement's placement among the means of facilitation, Lankes' own concession that the work is "formative," and a note that extended game discussion is not present in the available text — this raises Coverage and Clarity for GBLS synthesis purposes, since the prior summary omitted all game-related content. Added a third contribution target, "## Historical Continuities and the Evolving Library Mission" (verified verbatim against the manuscript headings), supported by the Alexandria, Carnegie, and Dewey passages; expanded the other two contribution texts with direct textual support. Rewrote Productive Incongruences to document the source-coverage limitation explicitly. Not flagged for human review; the article is defensibly in scope as a conceptual/foundational source, but a recoder should revisit Game_Format if the full "Gaming" agreement text is obtained.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the summary's claim that the Atlas is 'not a traditional textbook or a collection of empirical findings,' which contradicts the source's own statement that it is intended as a textbook and draws on extensive field input; other issues were interpretive glosses on agre
+Audit_Severity: minor
+Audit_Removed_Claims: 0
+Audit_Note: The summary is largely faithful to the introduction and front matter; the only issues are slight over-statement of a Map heading as a developed argument and an 'implications' framing that presents the author's own assertions as inferences.
+

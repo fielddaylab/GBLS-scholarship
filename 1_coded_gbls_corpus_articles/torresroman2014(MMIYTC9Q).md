@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-*Dragons in the Stacks: A Teen Librarian’s Guide to Tabletop Role-Playing* by Steven A. Torres-Roman and Cason E. Snow is a professional guide designed to assist librarians in implementing tabletop role-playing games (RPGs) as programming for young adult patrons. Published in 2014 as part of the Libraries Unlimited Professional Guides series, the text functions as an instructional manual rather than an empirical study. Its primary objective is to demystify the hobby of tabletop RPGs, providing librarians with the necessary background knowledge, practical tools for collection development, and strategies for program execution.
 
-The authors begin by defining tabletop RPGs, distinguishing them from live-action role-playing (LARP) and computer role-playing games (CRPGs). They emphasize that tabletop RPGs are collaborative storytelling experiences where players assume character roles within an imaginary setting, guided by a Game Master (GM) and structured by rule systems. The introduction outlines the historical origins of RPGs, tracing their roots to miniatures wargaming and fantasy literature, particularly noting the influence of *Dungeons & Dragons*. The authors argue that RPGs require literacy, socialization, and strategic thinking, making them beneficial for teen development.
+*Dragons in the Stacks: A Teen Librarian’s Guide to Tabletop Role-Playing* by Steven A. Torres-Roman and Cason E. Snow is a professional guide intended as an aid to librarians interested in providing programming at their libraries using tabletop role-playing games (RPGs). Published in 2014 as part of the Libraries Unlimited Professional Guides for Young Adult Librarians series, the text is an instructional manual, described by the authors as "the beginner’s tour." The series editors' foreword states the book aims to demystify the world of tabletop RPGs and asserts that playing games requires literacy, socialization, and strategy.
 
-A central theme of the text is the suitability of RPGs for library environments. The authors assert that libraries are ideal venues for such programming due to their role as community centers and safe spaces. They highlight the economic efficiency of RPG programs, noting that initial costs can range from free to $100, which is sustainable given shrinking library budgets. Space requirements are minimal, typically needing only a room for five to eight people. The text addresses potential barriers to implementation, including librarian unfamiliarity with the hobby and community objections, offering advice on how to respond to concerns about violence or inappropriate content.
+The authors begin by defining tabletop RPGs, distinguishing them from live-action role-playing (LARP) and computer role-playing games (CRPGs). They describe RPGs as a structured way to play make-believe in which players assume character roles within an imaginary setting, guided by a Game Master (GM) and structured by a rules system, usually with dice as randomizers. The introduction notes the hobby's origins in historical miniatures wargaming (Chainmail as the direct inspiration for *Dungeons & Dragons*) and the influence of fantasy literature, and discusses how genre and emergent narrative relate to play.
 
-The book is structured into five chapters. Chapter 1 provides a brief history of tabletop RPGs. Chapter 2 focuses on selection and collection development, guiding librarians on where to purchase games and how to choose appropriate titles for teen audiences. Chapter 3 addresses cataloging and classification issues specific to gaming materials. Chapter 4 covers programming logistics, including advertising, planning, and managing game groups. The authors emphasize the "Golden Rule" of RPGs: if all participants are enjoying themselves, the group is playing correctly, regardless of adherence to strict rules or genre conventions.
+The authors assert that libraries are a perfect spot for youth to congregate due to their role as community centers and safe, neutral spaces. They state that RPGs fit library spaces and budgets: an initial outlay of free to $100 can supply programming for years, and a meeting space fitting five to eight people suffices. Chapter 4 is said to include how to give intelligent and measured responses to objections to the hobby.
 
-Chapter 5 presents a curated collection of RPG reviews. Each review follows a standardized format, providing publication details, genre tags, and a numerical evaluation on a scale of 1–5 across six criteria: Complexity (ease of learning), Popularity (community recognition), Support (availability of supplementary materials), Completeness (self-sufficiency of the core product), Versatility (adaptability to different genres), and Emulation (faithfulness to source material). This structured approach allows librarians to compare games based on practical implementation factors rather than subjective preference alone.
+The book is structured into five chapters plus appendices. Chapter 1 provides a brief history of tabletop RPGs. Chapter 2 covers selection and collection development—where to purchase games and guidelines for choosing them. Chapter 3 addresses classifying and cataloging gaming materials. Chapter 4 covers programming, including materials, choosing the right game for a group, advertising, and planning. The authors state a "Golden Rule": if everyone in the group is having a good time, chances are you’re doing it right, and there is no one "true" way to play.
 
-The authors acknowledge that their selections are somewhat idiosyncratic and do not cover every available RPG. They encourage librarians to explore beyond the provided list, directing readers to an accompanying website for additional resources. The text concludes by reinforcing the idea that RPGs can serve as a gateway to broader literary and cultural engagement for teens, leveraging existing interests in gaming to foster library participation. Overall, the work serves as a comprehensive resource for librarians seeking to integrate tabletop role-playing into their young adult services, balancing theoretical context with actionable practical advice.
+Chapter 5 presents a collection of RPG reviews. Each entry follows a standardized format providing title, author, publication information, publisher website, genre tags, dice used, introduction, system overview, character roles, setting, cost, and a numerical evaluation on a scale of 1–5 across six criteria: Complexity, Popularity, Support, Completeness, Versatility, and Emulation. The rating system is adapted, with permission, from *The Fantasy Roleplaying Gamer’s Bible*.
+
+The authors acknowledge that the guide is a small sampling, that their selections are somewhat idiosyncratic, and that they likely break their own selection guidelines; they direct readers to an accompanying website for information on games not included. A glossary of RPG terms is placed near the front of the book.
 
 # Subjective Metadata
 
@@ -145,10 +146,10 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This book provides practical guidance for librarians on implementing tabletop role-playing games (RPGs) as programming for teen patrons. It offers insights into the logistics of organizing RPG sessions, managing game groups, and addressing potential community concerns.
 
-## Service_Ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The source emphasizes the importance of considering the broader library environment when implementing RPG programs, including the need for appropriate space, budget, and staff facilitation to ensure successful and inclusive experiences.
 
 ## Service_Conditions_Addressed
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The summary fabricates a concluding argument about RPGs as a gateway to literary and cultural engagement that does not appear in the source, and misattributes a series-editor claim to the authors.
+

@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Danilovic and de Voogt addresses a theoretical gap in game studies regarding abstract board games, which have persisted for millennia with minimal alteration despite crossing vast cultural and temporal boundaries. The authors argue that traditional frameworks, which often assume a reciprocal relationship between players and the meaningful representation of game elements, fail to account for the stability of abstract games like checkers, senet, and mancala. To resolve this, the authors propose a "modular ontology" and a typology of meaning-making that separates the game’s formal system from its cultural interpretations.
 
-The methodology combines theoretical analysis with a qualitative case study of checkers (*jekab*) in the Marshall Islands, conducted in 2017/2018. The researchers observed and interviewed seven adult male players from diverse atolls who participate in daily play and annual tournaments. The findings indicate that while checkers is deeply embedded in Marshallese social life—serving as a "social lubricant" and a component of cultural heritage—the specific rule variations, such as the mid-move promotion to king, hold no inherent symbolic meaning for the players. The rules are viewed simply as the standard way to play, unrelated to local cultural narratives or historical origins. This supports the authors' broader argument that abstract board games function as self-sufficient formal systems.
+This article by Danilovic and de Voogt addresses a gap in game studies regarding abstract board games, which have persisted for millennia with minimal alteration despite crossing vast cultural and temporal boundaries. The authors argue that frameworks such as "meaningful play," which assume a reciprocal relationship between players and the meaningful representation of game elements, do not account for the stability of abstract games like checkers, senet, and mancala. To address this, the authors propose a "modular ontology" and a typology of meaning-making that separates the game's formal system from its cultural interpretations.
 
-The authors define the modular ontology of abstract board games through three properties: procedural reliability (rules remain consistent regardless of context), visual flexibility (boards and tokens can be reimagined culturally without affecting gameplay), and material nonessentiality (the physical composition of the game does not alter its formal identity). They distinguish between "intrinsic semantics," which involve logico-analytical engagement with the rules, and "extrinsic semantics," which involve culturally specific imaginative interpretations. By treating abstract games as "virtual machines," the authors suggest that these games provide a stable structural framework that allows players to project diverse cultural meanings onto them without altering the underlying mechanics.
+The article combines theoretical discussion with a case study of checkers (*jekab*) in the Marshall Islands, drawn from a study conducted in 2017/2018 that documented the playing rules and the cultural significance of the game. The authors report observations and interviews with players, including a group of seven players from seven different atolls who gathered at the checkers board in Majuro. The authors describe how, while checkers is an integral part of Marshallese public life—serving as a "social lubricant" and officially considered part of cultural heritage—the specific rule variation, mid-move promotion to a "long" king, is not seen by players as unusual or specific to the islands. The rules are viewed simply as how the game is played, and the game's introduction to the islands is not remembered. The authors use this case to illustrate their broader argument that abstract board games function as self-sufficient formal systems whose rules do not reveal anything meaningful about the cultural context in which they are played.
 
-The implications of this framework are significant for understanding the cross-cultural transmission of games. The authors posit that the reliability of the formal system enables abstract board games to travel across borders unaffected by sociopolitical changes, potentially facilitating the spread of logical and mathematical thinking systems. This approach bridges archaeological evidence with social science perspectives, offering a nuanced tool for analyzing how play practices integrate local variability with universal structural constants. For Games-Based Library Services (GBLS), this distinction between formal structure and cultural meaning is crucial for understanding how abstract games can be utilized in diverse community settings without imposing specific thematic narratives, allowing for flexible, inclusive engagement.
+The authors define the modular ontology of abstract board games through three properties: procedural reliability (rules remain consistent regardless of context), visual flexibility (boards and tokens can be reimagined culturally without affecting gameplay), and material nonessentiality (the physical composition of the game does not alter its formal identity). They distinguish between "intrinsic semantics," which involve logico-analytical engagement with the rules, and "extrinsic semantics," which involve culturally specific imaginative interpretations. Treating abstract games as "virtual machines," the authors suggest that these games provide a stable structural framework onto which players project diverse cultural meanings without altering the underlying mechanics.
+
+The authors posit that the reliability of the formal system allows abstract board games to spread across time and space unaffected by sociopolitical borders, and that they may have contributed to the cross-cultural dispersal of logic and mathematics. They suggest that it is in the interaction between the cross-cultural/reliable and local/variable semantic structures of abstract board games that historical and archaeological game studies may meet sociocultural, literary, and other social science perspectives.
 
 # Subjective Metadata
 
@@ -154,7 +155,7 @@ Contribution_Text: The article's focus on the social and cultural functions of a
 ## Service Purposes and Library Functions
 Contribution_Text: The article's theoretical framework for understanding abstract board games can inform library services about the potential for using these games to support cultural heritage, research, and community engagement. The discussion of abstract board games as self-sufficient formal systems can be relevant to library functions such as collection development and program design.
 
-## Cultural Stewardship and Preservation
+## Games as Cultural Media and Heritage
 Contribution_Text: The article discusses the historical and archaeological significance of abstract board games, which can inform library services about the potential for using these games in cultural stewardship and preservation efforts. The discussion of the cultural transmission of abstract board games can be relevant to library collections and research.
 
 ## Productive Incongruences
@@ -162,8 +163,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 6
+Audit_Note: The summary fabricates a library-services (GBLS) relevance paragraph absent from the source and invents participant details (gender, sample composition) for the Marshall Islands case study.
+

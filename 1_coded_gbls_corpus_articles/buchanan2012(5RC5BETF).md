@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-This article by Kym Buchanan and Angela M. Vanden Elzen argues that video games are a significant medium worthy of inclusion in 21st-century library services. The authors contend that libraries must evolve to remain relevant, particularly in the face of budget cuts and changing media landscapes. They propose that libraries can fulfill their core missions of providing access, motivation, and guidance by integrating video games into their collections and programming.
 
-To illustrate the communicative power of video games, the authors analyze two specific titles: *September 12th* and *Beyond Good & Evil*. *September 12th*, a browser-based game released in 2003, simulates missile strikes on a Middle Eastern city to demonstrate the collateral damage and cyclical nature of violence in the "war on terror." The authors use this example to highlight how interactivity allows players to experience consequences firsthand, creating a more impactful message than passive media. *Beyond Good & Evil*, a console game from 2003, is presented as a sophisticated narrative tool that explores themes of patriotism, propaganda, and dissent through the role of an investigative journalist. These examples serve to demonstrate that games can encode complex ideas and provoke critical thinking, thereby honoring the spirit of the First Amendment.
+This article by Kym Buchanan and Angela M. Vanden Elzen argues that video games have a place in 21st-century libraries. The authors contend that libraries must evolve to remain relevant, particularly in the face of budget cuts and changing media and technology. They identify three services libraries can provide—access, motivation, and guidance—and propose that libraries can continue to evolve by including video games in collections and programming.
 
-The authors define video games by three distinguishing traits: they are visual, interactive, and based on simulations. They argue that these traits demand a mix of traditional literacies (such as interpreting metaphor and author intent) and new literacies (such as understanding simulation mechanics and systemic consequences). For instance, players must develop mental models of the simulated world through trial and error, while also critically assessing the designer's assumptions and biases.
+To illustrate the communicative power of video games, the authors describe two titles: *September 12th* and *Beyond Good & Evil*. *September 12th*, a free browser-based game published in 2003, simulates missile strikes on a nameless Middle Eastern city in which civilian casualties produce mourners who become new terrorists; the authors use it to show how interactivity lets players experience consequences of their own choices, framing a different relationship between author and reader than a newspaper editorial. *Beyond Good & Evil*, first published in 2003 for several game systems, is presented as a more sophisticated game that uses allegory to provoke thinking about post-9/11 issues including patriotism, paranoia, propaganda, and the role of dissent, through the player's role as an investigative photojournalist. The authors state these examples demonstrate how games can honor the spirit of the First Amendment, not just enjoy its protection.
 
-The article identifies three primary motivations for playing video games: immersion, challenge, and connection. Immersion refers to the semi-voluntary experience of being transported into a new context, which can be more intense in games due to player agency. Challenge relates to the concept of "flow," where optimal difficulty leads to engagement and learning; the authors note that the low stakes of the "magic circle" of play encourage risk-taking and mistake-making, which are beneficial for learning. Connection encompasses self-discovery through identity exploration, social bonding with other players, and broader societal dialogue about values and ethics.
+The authors describe video games by three distinguishing traits: they are visual, interactive, and based on simulations. They argue that these traits require and reward a mix of traditional literacies (such as interpreting metaphor, allegory, and author intent) and new literacies (such as recognizing nuances while interacting with a simulation). Players develop mental models of the simulation through trial and error, while critical literacy helps them recognize the designer's assumptions and biases.
 
-Practically, the authors provide guidelines for librarians to implement these concepts. For selection, they advise considering the target audience (general public, educators, or scholars), age appropriateness via ESRB ratings, and genre diversity. They recommend waiting 8–12 months after a new console release before purchasing hardware to ensure market stability. For access, libraries should catalog games effectively, consider circulating consoles, and address security concerns with protective cases. To motivate patrons, the authors suggest organizing gaming tournaments, forming interest groups for multiplayer online games (MMOs), and using games as gateways to related books or non-fiction materials. They also emphasize the importance of staff training to help librarians understand gaming culture and facilitate critical discussions.
+The article identifies at least three reasons people play video games: immersion, challenge, and connection. Immersion is described as the semi-voluntary experience of being transported into a new context, which can be more personal and immersive in games because players have a more active role. Challenge relates to Csikszentmihalyi's concept of "flow," where optimal difficulty leads to engagement and potentially transferable learning; the authors note that the lower or different stakes inside the "magic circle" of a game make players more willing to admit ignorance, take risks, and make mistakes. Connection encompasses connecting with ourselves through identity exploration, with people close to us through shared play and discussion, and as a society through dialogue about values.
 
-The authors acknowledge potential harms, such as sedentary behavior and exposure to inappropriate content, but argue that libraries can mitigate these through guidance and by promoting active gaming systems like the Nintendo Wii. Ultimately, the article posits that by embracing video games, libraries can reach new audiences, foster critical literacy, and support the evolving cultural landscape of media consumption.
+Practically, the authors offer guidelines for librarians. For selection (guidance), they advise deciding whether games will be part of the general collection, a review/curriculum collection, or for programming; considering special populations such as educators and game scholars; considering age appropriateness via ESRB ratings; sampling popular and critically praised games across genres; and waiting at least 8–12 months after a new system is released before deciding whether to support it. For access, they suggest making games easy to locate in the catalog and building, considering circulating game systems, advertising through social media and outreach, purchasing new and used games, cataloging and setting loan periods similar to other media, and addressing theft with locked cases or dummy cases. They also note that games can be a gateway to introduce patrons to other materials, and that librarians may want to recruit the expertise of gamers.
+
+The authors acknowledge possible harms, such as repetitive stress injury and lack of exercise from excessive play, and minors' exposure to inappropriate content, while noting that some research suggests caution before assuming gamers are less physically active and that some games promote physical activity (e.g., Nintendo Wii, Xbox 360 Kinect). They conclude that because games have some possible harms, guidance is important.
 
 # Subjective Metadata
 
@@ -170,8 +171,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary attributes specific programming recommendations (gaming tournaments, MMO interest groups, staff training) to the authors that do not appear anywhere in the source text, which is truncated before any Motivation/programming section.
+

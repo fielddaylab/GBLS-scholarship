@@ -37,15 +37,14 @@ Confidence: high
 
 # Summary
 
-The provided text, *Playground Worlds: Creating and Evaluating Experiences of Role-Playing Games*, serves as an introduction to a collection of essays documenting the state of Nordic live-action role-playing (larp) in 2008. Edited by Markus Montola and Jaakko Stenros, the volume aims to transition larp discourse from informal community opinions to structured academic and artistic analysis. The text is organized into three sections: Journalism & Community, Art & Design, and Research & Theory, reflecting a multidisciplinary approach to understanding role-playing games as creative works and social phenomena.
 
-A central finding of the introduction is the identification of three prevailing design ideals in contemporary Nordic larp. The first, "powerful drama," prioritizes narrative structure and character arcs, utilizing techniques such as scripted events and thematic rules to evoke specific emotions. The second, "physically immersive 360° illusion," focuses on environmental realism and indexicality, striving for a setting where every object represents itself to create a sense of physical presence. The third, "pervasive larp," blurs the boundaries between game and reality by integrating gameplay into public spaces, often engaging bystanders or addressing social issues directly. These categories provide a framework for analyzing the diverse outputs of the Solmukohta community, which has evolved from disparate national scenes into a cohesive Nordic tradition.
+The provided text consists of the front matter and introduction to *Playground Worlds: Creating and Evaluating Experiences of Role-Playing Games*, a collection of essays published with Solmukohta 2008 by Ropecon ry, together with the opening of its first article. Edited by Markus Montola and Jaakko Stenros, the volume is organized into three sections with separate editorial principles: Journalism & Community, Art & Design, and Research & Theory. The editors state that they wish to celebrate both the Solmukohta larp community and role-playing as creative work, and that, in hindsight, their earlier volume *Beyond Role and Play* forced most texts into a pseudoacademic format.
 
-The text includes a significant empirical case study by Malik Hyltoft on Østerskov Efterskole, a Danish boarding school that bases its curriculum primarily on role-playing and game-based learning. The study reports on the school's first year of operation, noting enrollment growth from 30 to 90 pupils aged 14–17. Pedagogical methods involve "narrative units" where students engage in full-scale larp, functional play, or teacher-led role-playing to cover multidisciplinary subjects. The data indicates low student fluctuation (ratio of 1.38 compared to a national average of 1.65) and high staff stability, suggesting strong engagement with the method. While grade comparisons were limited by a lack of prior data from students' previous schools, the overall average was comparable to national standards. The study highlights the effectiveness of this approach for students with special needs or histories of bullying, arguing that the immersive nature of role-playing fosters motivation and holistic learning. However, it acknowledges challenges in maintaining concentration during repetitive tasks and the dependency on strong teacher collaboration.
+The editors assert that three strong design ideals currently guide Nordic larpmakers. The first and oldest, "powerful drama," strives for a complete dramatic arc and uses techniques such as fate play, scripted events, thematic rules and an act structure. The second, the "physically immersive 360° illusion," strives for physical indexicality where every object represents itself and disbelief need not be suspended. The third and youngest, "pervasive larp," blurs the line between larp and life as the game spills into the streets, often making bystanders unaware participants. The editors note these ideals can be combined up to a point and that the Solmukohta community has largely dismissed gamist larps in favour of experiential expression. They describe the conventions, books and games of this community as the Nordic role-play tradition, tracing it from the first Knudepunkt in Oslo in 1997 through the fanzine Panclou and the annual books since 2003.
 
-Beyond pedagogy, the text addresses the theoretical challenges of larp criticism and documentation. Jussi Ahlroth’s essay discusses the "Schrödinger’s Cat" problem in RPG criticism, where the act of observing or participating in a game alters the experience, complicating objective analysis. The authors emphasize the ephemeral nature of larp, noting that games cease to exist upon completion, making documentation crucial for building a historical record. Despite efforts to document specific games like *Dragonbane* and *Ground Zero*, a robust culture of critical writing remains underdeveloped.
+The editors also stress that role-playing games cease to exist the moment they end and that documenting them is imperative; they note that despite their earlier attempt, no culture of game documentation has been established, and that in this volume they have solicited papers on games including Agabadan, Agerbørn, Dragonbane, Ground Zero, Frail Realities, A Nice Evening with the Family, Totem, Sanningen om Marika and The White Road. Essays by Jussi Ahlroth and Johanna Koljonen are said to discuss criticism and documentation of larp. The editors claim that larp is growing up, pointing to community members becoming commercial organisers, academic researchers, and founders of a larping school.
 
-The implications drawn by Montola and Stenros suggest that larp has matured into a legitimate field of artistic and academic inquiry. The shift away from competitive "gamist" play toward experiential expression reflects a broader cultural evolution within the community. The text argues for continued interdisciplinary research and documentation to validate larp as a medium for social engagement, education, and artistic expression. By providing a structured overview of design philosophies and empirical examples, *Playground Worlds* contributes to the legitimization of role-playing games within academic and professional contexts, offering insights relevant to games-based library services by demonstrating how immersive, narrative-driven environments can facilitate learning, community building, and critical reflection.
+The first article, by Malik Hyltoft, describes Østerskov Efterskole, a Danish boarding school that bases its teaching primarily on role-playing and other forms of game play, and offers preliminary assessments based on observations and the few statistical facts obtainable. Hyltoft describes enrollment growth from 30 pupils to 90 by August 2007 (ages 14–17), teaching organized in multidisciplinary "narrative units" lasting one to three weeks, five categories of role-playing teaching (full scale larp, functionality play, teacher role-play, wear-a-hat teaching, learning games), teacher teams producing materials on demand, the absence of homework, and a daily reflective hour for portfolio work. He asserts that the system can cover a broad range of curricula in fewer lessons, and acknowledges that multidisciplinary teaching is totally dependent on strong teacher collaboration and is vulnerable when a specialist teacher is absent.
 
 # Subjective Metadata
 
@@ -147,7 +146,7 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: The article discusses the use of role-playing games in education and social engagement, highlighting their potential to support learning, community building, and inclusion. This contributes to the review by providing insights into the educational and social functions of games-based services.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article discusses the use of role-playing games in education, including their potential to support learning and literacy. This contributes to the review by providing insights into the educational functions of games-based services.
 
 ## Community, Belonging, Wellness, and the Public Commons
@@ -167,8 +166,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The summary invents specific statistics (fluctuation ratio 1.38 vs 1.65, grade comparisons, special-needs effectiveness) for the Hyltoft article and fabricates the content of Ahlroth's essay from its title alone.
+

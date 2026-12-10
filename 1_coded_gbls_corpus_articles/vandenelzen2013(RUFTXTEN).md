@@ -42,17 +42,18 @@ Confidence: high
 
 # Summary
 
-This article by Vanden Elzen and Roush examines the integration of gaming into academic library programming as a strategy for student outreach and community building. Focusing on the Seeley G. Mudd Library at Lawrence University, a small residential liberal arts college, the authors provide a case study of their experiences from 2009 to 2012. The primary objective is to demonstrate how gaming can serve as an effective tool for engaging students who might not otherwise interact with library services, thereby enhancing library visibility and fostering a sense of community.
 
-The methodology relies on anecdotal evidence, observational data, and informal surveys administered via SurveyMonkey. The authors contextualize their work within broader trends in academic libraries, citing literature that supports game-based learning and outreach. They highlight the prevalence of gaming among college students, noting that 97% of teens polled in a 2008 Pew study played video games regularly.
+This article by Vanden Elzen and Roush examines the integration of gaming into academic library programming as a strategy for student outreach and community building. Focusing on the Seeley G. Mudd Library at Lawrence University, a small residential liberal arts college, the authors draw on their programming experiences, which expanded beyond board games and puzzles beginning in 2009. The article explores the various ways academic libraries have been integrating games into instruction and programming and provides advice and anecdotal evidence from the Mudd Library's experiences.
 
-Key findings indicate that gaming programs significantly improved student engagement with the library. In a 2012 survey, 76.9% of respondents reported that gaming events added to their sense of belonging in the Lawrence University community. Additionally, 50% of participants in an earlier 2009 survey noted meeting new people with similar interests. The authors observed increased circulation of books related to game design, programming, and art, as well as greater awareness of electronic databases among attendees. The success of these programs also catalyzed the formation of the Lawrence University Gaming Club, which expanded gaming opportunities on campus.
+The authors contextualize their work within broader trends in academic libraries, citing literature on game-based orientations, information literacy instruction, outreach events, and video game collections. They note that 97% of teens polled in a 2008 Pew study reported playing video games regularly, and that the 2012 Horizon Report named game-based learning as an emerging technology.
 
-The article details several practical considerations for implementing such programs. Collaboration with student organizations is emphasized as crucial for ensuring event quality and attendance. For instance, partnering with the Magic: The Gathering club allowed for a successful "cube draft" event using club-owned cards. The authors also stress the importance of consulting students to select popular games and understand technical nuances, such as unlocked content in video games, which initially posed challenges when borrowing equipment.
+The authors report survey results and observations. In a 2012 survey, the most selected response (76.9%) was that gaming events added to respondents' sense of belonging in the Lawrence University community; well over half reported the events were moderately, very, or extremely important to their overall Lawrence experience. In a survey after the first tournament in 2009, 50% of respondents reported meeting new people with similar interests. The authors noticed an increase in circulation of books on games and education, creative writing, computer programming, and the art of video games that they set out near events, and report a significant increase in the library's visibility on campus. The library's gaming events were an important factor in the establishment of the Lawrence University Gaming Club, which has since hosted a wide range of events.
 
-Planning logistics presented specific challenges. Scheduling events during high-stress academic periods, such as finals week, resulted in negative feedback; thus, the library adjusted timing to avoid conflicts with study needs. Space constraints were managed by utilizing flexible areas near the circulation desk and special collections rooms. Marketing strategies evolved from relying solely on social media, which reached an older demographic, to distributing paper flyers to residence halls, which proved more effective for reaching traditional college-aged students.
+The article details practical considerations for implementing such programs. Collaboration with other departments and student organizations is described as an excellent way to ensure an audience and knowledgeable organizers. For instance, partnering with the campus Magic Club allowed for a 'cube draft' event using club-owned cards. The authors also stress the importance of speaking with students to select popular games (which led them to Super Smash Bros. Brawl rather than Rock Band or Guitar Hero) and to anticipate technical issues such as content that must be unlocked, which they learned the hard way after borrowing a Nintendo Wii from the local public library.
 
-The authors conclude that gaming programs transform the library into a welcoming "second place" for students, bridging the gap between academic resources and student social life. They recommend that librarians adopt similar strategies, emphasizing collaboration, careful planning, and student-centered design to maximize the impact of gaming initiatives on library outreach and instruction.
+The authors note that the only negative reactions they encountered came when events were scheduled during busy times such as midterms and finals; for National Gaming in Libraries Day 2010 and 2011, held the Saturday before finals, they advertised the event as a low-key study break. Lacking a designated programming space, they used the naturally noisy first floor near the circulation desk and a special-collections room. For marketing, they found their Facebook followers were mostly over 25, learned from students that the university calendar is printed and posted in every residence hall, and found that many attendees learned of events from paper fliers distributed around campus (they estimate at least fifty are needed).
+
+The authors see the library as a second place for students on a residential campus and feel that library gaming events have added considerably to students' sense of feeling at home and welcome there. They offer their experiences as guidelines for other libraries, emphasizing collaboration, careful planning with awareness of academic demands, and consulting students.
 
 # Subjective Metadata
 
@@ -153,16 +154,16 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides practical insights into integrating gaming into academic library programming to enhance student engagement and community building. It highlights the importance of collaboration with student groups and the need for skilled facilitation to ensure successful events.
 
-## Learning_and_Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article demonstrates how gaming can be used to support learning and literacy by increasing awareness of library resources and services. It shows that gaming events can lead to increased circulation of books related to game design, programming, and other academic subjects.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article emphasizes the role of gaming in fostering a sense of community and inclusion among students. It provides evidence that gaming events can help students meet new people with similar interests and enhance their sense of belonging on campus.
 
-## Service_Ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The article discusses the importance of considering the broader service ecology when implementing gaming programs. It highlights the need for collaboration with student organizations, careful planning, and inclusive design to ensure that gaming events are accessible and beneficial to a wide range of students.
 
 ## Cross-Cutting_Conditions_for_Effective_Games-Based_Library_Services
@@ -176,8 +177,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 8
+Audit_Note: The summary recasts a practice/advice article with anecdotal evidence as an empirical study with a methodology and findings, and invents a marketing 'evolution' narrative and a generalized claim about database awareness that the source does not support.
+

@@ -150,16 +150,16 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Games as Cultural Media
+## Games as Cultural Media and Heritage
 Contribution_Text: This article provides historical evidence that games and toys were central to children's librarianship in the late nineteenth and early twentieth centuries, highlighting their role as cultural media comparable to books. It shows that librarians recognized the value of games in engaging children and facilitating learning, which is relevant to the conceptual theme of games as cultural media.
 
-## Service Ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The article discusses the interconnections between collections, programs, and the library environment in providing engaging services for children. It highlights the importance of creating a homelike atmosphere and using a variety of resources to meet the needs of young patrons, which aligns with the service ecology theme.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article emphasizes the use of games and toys to stimulate learning and literacy among children in public libraries. It provides historical context for the integration of nonbook resources into library services, which is relevant to the learning and literacy theme.
 
-## Community and Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article discusses the role of games and toys in fostering community and inclusion in public libraries. It highlights the efforts of librarians to create inclusive environments that cater to the diverse needs of children, which is relevant to the community and inclusion theme.
 
 ## Productive Incongruences
@@ -167,8 +167,14 @@ The article discusses the use of toys and games in public libraries but does not
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 4
+Audit_Note: The summary inverts the article's conclusion by claiming early librarians 'successfully advocated' for play, whereas the source argues their game-oriented services were quashed by pressure for uniformity and book-centered professionalism.
+

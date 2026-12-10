@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-Constance A. Steinkuehler’s 2006 article, "Massively Multiplayer Online Video Gaming as Participation in a Discourse," investigates the cognitive and social complexities of Massively Multiplayer Online Games (MMOGs) through the lens of functional linguistics and James Gee’s discourse theory. The primary objective is to counter media characterizations of video games as "barren play" by demonstrating how language use within these virtual worlds constitutes meaningful social activity, identity formation, and community membership.
 
-The study employs a cognitive ethnography methodology, drawing on 24 months of participant observation in the MMOG *Lineage*. The data corpus includes thousands of lines of transcribed gameplay, player communications across various platforms (chat, forums, email), community documents, and interviews. Rather than analyzing broad trends, Steinkuehler focuses on a single, routine utterance made by an experienced player named Gaveldor during a collaborative "pledge hunt." The utterance, "afk g2g too ef ot regen no poms," translates to "Just a minute. I have to go to the Elven Forest to regenerate. I’m out of mana potions."
+Constance A. Steinkuehler's 2006 article, "Massively Multiplayer Online Video Gaming as Participation in a Discourse," examines Massively Multiplayer Online Games (MMOGs) through the lens of functional linguistics and Gee's discourse theory. The article states two goals: to illustrate how a closer analysis of language can lead to insights into the activities it helps constitute, and to counter media characterizations of video games as "barren play" by showing how language use within these virtual worlds constitutes meaningful social activity, identity, and community membership.
 
-The analysis deconstructs this utterance into three tone units to reveal its multifaceted functions. The first unit ("afk") serves an interpersonal function, requesting temporary disengagement from the collaborative hunt while signaling that the absence is brief and the commitment to the group goal remains intact. The second unit ("g2g too ef ot regen") is ideational, providing content information about the player’s location and purpose. This relies on shared knowledge of game mechanics: elves require mana to cast support spells, and the Elven Forest offers rapid regeneration. The third unit ("no poms") returns to an interpersonal function, offering a justification for the departure. By stating he has no potions, Gaveldor frames his action as necessary rather than optional, adhering to the community norm that players should prepare adequately before hunts.
+The study employs a cognitive ethnography methodology, drawing on 24 months of participant observation in the MMOG *Lineage*. The data corpus includes several thousand lines of transcribed gameplay, player communications across various platforms (chat, discussion boards, instant messages, email), community documents, and interviews with informants. Rather than analyzing broad trends, Steinkuehler focuses on a single, routine utterance made by an experienced player given the pseudonym Gaveldor during a collaborative "pledge hunt." The utterance, "afk g2g too ef ot regen no poms," is glossed as "Just a minute. I have to go to the Elven Forest to regenerate. I'm out of mana potions."
 
-Steinkuehler argues that this communication does more than transmit information; it actively shapes the activity. The utterance prompts the remaining group members to adjust their strategies, redistribute labor, and maintain their position, thereby sustaining the collaborative effort. Furthermore, the analysis highlights how language indexes identity. Gaveldor’s use of "poms" (an outdated beta-test term) rather than the current "mana pots" or "blues" signals his status as a "beta vet"—a central, experienced member of the community—distinguishing him from "newbies." This distinction is not merely semantic but reflects a deeper alignment with community values, norms, and historical practices.
+The analysis deconstructs this utterance into three tone units. The first unit ("afk") serves an interpersonal function, requesting temporary disengagement from the collaborative hunt while framing the absence as brief and displaying the expectation that one normally remains in the activity until its goal is met. The second unit ("g2g too ef ot regen") is ideational, providing content information about where the player is going and why. This relies on shared knowledge of game play: elves rely on mana to cast support spells, and elves can travel to the Elven Forest and back rapidly, making quick medicinal runs customary. The third unit ("no poms") returns to an interpersonal function, offering an account for the departure. By stating he has no potions, Gaveldor treats his leave as an accountable action, framed in terms that presume the common expectation that players stock up on supplies before hunts.
 
-The article concludes that MMOGs are significant sites for distributed cognition and social enculturation. Participants engage in complex multimodal literacy, coordinating virtual materials, social relationships, and linguistic cues to achieve shared goals. Steinkuehler posits that these virtual communities are not "less real" but are robust spaces where individuals enact specific "forms of life." The study implies that researchers should recognize the intellectual and social merits of gaming Discourses, viewing them as valuable contexts for understanding how meaning, identity, and cognition are constructed in situated, collaborative environments. This perspective challenges the dismissal of gaming as trivial, reframing it as a sophisticated practice of social and material coordination.
+Steinkuehler argues that this communication does more than transmit information; it both reflected and shaped the activity. After the utterance, the remaining group members stayed in their location, redistributed the workload, and surveyed their remaining supplies under the tacit assumption that the hunt would continue. Furthermore, the analysis highlights how language indexes identity. Gaveldor's use of "poms" (an outdated beta-test term) rather than the current "mana pots" or "blues" signals his status as a "beta vet"—a central, experienced member of the community—distinguishing him from "newbies." This distinction reflects alignment with community values, norms, and history of play.
+
+The article concludes that MMOGaming is participation in a Discourse and that such play requires complex and nuanced multimodal social and communicative practices, coordinating virtual materials, other gamers, and hybrid writing to achieve shared goals. Steinkuehler posits that these virtual worlds are not "less real" but are complex social spaces where individuals enact "forms of life." She argues that researchers should take MMOGs seriously as naturally occurring online learning communities and as a visible medium for the collaborative construction of mind, culture, and activity, challenging the dismissal of gaming as barren play.
 
 # Subjective Metadata
 
@@ -167,8 +168,14 @@ This article is not directly about library services but provides insights into t
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary is substantially faithful; the main slip is presenting only one of the article's two stated goals as 'the primary objective' and a few small wording additions not in the source.
+

@@ -37,31 +37,30 @@ Confidence: medium
 
 # Summary
 
-The provided text is a promotional and informational document associated with the GameRT (Games-Based Library Services) initiative, specifically detailing a series of live-streamed Tabletop Role-Playing Game (TTRPG) sessions featuring "Shadowdark RPG" by Kelsey Dionne and The Arcane Library. The document does not present empirical research data but rather serves as a curated resource hub for library patrons and gaming enthusiasts interested in the Old School Renaissance (OSR) genre of role-playing games.
 
-**Purpose and Context**
-The primary objective of the text is to introduce "Shadowdark RPG" to an audience that may be familiar with Dungeons & Dragons 5th Edition (5E) or traditional old-school gaming. The description characterizes the game as a system that allows players to "delve into mysterious ruins, lost cities, and monster-infested depths," emphasizing themes of danger and exploration ("don't let your last torch burn out"). It positions the game as a hybrid experience: an "intuitive and complete TTRPG" for 5E players seeking a bridge to OSR mechanics, while simultaneously offering "major quality-of-life upgrades" that modernize the nostalgic experience for veteran old-school gamers.
+The text is a resource handout for a series of GameRT Twitch sessions featuring "Shadowdark RPG" by Kelsey Dionne and The Arcane Library. It contains no research data; it is a list of links and recommendations.
 
-**Methodology and Data Sources**
-The core "data" presented consists of three specific live-streamed sessions hosted on Twitch by GameRT. These sessions are documented with precise dates and video-on-demand (VOD) links:
-1.  Session #1: Streamed on Saturday, January 13, 2024.
-2.  Session #2: Streamed on Saturday, January 27, 2024.
-3.  Session #3 and Q&A: Streamed on Saturday, February 10, 2024.
+**Game Description**
+The handout quotes the publisher's description: players "use magic, steel, and wits to delve into mysterious ruins, lost cities, and monster-infested depths," and "don't let your last torch burn out." The description says 5E players will find "an intuitive and complete TTRPG that serves as a seamless bridge into the heart of the Old School Renaissance," while old-school gamers will find a familiar system "with major quality-of-life upgrades."
 
-The text also identifies the specific adventure module used during these sessions: "Puzzle Dungeon: The Seers Sanctum" by directsun, noted as a system-agnostic OSR adventure. This indicates a methodological choice to use accessible, genre-specific content to demonstrate the game's mechanics in practice.
+**Sessions**
+Three sessions are listed with Twitch VOD links:
+1. Session #1, originally streamed Saturday, January 13, 2024.
+2. Session #2, originally streamed Saturday, January 27, 2024.
+3. Session #3 and Q&A, originally streamed Saturday, February 10, 2024.
 
-**Resources and Comparative Analysis**
-A significant portion of the text is dedicated to providing contextual resources for viewers. It categorizes recommendations into "Play Alikes," "Read Alikes," and "View Alikes." 
-*   **Play Alikes:** Lists comparable TTRPGs such as *Knave 2nd Ed*, *Mausritter*, *Rouge Second Edition*, *Ten Candles*, *Troika! Numinous Edition*, *Trophy*, *Vast in the Dark*, and *Dungeon Solitaire*. It also draws parallels to video games like *Plague Tale*, *Elden Ring*, and *Darkest Dungeon*, suggesting thematic or mechanical similarities that might appeal to non-TTRPG audiences.
-*   **Read/View Alikes:** Recommends literary and visual media including *Kings of the Wyld*, *White Plume Mountain*, *Berserk*, *The Faraway Paladin*, *Frieren: Beyond Journey's End*, *Made in Abyss*, and *Record of Lodoss War*. This curation aims to situate "Shadowdark RPG" within a broader fantasy media ecosystem.
+The published adventure used is identified as "Puzzle Dungeon: The Seers Sanctum" by directsun, described as a system-agnostic OSR adventure. The handout also links the Shadowdark RPG Kickstarter page, two actual-play videos, and three articles (an interview with Kelsey Dionne, a piece on getting 5E players to try a new system, and a newcomer's guide to OSR).
 
-**Educational and Safety Frameworks**
-The document places strong emphasis on best practices for running TTRPG sessions, particularly regarding inclusivity and safety. It provides links to resources for conducting "Session Zero," character creation, and Game Master (GM) techniques. Crucially, it lists specific safety tools such as "Script Change" by Beau Jágr Sheldon, "Lines and Veils," "The Door is Open" by Eirik Fatland, and the "TTRPG Safety Toolkit." This inclusion underscores a commitment to creating safe, consensual gaming environments, which is a critical component of library-based gaming services.
+**Alikes**
+*   **Play Alikes:** TTRPGs *Knave 2nd Ed*, *Mausritter*, *Rouge Second Edition*, *Ten Candles*, *Troika! Numinous Edition*, *Trophy*, *Vast in the Dark*, and *Dungeon Solitaire*; video games *Plague Tale*, *Elden Ring*, and *Darkest Dungeon*.
+*   **Read Alikes:** *Kings of the Wyld*, *White Plume Mountain*, *Berserk*, and *The Faraway Paladin*.
+*   **View Alikes:** *The Faraway Paladin*, *Frieren: Beyond Journey's End*, *Made in Abyss*, and *Record of Lodoss War*.
 
-**Community Guidelines**
-Finally, the text outlines the GameRT Twitch Policy, emphasizing respect, zero tolerance for hate speech, and procedures for handling harassment. It provides contact information for moderators and directs users to broader GameRT resources, including blogs, social media pages, and a Zotero collection, reinforcing the institutional support behind these gaming events.
+**Helpful Links and Safety Tools**
+The handout links resources on session zero, character creation, and GMing for every kind of player. Under Safety Tools it lists "Script Change" by Beau Jágr Sheldon, an introduction to Lines and Veils, "The Door is Open" by Eirik Fatland, the TTRPG Safety Toolkit collected by Kienna Shaw and Lauren Bryant-Monk, and "Consent in Gaming" by Sean K. Reynolds and Shanna Germain.
 
-In summary, this document functions as a comprehensive guide for engaging with "Shadowdark RPG" through the lens of library services. It combines promotional material with practical educational resources, aiming to facilitate both participation in and understanding of OSR-style tabletop gaming within a safe and structured community environment.
+**GameRT Twitch Policy**
+The policy asks participants to be kind and respectful, states that hate speech will not be tolerated, reserves the right to remove anyone from chat, and directs anyone feeling harassed to ask a GameRT Twitch mod or send a direct message. The handout closes with links to the GameRT blog, Facebook pages, public resources, website, and Zotero collection, and the email gamert@ala.org.
 
 # Subjective Metadata
 
@@ -179,8 +178,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 11
+Audit_Note: The summary invents an expansion of the GameRT acronym, imposes a 'Methodology and Data' frame on a resource handout, and adds several unsupported statements of purpose and institutional commitment.
+

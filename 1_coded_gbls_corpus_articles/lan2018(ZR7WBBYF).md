@@ -43,23 +43,24 @@ Confidence: high
 
 # Summary
 
-This guest editorial, authored by Lan, Botha, Shang, and Jong (2018), introduces a special issue of the *Journal of Educational Technology & Society* focused on technology-enhanced contextual game-based language learning (GBLL). The authors argue that games are significant for human language development because they allow learners to explore alternative decisions and actions without the risk of real-world failure. However, they emphasize that only games involving language input and output at linguistic, semantic, and pragmatic levels contribute effectively to learning. The editorial posits that contextual learning is crucial for second language (L2) acquisition, as it helps learners forge direct links between L2 forms and underlying concepts, providing essential scaffolding in low-stress environments.
 
-The authors highlight that advanced technologies now allow for the creation of authentic L2 learning contexts beyond the conventional classroom. They identify four key technological avenues: computer-mediated communication (CMC) for virtual community engagement; mobile devices for presenting real-world situations; augmented reality (AR) for bridging real and virtual worlds; and 3D created environments for immersive experiences. The special issue aims to provide insights into the application, evaluation, and comparative outcomes of these technologies in various contexts, as well as their impact on knowledge transfer.
+This guest editorial, authored by Lan, Botha, Shang, and Jong (2018), introduces a special issue of the *Journal of Educational Technology & Society* focused on technology-enhanced contextual game-based language learning. The authors state that game playing holds an important significance in human language development and allows for effective learning in language classes because it facilitates exploration of alternative decisions and actions without the risk of real-world failure. They note that not all games contribute to language learning, and that for this special issue only games involving language input and output at the levels of linguistic form, semantic meaning and pragmatic use were considered for inclusion. The editorial states it is widely believed that contextual learning helps L2 learners forge direct links between L2 forms and underlying concepts, and that meaningful context-dependent social interactions in an authentic environment provide essential scaffolding, with contextual input comprehended in a low-stress environment.
 
-The editorial summarizes ten empirical studies included in the issue, detailing their methodologies and findings:
-1.  **Rusman et al.** conducted a three-cycled design research study using a mobile game ("ELENA goes shopping") with children and adults. Data from questionnaires, interviews, and language tests confirmed the game aided children in gaining knowledge of neighboring languages.
-2.  **Sun and Hsieh** introduced a gamified interactive response system (IRS) to 144 Taiwanese junior high school students. Qualitative and quantitative data indicated benefits in intrinsic/extrinsic motivation, engagement, and attention.
-3.  **Lin et al.** examined flipped contextual game-based learning for English business writing with 68 participants (35 experimental, 33 control). Mixed methods analysis showed the experimental group had better writing performance, increased motivation, and fewer errors.
-4.  **Wen** designed an AR-based Chinese character composition game ("ARC") for CSL beginners in Singapore. Evaluations of character knowledge and cooperative learning suggested the system benefited natural interactions and ameliorated learning outcomes.
-5.  **Wei et al.** evaluated a competitive English vocabulary game with personalized assistance among 120 college students. Results indicated improved vocabulary acquisition, performance, and reduced anxiety.
-6.  **Yükseltürk et al.** investigated Kinect technology in game-based learning with 62 college students (experimental vs. control). Findings confirmed benefits for self-efficacy and attitude toward English learning.
-7.  **Yang and Quadir** studied an MMORPG-based educational game with 55 sixth-grade pupils, examining relationships between prior knowledge, proficiency, performance, and anxiety. They provided suggestions for digital GBLL application based on these variables.
-8.  **Chen et al.** developed "PlanetAdventure," a contextual game-based system with narrative elements, tested on 61 first-year college students. Analysis of English results, perceptions, and behavior indicators indicated benefits to English studies.
-9.  **Vazquez-Calvo** used a case study method to explore an online gamer’s language learning through game translation. Data from interviews, observations, and screencasts identified features of gamers' literacy practices and workflow.
-10. **Lan et al.** elucidated design principles for 3D virtual language learning environments for special education students. Using a two-cycled design-based research approach with four pupils comorbid with language delay, they proposed principles for effective 3D environment design.
+The authors highlight that advanced technologies now allow authentic L2 learning contexts beyond the conventional classroom. They identify four technological avenues: computer-mediated communication (CMC) for joining virtual communities; mobile devices for presenting real-world situations; augmented reality (AR) for removing barriers between real and virtual worlds; and 3D created environments for immersion. The special issue aims to provide insights into the approaches, evaluation, and comparative outcomes of these technologies in various contexts, as well as their impact on knowledge transfer between formal L2 learning and real-life application.
 
-The authors conclude that these studies collectively demonstrate the potential of combining digital technology and context for language learning. The variables explored were multi-faceted, covering performance, attitudes, and behaviors. The editorial asserts that these papers provide a deep understanding of contextual games in language learning and identify areas for future research, particularly regarding the transfer of knowledge from formal to real-life contexts.
+The editorial summarizes the ten research papers accepted for the issue:
+1.  **Rusman et al.** adopted a three-cycled design research approach using a mobile game ("ELENA goes shopping") with children and adults. Data from questionnaires, semi-structured interviews, and a language learning outcome test confirmed, per the editorial, that the game aided children in gaining knowledge of another language.
+2.  **Sun and Hsieh** introduced a gamified interactive response system (IRS) to 144 Taiwanese grade seven students. Qualitative and quantitative data on intrinsic/extrinsic motivation, engagement, and attention led the authors to confirm the benefits of the system.
+3.  **Lin et al.** examined flipped contextual game-based learning for English business writing with 68 participants (35 experimental, 33 control). Mixed methods results confirmed that the proposed approach yielded better writing performance, increased motivation, and reduced writing errors.
+4.  **Wen** designed and evaluated an AR-based Chinese character composition game ("ARC") for CSL beginners in Singapore. Evaluations of character knowledge and cooperative learning suggested the system benefited natural interactions and ameliorated Chinese character learning.
+5.  **Wei et al.** evaluated a competitive English vocabulary game with personalized assistance among 120 college students. Results noted that the game benefited vocabulary learning, improved performance, and lowered anxiety.
+6.  **Yükseltürk et al.** investigated Kinect technology in game-based learning with 62 college students (experimental vs. control). The researchers confirmed benefits for self-efficacy and attitude toward English learning.
+7.  **Yang and Quadir** studied an MMORPG-based educational game with 55 grade six pupils, examining relationships among prior English proficiency, learning performance, and learning anxiety. Relationships between the four variables were confirmed and suggestions for digital game-based learning were provided.
+8.  **Chen et al.** developed "PlanetAdventure," a contextual game-based system with storyline, character, and quest elements, with 61 first-year college students. Analysis of English results, perceptions, and behavior indicators indicated benefits to English studies.
+9.  **Vazquez-Calvo** used a case study method to explore an online gamer's language learning through game translation. Data from interviews, online observations, and screencast videos were analysed with a focus on fandom, literacy practices and workflow, and the author identified features of online gamers' language learning.
+10. **Lan et al.** elucidated design principles for game-based 3D virtual language learning environments for special education students. Using a two-cycled design-based research approach with four pupils comorbid with language delay, they proposed principles for effective 3D environment design.
+
+The authors state that these papers provide insights into the potential of combining digital technology and contexts for language learning, using technologies such as mobile technology, augmented reality, and 3D virtual worlds. The variables explored were multi-faceted, including learning performances, attitudes, and learning behaviours. The editorial suggests the papers will likely provide readers with a deep and extensive understanding of the potential uses of contextual games for language learning and that more areas for future research will be identified by reading them.
 
 # Subjective Metadata
 
@@ -171,7 +172,7 @@ Contribution_Text: The article discusses the outcomes of multiple studies on gam
 ## Service Purposes and Library Functions
 Contribution_Text: While not focused on library services directly, the article's insights into the use of games for language learning can inform discussions on the purposes and functions of games in library contexts.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides a synthesis of research on the use of games for language learning, which is directly relevant to the review's focus on learning and literacy outcomes in games-based library services.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -179,8 +180,14 @@ Contribution_Text: The article touches on conditions such as access to technolog
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful to the editorial but overstates the concluding claims ('demonstrate', a knowledge-transfer emphasis not present in the conclusion) and slightly misstates the inclusion criterion as a claim about which games contribute to learning.
+

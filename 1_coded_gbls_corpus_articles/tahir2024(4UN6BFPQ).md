@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Tahir and Wang (2024) addresses the lack of empirical evidence regarding the effectiveness of Game-Based Learning (GBL) and the absence of standardized evaluation frameworks for educational games. The authors propose an integrated LEAGUÊ-GQM approach, combining the LEAGUÊ framework—which categorizes GBL criteria into dimensions such as Learning, Usability, and User characteristics—with the Goal-Question-Metric (GQM) model to guide systematic evaluation planning. To demonstrate the utility of this framework, the authors conducted a quasi-experimental study evaluating "Feed the Monster" (FTM), an Arabic language learning game designed for Syrian refugee children.
 
-The study was conducted in an informal learning setting involving 30 migrant refugee children aged 5–10 years from Trondheim, Norway. Participants were recruited through a community weekend school and had no prior formal Arabic literacy skills or experience with the FTM game. The methodology employed a one-group pretest-posttest design over a one-week period. Data collection was multimodal, utilizing Early Grade Reading Assessment (EGRA) tests to measure learning outcomes, game logs for performance metrics, observation checklists for usability, and questionnaires to capture demographic data, mobile usage experience, and learning modality preferences (via the VARK instrument).
+This article by Tahir and Wang (2024) addresses the lack of empirical evidence regarding the effectiveness of Game-Based Learning (GBL) and the scarcity of approaches to guide the evaluation of educational games. The authors propose an integrated LEAGUÊ-GQM approach, combining the LEAGUÊ framework (Learning, Environment, Affective–cognitive reactions, Game factors, Usability, UsEr) with the Goal Question Metric (GQM) model to guide planning of GBL evaluation studies. To demonstrate its use, the authors applied the approach to a quasi-experimental study evaluating "Feed the Monster" (FTM), an Arabic language learning game developed as part of the EduApp4Syria project for refugee children.
 
-The primary finding was a statistically significant improvement in Arabic reading assessment scores after the intervention, indicating that the GBL approach was effective in enhancing literacy skills in this context. The analysis further revealed that user characteristics significantly moderated the learning experience. Age group emerged as a critical factor: younger children (5–6 years) achieved higher learning gains but reported lower usability scores and struggled with interface interactions, whereas older children (7–10 years) demonstrated better usability scores and completed more game levels but perceived the content as too easy. Additionally, while learning modality preferences and prior mobile experience significantly influenced usability perceptions and gameplay performance metrics (such as time played and error rates), neither factor had a significant impact on actual learning gains.
+The study was conducted in an informal learning setup with 30 children aged 5–10 years from migrant refugee backgrounds, using a one-group pretest-posttest design. Data sources included Early Grade Reading Assessment (EGRA) pre/post-tests, game log data, an observation checklist for usability, observation notes and follow-up interviews, a demographic questionnaire, and a learning modality preference questionnaire (VARK). Five research questions addressed learning gain, age-group differences, learning modality preference, mobile usage experience, and usability issues faced by children playing the game for the first time.
 
-Qualitative data from observations and interviews highlighted specific usability challenges, particularly for younger users who found certain gestures and icons difficult to navigate. The authors argue that these findings underscore the necessity of inclusive design practices in GBL development, specifically tailoring interfaces and difficulty levels to accommodate diverse age groups and digital literacy backgrounds. By applying the LEAGUÊ-GQM framework, the study demonstrates a structured method for aligning evaluation goals with measurable outcomes, offering a replicable model for future research in educational game effectiveness, particularly within underserved populations such as refugee children.
+The authors report a statistically significant improvement in the children's reading assessment score. They also report a clear impact of children's age group on learning gain, usability score, and total levels played. Learning modality preference and prior mobile experience both had a statistically significant effect related to usability and gameplay performance parameters, but no effect was found on learning gain.
+
+Based on these findings, the authors suggest design recommendations for more inclusive learning game design focusing on user characteristics, and present the LEAGUÊ-GQM approach as a guide for researchers and practitioners planning GBL evaluations.
 
 # Subjective Metadata
 
@@ -149,7 +150,7 @@ Contribution_Text: This study evaluates the effectiveness of a digital game-base
 ## Service Purposes and Library Functions
 Contribution_Text: This study contributes to the understanding of how game-based learning can be used to support learning and literacy in underserved populations. The findings suggest that GBL can be an effective tool for improving literacy skills in refugee children, which aligns with the library's role in providing access to educational resources and supporting learning outcomes.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study provides empirical evidence of the effectiveness of game-based learning in improving Arabic reading skills among migrant refugee children. The findings highlight the importance of considering user characteristics such as age and prior mobile experience in the design of educational games, which is relevant to the library's role in supporting learning and literacy.
 
 ## Outreach, Participation, and New Audiences
@@ -160,8 +161,14 @@ Contribution_Text: The study identifies the importance of considering user chara
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary invents participant location, recruitment, study duration, directional age-group results, and qualitative usability findings that do not appear anywhere in the source, which is truncated before the results section.
+

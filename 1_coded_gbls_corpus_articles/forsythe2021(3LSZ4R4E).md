@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-Carlie Forsythe’s 2021 article, "Game On! Reflections of a Board Game Librarian," provides a reflective examination of non-traditional library collections, with a specific focus on board games within an academic community college setting. The author situates this work within broader trends in librarianship, noting the shift from independent to collaborative learning and the growing acceptance of non-traditional items such as tools, seed libraries, and gaming consoles. These collections are argued to serve multiple institutional goals: attracting hard-to-reach populations, promoting social inclusivity, and enhancing patron well-being (Michnik & Eriksson, 2014; Söderholm, 2015).
 
-The core of the article details the author’s practical experience managing a board game collection of over 25 titles for nearly two years. The methodology relies on first-hand observation, literature review, and feedback from an anonymous five-question survey administered during programming events. The target demographic at this institution includes a significant population of international students, who were found to engage more readily with programming than domestic peers. Consequently, the collection development strategy prioritized language-independent games (e.g., Tsuro) and titles with low complexity ("lighter weight") to facilitate accessibility. Selection criteria also included user ratings from BoardGameGeek and playing times under 45 minutes to allow for multiple games per session.
+Carlie Forsythe's 2021 article, "Game On! Reflections of a Board Game Librarian," is a reflective examination of non-traditional library collections, with a specific focus on board games within a community college academic library. The author situates this work within broader trends in librarianship, noting the shift from independent to collaborative learning and the emergence of non-traditional collections such as tools, seed libraries, and board games. Citing the literature, the author states that these collections attract hard-to-reach populations, promote social inclusivity, and may increase a sense of well-being in the library (Michnik & Eriksson, 2014; Söderholm, 2015).
 
-Operational considerations are thoroughly addressed. The collection is non-circulating but available for in-library use, tracked via manual sign-out forms requiring student IDs. Preservation techniques include reinforcing boxes with clear tape, maintaining inventory lists on box lids, and bagging components. RFID tags prevent theft. Programming evolved based on patron feedback; initial monthly two-hour sessions were deemed insufficient, leading to a shift to bi-monthly three-hour events. Marketing relied on physical posters, social media, and partnerships with campus organizations like the international center.
+The core of the article details the author's first-hand experience managing a board game collection of over 25 games for nearly two years. The author notes that the library's key demographic is a large population of international students, who at this institution tend to be more likely to engage with programming than their domestic peers; as a result, language-independent games (e.g., Tsuro) are popular, and lighter-weight (less complex) games are generally preferred. Selection criteria also include number of players, user ratings from BoardGameGeek, and playing times of 45 minutes or less so students can play several games during programming. The collection is further developed using student observation and an anonymous five-question survey administered during programming.
 
-The findings highlight several benefits: board games helped dispel library anxiety, encouraged regular attendance, and provided students with access to costly recreational items they might not otherwise afford. Socially, these events fostered opportunities for language practice, global citizenship, and critical thinking. However, challenges included limited financial resources, difficulties in securing volunteers, and fluctuating student attendance.
+Operational considerations are addressed. The collection is non-circulating but available for in-library use, tracked via a manual sign-out form requiring student ID. Preservation techniques include clear book tape on box corners and rulebook spines, component inventories on box lids, and bagged, labelled components. RFID tags are affixed to prevent games from leaving the library. Programming changed based on student feedback: initial monthly two-hour sessions were felt to be too short, leading to three-hour events twice a month. Marketing relied on physical posters and flyers, social media, word-of-mouth, and partnerships with the international centre and student association.
 
-A significant portion of the article addresses the impact of the COVID-19 pandemic, which suspended in-person activities starting in March 2020. The author discusses the broader shift toward e-resources and virtual programming, noting that while this expanded access for some, it created barriers for those lacking high-speed internet. To adapt, libraries like Odum Library at Valdosta State University utilized platforms such as Discord to host virtual game nights using simulators like Board Game Arena and Tabletopia. The author compares these platforms, noting differences in cost, learning curves, and game availability. Although virtual attendance was lower than in-person events, participants valued the programming as a means to combat social isolation.
+The author reports several benefits: teaching and playing games with students is an opportunity to dispel library anxiety, several attendees became library regulars, and the collection provides access to costly games without cost or storage demands. Socially, these events provide opportunities to improve language, global citizenship, problem solving, critical thinking, and social intelligence skills. Challenges included limited resources (finances, marketing) leading to difficulties with student attendance, and volunteers not always being available.
 
-The article concludes that non-traditional collections are effective tools for achieving library objectives related to equity and engagement. It suggests that the adaptations made during the pandemic, particularly virtual gaming services, may continue to be valuable strategies for expanding patron access in the future. The work serves as both a case study and a practical guide for librarians considering similar initiatives, emphasizing the importance of aligning collections with institutional values and remaining responsive to patron feedback.
+A portion of the article addresses the impact of the COVID-19 pandemic, which cancelled board game nights and suspended the collection starting in March 2020. The author discusses the broader shift toward e-resources and virtual programming, noting that while this created new opportunities, it also created barriers for patrons lacking high-speed internet and technology. As an example of adaptation, the author describes Odum Library at Valdosta State University, which used Discord to share gaming resources and host trivia nights, virtual escape rooms, and game nights using board game platforms/simulators and software such as Jackbox Games. The author separately compares online board game platforms, notably Board Game Arena and Tabletopia, noting differences in cost, learning curves, and game availability. Citing Costello (2021) and Kriz (2020), the author notes that virtual attendance was lower than in-person programming but that attending students enjoyed it, and that such programming has become a tool for combatting the stresses of social isolation.
+
+The article concludes that non-traditional collections provide meaningful benefits to libraries and patrons, with the goals of contributing to library objectives and providing equitable access. The author expects that short-term pandemic adaptations will continue to be implemented to expand access for patrons, and emphasizes aligning collections with library values and goals.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary frames a reflective practice article as a study with a methodology and findings, and misattributes the Board Game Arena/Tabletopia simulators to Odum Library's programming.
+

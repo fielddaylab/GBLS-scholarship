@@ -39,17 +39,18 @@ Confidence: high
 
 # Summary
 
-This perspective piece by Huber et al. (2024) addresses the dual nature of Large Language Models (LLMs) in education: their capacity to provide scalable, personalized support versus the risk of fostering over-reliance and deskilling among learners. The authors argue that because LLMs utilize stochastic processes, their outputs can be erroneous or biased, necessitating critical evaluation by users with domain expertise. However, the low opportunity cost of using LLMs may tempt students to outsource cognitive tasks, thereby hindering the development of essential expertise and judgment competence.
 
-The article proposes a two-step pedagogical approach to mitigate these risks. First, it advocates for a "playful" interaction with LLMs, specifically through prompt engineering. Drawing on Papert’s constructionist theory (1980), the authors suggest that treating LLM interaction as an exploratory, playful activity can help users develop the expertise required to critically assess AI-generated content. Prompt engineering is framed not just as a technical skill but as a form of practice that reinforces domain knowledge, similar to how programming Logo helped children understand geometry.
+This perspective piece by Huber et al. (2024) addresses the dual nature of Large Language Models (LLMs) in education: their capacity to provide scalable, personalized support versus the risk of fostering over-reliance and deskilling among learners. The authors argue that because LLMs utilize stochastic processes, their outputs can be erroneous or fabricated, and they also carry inherent biases, necessitating critical evaluation by users with domain expertise. However, the low opportunity cost of using LLMs may tempt students to outsource cognitive tasks, thereby hindering the development of essential expertise and judgment competence.
 
-Second, and more centrally, the authors argue for integrating game-based learning (GBL) into this new AI-augmented pedagogy. Citing Self-Determination Theory (Ryan & Deci), they note that well-designed games satisfy psychological needs for autonomy, competence, and relatedness, fostering intrinsic motivation. This intrinsic engagement is crucial because it encourages deep practice and reflection rather than superficial task completion or outsourcing to AI. The authors highlight that games provide safe spaces for failure and iterative learning, which are essential for expertise development.
+The article proposes a two-step pedagogical approach to mitigate these risks. First, it advocates for a "playful" interaction with LLMs, specifically through prompt engineering. Drawing on Papert's constructionist approach (1980), the authors suggest that treating LLM interaction as an exploratory, playful activity can help users develop the expertise required to critically assess AI-generated content. Prompt engineering is framed not just as a technical skill but as a form of practice that reinforces domain knowledge, similar to how programming Logo helped children understand geometry.
 
-A key contribution of the article is the proposal to use LLMs to *create* game-based learning environments. The authors identify two scenarios: (1) "Learning by generating games," where students use LLMs to design their own educational games, thereby reformulating their understanding of subject matter through constructionist activities; and (2) educators using LLMs to gamify existing materials or generate full-fledged learning games. This approach lowers the technical barriers to game development, which has historically limited the adoption of GBL in schools due to high production costs and complexity.
+Second, and more centrally, the authors argue for integrating game-based learning (GBL) into this new AI-augmented pedagogy. Citing Self-Determination Theory (Ryan & Deci), they note that well-designed games satisfy psychological needs for autonomy, competence, and relatedness, fostering intrinsic motivation. This intrinsic engagement is presented as crucial because it encourages deep practice and reflection rather than superficial task completion or outsourcing to AI. The authors highlight that games provide safe spaces for graceful failure and iterative learning, which they regard as essential for expertise development.
 
-The article acknowledges significant challenges to widespread GBL adoption, including socio-cultural stigma against video games, limited accessibility of technology, and the difficulty of designing engaging educational games. However, they posit that LLMs can help overcome these barriers by assisting in the generation of code, artwork, and game mechanics, thus enabling a "tinkering" approach where educators and students iteratively refine learning materials.
+A key contribution of the article is the proposal to use LLMs to *create* game-based learning environments. The authors identify two scenarios: (1) "Learning by generating games," where students use LLMs to design their own educational games, thereby reformulating their understanding of subject matter through constructionist activities; and (2) educators using LLMs to gamify existing materials or generate fully-fledged learning games. This approach is proposed to lower the technical barriers to game development, which the authors cite as limiting the adoption of GBL in schools due to development costs and required programming expertise.
 
-In conclusion, Huber et al. argue that banning LLMs is neither practical nor beneficial. Instead, education should embrace a "new pedagogy of learning with AI" that leverages the motivational power of games and the generative capabilities of LLMs to foster human expertise, critical thinking, and deep engagement. The ultimate goal is not to replace human effort but to enhance it through meaningful, playful collaboration between humans and machines.
+The article acknowledges significant challenges to widespread GBL adoption, including social rejection of video games, limited accessibility of technology, and the difficulty of designing engaging educational games. However, the authors posit that LLMs can help overcome these barriers by assisting in the generation of code, artwork, and game levels, thus enabling a "tinkering" approach where educators and students iteratively refine learning materials.
+
+In conclusion, Huber et al. argue that banning LLMs is neither practical nor sensible. Instead, education should embrace a "new pedagogy of learning with AI" that leverages the motivational power of games and the generative capabilities of LLMs to foster human expertise, critical thinking, and deep engagement. The ultimate goal is not to replace human effort but to enhance it through meaningful, playful collaboration between humans and machines.
 
 # Subjective Metadata
 
@@ -157,7 +158,7 @@ Contribution_Text: The article discusses the use of LLMs to generate games and g
 ## Service Purposes and Library Functions
 Contribution_Text: This article discusses the use of LLMs to generate games and gamify learning materials, which could be relevant to library contexts where service purposes and library functions are used to support learning and literacy goals.
 
-## Game Creation
+## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: This article discusses the use of LLMs to generate games and gamify learning materials, which could be relevant to library contexts where game creation is used to support learning and literacy goals.
 
 ## Game Design Workshops, Jams, and Participatory Creation
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 2
+Audit_Note: The summary is largely faithful to the perspective piece; the only issues are a slight causal conflation of bias with stochastic generation and a minor substitution of 'game mechanics' for 'game levels'.
+

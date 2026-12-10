@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This case study by Smith and Baker (2011) details the creation and evaluation of two games-based orientation initiatives at Utah Valley University (UVU) Library. Facing challenges related to a large, commuter-heavy student body and limited staff capacity for traditional tours, the library developed "Get a Clue" and "LibraryCraft" to asynchronously introduce students to physical spaces and online resources.
 
-The first initiative, "Get a Clue," was a physical mystery game modeled after the board game *Clue*. Launched in Fall 2009, the initial version required students to eliminate suspects and locations while navigating the new 190,000-square-foot library building. However, the authors found that the elimination mechanic confused many students who were unfamiliar with the original game's rules, leading to lower success rates in identifying the correct solution (55% of 311 entries). Consequently, the game was revised for Fall 2010. The revised version removed the elimination requirement and registration hurdles, simplifying the task to following clues and recording locations. Post-game survey data from 338 students indicated high satisfaction: 91.7% found the game easy to complete, 89.6% reported increased comfort navigating the library, and 92% viewed it as a worthwhile use of time. Notably, 63% of respondents had visited the library fewer than five times prior to playing, confirming the game reached its target audience of novice users.
+This case study by Smith and Baker (2011) details the creation and evaluation of two games-based orientation initiatives at Utah Valley University (UVU) Library. Facing challenges related to a large, commuter-heavy student body and limited staff capacity for traditional tours or workshops, the library developed "Get a Clue" and "LibraryCraft" to asynchronously introduce students to the physical building and online resources.
 
-The second initiative, "LibraryCraft," was an online browser-based game launched in Spring 2010. Designed to teach digital literacy and familiarize students with the library website, it featured a medieval quest narrative where students completed tasks such as searching catalogs and locating e-books. The development process took three and a half months due to the need for custom graphics and JavaScript programming. Survey data from 52 respondents showed that 84.5% agreed the game taught them a new skill. While 56% of respondents noted difficulties with specific tasks or confusion, 94% still rated the game as easy to follow, which the authors interpret as evidence of an optimal difficulty balance—challenging enough to engage but not so difficult as to frustrate users. Qualitative feedback praised the graphics and narrative structure.
+The first initiative, "Get a Clue," was a physical mystery game modeled after the board game *Clue*. Launched in Fall 2009, the initial version required students to eliminate suspects and locations while navigating the new 190,000-square-foot library building. The authors report that reference librarians observed many students were unfamiliar with the premise of eliminating clues, and only 55% of 311 entries (172) correctly identified the villain. The game was revised for Fall 2010: the revised version removed the elimination requirement and the registration step, simplifying the task to following clues and recording locations. Post-game survey data from 338 students indicated that 91.7% found the game very easy or easy to complete, 89.6% reported being more comfortable navigating the library, and 92% described it as a good use of their time. 63% of respondents had visited the library fewer than five times, which the authors took as an indication the game reached its target audience of students with minimal library exposure.
 
-The authors identify several critical factors for success. First, faculty buy-in was essential; many instructors incorporated the games into course requirements or offered extra credit, which drove participation. Second, iterative design based on student feedback improved usability and learning outcomes. Third, the games required minimal ongoing staff intervention once deployed, making them scalable for large institutions. The study concludes that well-designed, self-paced games can effectively supplement traditional library instruction by providing an engaging, low-barrier entry point for students to learn about library services.
+The second initiative, "LibraryCraft," was an online game launched in February 2010. Designed to introduce students to the library's website and online services, it featured a medieval quest narrative where students completed tasks such as searching the catalog and locating e-books. The planning and design phase took nearly three and a half months because of the number of high-quality graphics needed. Survey data from 52 respondents showed that 84.5% agreed or strongly agreed the game taught them a new library skill. While 56% of comments on what students disliked reported difficulties, confusion about tasks, or excessive length, 94% agreed the game was easy to follow, which the authors interpret as suggesting an ideal level of difficulty. Qualitative feedback praised the graphics and story.
+
+The authors identify several factors for success. Faculty buy-in was essential; many instructors required the games or offered extra credit, which drove participation. Revisions based on student feedback helped more students finish and made the games easier for staff to maintain. The self-paced games had minimal impact on a small, busy staff. The authors conclude that Get a Clue and LibraryCraft represent an innovative method for introducing new students to the library and its services, allowing students to explore at their own pace, and that the games have grown popular with students and faculty based on feedback received.
 
 # Subjective Metadata
 
@@ -165,8 +166,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful but adds small unsupported glosses (JavaScript as a cause of the delay, 'digital literacy', 'learning outcomes', scalability, supplementing instruction) and slightly overstates causal findings.
+

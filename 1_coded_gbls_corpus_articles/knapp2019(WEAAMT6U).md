@@ -42,19 +42,20 @@ Confidence: high
 
 # Summary
 
-Nancy Flanagan Knapp’s 2019 article, "Using Technology to Foster 'Real Reading' in the School Library and Beyond," addresses a prevalent concern among school librarians: the perceived tension between integrating digital technology and fostering traditional literacy skills. Drawing on two decades of research confirming the positive impact of adequately staffed school libraries on student achievement, Knapp argues that technology and literacy are complementary forces. The article serves as a professional guide, outlining five specific ways librarians can leverage digital tools to enhance reading proficiency, engagement, and accessibility for students of all levels.
 
-First, Knapp posits that technology can make the practice of basic literacy skills more effective and engaging. While traditional methods like flashcards are often disengaging, game-based software programs (such as those from PBS Kids or EducationWorld) provide repetitive practice in vocabulary and decoding within motivating contexts. The author notes that while these games should not replace primary instruction, they serve as valuable supplementary tools for novice readers.
+Nancy Flanagan Knapp's 2019 article, "Using Technology to Foster 'Real Reading' in the School Library and Beyond," addresses a concern the author has heard from many school librarians she has worked with in her state: the perceived tension between integrating digital technology and fostering traditional literacy skills. Noting that research over two decades has repeatedly confirmed the positive impact of adequately staffed school libraries on student literacy achievement, Knapp argues that technology and literacy are complementary. The article serves as a professional guide, outlining five ways librarians can use digital tools to support reading for students of all levels.
 
-Second, the article highlights technology’s role in expanding access to texts. E-books and online libraries (e.g., Project Gutenberg, Unite for Literacy) offer a vast array of free resources, including classics and multicultural materials. Knapp emphasizes that digital reading provides privacy for struggling readers, eliminating the embarrassment associated with slow progress or "unpopular" reading choices. Librarians are encouraged to guide students through the technical process of accessing these resources, thereby normalizing e-reading as part of their daily digital lives.
+First, Knapp posits that technology can make the practice of basic literacy skills more effective and engaging. While traditional flash cards and worksheets are often disengaging, game-based software and free online reading games (such as those linked from PBS Kids or EducationWorld) provide repetitive practice in vocabulary, decoding, and word recognition within motivating contexts. The author notes that such programs should never be the primary means of teaching reading but can serve as useful add-on components for novice readers.
 
-Third, technology offers critical scaffolding for struggling readers and writers. Built-in features such as text-to-speech, speech-to-text, and translation tools (e.g., Google Read&Write) can define words, pronounce phrases, and translate texts into multiple languages. These tools are particularly beneficial for English language learners and students with special needs, allowing them to access complex digital texts that might otherwise be inaccessible. Knapp suggests librarians provide professional development to help teachers utilize these features effectively.
+Second, the article highlights technology's role in expanding access to texts. E-books and online libraries (e.g., Project Gutenberg, Unite for Literacy, the International Children's Digital Library) offer many free resources, including classics and books featuring multiple cultures and languages. Knapp, citing Isero, notes that e-readers offer privacy for struggling readers, eliminating easy comparisons and embarrassment over slow progress or "unpopular" tastes. Librarians are encouraged to walk students through the process of accessing e-books, helping them see e-reading as just another activity they already do on their devices. The author also points to the wide range of online fiction, fan fiction, and informational texts librarians can steer students toward.
 
-Fourth, the article discusses how technology enables personalized and differentiated instruction. Platforms like Newsela and Simple English Wikipedia allow educators to present the same content at varying reading levels (e.g., different Lexile levels). This ensures that all students in a classroom can engage with shared instructional materials at an appropriate difficulty level, supporting diverse learning needs without segregating students by ability.
+Third, technology can scaffold texts for struggling readers and writers. Built-in text-to-speech, speech-to-text, and translation features (e.g., Google Read&Write, Kindle) can define and pronounce words, read documents aloud, and translate texts into multiple languages. Knapp describes these as useful for English language learners and special needs students, and suggests librarians show students how to use them and offer brief professional development to teachers.
 
-Finally, Knapp argues that technology can foster the social aspects of reading. Digital platforms such as Goodreads and Biblionasium allow students to share reviews, track their reading progress, and connect with peers over shared literary interests. By creating a "culture of reading" through digital means, librarians can motivate new readers and encourage avid readers to share their enthusiasm.
+Fourth, the article discusses how technology can help educators personalize and differentiate instruction. Newsela, for example, offers articles that can be set to multiple Lexile levels, permitting all students in a classroom to read a shared instructional text at the reading level best for them; Simple English Wikipedia offers articles rewritten in simplified English. Other sites listed provide read-alouds, homework help, and tutorials.
 
-In conclusion, Knapp asserts that school librarians do not need to choose between technology and traditional literacy. Instead, by incentivizing practice, expanding text availability, scaffolding access, differentiating instruction, and promoting social reading, librarians can use technology to make literacy more accessible, exciting, and inclusive for all students. The article serves as a call to action for librarians to take a leading role in integrating these tools to support holistic literacy development.
+Finally, Knapp argues that technology can bring out the "social" in reading. Student-written reviews can be posted on the library website and linked via QR codes, and literacy-focused social media sites such as Goodreads and Biblionasium let students review books, see what friends are reading, and record likes and dislikes. Knapp suggests these tools can help librarians build a "culture of reading" and motivate new readers.
+
+In conclusion, Knapp asserts that school librarians do not have to choose between embracing technology and developing traditional literacy skills. By incentivizing practice, expanding the pool of available texts, scaffolding texts for struggling readers, personalizing and differentiating instructional texts, and helping kids experience the social side of reading, technology can facilitate rather than compete with traditional literacy, and can help learners and educators see literacy as "all of one piece," whether on a screen or in print.
 
 # Subjective Metadata
 
@@ -152,13 +153,13 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This article contributes to the "Learning and Literacy" section by demonstrating how digital technologies can support and enhance traditional literacy development in school libraries. It provides practical examples of how e-books, game-based software, and assistive technologies can be used to improve reading engagement and accessibility for diverse student populations.
 
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: The article contributes to the "Collections, Circulation, and Equitable Access" section by discussing how e-books and digital resources can expand access to texts for students, particularly those who may feel embarrassed about reading certain materials. It highlights the role of school librarians in guiding students to these resources and ensuring equitable access.
 
-## Discovery and Advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The article contributes to the "Discovery and Advisory" section by emphasizing the role of school librarians in helping students navigate and use digital resources effectively. It provides examples of how librarians can support students in discovering and accessing a wide range of texts through e-books and online platforms.
 
 ## Service Purposes and Library Functions
@@ -167,7 +168,7 @@ Contribution_Text: The article contributes to the "Service Purposes and Library 
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article contributes to the "Ground Services in Purpose, Audience, and Institutional Context" section by discussing how the purpose of school libraries can be aligned with the use of technology to support literacy. It emphasizes the importance of considering the audience (students) and institutional context (school libraries) when integrating digital resources.
 
-## Institutional Capacity
+## Build Institutional Capacity and Sustainable Service Models
 Contribution_Text: The article contributes to the "Institutional Capacity" section by highlighting the need for school librarians to provide professional development to teachers on how to use digital resources effectively. It suggests that librarians play a critical role in building institutional capacity to support literacy through technology.
 
 ## Productive Incongruences
@@ -178,8 +179,14 @@ This article is within the scope of the GBLS literature review as it discusses t
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful but adds interpretive embellishments (e.g., 'without segregating students by ability', progress tracking, a 'call to action' framing) and misattributes multi-level text capability to Simple English Wikipedia.
+

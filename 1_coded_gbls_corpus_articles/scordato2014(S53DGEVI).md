@@ -188,14 +188,14 @@ Two coding decisions are worth recording. First, the book's edited-volume form m
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Notes: Audited because three fields carried medium confidence. Re-decided each against the source text. Primary_Methodology (case_or_design_study) confirmed at medium with strengthened evidence; the alternative "none" is noted since Part II is advisory. Evidence_Confidence (promising_evidence) confirmed at medium, with the uneven mix of administrative data, small-sample self-report, and unevaluated claims documented in Reason_Against. Conceptual_Theme revised: removed the catch-all multiple_themes and added social_equity_and_access, which is strongly supported by the Series Foreword's equal-access claim, the Carvers Bay chapter's framing of rural poverty and racial equity, and Darien's access-to-media rationale. Resolved one conflict the coder had flagged only in Reason_Against: Library_Context changed from public_library to multiple_library_types because the Reidland High School chapter is a full school library case and Part II addresses school library constraints directly. Lowered Coding_Confidence from high to medium to reflect the genuine ambiguity in Primary_Methodology, Evidence_Confidence, and Library_Context for an edited multi-author volume. Added quantitative and quotation evidence to Findings and Implications, and corrected the summary on three points: the participant survey covered only the ten top-ranked players (not participants generally), the 621 figure follows removal of staff, duplicate, and spam accounts, and Darien's server move followed capacity limits on six teen-room computers. Expanded the summary to cover Part II craft knowledge (Eurogame imperfect information, analog affordances) and the Charlotte Mecklenburg budget-cut realignment, which were previously underrepresented. Added three contribution blocks whose target headings were verified verbatim against the manuscript (Circulating and In-Library Game Collections; Library Services Inside Games and Virtual Worlds;
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The most significant problem was invented content for Chapter 3 (Georgetown County Library described as rural, conservative, and Xbox 360-based) when the source contains only the chapter title in the table of contents.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the series front matter, introduction, table of contents, or the two included chapters, and the summary uses descriptive rather than evidentiary verbs appropriate to a practitioner guide.
+

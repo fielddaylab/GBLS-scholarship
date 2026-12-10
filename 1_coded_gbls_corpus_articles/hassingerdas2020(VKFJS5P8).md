@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This study investigates the impact of redesigning public library spaces to promote playful learning and caregiver-child interaction. Recognizing that children spend approximately 80% of their time outside of formal school settings, the authors argue that libraries are uniquely positioned to address educational inequities by transforming into active community hubs. The "Play-and-Learn Spaces" project involved a collaborative design process with librarians, architects, and community members to retrofit three library branches in Philadelphia with interactive elements such as letter-filled climbing walls, movable puzzle-piece seating, and magnetic story stages. A fourth branch served as a control site.
 
-The methodology relied on naturalistic observation conducted between December 2017 and August 2018. Researchers compared data from the "Play-and-Learn" condition (post-installation at intervention sites) against the "Non-Play-and-Learn" condition (pre-installation data and the control site). A total of 155 groups were observed: 72 in the intervention condition and 83 in the control condition. Trained observers, blind to study hypotheses, recorded metrics including time spent in space, attendance at children’s programs, interaction scores, specific language use (numerical, spatial, color, letter/sound), technology usage, affective valence, and laughter.
+This study investigates the impact of redesigning public library spaces to promote playful learning and caregiver-child interaction. Recognizing that children spend approximately 80% of their time outside of formal school settings, the authors argue that libraries are uniquely positioned to address educational inequities by transforming into community and activity centers. The "Play-and-Learn Spaces" project involved a collaborative design process with librarians, architects, and community members to retrofit three library branches in Philadelphia with interactive elements such as a letter-filled climbing wall, movable block seating that fit into reading nooks, a stage with magnetic play surfaces and letters, and a perching tower. A fourth branch served as a control site.
 
-Key findings indicate that the architectural interventions significantly increased engagement. Attendance at children’s programming rose by an average of 189% across the three intervention libraries, whereas the control library saw a 304% decrease during the same period. Participants in the Play-and-Learn spaces spent significantly more time in the area (mean of 27.79 minutes) compared to those in standard library settings (mean of 9.28 minutes). Qualitative interaction data revealed that children in the intervention sites exhibited higher interaction scores and engaged more frequently in spatial and letter/sound-related language. Caregivers similarly increased their use of spatial and literacy-focused discourse. Furthermore, children in the Play-and-Learn spaces used digital devices significantly less, laughed more often, and displayed more positive affect. Notably, while the quality of interaction improved, the number of conversational turns did not significantly differ between conditions, suggesting that the environment enriched the content of exchanges rather than merely increasing their frequency.
+The methodology relied on naturalistic observation conducted between December 2017 and August 2018. Researchers compared data from the "Play-and-Learn" condition (post-installation at intervention sites) against the "Non-Play-and-Learn" condition (pre-installation data at intervention sites and the control site at both time points). A total of 155 groups were observed: 72 in the Play-and-Learn condition and 83 in the Non-Play-and-Learn condition. Four trained observers, blind to study hypotheses, recorded time spent in space, interaction scores, specific language use (numerical, spatial, color, letter/sound), technology usage, conversational turns, physical interaction with the space, affective valence, and laughter. Library staff continued to collect attendance counts for children's programs.
 
-The authors acknowledge several limitations. The study design prevented paired pre- and post-test observations of the same individuals, and it was impossible to determine if participants visited multiple times or to capture complete demographic data for all observers. Additionally, because each library received a unique combination of play elements, the specific contribution of individual installations (e.g., climbing wall vs. stage) could not be isolated. Despite these constraints, the study provides empirical evidence that integrating playful learning architectures into libraries can foster high-quality social interactions and discourse relevant to early literacy and STEM development. The findings support the broader application of "Playful Learning Landscapes" in community spaces to mitigate achievement gaps by leveraging informal environments for educational engagement.
+The authors report that installation of the Play-and-Learn Spaces was associated with increased attendance and interaction. Children's programming attendance increased by an average of 189% across the three intervention libraries, whereas the control library saw a 304% decrease during the same period. Groups in the Play-and-Learn condition spent significantly more time in the space (mean of 27.79 minutes) compared to those in the Non-Play-and-Learn condition (mean of 9.28 minutes). Children in the Play-and-Learn condition obtained higher interaction scores and used spatial and letter/sound-related language more frequently; caregiver interaction scores did not differ significantly, though caregivers in the Play-and-Learn condition used spatial and letter/sound-related language more often. Children in the Play-and-Learn condition used technology significantly less and physically interacted with the space more; both caregivers and children laughed more frequently, and group valence scores were more positive. The number of conversational turns did not appear to increase, which the authors interpret as a change in the content and tone of conversations rather than the amount of talk.
+
+The authors note that real-world data collection made paired pre- and post-test observations impossible, since there was no way to ensure the same groups visited before and after installation, and that gender and race/ethnicity could not be captured reliably for all participants. The authors conclude that the use of the Play-and-Learn Spaces was associated with increases in the kinds of caregiver and child conversation and interaction known to support language, literacy, and STEM skills, and suggest that libraries can become part of a new learning culture that impacts city residents at the places they naturally go.
 
 # Subjective Metadata
 
@@ -170,8 +171,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary attributes to the authors a limitation about not being able to isolate individual installation effects that does not appear anywhere in the source, and converts the authors' 'associated with' language into causal claims.
+

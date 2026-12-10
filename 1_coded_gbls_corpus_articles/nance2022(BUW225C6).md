@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-Megan Nance (2022) presents a comprehensive review of the intersection between academic library services, student mental health, and the therapeutic benefits of play. The article addresses the rising prevalence of mental health issues among college students, citing data from the Association for University and College Counselling Centre Directors (2019) which identifies anxiety, depression, and stress as the primary concerns affecting nearly half to sixty percent of the student population. Despite these high rates, Nance notes a significant gap in service utilization, with only 13% of students seeking help from campus counseling centers. This disparity highlights the need for accessible, low-stigma interventions that can reach students who may not engage with traditional clinical services.
 
-The core argument of the article is that academic libraries are uniquely positioned to address this gap by integrating play-based resources into their collections and spaces. Nance synthesizes existing literature to demonstrate that playfulness in adulthood is not merely a leisure activity but a critical developmental tool that enhances coping skills, creativity, and cognitive function. Citing studies by Magnuson and Barnett (2013) and Proyer (2011), the article establishes a correlation between adult playfulness and positive outcomes such as reduced stress, higher self-esteem, and improved academic performance. The text distinguishes between "play" as an activity and "playfulness" as a personality trait characterized by flexibility, engagement, and creative problem-solving.
+Megan Nance reviews the intersection between academic library services, student mental health, and the benefits of play. The article addresses the rising prevalence of mental health issues among college students, citing the Association for University and College Counselling Centre Directors (2019) Annual Survey of 477 institutions, which identified anxiety (59.2%), depression (46.5%), and stress (42.8%) as the three most frequently reported mental health concerns among students. Despite these high rates, Nance notes a gap in service utilization, with only 13% of the population being served by campus counselling services. Nance argues this points to the need for accessible, destigmatized resources that reach students who may not engage with clinical services.
 
-Nance categorizes library play initiatives into three main types: coloring, kinetic building materials (e.g., Legos, Play-Doh), and video games. For coloring, the article highlights its ability to induce a meditative state, reduce anxiety, and provide structure without the pressure of creation from scratch. The repetitive nature of mandala coloring is compared to mindfulness practices, offering students a "micro-break" that restores attention and reduces fatigue. Regarding kinetic materials, Nance references the Lego Group’s research on stress relief and the concept of "Serious Play," noting that hands-on building activities promote a sense of accomplishment and tangible progress, which can counteract feelings of burnout and isolation. Finally, the article defends the use of video games in libraries, countering negative stereotypes by citing research that links casual gameplay to stress reduction comparable to meditation, as well as improvements in mood, self-esteem, and social connection through multiplayer features.
+The core argument of the article is that academic libraries, given their central location, extended hours, and role as a gathering space, are well positioned to address this gap by integrating play-based resources into their collections and spaces. Nance cites literature arguing that playfulness in adulthood is not merely leisure but a tool that supports coping skills, creativity, and cognitive function. Citing Magnuson and Barnett (2013) and Proyer (2011), the article reports a correlation between adult playfulness and outcomes such as lower stress, healthier coping, higher self-esteem, and academic success. The text distinguishes between "play" as an activity and "playfulness" as a personality trait.
 
-The implications for library practice are significant. Nance argues that these resources should be available year-round rather than limited to high-stress periods like midterms and finals. By providing these materials, libraries can destigmatize mental health support by framing it as a routine part of academic life rather than a clinical intervention. The article emphasizes that while these play initiatives are not substitutes for professional therapy, they serve as vital preventative measures that encourage healthy coping mechanisms and self-care. Ultimately, Nance concludes that diversifying library holdings to include play-based materials supports the holistic mission of higher education by fostering an environment where students can maintain mental well-being alongside academic rigor.
+Nance devotes sections to three kinds of library play initiatives: coloring, kinetic building materials (e.g., Legos, Play-Doh), and video games, while also noting resources such as therapy dogs, puzzles, escape rooms, and library mini golf. For coloring, the article highlights its reported ability to induce a meditation-like state, reduce anxiety, and provide structure without the pressure of creating from scratch. Coloring is framed as a "micro-break" that, per cited research, can benefit cognitive function, attention, and fatigue reduction. Regarding kinetic materials, Nance references the Lego Group's Play Well Report on stress relief and the Lego Serious Play initiative, and cites research that hands-on building activities promote feelings of accomplishment and can help students cope with stress, anxiety, and burnout. Finally, the article defends the use of video games in libraries, countering negative stereotypes by citing a study (Desai et al., 2021) in which stress reduction from short casual gameplay was nearly as effective as mindful meditation, as well as research linking gaming to improved mood, self-esteem, and community through multiplayer features.
+
+Nance argues that these resources should be available year-round rather than limited to high-stress periods like midterms and finals, and notes that library play initiatives have been evolving from seasonal offerings to permanent collection materials. Locating these services in libraries, away from clinical settings, is presented as a way to reduce stigma. The article emphasizes that these initiatives are not substitutes for counselling or therapy, but offer students accessible means of practicing mindfulness, balance, and healthy coping. Nance argues that academic libraries should continue to diversify their holdings to include play-based materials in support of their students' academic and mental health.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary misreads the AUCCCD survey percentages as population prevalence rates and adds an unsupported publication year, but otherwise tracks the source closely.
+

@@ -43,13 +43,14 @@ Confidence: medium
 
 # Summary
 
-The provided text is an informational document titled "April Showers Bring Superpowers," dated 2023, associated with the American Library Association (ALA). It functions as a promotional schedule and resource guide for a virtual event hosted collaboratively by three ALA Round Tables: Films & Media (FMRT), Games & Gaming (GameRT), and Graphic Novels & Comics (GNCRT). The document does not present original empirical research, statistical analysis, or theoretical arguments. Instead, it serves as a crowd-sourced compilation of media recommendations centered on the theme of "superheroes," intended for librarians and library professionals interested in these genres.
 
-The primary purpose of the text is to outline the agenda for an event scheduled for Friday, April 28, 2023, which was broadcast via Twitch. The document explicitly states that the media list is "crowd-sourced" from members of the three round tables. It includes detailed presenter biographies for key figures such as Danielle Costello (LSU), Liz Brown (UCCS), Kit Steinkellner, and Sebastian Kadlecik, who are associated with specific segments like a comics reading of *Quince* by Fanbase Press. The text also provides logistical details, including Twitch links, a Zoom link for audience chat, and an Airtable survey for prize entry.
+The provided text is an informational document titled "April Showers Bring Superpowers," dated 2023, associated with the American Library Association (ALA). It functions as a promotional schedule and resource guide for a virtual event hosted collaboratively by three ALA Round Tables: Films & Media (FMRT), Games & Gaming (GameRT), and Graphic Novels & Comics (GNCRT). The document does not present original empirical research, statistical analysis, or theoretical arguments. Instead, it serves as a crowd-sourced compilation of media recommendations centered on the theme of "superheroes."
 
-The core content consists of categorized lists of recommended media. These categories include Books (e.g., *Cute Mutants*, *Dreadnought*), Comics (e.g., *Batman: The Court of Owls*, *She-Hulk*), Films & TV (e.g., *Blue Beetle*, *Loki*, *Moon Knight*), and Games. The gaming section is further subdivided into Board & Card Games (e.g., *Marvel Champions*, *Sentinels of the Multiverse*), Tabletop Role-Playing Games (TTRPGs) (e.g., *City of Mist*, *Masks*), and Video Games (e.g., *Marvel’s Spider-Man*). Additionally, an "Other Content" section lists podcasts, TikTok videos, and articles, reflecting a broad interpretation of media engagement. A distinct section titled "ChatGPT Information" lists resources on AI in higher education, such as "AI In Higher Ed: An Introduction without the Hype," indicating a concurrent interest in artificial intelligence literacy within these professional circles.
+The primary purpose of the text is to outline the agenda for an event scheduled for Friday, April 28, 2023, to be broadcast via Twitch. The document explicitly states that the media list is "crowd-sourced" from members of the three round tables. It names a host, Danielle Costello, and presenter, Liz Brown, for an opening session, and includes presenter biographies for Kit Steinkellner and Sebastian Kadlecik, who are associated with a comics reading of *Quince* (Fanbase Press). Other scheduled segments include an FMRT session on ChatGPT and superhero scripts and a GameRT session on *Cape & Bureau*. The text also provides logistical details, including a GameRT Twitch policy, Twitch links, a Zoom link for audience chat, and an Airtable survey for prize entry.
 
-From the perspective of Games-Based Library Services (GBLS), this document is relevant as it demonstrates active curation and promotion of game-related media by library professionals. The inclusion of TTRPGs, board games, and video games alongside traditional print media highlights the interdisciplinary nature of modern library services. The document underscores the role of ALA Round Tables in facilitating community building and resource sharing among librarians specializing in niche media formats. However, as it is an event schedule and recommendation list rather than a research article, it offers no data on user engagement, learning outcomes, or the efficacy of games-based services. It serves primarily as evidence of professional interest and curatorial practice within the library community regarding superhero-themed media and gaming. The text concludes with contact information and links for joining the round tables, reinforcing its function as a recruitment and engagement tool for ALA members.
+The core content consists of categorized lists of recommended media. These categories include Books (e.g., *Cute Mutants*, *Dreadnought*), Comics (e.g., *Batman: The Court of Owls*, *She-Hulk*), Films & TV (e.g., *Blue Beetle*, *Loki*, *Moon Knight*), and Games. The gaming section is further subdivided into Board & Card Games (e.g., *Marvel Champions*, *Sentinels of the Multiverse*), Tabletop Role-Playing Games (TTRPGs) (e.g., *City of Mist*, *Masks*), and Video Games (e.g., *Marvel’s Spider-Man*). Additionally, an "Other Content" section lists podcasts, TikTok videos, and articles. A distinct section titled "ChatGPT Information" lists resources on AI in higher education, such as "AI In Higher Ed: An Introduction without the Hype."
+
+As it is an event schedule and recommendation list rather than a research article, it offers no data on user engagement, learning outcomes, or the efficacy of games-based services. The text concludes with contact information and links for joining the round tables.
 
 # Subjective Metadata
 
@@ -173,8 +174,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The summary asserts detailed presenter biographies for Danielle Costello and Liz Brown, who appear in the source only as names with email addresses, and layers several interpretive claims about library-service significance that the resource list does not state.
+

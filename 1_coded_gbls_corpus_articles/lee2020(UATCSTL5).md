@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article presents a qualitative case study examining librarians' perspectives on implementing virtual reality (VR) programs in public libraries. Conducted in partnership with Washington State Libraries and Oculus, the research focused on seven diverse library sites across urban, regional, and rural settings. The primary data source for this paper consists of 36 semi-structured interviews with 23 librarians, conducted both before and after they facilitated VR programming using Oculus Rift headsets. The study aims to understand how librarians perceive VR as a tool for informal learning and social engagement, and to identify practical implications for successful implementation.
 
-Prior to implementation, librarians held high expectations for VR’s educational potential, citing its immersive and interactive qualities as superior to traditional media. They envisioned VR as a means to enhance memory retention, foster empathy through perspective-taking, and allow for safe experimentation in subjects like science. However, post-implementation findings revealed a disconnect between these expectations and the available content. Librarians reported that patrons primarily learned how to operate the VR hardware rather than acquiring specific knowledge from the applications. The limited library of educational VR content often replicated traditional text-based learning models without leveraging immersive affordances, leading librarians to view the experience more as technological exposure than substantive learning.
+This article presents a mixed-methods case study examining librarians' perspectives on implementing virtual reality (VR) programs in public libraries. Conducted in partnership with Washington State Libraries and Oculus, the research focused on seven library sites across urban, regional, and rural settings. The primary data source for this paper consists of 36 semi-structured interviews with 23 librarians, conducted before and after they facilitated VR programming using Oculus Rift headsets. The study aims to understand how librarians perceive VR as a tool for informal learning and social engagement, and to identify implications for successful implementation.
 
-A significant finding concerns the challenge of reaching marginalized communities. While VR provided free access to expensive technology for financially disadvantaged patrons, librarians expressed skepticism about its impact on other marginalized groups, such as immigrants or those with different cultural backgrounds. Recruitment hurdles, including complex waiver processes for minors and a lack of targeted outreach, resulted in participation skewed toward existing library users, particularly young males interested in gaming. Librarians noted that older adults and women were less likely to volunteer initially but often engaged positively once they observed others participating.
+Prior to implementation, librarians held high expectations for VR's educational potential, citing its immersive and interactive qualities and describing it as different from other resources such as books. They envisioned VR as a means to help retain memory longer, build empathy through perspective-taking, and allow for experimentation in subjects like chemistry without danger or cost. Post-implementation interviews revealed that these expectations did not match the available content. Librarians reported that patrons primarily learned how to operate the VR hardware rather than acquiring specific knowledge from the applications. A few patrons noted that some educational VR experiences simply provided text to read within VR rather than making use of immersive interaction. Many librarians regarded the experience as exposure to a new technology, and some considered that exposure itself a valuable learning experience.
 
-The physical setup of VR stations emerged as a critical factor in user engagement. Librarians faced a tension between privacy and visibility. Private setups offered comfort for users but reduced spontaneous participation, while public setups in main library areas encouraged observation and "peer coaching," where spectators actively guided users. This social dynamic transformed single-user VR experiences into communal events, fostering interaction among diverse age groups. However, accessibility remained a concern; standard VR hardware excluded patrons with mobility or cognitive disabilities due to the requirement for hand controllers and standing positions, highlighting that technology is not neutral.
+A notable finding concerns the challenge of reaching marginalized communities. While VR provided free access to expensive technology for financially disadvantaged patrons, the majority of librarians were skeptical about its impact on other groups, such as those from different cultural backgrounds. Recruitment hurdles, including the waiver process for minors and the fact that some librarians did not specifically target marginalized groups, meant participants were often already active library users. One librarian described an imbalance toward male users in their 20s who enjoyed video games. Librarians noted that older or female patrons were generally not the first to volunteer, although most people who tried VR enjoyed it regardless of age or gender, and some elderly patrons participated after seeing others do so.
 
-The authors conclude that the success of VR programming depends heavily on librarian strategy rather than the technology alone. They recommend integrating VR with existing library programs, such as STEM or arts initiatives, to broaden appeal. Furthermore, they advocate for shifting from passive consumption to active content creation, encouraging libraries to involve community members in designing VR experiences relevant to their local contexts. This approach aims to address content limitations and promote inclusivity, ensuring that VR serves as a meaningful tool for informal learning and social engagement in public libraries.
+The physical setup of VR stations emerged as a factor in user engagement. Librarians discussed a tension between private and public placement. Private setups offered comfort for users who desired privacy, while setups in main library areas enticed patrons who might not otherwise have tried VR. One librarian described children 'peer coaching' each other, and researchers observed spectators actively helping users during site visits. Librarians also noted that VR sparked conversations between older and younger patrons. However, accessibility remained a concern: the need to wear a headset and use hand controllers was challenging for patrons with mobility issues or cognitive disabilities, and some applications lacked accessibility features such as height adjustment for wheelchair users. The authors note this shows technology is not neutral.
+
+The authors conclude that the success of VR programming depends on the librarian's careful and intentional decisions rather than the technology alone. They suggest connecting VR with existing library programs, such as STEM or art/design programs, to reach a larger audience, and describe one successful session pairing VR with music creation software. They also advocate for content creation opportunities, pointing to Seattle Public Library's community-relevant VR content, and plan future work exploring VR content creation by library users.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful but slightly overstates librarian views (VR as 'superior' to traditional media) and misattributes a patron observation about text-heavy VR content to librarians.
+

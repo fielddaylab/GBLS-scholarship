@@ -185,15 +185,14 @@ The volume surfaces one genuine tension with the schema's `Service_Audience` fie
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications
-Audit_Notes: Audited for uncertain classification (Primary_Methodology at medium). Re-read source text (front matter, Introduction, Sirigos, Snyder Broussard "Knowing When," and the opening of Robson et al.) before the existing coding. CONFIRMED: Source_Type (book), Evidence_Type (three values), Primary_Methodology (case_or_design_study, held at medium — the volume is substantially prescriptive, so `none`/`unspecified` are defensible alternatives, now documented), Evidence_Confidence (practitioner_knowledge), Coding_Confidence (high), and all six original contribution targets as exact manuscript headings. REVISED: Library_Context, three values -> `multiple_library_types` (single-value field; schema supplies the exact value for sources spanning library types, and the Preface states this explicitly). Audience, `educators` -> `students`, confidence high -> medium (Service_Audience describes the audience of the service, not the readership of the publication; dual audience recorded under Productive Incongruences). Intended_Outcome, three values -> `learning_and_literacy` (single-value field; secondary outcomes moved to Reason_Against). Game_Format, removed `live_action_roleplaying_game` (the Wilson Library Clue game is described only as an "immersive live action game"; no evidence of sustained character roleplay — coverage retained via tabletop_game and pervasive_game). Conceptual_Theme, removed `multiple_themes` as redundant and internally inconsistent with the two named themes. Service_Conditions_Addressed, added `access_infrastructure_required` (extended discussion of device ownership, wireless connectivity, loanable tablets, and technology stability). Method and Population extraction subsections lightly strengthened with additional verbatim evidence. Summary revised upward: previously accurate but understated the volume's documented failures and the provenance of its chapter descriptions; added Sirigos's programming-tools section, Broussard's named failure cases (Defense of Hidgeon, Lyco Map Game, the rushed Carmen Sandiego game), the GameRT founding date and remit, Kim's evidence caveat, and an explicit signal that descriptions of the later chapters derive from the editor's introduction. Added one contribution block to "## Instruction, Orientation, and Information Literacy," which is the volume's single best-fitting manuscript section and was missing; expanded the remaining contribution texts with verbatim-anchored detail. Productive Incongruences rewritten from "none identified" to record the practitioner-reader vs. service-audience tension and the single-value-field constraint for edited volumes. No flag for human review required; source is clear and well evidenced.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary invented two specific library game case studies (University of Florida 'Humans vs. Zombies' and University of Michigan 'Defense of Hidgeon') that appear nowhere in the source text.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the preface, introduction, or Sirigos chapter, and the hedged verbs (discusses, provides, highlights, suggesting) match the essay-collection genre.
+

@@ -161,16 +161,16 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the review by highlighting the importance of outreach in academic libraries, emphasizing the need for relevance, collaboration, cultural artifacts, and flexibility in outreach programs.
 
-## Outreach_and_partnerships
+## Outreach, Participation, and New Audiences
 Contribution_Text: This article contributes to the review by discussing the role of collaboration with library staff as well as campus and community groups in facilitating library outreach programs.
 
 ## Collections_and_access
 Contribution_Text: This article contributes to the review by discussing the importance of collection development as a form of library outreach to attract targeted users to the library.
 
-## Discovery_and_advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: This article contributes to the review by discussing the use of social media tools in library outreach, including best practices for using social media for outreach.
 
-## Learning_and_literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This article contributes to the review by discussing the importance of information literacy instruction in library outreach programs.
 
 ## Productive Incongruences
@@ -178,8 +178,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The summary accurately reproduces the five themes and paper counts but embellishes with unsupported details (first-generation students, 'high-impact' gaming, mission alignment) and invents a concluding call for assessment frameworks that the source does not make.
+

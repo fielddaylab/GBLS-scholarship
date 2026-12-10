@@ -41,15 +41,16 @@ Confidence: high
 
 # Summary
 
-Elizabeth Hobart’s 2024 article, "Describing Games for Special Collections Libraries," addresses the challenges librarians face when cataloging three-dimensional game objects within special collections. The primary objective is to demonstrate a practical methodology for describing these complex bibliographic entities by synthesizing instructions from multiple standards: Resource Description and Access (RDA), the Online Audiovisual Catalogers (OLAC) Best Practices, and the Descriptive Cataloging of Rare Materials (DCRM) manuals. The article argues that no single standard currently provides comprehensive guidance for cataloging games at the item level in special collections contexts.
 
-The study is grounded in the experience of cataloging a collection of sixty-four historic games at the Eberly Family Special Collections Library at Pennsylvania State University. The collection, primarily consisting of nineteenth-century items such as toys, card games, board games, and puzzles, presented significant descriptive challenges due to the lack of existing catalog records (only three of the sixty-four items had prior records) and the absence of a unified standard. Hobart details the decision-making process that led to choosing item-level bibliographic cataloging over archival description or group-level cataloging. This choice was driven by the heterogeneity of the collection; the games lacked shared provenance, collective access points, or uniform formats, making high-level summarization insufficient for researcher needs. Item-level cataloging allowed for precise identification and detailed physical description, which is crucial for rare materials.
+Elizabeth Hobart’s 2024 article, "Describing Games for Special Collections Libraries," addresses the challenges catalogers face when describing games within special collections. The article describes a practical approach to cataloging these items by drawing instructions from multiple standards: Resource Description and Access (RDA), the Online Audiovisual Catalogers (OLAC) Best Practices, and the Descriptive Cataloging of Rare Materials (DCRM) manuals. The article argues that no single standard currently provides comprehensive guidance for cataloging games at the item level in special collections contexts.
 
-The methodology involves creating original MARC 21 records for two illustrative items: *Bal d’enfants*, a mid-nineteenth-century French paper toy, and *Musikalische Zauber-Karten*, a German musical card game from the same period. Hobart demonstrates how RDA provides general structural guidance, while OLAC Best Practices offer specific workflows for three-dimensional objects. However, because OLAC focuses on circulating collections, DCRM manuals were consulted to capture copy-specific details such as provenance, condition, and printing techniques. For instance, detailed physical descriptions enumerated all subunits (e.g., individual game pieces), serving as an inventory for preservation purposes. Local notes were used extensively to document imperfections and ownership history, while citations linked to external reference sources when bibliographic data was missing from the items themselves.
+The article is grounded in the experience of cataloging a collection of sixty-four historic games at the Eberly Family Special Collections Library at Pennsylvania State University. The collection, chiefly nineteenth-century items including toys, card games, board games, and puzzles, presented descriptive challenges due to the lack of existing catalog records (only three of the sixty-four items had copy available) and the absence of a unified standard. Hobart details the decision to catalog at the item level rather than use archival description or group-level cataloging. This choice was driven by the heterogeneity of the collection: the games lacked shared provenance and collective access points and varied in subject, country, date, genre, printers, techniques, materials, and formats, so collection-level summation would not benefit the collection. The greater detail provided by item-level cataloging was deemed essential.
 
-A key finding relates to discovery and access. Hobart highlights that inconsistent terminology across institutions hinders user search effectiveness. By examining catalogs from twenty-eight other libraries, she found wide variation in how games were classified (e.g., "three-dimensional object," "image," "realia"). At Penn State, consistent MARC coding—specifically setting the Leader/006 field to "r" for three-dimensional artifacts and the 008/33 field to "g" for game or "w" for toy—enabled the creation of a dedicated "Games/Toys" facet in the Blacklight discovery layer. This technical implementation significantly improved the collocation and discoverability of these resources for users.
+The article uses two illustrative items: *Bal d’enfants*, a mid-nineteenth-century French paper toy, and *Musikalische Zauber-Karten*, a German musical card game from the same period. Hobart describes how RDA provides general instructions, while the OLAC Best Practices pull together instructions for three-dimensional objects in a workflow-based manual. Because the OLAC Best Practices focus on circulating collections, DCRM manuals (particularly DCRM(G)) were consulted to capture copy-specific details. Physical descriptions enumerated all subunits (e.g., individual game pieces), serving as an inventory in case of loss. Local notes recorded imperfections and, when known, provenance, while citations were added when information was supplied from an outside reference source.
 
-The article concludes by emphasizing the limitations of current cataloging frameworks. While RDA is designed to be format-neutral, its instructions for three-dimensional objects are dispersed and less developed than those for textual materials. Furthermore, the bibliographic history of games lacks the depth of reference sources available for rare books, forcing catalogers to rely on single specimens and external dealer descriptions. Hobart asserts that while these hybrid cataloging practices improve access, they also underscore a broader need for specialized bibliographic research and standardized guidelines tailored to non-print special collections materials. The work serves as a practical guide for other libraries seeking to enhance the description and discovery of their own game holdings.
+On discovery and access, Hobart reports that consistent MARC coding—setting Leader/006 to "r" for three-dimensional artifacts and 008/33 to "g" for game or "w" for toy, including for card games—enabled a dedicated "Games/Toys" facet in the Blacklight discovery layer implemented in 2019. An examination of catalogs from twenty-eight other libraries revealed a wide variety of format terms (e.g., "three-dimensional object," "image," "realia"), with "game" used by only four; Penn State adopted the clearer "Games/Toys" terminology to better convey meaning to users and improve discovery.
+
+The article concludes by noting limitations of current cataloging frameworks. While RDA is intended for all formats, its instructions for three-dimensional objects are dispersed throughout the text and, per the OLAC editors, not particularly well represented. Furthermore, detailed reference sources and descriptive bibliographies for games are unusual, so cataloging based on a single specimen will necessarily flatten and simplify description. Hobart states that this project highlights the need for "out-of-the-box" solutions for non-print formats in special collections, and that the practices employed at Penn State may help other libraries develop their own local policies for cataloging these materials.
 
 # Subjective Metadata
 
@@ -152,10 +153,10 @@ Value: high
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: This article provides a detailed methodology for cataloging games in special collections, emphasizing the importance of item-level cataloging to improve discovery and access. It highlights the challenges of using existing standards and the need for hybrid approaches.
 
-## Cultural Heritage and Research
+## Games as Cultural Media and Heritage
 Contribution_Text: The article contributes to the understanding of how games are preserved and described as cultural artifacts in special collections. It discusses the need for specialized bibliographic research and standardized guidelines for non-print materials.
 
-## Discovery and Advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The article demonstrates how consistent MARC coding and faceting can enhance the discovery of games in library catalogs. It provides practical examples of how to implement these practices for better user search capabilities.
 
 ## Service Purposes and Library Functions
@@ -172,8 +173,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: no
-Audited_By: not audited
-Audit_Action: not audited
-Audit_Notes: n/a
-Sampled_For_Quality: no
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary is largely faithful but inflates a descriptive practice report into a study with 'findings' and asserts a 'significant' improvement in discoverability that the source never measures.
+

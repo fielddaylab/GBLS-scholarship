@@ -145,15 +145,14 @@ This article is out of scope for the GBLS review as a source of evidence or prac
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited because four fields were low/medium confidence and the overall Coding_Confidence was low. Verified the extraction against the source: Purpose, Method, Population and Data, Findings, and Implications are accurate and confirmed. Revised classifications: Audience educators -> not_applicable (high) since the schema supplies a not_applicable value and game developers are not an educational service audience; Game_Format digital_game medium -> high (source is explicit about "video game" companies and triple-A titles); Service_Conditions_Addressed not_applicable medium -> high (no library-service condition appears anywhere in the source); Conceptual_Theme information_behavior_and_practice medium -> high (first clause of the schema definition fits squarely); Service_Area professional_capacity low -> medium with reasoning rewritten to note the absence of a not_applicable option; Intended_Outcome institutional_capacity low -> medium, retained because the article does claim a capacity outcome for its proposed intervention. Overall Coding_Confidence raised low -> medium: the coding is now internally consistent, with the remaining uncertainty being schema-context fit rather than ambiguity about the source. Replaced the contribution target "Games as Mainstream Cultural Media" (unsupported — the article says nothing about games as cultural media) with "Scope and Boundaries of the Review," which the out-of-scope determination genuinely supports. Summary revised for factual accuracy and usefulness: corrected the implication that Frati was the author's colleague, added her condition about environments that welcome change, added the concrete details Ludgate uses (906 folders, Superuser permissions, the magazine's specific post-mortem findings, "store more, find less," Knowledge Management offices), and sharpened the closing paragraph to state the article's boundary-case relevance to the review. Note for the record: the file stem and Citation_Key are "gagnon," but the source's author is Simon Ludgate; Citation_Key preserved per pipeline convention, flagged here for human correction of the citation key if desired.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary is largely faithful to this opinion blog, but added several unsupported embellishments (a 'successful' reform, 'failed projects', 'lack of diversity in skill sets') and generalized the author's personal experience into an industry-wide description.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim in the summary traces to the source commentary and attributions ('argues', 'claims', 'suggests', 'proposes') are appropriate for an opinion blog post; no findings language or inappropriate sections are present.
+

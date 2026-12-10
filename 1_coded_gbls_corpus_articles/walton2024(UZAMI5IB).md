@@ -41,17 +41,18 @@ Confidence: high
 
 # Summary
 
-Jo Lindsay Walton’s edited volume *Utopia on the Tabletop* (2024) bridges Utopian Studies and Tabletop Roleplaying Game (TTRPG) Studies to explore how tabletop games function as sites for imagining and enacting alternative social realities. The central objective is to defend "utopia" as a viable conceptual framework despite its pejorative associations, arguing that TTRPGs offer unique procedural and narrative affordances for critiquing capitalist realism and modeling postcapitalist futures.
 
-The collection employs qualitative literary and cultural analysis, drawing on theoretical frameworks such as Ruth Levitas’s "Imaginary Reconstruction of Society" (IROS), Ian Bogost’s "procedural rhetoric," and Eve Kosofsky Sedgwick’s distinction between paranoid and reparative reading. The text is structured into essays analyzing specific games, interviews with designers, and playable game texts.
+Jo Lindsay Walton's edited volume *Utopia on the Tabletop* (2024) unites Utopian Studies with the relatively new field of Tabletop Roleplaying Game (TTRPG) Studies. The introduction asks why utopia is still worth using as a concept despite its baggage and pejorative associations, and considers whether TTRPGs might offer distinctive utopian resources or affordances for unsettling capitalist realism and glimpsing postcapitalist alternatives.
 
-A significant portion of the analysis focuses on *Dungeons & Dragons* (D&D). Contributors argue that mainstream D&D often reproduces capitalist and colonialist ideologies through its mechanics, such as the commodification of magic items and adventure structures centered on resource extraction and violence. However, the volume also highlights efforts within the homebrew community and official publications to address these issues, suggesting that while superficial diversity efforts are insufficient, the game’s popularity provides a platform for critical engagement with race, ancestry, and representation.
+The book is structured into essays focusing on specific games, three chapters on *Dungeons & Dragons*, shorter practitioner-reflection chapters, four interviews, two small playable games (by Paul Czege and Gabriel Caetano Barbosa), and an afterword defending the blueprint utopia. Contributors draw on thinkers including Ruth Levitas, Ian Bogost, Jack Halberstam, José Esteban Muñoz and others; the introduction also invokes Mark Fisher's capitalist realism, Mary Flanagan's critical play, and Eve Kosofsky Sedgwick's distinction between paranoid and reparative reading.
 
-In contrast, several chapters examine indie TTRPGs as more explicit utopian experiments. Tyler Brunette’s analysis of *The Book of Cairn* demonstrates how procedural rhetoric can model utopian maintenance. The game’s "Town Statistics" and "Harmony" mechanics incentivize prosocial behavior, collective care, and community resilience, positioning players as caretakers rather than transient adventurers. This procedural design critiques the individualistic violence typical of fantasy RPGs and offers a tangible experience of egalitarian mutual aid. Other games discussed include *Paranoia*, which serves as an anti-utopian satire; *Masks: A New Generation*, which explores neurodivergence through superhero allegory; and *Beat the Boss*, which simulates labor organizing to educate players on union strategies.
+A section of the volume focuses on *D&D*. The introduction suggests that D&D, though invoking the Middle Ages, contains a good deal of capitalism, for example in the standardised pricing and commodity-like treatment of equipment and magic items. Chapters by Emma French, Kelsey Paige Mason and Jess Wind examine an actual play podcast, Wizards of the Coast's diversity and representation efforts (which Mason characterises as contradictory and often superficial), and the homebrew supplement *Ancestry & Culture* and race discourse in the homebrew community. Mason notes that D&D has the resources and popularity to make meaningful change, but that fundamental changes have been avoided in favour of tentative patches.
 
-The volume also features interviews with designers like Gabriel Caetano Barbosa and Kellynn Wee, who discuss the ethical implications of game design. Caetano Barbosa critiques the colonialist premises of mainstream TTRPGs and advocates for designs centered on uncertainty and hope rather than conflict. Wee provides an anthropological perspective on TTRPG play in Singapore, noting how commercial play studios shape participation and how players navigate Eurocentric discourses.
+Other chapters examine indie TTRPGs. Tyler Brunette argues that *The Book of Cairn*'s Town Statistics and Harmony mechanics create a procedural rhetoric that models the work required to maintain a small utopian society while enacting an ethic of prosocial behavior and collective care around the table. Other games discussed include *Paranoia*, characterised as the quintessential anti-utopian TTRPG and a satire of utopia; *Masks: A New Generation*, which Vivek Santayana reads as an allegory for neurodivergence; and Doug Geisler's *Beat the Boss*, which aims to simulate union organizing and which Geisler suggests can serve as a training tool for organizers.
 
-Overall, *Utopia on the Tabletop* argues that TTRPGs are not merely escapist entertainment but are diagnostic and performative practices that reflect and contest real-world political economies. By engaging with game mechanics and narratives, players can experiment with alternative social relations, challenge capitalist realism, and cultivate utopian desires for more just and care-centered futures. The work concludes that utopian thinking, facilitated by the interactive nature of tabletop gaming, remains a crucial tool for imagining and building better worlds.
+The volume also features interviews with Gabriel Caetano Barbosa and Kellynn Wee, among others. Caetano Barbosa critiques the colonialist ideology embedded in D&D and many mainstream TTRPGs and advocates radically new games centred on uncertainty and hope rather than violent conflict. Wee shares ethnographic research on TTRPG play communities in Singapore, noting how professional play studios shape play cultures and how Singaporean players navigate D&D's often Eurocentric discourses.
+
+The introduction argues that D&D emerges across these contributions as more than an escapist pastime: a descriptive, diagnostic and performative practice that reflects, constitutes and contests the world we live in. It suggests that, since anti-utopians will not abandon the term even if utopians do, utopia remains an important tool in an ensemble of tools for building better worlds.
 
 # Subjective Metadata
 
@@ -176,8 +177,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The summary adds unsupported interpretive detail about The Book of Cairn (caretakers vs. adventurers, egalitarian mutual aid, critique of individualistic violence) and frames an edited-collection introduction as having a stated research method and conclusion.
+

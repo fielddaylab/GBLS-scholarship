@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article investigates the integration of games and gaming within Library and Information Science (LIS) curricula in the United States. The authors posit that while games offer significant social and educational benefits and are prevalent in library services, LIS programs largely fail to prepare students for these roles. The study’s primary objective was to identify demographic and experiential factors that influence whether LIS educators include gaming-related content in their courses.
 
-The methodology involved a quantitative survey distributed via professional listservs and social media platforms between February and June 2018. The target population comprised LIS educators at ALA-accredited programs in the United States. The final dataset included 24 complete and valid responses. The sample was predominantly female (66.67%) and white (66.67%), with a mean age of 46.27 years. Most respondents held or were pursuing MLS/MLIS degrees, and many had prior work experience as librarians or information professionals.
+This article investigates the integration of games and gaming within Library and Information Science (LIS) curricula in the United States. The authors posit that while games offer social and educational benefits and are present in American libraries, content related to supporting games and gaming is largely lacking in LIS programs. The study’s objective was to explore demographic and experiential factors that may promote or inhibit the inclusion of gaming-related content in LIS educators' courses.
 
-The findings categorize respondents into "gaming-inclusive" (58.3%) and "gaming-exclusive" (41.7%) educators. The analysis revealed distinct differences between these groups. Gaming-inclusive educators reported significantly more teaching experience (mean 11.57 years) compared to gaming-exclusive educators (mean 7.95 years). Furthermore, a higher proportion of gaming-inclusive educators held tenured positions (42.8% vs. 30%), suggesting that the tenure process and associated job security may facilitate curricular experimentation. In terms of gaming preferences, gaming-inclusive educators demonstrated higher enjoyment ratings across a wider variety of digital and analog game genres, whereas gaming-exclusive educators showed preferences primarily for casual games like puzzles and card games.
+The methodology involved a survey distributed via professional listservs and social media between February and June 2018. LIS educators were operationalized as individuals employed at ALA-accredited programs in the United States who teach or have taught at the graduate level. The final dataset included 24 complete and valid responses. The sample was predominantly female (66.67%) and white (66.67%), with a mean age of 46.27 years. Most respondents (75%) held or were working toward MLS/MLIS degrees, and 75% had work experience as librarians or information professionals.
 
-Regarding barriers to inclusion, gaming-exclusive educators who expressed interest in integrating games cited a lack of knowledge, uncertainty about how to relate gaming to coursework, and difficulties in modifying existing course content or establishing special topics courses. Conversely, those already including gaming content attributed their practices to personal experience with gaming and professional development opportunities such as conference sessions. The study highlights that most LIS educators, regardless of their current curricular stance, did not encounter gaming-specific content during their own graduate studies, indicating a systemic gap in pre-service training.
+The findings categorize respondents into "gaming-inclusive" (58.3%) and "gaming-exclusive" (41.7%) educators. The authors report differences between these groups. Gaming-inclusive educators reported more teaching experience (mean 11.57 years) than gaming-exclusive educators (mean 7.95 years). A higher proportion of gaming-inclusive educators held position titles indicating tenure (42.8% vs. 30%), which the authors say suggests a possible effect of the tenure process, as untenured faculty may be less free to explore curriculum development. In terms of game preferences, gaming-inclusive educators reported higher preference ratings across all digital and analog game genres, although gaming-exclusive educators reported higher overall enjoyment of digital and analog gaming, a disconnect the authors say they cannot explain without further data. Gaming-exclusive educators' highest preferences were for comparatively casual games such as matching, playing card, and puzzle games.
 
-The authors conclude that administrative support and professional development are essential for overcoming barriers to gaming integration. They specifically note that pre-tenured faculty may face constraints that limit their ability to innovate curriculum. To address these challenges, the authors recommend the development of evidence-based resources, including course modules, best-practice guidebooks, and conference workshops. These resources aim to demonstrate the educational value of games and provide practical strategies for implementation, thereby better preparing future librarians to support gaming services in library settings. The study acknowledges limitations related to the small sample size and low response rate, noting that results are not generalizable but offer preliminary insights into the factors influencing curricular decisions in LIS education.
+Regarding barriers to inclusion, gaming-exclusive educators cited lack of interest, lack of student interest, uncertainty about how gaming related to their coursework, uncertainty about how to integrate it, not feeling knowledgeable enough, and difficulties in changing course content or obtaining a special topics course. Those already including gaming content attributed their practice to personal experience with gaming and to professional development such as conference sessions. Most respondents with an MLS, regardless of their current curricular stance, reported not encountering gaming-related content during their own graduate studies, which the authors suggest may contribute to disinclination to include games.
+
+The authors conclude that administrative support, curricular flexibility, and access to professional development and hands-on gaming experiences may encourage more LIS educators to include games and gaming in their courses, and note that constraints on pre-tenured faculty may remain difficult challenges. They plan to develop evidence-based professional development materials, including conference workshops, course modules, and best-practices guidebooks, and to conduct follow-up interviews with gaming-inclusive educators. The study acknowledges limitations related to the small sample size and low response rate, noting that results are not generalizable.
 
 # Subjective Metadata
 
@@ -147,10 +148,10 @@ Value: medium
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: This article contributes to the understanding of how institutional context, such as the tenure process and administrative support, influences the inclusion of games in LIS curricula. It highlights the importance of institutional support for pre-tenured faculty and the need for professional development resources to integrate gaming into curricula.
 
-## Institutional Capacity
+## Build Institutional Capacity and Sustainable Service Models
 Contribution_Text: The study emphasizes the need for administrative support and professional development resources to increase the inclusion of gaming in LIS curricula, which directly relates to the institutional capacity section of the review.
 
-## Professional Capacity
+## Professional Practice, Education, and Training Gaps
 Contribution_Text: The article discusses the importance of professional development and training for LIS educators to effectively integrate gaming into their curricula, which is a key aspect of professional capacity.
 
 ## Service Purposes and Library Functions
@@ -161,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary imports a claim of statistical significance ('significantly more teaching experience') for a 24-respondent descriptive survey that performed no significance testing, and elsewhere firms up the authors' hedged 'may' language into 'essential' and 'revealed'.
+

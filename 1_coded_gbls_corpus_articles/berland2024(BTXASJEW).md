@@ -150,15 +150,14 @@ The book is about educational data justice, not games-based library services, an
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the available source text (front matter, chapters 1-4, Assessment interlude). Confirmed Source_Type, Evidence_Type, Primary_Methodology, Audience, Evidence_Confidence, and all Structured Extraction sections. Revisions: Game_Format reduced from digital_game + gamification to digital_game (confidence medium -> high; the book critiques scoring in assessment but does not treat gamification of non-game activities, and board games receive only one clause); Service_Area reduced from learning_and_literacy + collections_and_access to learning_and_literacy (confidence low -> medium; the book-leveling episode is a classroom practice, not a library collection service, and is instead documented as an incongruence); Intended_Outcome revised equitable_access -> institutional_capacity (medium; equitable_access is defined in the schema as access to games, technologies, spaces, collections, or expertise, which the book does not address, whereas institutional_capacity explicitly covers assessment and implementation capacity and coheres with Audience: educators); Service_Conditions_Addressed added inclusive_design_or_accessibility and raised confidence to high (the book discusses barriers for Black, disabled, low-income, and gender-nonconforming participants at length and proposes mitigations); Conceptual_Theme dropped the redundant multiple_themes catch-all, retaining the two specific themes. Library_Context confirmed as unspecified_library_context at medium confidence, with non_library_context and cultural_heritage_institution considered and rejected. Summary revised for accuracy and coverage: added a note on which portions of the source were available (the prior summary cited chapter 6 content known only from the table of contents), added the Beats Empire tradeoff finding that teachers found classroom-level assessment hard to act on, added the AnSpec quadrant mappings and the AH-to-IH instability claim, added data-minimization and code-audit recommendations, and made the library-relevance paragraph more precise about the indirectness of the connection. Contributions: Target_Section headings verified against the manuscript; the generic "Cross-Cutting Conditions for Effective Games-Based Library Services" target was replaced with the more specific "Evaluate, Adapt, and Decide What to Sustain" and both contribution texts rewritten with source-grounded detail. Deleted the self-contradictory Out of Scope section per template instructions (the article is retained in scope as an indirect conceptual contribution). Overall Coding_Confidence remains medium because the book's relevance to library services is inferential; not flagged for human review, though a coder with access to chapter 6 and the Games chapter should revisit Library_Context, Service_Area, and Game_Format.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary was broadly faithful and used appropriate verbs, but it added small unsupported framings (algorithmic determinism, negative stereotypes, transparency) and overstated how pervasively the Le Guin metaphor is used.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the introduction and chapter 2 of the source, and attributions (argue, propose, suggest, critique) match the conceptual genre; the summary is confined to the portion of the book present in the source.
+

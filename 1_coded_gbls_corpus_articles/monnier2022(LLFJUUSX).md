@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article by Ruth Monnier and Lora Winters explores the integration of play into the liminal spaces of an academic library and writing center at Pittsburg State University (PSU). The authors define liminal spaces as thresholds or areas of ambiguity where different functions overlap, such as the boundary between a quiet study environment and a service-oriented writing center. The primary objective is to demonstrate how playful activities can promote student engagement with these physical spaces, particularly in the context of post-pandemic challenges where institutions must justify their physical presence and attract students back to campus facilities.
 
-The methodology involves an exploratory qualitative approach. The authors implemented a series of playful interventions in liminal areas outside the writing center and near library reading zones. These interventions included jigsaw puzzles, coloring pages, LEGO bricks, origami, board games (e.g., Connect 4, Scrabble), and card games. Data was collected through visual observation of patron interactions with these materials during International Games Week (IGW) 2021 and subsequent weeks, followed by informal semi-structured interviews with patrons who engaged in the activities and with writing center staff.
+This article by Ruth Monnier and Lora Winters describes the use of play in the liminal spaces of an academic library and writing center at Pittsburg State University (PSU). The authors draw on Dale & Burrell and Sunstein to understand liminal spaces as thresholds where different human worlds meet and overlap, and treat the writing center itself as a liminal space. The article describes how play can occur in these spaces, explains how the authors have used it to promote engagement with the physical library and writing center—particularly amid declining enrollment, growth in online delivery, and the need to repopulate physical spaces after pandemic remote learning—and argues for the value of play in those settings.
 
-The findings reveal distinct preferences among adult learners regarding play. Activities that required minimal cognitive load and allowed for easy entry and exit were most successful. Coloring pages and LEGO bricks were highly popular; coloring provided a low-stress "brain break," while LEGO served as both a fidget tool and a creative outlet, with some students using blocks to model chemical structures for lab reports. Conversely, activities requiring higher concentration or specific skills, such as origami and collaborative story-building on an easel pad, saw lower participation. The authors hypothesize that adult patrons in these spaces are often seeking relaxation rather than rigorous mental engagement, and may experience performance anxiety regarding creative tasks like writing stories.
+The authors describe a preliminary exploration. They set up playful activities in two liminal areas, the small seating area outside the writing center and an area near a small reading area in the library, during International Games Week (IGW) 7–13 November 2021. Activities included jigsaw puzzles, coloring pages, LEGO bricks, origami, board games (e.g., Connect 4, Scrabble), and card games. Use was gauged by visually identifying when patrons were playing, and from IGW to the end of the semester the authors asked anyone observed engaging in the activities to take part in informal interviews; writing center employees were also interviewed.
 
-Observational data indicated that portable games were frequently moved by patrons to other areas, such as the library’s coffee shop ("Axe Grind"), suggesting that access to play materials helps students feel comfortable navigating and utilizing various parts of the library. Interviews with writing center employees highlighted the utility of games in facilitating conversation with international students learning English, where games like card games helped maintain dialogue flow without the pressure of formal instruction.
+The authors report that activities that are easy to start and stop and do not require much thought appear to be preferred by many patrons. Coloring pages were the most successful writing center activity, which the authors attribute to coloring not taking much concentration and being easily started and stopped. A LEGO table had some success; some patrons used the bricks as fidget toys, and a few chemistry students built models of chemical structures while waiting for help with lab reports. Origami and a collaborative 'build a story' easel activity saw little participation. The authors hypothesize that patrons in these spaces are in 'take a break' mode and less willing to engage in activities requiring concentration, and that patrons may have had performance anxiety about being judged on their writing.
 
-The authors conclude that playful activities in liminal spaces effectively reduce library anxiety and foster a sense of community. They recommend that other libraries adopt a "start simple" approach, utilizing passive programming to invite interaction without demanding commitment. Future plans for PSU include expanding the variety of multiplayer games and placing them closer to social hubs to further integrate play into the library experience. The study underscores the value of play not just as recreation, but as a strategic tool for spatial engagement and student well-being in higher education settings.
+The authors observed that patrons gravitated toward areas where activities were set up, especially outside the writing center, and that patrons were willing to move portable games to other parts of the library, mainly the seating area near the coffee shop Axe Grind, which the authors say seems to indicate that access to games allows patrons to feel comfortable crossing liminal spaces they might not otherwise. Interview participants repeatedly described the activities as fun and asked for more games. Writing center employees all reported playing games with their international conversation partners at least once a week; the authors also describe an employee's use of card games to keep conversation flowing and introduce vocabulary.
+
+The authors acknowledge that interviews were limited by time constraints, the pandemic, and the fact that only existing participants were interviewed. They conclude that play in liminal spaces seems to be a strategy patrons want to continue, and recommend that other libraries start simple, observe, and grow playful activities to meet patron needs rather than over-planning. Future plans at PSU include adding more games, especially multi-player games, adding games near Axe Grind, and adding more two-player games to the writing center. The authors argue that play opportunities are as important for adults as for younger individuals and can support relaxation, social interaction, and well-being.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 8
+Audit_Note: The summary invents a conclusion that the activities 'effectively reduce library anxiety and foster a sense of community,' which the source never claims; it otherwise overstates a practitioner reflection with limited informal interviews as a study with 'findings'.
+

@@ -147,15 +147,14 @@ This article does not belong in the GBLS review. It is an empirical account of a
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary; flagged as out of scope
-Audit_Notes: Re-read source text before article. Resolved the coder's central conflict (a stated contribution alongside a contradictory "Out of Scope" note) by determining the article is out of scope for the GBLS review: it contains no game, play, or gamification content, only one literature-review citation to others' gaming work. Removed the "Instruction, Orientation, and Information Literacy" contribution block and documented the limited background use in Productive Incongruences instead. Revised fields: Evidence_Type (added implementation_case); Service_Conditions_Addressed (medium -> high, with direct quotations for all three values); Conceptual_Theme (retained both values, confidence held at medium with explicit rationale); Game_Format (value retained, reasoning rewritten to mark it a schema placeholder rather than a positive identification); Coding_Confidence (held at medium, basis restated). Confirmed Source_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Intended_Outcome, Evidence_Confidence. Corrected the Method extraction, which described the design as "quasi-experimental" — there is no control group, no matched pre/post respondents, no ENG 112 pre-test, and no significance testing. Revised the summary for factual accuracy on three points: the study does not actually compare multi-session against one-shot instruction, ENG 112 respondents are a separate smaller cohort rather than a continuation of the ENG 111 group, and "significant improvement" is descriptive rather than statistical. Added the program-design and faculty-consultation detail the summary omitted and an explicit note on limited GBLS relevance. Objective Metadata preserved; note for human review that Citation_Key "henry2004" does not match the publication year (2015), which is correct per the source — the stem appears to carry a legacy year.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 5
-Forbidden_Sections: none
-Audit_Note: The most significant problem was presenting the authors' assertion about timing instruction with research papers (borrowed from Van Epps and Nelson) as something the study 'highlights', plus implying under-18 students were included in the data when they were screened out.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source; the only slight imprecision is that ENG 112 students were surveyed post-instruction only, while the summary's 'pre and post surveys' is accurate for ENG 111 and not contradicted overall.
+

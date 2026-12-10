@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-This qualitative case study, conducted by Pinedo et al. (2022), investigates the perceptions and impacts of Game-Based Learning (GBL) using board games within a public primary school in Spain. The research aims to understand how the educational community—comprising teachers, students, and families—interprets GBL and its effects on the teaching-learning process. The study is situated in a context where GBL was progressively introduced over two academic years (2017–2019) following teacher training, with the goal of fostering twenty-first-century skills such as critical thinking, cooperation, and self-regulation.
 
-The methodology employed an exploratory, holistic, and intrinsic case study design. Data collection involved four techniques: document analysis of school projects, observation of 24 game sessions involving 45 students (ages 11–12), a focus group with five form tutors, and semi-structured interviews with two students, one teacher, and one family volunteer. The sample included students with special educational needs (16% in both observed grades). Data were analyzed using constant comparison and thematic coding via ATLAS.ti software until category saturation was reached, with high inter-rater reliability (Cohen’s Kappa = 0.92).
+This qualitative case study, conducted by Pinedo et al. (2022), explores what Game-Based Learning (GBL) with board games means for the educational community of a public school in Spain and its perceived impact on the teaching-learning process. The research aims to understand how teachers, students, and families interpret GBL. The school's GBL project began in 2016–17 with teacher training and was progressively introduced over two academic years (2017–18 and 2018–19).
 
-The findings are organized into three primary themes: GBL characteristics, participation and inclusion, and quality learning and reasoning. First, regarding characteristics, participants identified motivation, positive emotions, and flexibility as key attributes of GBL. Teachers and students reported that games foster both intrinsic and extrinsic motivation, creating a "flow state" where failure is perceived as part of play rather than academic incompetence. This environment reduces anxiety and encourages engagement, particularly among shy or struggling students.
+The methodology employed an exploratory, holistic, and intrinsic case study design. Data collection involved four techniques: document analysis of school projects, 24 observation sessions involving 45 fifth- and sixth-grade students (ages 11–12), a focus group with five form tutors, and semi-structured interviews with students, one teacher, and one family volunteer. The sample included students with special educational needs (16% in both observed grades). Data were analyzed using constant comparison and thematic coding via ATLAS.ti software until category saturation was reached, with inter-rater reliability reported as Cohen's Kappa = 0.92.
 
-Second, the study highlights GBL’s role in promoting participation and educational inclusion. The flexible nature of board games allows for adaptation to diverse learning levels, enabling students with special needs to remain in mainstream classrooms rather than being segregated. Furthermore, GBL facilitates family involvement; volunteers assist in game sessions, which strengthens the home-school connection and provides parents with strategies to support learning at home. Teachers noted that family presence allowed them to observe student interactions more closely and provide individualized attention.
+The results are organized into three themes: educational characteristics of GBL, quality learning, and participation and inclusion. First, participants identified motivation, positive emotions, and flexibility as key attributes of GBL. Teachers, students, and the parent reported that games motivate students; teachers stated that students feel good, calm, and safe because they feel no one is assessing them, and that shy students participate during games.
 
-Third, the research addresses quality learning and reasoning. Participants associated GBL with the acquisition of curricular content (e.g., mathematics, language) and the development of executive functions (EFs), such as working memory, inhibition, cognitive flexibility, and planning. Teachers observed that games require strategic thinking and problem-solving, thereby enhancing high-level cognitive abilities. However, a significant challenge identified was the difficulty in assessing specific curricular competencies gained through GBL, as traditional evaluation methods do not easily capture improvements in strategy or executive functions.
+Second, participants and school documents associated GBL with student and family participation. The flexibility of board games was described as allowing adaptation to different paces and learning styles. Family volunteers assist in game sessions; teachers and the authors describe this as connected to a closer family-school relationship and to families learning strategies used in the school.
 
-The authors conclude that GBL is a valuable active methodology for fostering inclusive education and developing essential cognitive and social skills. They recommend further research to generalize these findings and emphasize the need for teacher training to effectively integrate GBL into the curriculum. The study acknowledges limitations related to the single-case design, which restricts generalizability, but suggests the derived category map can serve as a foundation for future longitudinal or quantitative studies.
+Third, participants associated GBL with curricular content learning (e.g., arithmetic, oral and written expression) and with executive functions (EFs) such as working memory, inhibition, cognitive flexibility, and planning. Teachers and a parent stated that games exercise perception, memory, attention, and strategy. Teachers also raised the difficulty of assessing learning gained through GBL within the existing evaluation system.
+
+The authors suggest that GBL is a favorable active methodology for the twenty-first-century school, encouraging participation, motivation, and inclusion, and favoring quality learning and the development of executive functions.
 
 # Subjective Metadata
 
@@ -144,13 +145,13 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study provides evidence that Game-Based Learning (GBL) using board games can enhance learning outcomes, particularly in areas such as reasoning, problem-solving, and executive functions. The findings suggest that GBL can be an effective methodology for promoting twenty-first-century skills and supporting inclusive education.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The study highlights the role of GBL in promoting participation and inclusion among students, including those with special educational needs. It shows that GBL can create an inclusive environment where all students can participate and benefit from the learning process.
 
-## Service_Ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The study emphasizes the importance of the educational context in implementing GBL, including the role of trained staff, family involvement, and the flexibility of games to adapt to different learning needs. This contributes to the understanding of the ecological factors that support effective GBL implementation.
 
 ## Productive Incongruences
@@ -158,8 +159,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 8
+Audit_Note: The final paragraph fabricates limitations, recommendations for teacher training and future longitudinal/quantitative research that appear nowhere in the source, and a specific teacher observation about family presence is invented.
+

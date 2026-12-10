@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article presents a field study examining the Seattle Public Library (SPL) Central Library through the theoretical lenses of Ray Oldenburg’s "third place" concept and Tim Cresswell’s five facets of place. The primary objective was to understand how library users and passers-by perceive the library as a physical, social, and informational space, and to evaluate whether existing frameworks adequately capture the role of information within these perceptions.
 
-The methodology involved semi-structured interviews with 226 participants over a three-week period in late 2004. The sample included 151 library users and 75 passers-by. Participants were predominantly White, English-speaking, and highly educated, with income levels skewed toward lower brackets. Data collection utilized both open-ended questions and a free association exercise involving eight stimulus terms. Qualitative content analysis was performed using NUD*IST 5 software to identify emergent themes.
+This article presents a field study examining the Seattle Public Library (SPL) Central Library through the theoretical lenses of Oldenburg's "third place" concept and Cresswell's five facets of place. The primary objective was to understand how library users and passers-by perceive the library as a physical, social, and informational space, and to evaluate whether existing frameworks adequately capture the role of information within these perceptions.
 
-The findings reveal that participants viewed the SPL as a significant physical landmark symbolizing modernity and civic pride. While many appreciated the building’s spaciousness and light, others described it as cold or intimidating. Socially, the library functioned as a connector, facilitating interactions across generations and socioeconomic groups, thereby fostering both bonding and bridging social capital. However, the study found that the SPL did not fully meet Oldenburg’s criteria for a "third place." Specifically, conversation was not the central activity, the building’s prominent architecture contradicted the requirement for a low profile, and visitors could not reliably expect to find acquaintances due to the facility's size.
+The methodology involved interviews with 226 participants over a three-week period in late 2004. The sample included 151 library users and 75 passers-by. Participants were predominantly White and English-speaking, with educational attainment consistent with Seattle census data and income levels skewed toward lower brackets. Data collection utilized open and closed questions and a free association exercise involving eight stimulus terms. Content analysis was performed using NUD*IST 5 software to identify themes reflecting the theoretical frameworks as well as emergent themes.
 
-Crucially, the authors argue that both Oldenburg’s and Cresswell’s frameworks fail to explicitly incorporate information seeking and consumption as core aspects of place. While users highly valued free access to resources for lifelong learning and equity, this informational dimension was not adequately addressed by the existing theories. Consequently, the study proposes expanding the concept of "place" in library science to include an "informational place" component, defined by themes of information finding, learning resources, and learning environments. The authors suggest that while central libraries may not fit the "third place" model, smaller branch libraries might align more closely with Oldenburg’s criteria, warranting further investigation.
+The authors report that participants viewed the SPL as a significant physical landmark symbolizing modernity and civic pride. While many appreciated the building's spaciousness and light, a minority described it as cold or intimidating. Socially, the library functioned as a connector, providing opportunities for people to interact across generations.
+
+The authors argue that both Oldenburg's and Cresswell's frameworks fail to explicitly incorporate information seeking and consumption as core aspects of place. Consequently, the study proposes adding "information" to the repertoire of place, comprising themes of information finding and seeking, life-long learning, learning resources, and learning environment.
 
 # Subjective Metadata
 
@@ -157,8 +158,14 @@ This article is about the Seattle Public Library and its role as a place, focusi
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary fabricates a concluding evaluation of SPL against Oldenburg's eight criteria and a recommendation about branch libraries, none of which appear in the source text, which is truncated before the informational-place findings and conclusion.
+

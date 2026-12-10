@@ -158,15 +158,14 @@ The article fits the schema and manuscript structure well overall, with two docu
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Notes: Re-decided the three medium-confidence fields against the source. Audience: `adults` + `general_public` -> single value `general_public` (recruitment was open to "teen or adult"; adult-only composition was an artifact), confidence medium -> high. Service_Conditions_Addressed: removed `skilled_facilitation_required` (source addresses cataloger expertise/workload, not play facilitation) and added `inclusive_design_or_accessibility` (Accessibility Options element, Content Advisory category, accessible interface argument) and `sustainable_operations` (template maintenance, link rot, release-table workload); retained `access_infrastructure_required` and `evaluation_or_reflection`; confidence medium -> high; `community_assessment_needed` considered and documented as the weaker inference. Conceptual_Theme: confirmed both values with stronger evidence, left at medium given the article's implicit, instrumental theorizing. Downgraded Primary_Methodology confidence high -> medium (mixed_methods confirmed, but case_or_design_study and participatory_design are live alternatives) and Intended_Outcome high -> medium (institutional_capacity is a defensible alternative). Confirmed Source_Type, Evidence_Type, Library_Context, Game_Format, Service_Area, Evidence_Confidence unchanged. Expanded Structured Extraction evidence (Phase One corpus, IRB number, qualitative/quantitative analysis, declining to mark fields required/optional, acknowledged librarian sample limitation). Summary revised to correct a potential misreading — the schema supplements rather than replaces MARC — and to add the physical-media-only scope decision and its licensing/preservation rationale, the Bonus Question thresholds, metadata-retrieval difficulties, the ALA Library Bill of Rights framing, and the BID Number's basis in disk/cartridge serial codes. Contribution blocks expanded with source-verified detail; all four Target_Sections verified as exact manuscript headings. Productive Incongruences rewritten to record the two schema tensions.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the implications passage, which inflated the author's tentative claim of 'proficiency in advancing' cataloging practices into a 'significantly enhance' conclusion and attributed librarian benefits the source does not report (librarians instead flagged data overload a
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the abstract, introduction, methods, Phase Three data analysis, or stated areas of further research; the 'findings indicate' framing mirrors the author's own 'This indicates' in the abstract.
+

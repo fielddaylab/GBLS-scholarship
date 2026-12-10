@@ -37,15 +37,18 @@ Confidence: high
 
 # Summary
 
-This 2012 study by Chow et al. investigates the viability and usability of library services within Second Life, a prominent social virtual world. The research addresses the proliferation of virtual libraries and the uncertainty surrounding their utility for both traditional patrons and native virtual users. Utilizing a mixed-method design, the authors examined the Olathe Public Library in Kansas and its corresponding virtual branch, alongside a broader sample of Second Life librarians and users. The study collected data from 366 participants through interviews, focus groups, and surveys administered via online platforms and in-world kiosks.
 
-The primary objective was to determine if information needs differ between traditional and virtual users, how virtual libraries are managed, the usability of these services, and their future trajectory. The findings reveal a stark divergence in user profiles and expectations. Traditional patrons surveyed (n=59) were predominantly interested in borrowing physical materials like books and videos. They demonstrated low technological engagement with gaming or chat interfaces and were largely unaware (84.7%) that their library maintained a Second Life presence. Interest in virtual services among this group was minimal, though a focus group indicated that exposure to the technology could increase appreciation for its potential in education and remote access.
+This 2012 study by Chow et al. investigates the usability of library services within Second Life, a social virtual world. Utilizing a mixed-method design of interviews, focus groups, and surveys, the authors examined the Olathe Public Library in Kansas and its virtual branch, alongside other Second Life librarians, library patrons, and general users. A total of 366 participants took part, with data collected remotely via video conferencing, telephone, online surveys, and in-world kiosks.
 
-In contrast, virtual users (n=285 general library patrons; n=15 Olathe specific) were characterized as "digital neophytes" or explorers. The majority were first-time visitors to the virtual libraries they surveyed, with 73% of Olathe virtual patrons stating they were simply exploring rather than seeking specific information. These users rarely engaged with librarians (79% never spoke to one) and did not utilize library resources during their visits. Instead, their primary goals were social interaction and entertainment. The study found that virtual libraries often fail because they attempt to replicate traditional, object-oriented information services in an environment where users seek experience-oriented interactions.
+The four research questions ask whether the information needs of traditional and virtual users differ, how virtual libraries are managed and implemented, how usable virtual libraries are in terms of the match between information needs and services provided, and what the future of virtual libraries is. Findings suggest that the information needs of traditional and virtual users differ significantly and that the overall match between information provided and the needs of virtual branch users is typically low.
 
-Regarding management, the study highlights significant organizational challenges. Virtual library initiatives are largely driven by individual librarians acting as volunteers, performing work during personal time due to lack of institutional support or recognition of Second Life as a professional duty. This reliance on unpaid labor creates sustainability issues and low efficiency. The authors note that "born virtual" libraries (those not tied to a physical branch) often see higher engagement than branches of traditional libraries, likely because they are more adept at fostering community rather than replicating physical services.
+Traditional Olathe patrons surveyed (n=59) overwhelmingly used the library to borrow books (98.3%), with more than half borrowing videos or obtaining general information. All used e-mail and 63.2% used social networking sites, but instant messaging, chat rooms, and online games were not popular. Most (84.7%) did not know the library was involved in Second Life, and only a small number indicated interest in virtual library services. A five-person focus group initially viewed a 3-D library extension as more suitable for children, but after a demonstration all five said they were interested and would continue to use Second Life.
 
-The implications for library science are clear: to succeed in virtual worlds, libraries must abandon the model of mirroring physical services. Instead, they should leverage the 3D environment for social programming, collaborative projects, and unique experiential learning opportunities that cannot be replicated in two-dimensional digital spaces or physical buildings. Furthermore, libraries must address internal cultural barriers by formally supporting staff involvement in virtual worlds to ensure long-term viability. The study concludes that without a shift toward community-centric services and adequate organizational backing, virtual library branches will remain underutilized and unsustainable.
+The Olathe Second Life Library survey drew only fifteen respondents; most were referred from the physical library (40%) or in Second Life (20%), while a third found it through exploration. The abstract characterizes virtual library users as a disparate group of first-time visitors whose primary information goals are exploratory.
+
+Regarding management, interviews indicated the Olathe project was experimental and exploratory, begun by one librarian as a volunteer effort with no formal research or planning. Most Second Life library work is done on librarians' own personal time, unsupported by library administration; the authors rated the usability of supporting and maintaining the Olathe branch as extremely low on effectiveness, efficiency, and satisfaction. The seven responding committee members found Second Life's overall usability low (M=5.2 of 10), and more than one felt resources would be better applied to technologies like Facebook, Twitter, or Flickr.
+
+The authors state that successful virtual libraries provide nontraditional information services that use the virtual reality context to emphasize and support social engagement and communication, and suggest that libraries may want to consider supporting librarians who wish to become involved with and knowledgeable about this technology.
 
 # Subjective Metadata
 
@@ -168,8 +171,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary fabricates several specific statistics for virtual users (n=285, 73% exploring, 79% never spoke to a librarian), invents a 'born virtual vs. traditional branch' engagement comparison, and presents literature-review assertions and a non-existent conclusion as study findings.
+

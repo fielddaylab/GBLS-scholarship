@@ -40,17 +40,18 @@ Confidence: high
 
 # Summary
 
-This article investigates the integration of gamification into youth literacy programming within U.S. public libraries. Recognizing that traditional reading engagement is declining among elementary students, the authors explore whether modern library initiatives leverage game-based design principles to foster intrinsic motivation, as defined by Self-Determination Theory (SDT). SDT posits that intrinsic motivation arises when individuals feel autonomy, competence, and social relatedness. The study aims to provide librarians and educators with a framework for understanding how gamification can support these psychological needs in educational contexts.
 
-The methodology involves a qualitative content analysis of public-facing digital materials from 16 highly ranked U.S. public libraries. The sample was selected based on Library Journal star ratings (4–5 stars) and features in popular parenting and travel blogs, ensuring the inclusion of institutions recognized for innovative children's services. Due to the timing of the research during the COVID-19 pandemic, the analysis relied exclusively on websites, social media posts, and online promotional content rather than direct observation or participant surveys. The authors categorized library offerings into three primary domains: summer reading clubs, storytimes, and physical space design.
+This article investigates the role of gamification in youth literacy programming within U.S. public libraries. Noting that the time elementary students spend reading for pleasure is reportedly declining, the authors explore whether modern library initiatives incorporate game-based design principles that could foster intrinsic motivation, as defined by Self-Determination Theory (SDT). SDT posits that intrinsic motivation arises when individuals feel autonomy, competence, and social relatedness. The authors aim to help librarians and educators build foundational knowledge of what gamification is, what it looks like in practice, and what benefits it may provide in a learning environment.
 
-The findings indicate that gamification elements are implicitly present across these domains, even if not explicitly labeled as such by the libraries. In summer reading programs, 100% of surveyed libraries offered incentives or competitions. Half utilized the Beanstack app, a platform that employs badges, points, and interactive checklists. The authors note that these features support competence by providing clear goals and immediate feedback, and autonomy by allowing users to track their own progress. However, the analysis identified a lack of social relatedness features in these digital tools, such as leaderboards or peer interaction spaces, which are critical for fostering community belonging.
+The authors surveyed public-facing online materials from 16 U.S. public libraries. Libraries were selected using Library Journal star ratings (4–5 stars) and appearances in popular blogs and online articles about children's libraries, with some additions (e.g., the Library of Congress and Carnegie Library) for their unique history. Because the survey took place during the COVID-19 pandemic when physical locations were closed, and because the authors wished to analyze public messaging, the analysis relied on websites, social media posts, and other online materials rather than in-person observation. From these, the authors compiled a list of common literacy strategies (websites, physical spaces, storytimes, summer reading clubs, book kits, workshops, community outreach, and recommended digital resources); summer reading clubs, storytimes, and physical space design stood out as the main areas being revamped and were analyzed for elements of gamification.
 
-Regarding storytimes, the study found a shift from passive listening to active, dialogic engagement. Modern sessions incorporate movement, music, and tactile play, allowing children to interpret narratives through physical expression. This approach supports autonomy by giving children agency in how they engage with the story and competence by scaffolding their participation. The authors argue that these interactive elements mirror game dynamics where players experiment and receive feedback, thereby enhancing learning outcomes.
+The authors observe that components of gamification can be seen across these areas, even though no library explicitly named gamification as a guiding force. All 16 libraries offered some competition, incentive, or tracking program for summer reading, and half used the Beanstack app, which employs badges, points, and interactive checklists. Drawing on gamification literature, the authors suggest these features set clear goals and provide immediate feedback, and that rewards tied to educational and community activities may be more intrinsically meaningful. However, none of the Beanstack portals analyzed included social relatedness features such as leaderboards, progress sharing, or chatrooms, which the gamification literature often considers vital.
 
-Physical library spaces were also analyzed for gamification traits. The majority of libraries featured customized children's areas designed to encourage exploration and play. These spaces often include themed zones, interactive installations, and flexible seating, which support "affinity-based" learning—where interest drives engagement. By removing rigid structures and allowing for self-directed exploration, these environments foster autonomy. However, the authors caution that such freedom must be balanced with clear goals or guidance to maintain a sense of competence and prevent aimlessness.
+Regarding storytimes, the authors describe, based on libraries' public-facing descriptions, a shift from quiet passive listening to active, dialogic engagement. Sessions were often described as incorporating movement, music, rhymes, and dancing, allowing children to interpret stories in their own way within a librarian-scaffolded structure. Citing prior research, the authors connect this to support for children's sense of competence and autonomy, and note that the group-based setting engages the social relatedness component of SDT.
 
-The implications of this study suggest that gamification is a viable strategy for enhancing youth literacy motivation in libraries. By aligning program design with SDT principles, librarians can create experiences that are not only educational but also intrinsically rewarding. The authors recommend further research into how libraries can address the social relatedness gap in digital platforms and how professionals internally conceptualize gamification. Ultimately, the article serves as a foundational resource for integrating game-based learning strategies into library services to better support early literacy development.
+Physical spaces were also examined for gamification traits. Ten of 16 libraries offered larger, customized children's spaces beyond a 'basic' section, and two were entire buildings dedicated to youth services. Using Nolan and McBride's dimensions of autonomy, play, affinity, and space, the authors describe examples (e.g., Laramie County's 'learning spots', the Cerritos Library) where children can explore and repurpose the environment in self-directed ways. They note, citing gamification best practices, that such exploration should be coupled with guiding goals, such as Laramie's explanatory plaques, to support competence and avoid a scattering of aims.
+
+The authors conclude that by integrating these approaches, library summer reading clubs, storytimes, and physical spaces have the potential to support young patrons' intrinsic desire to feel in control, able, and socially connected. They suggest further research into whether summer book clubs can fill the peer-to-peer social gap in digital platforms, and offer the analysis as an up-to-date snapshot that educators and librarians can use to inform their own strategies.
 
 # Subjective Metadata
 
@@ -173,8 +174,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary largely tracks the source but adds an unsupported research recommendation about professionals' internal conceptualization of gamification and overstates several interpretive points (learning outcomes, autonomy via progress tracking) as findings.
+

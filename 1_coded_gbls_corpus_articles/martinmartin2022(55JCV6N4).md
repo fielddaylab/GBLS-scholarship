@@ -139,7 +139,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study demonstrates that serious video games can effectively enhance information literacy among university students, with statistically significant improvements in their ability to locate, evaluate, and use information effectively. The findings support the use of game-based learning as a complementary tool in library training programs.
 
 ## Service_Purposes_and_Library_Functions
@@ -159,8 +159,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary is closely faithful to this empirical pilot study (sample, 1,639 queries, 53.75%→85.71%, p<.001, 92.85% satisfaction, 89.86%→64.28% confidence drop, limitations all trace to the source); the only issues are a slight unsupported gloss ('without institutional support') and somewhat strong 
+

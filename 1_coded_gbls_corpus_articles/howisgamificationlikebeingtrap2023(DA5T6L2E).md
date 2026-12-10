@@ -140,15 +140,14 @@ A second incongruence concerns Conceptual_Theme: the paper's most distinctive gr
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited because several fields were medium confidence. Read source text first. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Evidence_Confidence, and Audience (Audience Reason_Against revised from "none" to note that no service audience is described). Library_Context confirmed as non_library_context and raised medium -> high; libraries appear exactly once, in a list of gamifiable educational contexts. Game_Format revised: removed tabletop_game and game_creation (each rested on a single passing example or one row of a cited taxonomy) leaving gamification and digital_game, medium -> high. Service_Area confirmed, medium -> high, with the educational-to-library transposition documented. Intended_Outcome retained as learning_and_literacy at medium confidence, with not_applicable recorded as a defensible alternative. Service_Conditions_Addressed revised: added access_infrastructure_required (explicit discussion of device purchase/upkeep and development cost), retained skilled_facilitation_required and community_assessment_needed, medium -> high. Conceptual_Theme revised: removed game_literacy as peripheral, leaving educational_psychology and conditional_benefits, medium -> high; noted that the paper's critical-pedagogy/neoliberalism grounding has no schema value. Both contribution targets verified as exact manuscript headings and their texts expanded for accuracy. Summary revised for factual accuracy (BLAP corrected to include Leaderboards) and coverage (podcast origin and lack of empirical data, consent/surveillance point, gameful-design critique, the Pesce/contraludics close, and explicit GBLS relevance). Overall Coding_Confidence left at medium because the article is outside library settings and several service fields remain inferential. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the summary's claim that GBL is a 'more effective approach,' which contradicts the source's own section 'GBL is no better than gamification' and its argument that GBL is a blank canvas rather than a cure.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim traces to the source's abstract, argument sections, or conclusion, and attributions (argue, suggest, propose, discuss) match the conceptual genre.
+

@@ -146,15 +146,14 @@ The article has no direct connection to games-based library services; its contri
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications
-Audit_Notes: Re-decided the four medium/low-confidence fields and the overall confidence against the source. Corrected Audience from educators to not_applicable (the prior coding conflated the article's scholarly readership with a service audience; no program is described). Confirmed Library_Context as multiple_library_types at medium confidence, substituting the explicit comparative passage ("a museum, an archive, library of printed books, an online bibliographic database... can all validly be regarded as species of information retrieval system") as evidence and noting unspecified_library_context as the live alternative. Confirmed Game_Format as unspecified_game_format but raised Confidence to medium and documented the schema's missing not_applicable option. Confirmed Service_Area (collections_and_access, cultural_heritage_and_research) at medium with stronger quoted evidence. Raised Conceptual_Theme to high on the strength of Buckland's definition of information as the potential for the process of informing. Normalized Coding_Confidence to a single schema-style value (low -> medium), since the source-describing and not_applicable fields are high confidence and only the games-oriented fields are forced. Trimmed an irrelevant Fulbright acknowledgment from the Method evidence line and substituted direct quotations for the paraphrased pragmatic/reverse-approach evidence. Summary revised for completeness and accuracy: added Fairthorne's objection, Otlet and Briet on documents, the "natural sign" term, the "being information is nothing special" conclusion, the witch-trial consensus example, the archival type/token qualification, and the closing taxonomy of information retrieval systems; removed the inferred first name for Machlup; added an explicit note that the article does not discuss games and that its GBLS relevance is indirect. Added a third contribution block under the exact heading "## Existing Library Information Systems," verified all three Target_Sections against the manuscript headings, and expanded Productive Incongruences to record both schema limitations.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the only issue was that the closing sentence presented the author's explicitly speculative proposal about bringing theoretical order to information science as a firm conclusion, which has been tempered to match the source's tentative framing.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim traces to the source and attributions use conceptual verbs (argues, suggests, notes, speculates) appropriate to a theoretical paper; the summary omits later sections (evidence, consensus, copies, representations) but introduces nothing unsupported.
+

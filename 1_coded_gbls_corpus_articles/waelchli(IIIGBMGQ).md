@@ -167,15 +167,14 @@ No substantial incongruence identified, though one boundary case is worth record
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain classification (Service_Conditions_Addressed marked medium) and an internal conflict between the Game_Format value and the Productive Incongruences note. (1) Service_Conditions_Addressed confirmed as skilled_facilitation_required + evaluation_or_reflection and raised from medium to high confidence; the source supplies direct evidence (the same lesson failing and then succeeding on the basis of added librarian framing; rubric, search log, worksheet, and one-week follow-up evaluation). Evidence and Reason_Against lines rewritten with verbatim quotations. (2) Game_Format revised from digital_game to digital_game + gamification to resolve the conflict with the Productive Incongruences note, which had already asserted a gamification code that was not present in the value list; Reason_For/Reason_Against rewritten. (3) Productive Incongruences rewritten to document the dual Game_Format coding and the satisfaction-versus-learning gap in the evidence base instead of claiming no issue while referencing an absent code. (4) Confirmed without change: Source_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Intended_Outcome, Evidence_Type, Evidence_Confidence, Conceptual_Theme; strengthened Evidence/Reason lines for several of these with verbatim source quotations. (5) Summary revised for coverage: added Waelchli's concrete game examples (Call of Duty 4, Phantom Hourglass), Gee's psychosocial moratorium and agency discussion, the FAS eleven-strategy table, the resource-review lesson and the Library Dusk branching activity in fuller detail, and an explicit statement of the evidentiary basis and its limits; previously the summary omitted the agency/failure argument and overstated nothing but under-described the assessment. (6) Contribution blocks verified against manuscript headings — "Instruction, Orientation, and Information Literacy," "Games, Gamification, and Play," and "Cross-Cutting Conditions for Effective Games-Based Library Services" are all exact matches; contribution text expanded and a grammatical error ("skilled facilitation who understand both domains") corrected. (7) Unresolved factual note for human attention: Year is recorded as 2010, but the source's citations are accessed December 2007 / April 2007 and the program described ends spring 2007, which suggests the host volume may be the 2008 ACRL edition of *Gaming in Academic Libraries*. The source text contains no publication date, so Year was left as supplied rather than changed on inference; a cataloger should verify.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary is an almost verbatim restatement of the source's background and theory sections (Gee, Vygotsky, procedural literacy, the franchise table), with no invented claims and neutral attribution verbs ('highlights', 'emphasizes', 'discusses', 'mentions'); it omits the University of Dubuque appl
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary closely paraphrases or reproduces the source's own language and attributes its claims as assertions ('highlights', 'emphasizes', 'discusses', 'mentions') rather than as empirical findings; it omits the University of Dubuque application section but introduces nothing unsupported.
+

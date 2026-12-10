@@ -172,15 +172,14 @@ The Audience field is also a loose fit: the abstract describes no program, and i
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type (conference_paper — extended abstract published in Proceedings of DiGRA 2025, so conference_presentation is excluded by schema definition), Evidence_Type, Primary_Methodology, Game_Format, Evidence_Confidence, and Conceptual_Theme. Revisions: Library_Context confidence medium -> high (schema's cultural_heritage_institution definition matches directly; libraries are invoked in their preservation capacity, not as a distinct compared library type); Service_Area added collections_and_access to cultural_heritage_and_research (licensing-versus-ownership and loss of long-term rights to licensed material is a central claim); Intended_Outcome reduced from two values to the single template-permitted value cultural_stewardship_and_preservation, with equitable_access documented under Productive Incongruences; Audience held at general_public/medium with not_applicable recorded as the alternative; Service_Conditions_Addressed values confirmed at medium with reasons tightened (inclusive_design_or_accessibility flagged as weakest). Overall Coding_Confidence raised medium -> high. Extraction edited for accuracy: Method now notes the "EXTENDED ABSTRACT" label; Population and Data and Findings expanded with specific instruments and citations. Summary revised for factual accuracy (described as an extended abstract for a presentation rather than a full conference paper; added the 37 CFR §201.409(b)(19) preservation exception the authors cite; attributed the Global North concentration of game-history resources to Pepe 2025 as the authors do) and for clearer separation of the authors' argument from borrowed empirical claims. Contributions: all four existing Target_Sections verified as exact manuscript headings; added "Collections, Circulation, and Equitable Access" and tightened the thin "Challenges to Cataloging Games" block to state its indirectness. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary is largely faithful to this early-stage extended abstract; the only issues were minor precision drifts (hardening 'approximately 85' to 'only 85' and adding 'commercially' to the regional availability question), with no over-strong attribution verbs and no forbidden sections.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the extended abstract; the summary slightly reframes 'copyright law has struggled to adapt' as 'frameworks such as the US DMCA have not fully adapted' but this remains within what the source asserts about the DMCA triennial rulemaking.
+

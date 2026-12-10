@@ -41,15 +41,16 @@ Confidence: medium
 
 # Summary
 
-The provided text is a program guide and resource document for the "2022 Spooky Spectacular Showcase," a virtual event series organized by three American Library Association (ALA) Round Tables: Films & Media (FMRT), Games & Gaming (GameRT), and Graphic Novels & Comics (GNCRT). The document serves as a crowd-sourced compilation of media recommendations and logistical information for an event held on October 21, 2022. It does not present empirical research or data analysis; rather, it functions as an informational bulletin for library professionals and enthusiasts interested in horror-themed programming.
 
-The primary objective of the document is to outline the schedule of events, which were broadcast via Twitch. The day began with a Round Table Discussion featuring recommendations from members of each group, covering films, comics, games, and apps. This was followed by a dramatic reading of the comic series *Hollow*, live play sessions of the video game *Don’t Starve* and the card game *Monsdrawsity*, and a screening of the 1922 film *Nosferatu*. The document also includes a "GameRT Twitch Policy" emphasizing respect and safety in online interactions.
+The provided text is a program guide and resource document for the "2022 Spooky Spectacular Showcase," a virtual event organized by three American Library Association (ALA) Round Tables: Films & Media (FMRT), Games & Gaming (GameRT), and Graphic Novels & Comics (GNCRT). The document describes itself as a crowd-sourced compilation of favorite media recommended by round table members, alongside logistical information for an event held on October 21, 2022. It does not present empirical research or data analysis; it functions as an informational bulletin.
 
-A significant portion of the text is dedicated to extensive lists of recommended media, categorized by format. These recommendations include books (e.g., *The Haunting of Hill House*), comics (e.g., works by Junji Ito), films available on Kanopy, board games (e.g., *Arkham Horror*, *Dead of Winter*), TTRPGs (e.g., *Blades in the Dark*, *Thousand Year Old Vampire*), and podcasts. Notably, the document includes a section on "TTRPG Safety Tools," listing resources such as "Script Change" and "The Door is Open," which highlights a focus on inclusive and safe gaming environments within library contexts.
+The document outlines the schedule of events, which were broadcast via Twitch. The day began with a Round Table Discussion featuring recommendations from members of each group, covering films, comics, games, and apps. This was followed by a dramatic reading of the comic series *Hollow*, live play sessions of the video game *Don’t Starve* and the card game *Monsdrawsity*, and a stream of the 1922 film *Nosferatu*. The document also includes a "GameRT Twitch Policy" stating rules on respect, hate speech, and harassment in the chat.
 
-Beyond the immediate event, the document outlines future programming for November 2022. Key events include "International Games Month" on November 1, described as an initiative to reconnect communities through the educational and social value of games; a live play session of the TTRPG *Halo ‘n’ Horns* on November 11; and a discussion on utilizing grants for library gaming on November 16. The GNCRT also announced upcoming sessions focused on family reading of visual narratives and support for comics librarian scholarship.
+A significant portion of the text is dedicated to lists of recommended media, categorized by format. These include books (e.g., *The Haunting of Hill House*), comics (e.g., works by Junji Ito), films available on Kanopy, board games (e.g., *Arkham Horror*, *Dead of Winter*), TTRPGs (e.g., *Blades in the Dark*, *Thousand Year Old Vampire*), and podcasts. The document also includes a section on "TTRPG Safety Tools," listing resources such as "Script Change" and "The Door is Open."
 
-Finally, the document serves as a call to action for organizational governance, announcing open nominations for board positions across all three Round Tables. It details specific roles, such as President-Elect and Treasurer, along with their respective term lengths and responsibilities. This section underscores the volunteer-driven nature of these ALA groups and the importance of leadership in sustaining specialized library services related to games, media, and comics. Overall, the text provides a comprehensive snapshot of how library professionals are leveraging horror-themed media and gaming to engage communities, while also facilitating professional development and organizational continuity within the ALA structure.
+Beyond the immediate event, the document lists future programming for November 2022. These include "International Games Month" on November 1, described as an initiative to reconnect communities through their libraries around the educational, recreational, and social value of games; a live play session of the TTRPG *Halo ‘n’ Horns* on November 11; and a discussion on how grants can be used to bring games into the library on November 16. The GNCRT also announced a writers' support group brainstorming session on November 4 covering publishing venues for comics librarian scholarship, and a session on family reading of visual narratives with date to be announced.
+
+Finally, the document announces open nominations for Round Table Board positions across all three Round Tables, through December 15, 2022. It lists the roles being recruited, such as President-Elect and Treasurer, and provides term lengths and role descriptions for the GNCRT positions.
 
 # Subjective Metadata
 
@@ -176,8 +177,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary's factual content tracks the source closely, but it appends interpretive claims about inclusivity, volunteerism, and community engagement that the source never states.
+

@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This document outlines the development, implementation, and outcomes of a six-module Virtual Reality (VR) Art & Design Curriculum designed for incarcerated youth in Washington State. Authored by a team from the University of Washington Information School Digital Youth Lab, the report details an educational intervention delivered in May and June 2019 at Echo Glen, a juvenile rehabilitation center. The primary objective was to introduce VR technology and digital art making to marginalized youth through an anti-oppressive framework, culminating in a co-curated public library exhibit.
 
-The methodology centered on a participatory design approach, prioritizing safety, trauma-informed practices, and inclusivity. The curriculum avoided personal storytelling to prevent triggering past trauma, focusing instead on abstract world-building and art creation. The program involved two cohorts of 12 participants each, aged 13–21. Despite active recruitment efforts for female participants, the demographic was predominantly male, with only one regular female attendee. The setting presented unique challenges, including strict security protocols, limited access to students prior to the program, and difficulties in obtaining parental consent for research components due to family separation. Consequently, empirical data collection was limited; while 13 educators and librarians were interviewed, only three youth participated in a focus group due to consent barriers.
+This document presents a six-module Virtual Reality (VR) Art & Design Curriculum designed for incarcerated youth in Washington State. Published by the University of Washington Information School Digital Youth Lab, the report describes an educational program delivered in May and June 2019 at Echo Glen, a juvenile rehabilitation center. The goal was to teach young people about VR technology and digital art making through an anti-oppressive framework, culminating in a co-curated public library exhibit.
 
-The curriculum consisted of six two-hour sessions covering VR introduction, world-making (using *Tiny Town VR*), future building (*Fantastic Contraption*), music visualization (*Fantasynth*, *Beat Saber*), art creation (*Tilt Brush*, *SculptVR*), and exploration. Each session combined VR experiences with non-VR activities such as drawing, block building, and discussion to ensure all participants remained engaged. The physical setup was carefully designed to mitigate vulnerability; VR users faced the room with their backs to bookshelves rather than other students, and small groups spectated via computer screens.
+The program design attended to the restrictions of the setting. The curriculum avoided personal storytelling to prevent triggering past trauma, focusing instead on creative world-making and art design. The program involved two cohorts of 12 participants each, aged 13–21. Despite active efforts to recruit girls, the vast majority of participants were boys, with only one young woman regularly attending. The setting presented challenges, including a highly restrictive environment, limited access to students prior to the program, and difficulties in obtaining parental consent for research components because incarcerated youth are removed from their families. Consequently, research data collection was limited; 13 educators and librarians were interviewed, and three youth participated in a focus group. The report states that research findings will be published separately.
 
-Findings were primarily qualitative and anecdotal. The school principal reported notable increases in student engagement and positive social behavior. Youth feedback highlighted VR’s ability to lower artistic barriers; one participant noted that individuals who could not draw traditionally produced "reasonably good" work in VR. The program concluded with the development of "Here But Not Here," an exhibit installed at Snoqualmie Library for four weeks. This exhibit utilized a co-curation model, sharing curatorial authority with the youth participants. Themes derived from student feedback, such as VR being "realistic" and "trippy," guided the exhibit’s narrative.
+The curriculum consists of six two-hour sessions covering VR introduction, world-making (using Tiny Town VR), future building (Fantastic Contraption), VR and music (Fantasynth, Beat Saber), art (Tilt Brush, SculptVR), and exploration. Each session combines VR experiences with non-VR activities such as drawing, block building, and discussion. The physical setup was designed so that VR users faced the room with their backs to bookshelves rather than other students, and small groups spectated via computer screens.
 
-The authors conclude that this curriculum offers a replicable model for library services in restrictive or marginalized settings. They emphasize the importance of anti-oppressive principles, including acknowledging power dynamics and centering community voices. While the research component faced significant limitations, the educational program succeeded in fostering creativity and engagement. The report suggests that VR can serve as a valuable tool for social-emotional learning and inclusive programming in libraries, provided that safety, accessibility, and ethical considerations are rigorously addressed.
+The report includes anecdotal observations. The school principal indicated that student engagement and positive social behavior were high and notable, and the team similarly felt the positive energy of students in the room. One youth participant commented that people who could not draw made something that looked "reasonably good" in Tilt Brush. The program concluded with the exhibit "Here But Not Here," installed at Snoqualmie Library for four weeks. The exhibit followed a co-curation model, though the authors note that the restrictions of juvenile rehabilitation hindered fully collaborative creation and curation. Two of the most common words students used to describe VR, "realistic" and "trippy," led to the theme "VR is Real."
+
+The authors propose that, while designed for incarcerated young people, the anti-oppressive principles on which the curriculum was built make it of value to many other communities. They summarize these principles, including acknowledging power structures and seeking community feedback, and note that an anti-oppressive framework demands commitment to community be upheld even when research faces barriers.
 
 # Subjective Metadata
 
@@ -148,7 +149,7 @@ Value: medium
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the review by demonstrating how games-based library services can support learning, creativity, and social-emotional development among marginalized populations, such as incarcerated youth. The curriculum described in the article provides a model for inclusive, anti-oppressive library services in restrictive environments.
 
-## Cultural Stewardship and Preservation
+## Games as Cultural Media and Heritage
 Contribution_Text: The article contributes to the review by highlighting the role of games-based library services in cultural stewardship and preservation, particularly through the co-curation of a public library exhibit featuring student work. The exhibit reflects a commitment to engaging underrepresented community members and providing a platform for their voices and perspectives.
 
 ## Outreach, Participation, and New Audiences
@@ -165,8 +166,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 10
+Audit_Note: The summary presents a curriculum document as if it reported research findings and outcomes, and its closing paragraph attributes conclusions about library services and social-emotional learning that the source does not make.
+

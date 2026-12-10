@@ -183,15 +183,14 @@ The column emphasizes a service condition the Service_Conditions_Addressed lexic
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text because five fields carried medium confidence. Confirmed Source_Type, Library_Context, Audience, Evidence_Type, Evidence_Confidence, and Game_Format. Revisions: (1) Intended_Outcome reduced from three values to the single schema value required by the template, equitable_access, with learning_and_literacy and institutional_capacity documented as the competing alternatives; (2) Service_Conditions_Addressed — removed skilled_facilitation_required (the cited evidence was cataloger expertise, not facilitation of play) and added `other`, documented in Productive Incongruences; confidence raised to high; (3) Conceptual_Theme — removed conditional_benefits (unsupported: the column discusses implementation obstacles, not context-dependent participation effects) and added games_as_cultural_media (games as primary sources, cultural/historical value criterion, expansion to "independent, serious, and artistic games"); (4) Service_Area — added discovery_and_advisory (DeGroat collocation/search material) and cultural_heritage_and_research (UIUC gaming archive and preservation of playable context); (5) Primary_Methodology confirmed as evidence_synthesis at medium confidence with the "none" alternative recorded; (6) Method extraction reworded to drop the misleading phrase "descriptive survey," since no survey was administered. Added one contribution block, "Infrastructure, Metadata, Licensing, and Preservation Gaps," which the source supports strongly via PC/MMO licensing, mobile distribution, and preservation material; verified all Target_Sections are exact manuscript headings. Summary revised for coverage and accuracy: added the Emmens (1982) detail, UNT board games and The Factory maker space, the UMN student-driven service principle, Tappeiner and Lyons's and Nicholson's selection arguments, the Carleton *Rage* challenge, Steam's 3,500-title scale, the 400+ game-degree institutions, and Miller's 11-participant SCAD study; corrected an OCR artifact ("complex medialike games" to "complex media like games"). Overall Coding_Confidence raised from medium to high. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary closely tracks the source's own wording for the examples section; every institution, date, figure, and attribution is traceable to the source and no over-strong verbs or forbidden sections were present (only a stray article in 'a video game programming' was corrected).
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary is a close paraphrase of the column's abstract, introduction, and 'Video game collections and services' section; every institutional example, number, date, and quotation traces directly to the source, and no findings or methods are asserted beyond what the column itself states.
+

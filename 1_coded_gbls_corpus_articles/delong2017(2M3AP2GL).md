@@ -44,13 +44,14 @@ Confidence: high
 
 # Summary
 
-This editorial by De Long, Garrison, and Ryan introduces a special issue of *portal: Libraries and the Academy* dedicated to redefining public services in academic libraries for the twenty-first century. The authors argue that while the term "public services" may be evolving or becoming obsolete due to new organizational structures like Digital Initiatives or Scholarly Communication, the underlying philosophy must remain unified. The core argument is that it is less important which department reports to whom than it is for the entire library organization—including catalogers, facilities managers, and IT staff—to embrace a common user-centric vision. The editors emphasize the shift from "the user in the life of the library" to "the library in the life of the user," asserting that this organizational understanding is critical for success in a competitive information market.
 
-The editorial summarizes fifteen articles that collectively serve as a "playbook" for implementing this philosophy. Key themes include the importance of language and marketing, with Allison Benedetti’s work highlighting the need to drop outdated terminology like "reference desk" to better resonate with faculty and students. In instruction, Lorelei Rutledge and Sarah LeMire discuss broadening information literacy through micro-teaching and participatory learning. The role of liaison librarians is examined by Jennifer Church-Duran and others, who stress that engaged librarianship must be connected to organizational strategy and that successful faculty-librarian relationships depend on personal connections and shared responsibility.
+This editorial by De Long, Garrison, and Ryan introduces a special issue of *portal: Libraries and the Academy* on public services in the twenty-first century academic library. The authors argue that while the term "public services" may have become obsolete as the function is absorbed into organizational structures like Digital Initiatives, Liaison Support, or Scholarly Communication, the organization as a whole must embrace a unified public service philosophy. The core argument is that it is less important which department reports to whom than it is for the entire library organization—including catalogers, facilities managers, and IT staff—to share the same priorities and user-centric vision. The editors invoke the phrase "the library in the life of the user—not the user in the life of the library," asserting that cultivating this organizational understanding is critical at a time when libraries face fierce competition for information consumers.
 
-Significantly for games-based library services, the editorial highlights "collections as service" and "space as service." Ryan Buller’s contribution is noted for challenging traditional collection boundaries by describing a project to lend video game consoles to support a game-design curriculum. This example illustrates the shift toward user-centric models where libraries provide access to tools and technologies directly relevant to academic programs, rather than merely holding static collections. Additionally, the editorial mentions the creation of makerspaces (iSpaces) designed to support digital humanities, innovation, and entrepreneurship, further expanding the library’s role in hands-on, creative learning environments.
+The editorial summarizes fifteen articles that it describes as "something of a playbook" for developing an all-encompassing public services agenda. Diane Dallis interviews a small group of library leaders; Keith, Smith, and Taylor explain the ARL Position Description Bank. On the vocabulary of public services, Allison Benedetti, drawing on focus groups with faculty and students at UCLA, learned that different terminology resonates with different audiences and recommends dropping outdated terms such as "reference desk." In instruction, Lorelei Rutledge and Sarah LeMire examine broadening information literacy through curricular integration, micro-teaching, and social and participatory learning. Rodriguez, Meyer, and Merry describe an Access Services shift from library-centric to user-centric. Jennifer Church-Duran concludes that engaged librarianship needs to be connected to organizational strategy, structure, and culture; Díaz and Mandernach report from liaison and faculty focus groups that personal relationships, mutual benefit, and shared responsibility are key to faculty-librarian success.
 
-Other contributions address the transition of monographic collections to user-centric models, the management of data collections, and the development of faculty profile systems. Space is redefined not just as square footage but as a service tool for student retention and learning, with examples including family areas and collaborative spaces. Finally, the editorial notes the importance of assessment in defining success, acknowledging that evaluation occurs at multiple levels. The authors conclude that embracing this holistic philosophy allows libraries to influence institutional strategic directions and demonstrate that user engagement is their primary priority. The text serves as a conceptual framework for understanding how modern academic libraries can integrate diverse services under a unified commitment to user needs.
+Under "collections as service," Doug Way outlines a framework for transitioning monographic collections to a user-centric model; Ryan Buller, challenging the boundaries of what libraries should collect and lend, describes a project to lend video game consoles to support a game-design curriculum; Givens, Macklin, and Mangiafico review three case studies of libraries developing faculty profile systems; and Hogenboom and Hayslett make the case for libraries as a central location for assembling data. Under "space as service," Spencer and Watstein discuss attributes of student learning spaces; Godfrey and colleagues detail adding a family area to support retention of students with children; and Nichols, Melo, and Dewland chronicle their iSpace, a makerspace supporting digital humanities, innovation, and entrepreneurship. Finally, Savage, Piotrowski, and Massengale examine assessment tools and determine that assessment happens at multiple levels.
+
+The authors conclude that embracing a holistic public services philosophy will allow libraries to have broader institutional impact, influence strategic directions, contribute to student achievement and faculty success, and demonstrate that engaging the user is the library's top priority.
 
 # Subjective Metadata
 
@@ -180,8 +181,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary injects a 'games-based library services' relevance framing and an interpretive generalization about tools-over-static-collections that the editorial never makes; the remainder traces accurately to the source.
+

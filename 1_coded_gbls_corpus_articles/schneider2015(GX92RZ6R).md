@@ -170,15 +170,14 @@ The schema's Service_Conditions_Addressed list has no category for bibliographic
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Revised: Audience (educators -> not_applicable; prior code conflated the article's readership with a service audience); Service_Conditions_Addressed (community_assessment_needed -> other, with the uncovered condition — bibliographic/metadata infrastructure — documented in Productive Incongruences; the regional findings do not argue for local community assessment); Conceptual_Theme (games_as_cultural_media + multiple_themes -> games_as_cultural_media + information_behavior_and_practice, since pairing a specific theme with the standalone multiple_themes value is inconsistent, and the Rugh reference-theory framing is about information use). Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, Intended_Outcome (equitable_access retained, medium), and Evidence_Confidence, with strengthened evidence and reasoning. Verified all reported figures against the source (71/80/64 title counts, 30.9%, 1.96, r = .667, 82.07%, 953 participants, 3.67/2/1, 327 copies, 87.04%, 192.2 vs 18.5, 17/20/32/21/18 title counts); all check out. Noted two internal inconsistencies in the source itself (174 vs 147 ISBNs in the catchall record; 192.2 vs 192.3) in Productive Incongruences. Extraction sections were expanded with method detail (seven titles with ISBNs but no copies; phone verification; ~0.52 titles per branch) and population detail (Murray Collection excluded as noncirculating). Summary revised for coverage: added the five research questions' framing, the no-ISBN titles' historical significance, the TSR vs. Wizards theft comparison figures, Oberlin College as largest academic collection, Library of Scotland and National Library of Denmark, Library of Congress collecting level, and the exclusion of Duke's Murray Collection. Added one contribution target, "Infrastructure, Metadata, Licensing, and Preservation Gaps"; all five Target_Sections verified as exact manuscript headings. Overall Coding_Confidence held at medium because Intended_Outcome and Conceptual_Theme remain judgment calls on a study whose frame is diagnostic rather than service-based. No human review flag needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were turning the source's hedged discussion ("it may be time to reconsider", unverified theft anecdotes) into firmer implications and an invented recommendation for better cataloging practices.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims, figures, named institutions, and attributions trace to the source article; the 147-ISBN figure matches the source's Research Question Answers section (the Results section gives 174, an internal inconsistency in the source itself).
+

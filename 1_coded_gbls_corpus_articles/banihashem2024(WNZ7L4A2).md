@@ -41,15 +41,14 @@ Confidence: high
 
 # Summary
 
-This systematic literature review, authored by Banihashem et al. (2024), investigates the role of learning analytics (LA) in online game-based learning (GBL) within higher education contexts. The authors identify a gap in existing literature, noting that prior reviews often focused on serious games broadly or lacked a comprehensive framework detailing how specific LA elements interact to support educational outcomes. Consequently, the study aims to synthesize empirical evidence regarding four core components of LA: data types (what), analytical methods (how), objectives (why), and stakeholders (who).
 
-The methodology adhered to PRISMA guidelines, searching five major databases for peer-reviewed empirical studies published between 2011 and 2021. From an initial pool of 484 records, the authors applied strict inclusion criteria—focusing exclusively on online GBL in higher education—to select 20 final publications. These studies were analyzed using a coding scheme derived from Chatti et al.’s LA Reference Model, with inter-rater reliability confirmed at a high level (κ = .83).
+This systematic literature review, authored by Banihashem et al. (2024), investigates the role of learning analytics (LA) in online game-based learning (GBL) within higher education contexts. The authors identify a gap in existing literature, noting that prior reviews focused on serious games rather than GBL and did not provide a framework detailing how the elements of LA interact with each other. Consequently, the study aims to examine four core components of LA: data types (what), analytical methods (how), objectives (why), and stakeholders (who).
 
-The findings reveal that gameplay data is the predominant data source, present in all included studies, encompassing both internal metrics (e.g., time spent, badges earned) and external metrics (e.g., eye-tracking, emotional reactions). Assessment data was also widely used, appearing in 80% of the studies. Regarding analytical methods, data mining techniques such as classification, clustering, and predictive modeling were the most frequently coded, indicating a strong reliance on algorithmic analysis to uncover patterns in learner behavior. Visualization methods were prevalent across 85% of the studies, primarily serving to present descriptive analytics through dashboards and charts. Text mining and social network analysis were less common but utilized for analyzing interactions and semantic content.
+The methodology adhered to PRISMA guidelines, searching five major databases (Web of Science, Scopus, ERIC, IEEE, and LAK proceedings) for peer-reviewed empirical studies published between 2011 and 2021. From an initial pool of 484 records, the authors applied inclusion criteria—focusing exclusively on online GBL in higher education—to select 20 final publications. These studies were analyzed using a coding scheme derived from Chatti et al.'s LA Reference Model, with inter-rater reliability reported at 95.2% agreement (κ = .83).
 
-In terms of objectives, the review categorized purposes into anticipated and additional goals. Assessment emerged as a primary objective, with LA used extensively for formative and summative evaluation. Monitoring and reflection were also significant, supporting educators in tracking progress and fostering learner self-regulation. Additional objectives included enhancing engagement, motivation, and problem-solving skills. The study highlights that while LA is frequently used for assessment and monitoring, its potential for adaptive personalization and predictive intervention remains underexplored in the current literature.
+For the first research question, the review classified data types into gameplay data (internal and external), assessment data, player data, and game metadata. Gameplay data was the dominant data type, identified in all 20 included studies, encompassing both internal data (e.g., time of play, number of badges taken) and external data (e.g., eye-tracking, emotional and cognitive reactions). Assessment data was used in 80% of the studies, player data in 30%, and game metadata in 20%.
 
-The authors conclude by proposing a conceptual framework to guide the integration of LA in online GBL. They emphasize that understanding the interplay between data types, methods, and objectives is crucial for optimizing learning environments. The review suggests that future research should focus on expanding the use of predictive and prescriptive analytics, exploring diverse stakeholder benefits beyond educators and learners, and addressing the specific cognitive demands of higher education GBL contexts. This work provides a structured foundation for researchers and practitioners seeking to leverage data-driven insights to enhance game-based educational practices.
+The abstract states that the study synthesises the existing literature, provides a conceptual framework as to how LA can enhance online GBL practices in higher education, and sets the agenda for future research.
 
 # Subjective Metadata
 
@@ -149,7 +148,7 @@ Value: high
 ## Game Modalities in Library Contexts
 Contribution_Text: This article contributes to the understanding of game modalities in library contexts by discussing the use of learning analytics in online game-based learning environments. The study provides insights into how learning analytics can be used to enhance game-based learning practices in higher education, which can be relevant to library contexts that incorporate digital games for learning purposes.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article contributes to the section on learning and literacy by discussing the use of learning analytics to enhance learning outcomes in game-based learning environments. The study provides a conceptual framework for using learning analytics to support learning and literacy in higher education contexts.
 
 ## Service Purposes and Library Functions
@@ -163,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 11
+Audit_Note: The source text ends within the RQ1 results (data types), yet the summary reports detailed results for analytical methods (including an invented 85% visualization figure), objectives, stakeholder gaps, and specific future-research recommendations that appear nowhere in the source.
+

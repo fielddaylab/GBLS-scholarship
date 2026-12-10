@@ -171,15 +171,14 @@ The chapter's explicit conceptual grounding is marketing and customer service th
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Revised: Game_Format dropped "gamification" (the coder's own Reason_Against conceded it was a stretch; the chapter applies marketing principles to a games program, not game elements to a non-game activity) leaving tabletop_game and digital_game; Evidence_Confidence changed promising_evidence -> practitioner_knowledge (twelve partially completed, self-described "tongue in cheek" surveys plus anecdote, with the author explicitly disclaiming scientific intent and calling the analysis "informal... preliminary"); Conceptual_Theme dropped "conditional_benefits" as unsupported, retaining service_ecology at medium confidence; Intended_Outcome reduced from two values to one (belonging_and_community) per the template's single-value contract, with engagement_and_participation documented in Reason_Against and in Productive Incongruences; Service_Area added space_and_infrastructure (explicit venue-selection criteria) and Service_Conditions_Addressed added evaluation_or_reflection (surveys, attendance statistics, annual report, two lessons-learned sections). Confirmed: Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience. Strengthened Method, Population and Data, Findings, and Implications evidence lines with verbatim quotes. Summary expanded and corrected: removed the unsupported claim that Fu personally attended Internet Librarian 2006, added the consortial-equity framing, the explicit decision not to instrumentalize games, the space-selection criteria, the administrative objection to off-site events, the mission-mapping exercise, and the author's own disclaimer about evidence quality. Added two exact-heading contribution blocks ("Outreach, Participation, and New Audiences"; "Evaluate, Adapt, and Decide What to Sustain") and documented the marketing/customer-service grounding as a lexicon gap. Overall Coding_Confidence remains high; no human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 9
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The most significant problems were presenting the games group's own advocacy statement about creating social networks and an invented 'expanded beyond traditional academic services' claim as observed outcomes; the rest were mild over-framing of a self-described informal, anecdotal case study.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim in the summary traces to the source chapter, and attributions are appropriately hedged ('the author reports', 'asserted', 'suggested') for a descriptive case study with anecdotal evidence.
+

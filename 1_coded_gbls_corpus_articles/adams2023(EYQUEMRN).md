@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article presents a reflective case study on the application of scenario planning within the Reading Public Library (RPL) in Pennsylvania, aiming to navigate strategic uncertainty during the early 2020s. The authors, including RPL’s outgoing and incoming Executive Directors and a scenario planning consultant, argue that traditional strategic planning methods are often insufficient for addressing "TUNA" conditions—Turbulence, Uncertainty, Novelty, and Ambiguity. Instead, they advocate for the Oxford Scenario Planning Approach, which uses storytelling and systems mapping to create plausible alternative futures, thereby enhancing organizational flexibility and adaptability.
 
-The methodology involved a collaborative process with RPL’s strategic planning committee, comprising key staff and board members. Participants engaged in virtual workshops and created an online mural map of the library’s transactional environment, identifying flows of value and external uncertainties. Through iterative discussions, the committee identified two critical axes of uncertainty: the degree of social cooperation versus fragmentation, and the extent to which civic life would be conducted in digital spaces versus physical presence. Using these axes, they developed three scenarios for the year 2040: "Life in the Clouds," depicting a highly digital, cooperative society; "The Wild Frontier," characterized by social fragmentation and retreat into isolated groups; and "Paris on the Schuylkill," envisioning a culturally rich, cooperative community with strong physical civic engagement.
+This article presents a reflective case study on the application of scenario planning within the Reading Public Library (RPL) in Pennsylvania, aiming to navigate strategic uncertainty during the early 2020s. The authors, including RPL's outgoing and incoming Executive Directors and a scenario planning consultant, argue that traditional strategic planning methods are often insufficient for addressing "TUNA" conditions—Turbulence, Uncertainty, Novelty, and Ambiguity. Instead, they advocate for the Oxford Scenario Planning Approach, which uses storytelling and systems mapping to create plausible alternative futures, thereby enhancing organizational flexibility and adaptability.
+
+The process involved RPL's strategic planning committee, comprising key library staff and the chair of the board's Strategic Planning Committee. Working with the consultant via a shared online whiteboard, participants created an online mural map of the library's business environment, identifying flows of value and external uncertainties. Through iterative discussions, the committee identified two critical axes of uncertainty: the degree of social cooperation versus fragmentation, and the extent to which civic life would be conducted in digital spaces versus physical presence. Using these axes, they developed three scenarios for the year 2040: "Life in the Clouds," depicting a highly digital, cooperative society; "The Wild Frontier," characterized by social fragmentation and retreat into isolated groups; and "Paris on the Schuylkill," envisioning a culturally rich, cooperative community with strong physical civic engagement.
 
 From these scenarios, the library derived four strategic "tracks" designed to remain relevant regardless of which future materializes: Co-designed Programs, Intentional Partnerships, Staff Reflects the Community, and Create Digital Opportunities. The article details how these tracks informed specific operational decisions. For instance, the decision to convert an empty workspace into a Maker Space was justified by its alignment with multiple scenarios: it fostered community co-design (addressing fragmentation risks), provided digital access tools (supporting the digital future), and served as an innovation hub (aligning with the cultural flourishing scenario). Similarly, the development of an Art Display Policy was driven by the need to anticipate potential challenges arising from social polarization, as depicted in "The Wild Frontier" scenario.
 
-The authors emphasize that this process facilitated a seamless leadership transition, as the scenarios provided a shared strategic language and framework that persisted beyond individual tenures. The article concludes by framing scenario planning as a form of "serious play," allowing library professionals to experiment with new identities and strategies in a low-risk environment. This approach not only aids in internal strategic resilience but also positions libraries as proactive partners in community future-making, capable of adapting to unpredictable shifts in the social and technological landscape. The study underscores the value of imagination and narrative in strategic planning, suggesting that libraries can leverage these tools to maintain relevance and agility in an increasingly complex world.
+The authors emphasize that this process facilitated a seamless leadership transition, as the scenarios provided an ongoing space of strategic conversation that bridged the period of succession. The article's discussion frames scenario planning as a form of "serious play," allowing library professionals to experiment with new identities and strategies in a low-risk environment. The authors suggest this approach aids internal strategic resilience and raise the question of whether public libraries could devise open, public scenarios to support their communities with major decisions. The article emphasizes the value of imagination and narrative in strategic planning, suggesting that libraries can leverage these tools to maintain relevance and agility in an uncertain world.
 
 # Subjective Metadata
 
@@ -152,7 +153,7 @@ Contribution_Text: The article contributes to the review by discussing the impor
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: This article contributes to the review by discussing the library's relationship with the community and its role in serving the general public. It highlights the importance of institutional context and audience considerations in strategic planning.
 
-## Institutional Capacity and Sustainable Service Models
+## Build Institutional Capacity and Sustainable Service Models
 Contribution_Text: The article contributes to the review by discussing the library's efforts to build institutional capacity through staff development and community engagement. It highlights the importance of sustainable service models in the library's strategic planning process.
 
 ## Productive Incongruences
@@ -160,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful but conflates a prior training series with the RPL process and converts a speculative closing question about libraries as community scenario-builders into a stated conclusion.
+

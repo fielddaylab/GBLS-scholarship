@@ -149,15 +149,14 @@ The article operates entirely outside a library context: it is an educational te
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Primary_Methodology revised mixed_methods -> experimental_study (all data were quantitative — test scores, behavior frequencies, lag sequential transitions — so mixed_methods was unsupported; the authors explicitly state a quasi-experimental design) and reformatted to a single value per template; confidence set to medium because no condition was manipulated and no control group existed. Service_Area confirmed (learning_and_literacy) and raised medium -> high since the field has no not_applicable value and the article's focus is unambiguously learning. Service_Conditions_Addressed confirmed (community_assessment_needed) and raised medium -> high on the schema's "participant characteristics" clause. Source_Type, Evidence_Type, Library_Context, Game_Format, Audience, Intended_Outcome, Evidence_Confidence, and Conceptual_Theme confirmed, with sharper Reason_Against statements. Coding_Confidence medium -> high. Method, Population and Data, Findings, and Implications extraction blocks expanded with source-anchored detail (test reliabilities, paired t-test asymmetry, correlational results). Summary revised to correct two factual errors: the claim that similar gaining scores meant the DEEL "could benefit both levels equally" (the source infers the DEEL "could be advantageous to HPK but not all of LPK could benefit") and the statement that tasks took "100 minutes each" (the source specifies four tasks within 100 minutes per week); also corrected the truncated quotation "northern Taiwa" to "northern Taiwan" and added the LSA confidence-loss sequence and a short GBLS relevance note. Article confirmed in scope as analogical, non-library evidence; both contribution targets verified as exact manuscript headings. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary was factually well grounded; the main issue was presenting the authors' inferences and recommendations in the implications paragraph as if they were findings, plus omission of the similar gaining scores that qualifies the HPK-outperformed-LPK claim.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to the source's abstract, methodology, results, discussion and conclusion sections; attributions are appropriate for an empirical research study.
+

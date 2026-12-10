@@ -41,19 +41,20 @@ Confidence: high
 
 # Summary
 
-This conceptual article by Deterding et al. (2011) addresses the lack of a clear academic definition for "gamification," a term that gained rapid traction in industry following the success of services like Foursquare. The authors aim to situate gamification within existing fields of human-computer interaction (HCI) and game studies, determining whether it represents a distinct phenomenon or merely a rebranding of prior concepts such as serious games, pervasive games, or playful design.
 
-The methodology consists of a literature review and conceptual analysis rather than empirical study. The authors trace the term's origins to the digital media industry around 2008–2010 and analyze its usage against historical precursors in HCI, including Malone’s heuristics for enjoyable interfaces and research on playfulness. They identify that while "playfulness" has been studied extensively, it often conflates free-form exploration (*paidia*) with rule-bound competition (*ludus*).
+This conceptual article by Deterding et al. (2011) addresses the lack of a clear academic definition for "gamification," a term that gained rapid traction in industry following the success of services like Foursquare. The authors aim to situate gamification within existing fields of human-computer interaction (HCI) and game studies, asking whether it denotes a sufficiently new and distinct phenomenon relative to prior concepts such as serious games, pervasive games, or playful design.
 
-The core finding is a proposed definition: **"Gamification" is the use of game design elements in non-game contexts.** The authors unpack this definition through four dimensions:
-1.  **Game vs. Play:** Gamification is linked to "gamefulness" (structured, rule-based, goal-oriented interaction) rather than general "playfulness." This distinction allows for a more precise analysis of user experiences that are driven by mechanics like points and levels, which align with *ludus* rather than the open-ended exploration of *paidia*.
-2.  **Elements vs. Whole:** Unlike serious games, which are complete interactive systems designed for non-entertainment purposes, gamified applications incorporate only specific design elements (e.g., badges, leaderboards, time constraints) into existing non-game services. The authors note that the boundary between a "game" and a "gamified application" is often blurry and socially constructed, depending on user interpretation and enactment.
-3.  **Design vs. Technology:** The term should refer specifically to the use of game *design* elements (mechanics, patterns, principles) rather than game technologies (e.g., graphics engines) or broader game practices.
-4.  **Non-Game Contexts:** Gamification applies to contexts where entertainment is not the primary purpose, such as productivity, health, or education. However, the authors advise against limiting the definition to specific domains, noting that gamification can occur across various sectors.
+The paper surveys current uses of the term and compares them with historical precursors and parallels in HCI and game studies. The authors trace the term's origins to the digital media industry (first documented use 2008, widespread adoption in the second half of 2010) and review precursors in HCI, including Malone's heuristics for enjoyable interfaces and research on playfulness. They note that despite a considerable body of research, no consensual theory of playfulness has emerged, and that frameworks such as PLEX include both free-form play (*paidia*) and rule-bound play (*ludus*) under "playfulness."
 
-The authors critique alternative definitions, such as Huotari and Hamari’s service-marketing perspective, arguing that focusing on "rules-based systems" is too broad and fails to capture the experiential dimensions of games. They also address the complexity of meta-games (e.g., achievement systems added to existing games), suggesting these are difficult to classify as gamification because they occur within a gaming context, though they acknowledge this requires further empirical research.
+The core proposal is a definition: **"Gamification" is the use of game design elements in non-game contexts.** The authors unpack this definition through four components:
+1.  **Game vs. Play:** Gamification is linked to "gamefulness" (the qualities of rule-bound, goal-oriented gaming, or *ludus*) rather than general "playfulness" (*paidia*). The authors adopt McGonigal's term "gamefulness" as a systematic complement to "playfulness" and note critiques that gamified applications focus almost exclusively on design elements for rule-bound, goal-oriented play.
+2.  **Elements vs. Whole:** Unlike serious games, which are full-fledged games designed for non-entertainment purposes, gamified applications merely incorporate elements of games (e.g., badges, leaderboards, time constraints). The authors note that the boundary between a "game" and a "gamified application" is often blurry and socially constructed, depending on user perceptions and enactments. They suggest restricting game elements to those "characteristic" of games, acknowledging this is a heuristic definition.
+3.  **Design vs. Technology:** The term should be reserved for the use of game *design* elements (identified at five levels from interface design patterns to design methods) rather than game-based technologies (e.g., graphics engines) or broader game practices.
+4.  **Non-Game Contexts:** Gamification uses game elements for purposes other than their normal expected use as part of an entertainment game. The authors explicitly suggest not delimiting the term to specific usage contexts or purposes, treating areas such as training, health, or news as potential subcategories.
 
-The implications for library services and broader HCI research are significant. The authors suggest that "gamified" applications provide a unique opportunity to study "gameful" interactions, which have been under-researched compared to playful ones. They propose the term "gameful design" as a preferable academic alternative to "gamification," aiming to reduce industry-associated baggage and clarify discourse. The paper concludes that while current definitions are heuristic, they offer a necessary framework for future empirical studies to investigate how users engage with these hybrid systems, particularly regarding the stability of engagement modes between instrumental, playful, and gameful behaviors.
+The authors critique the one alternative academic definition, Huotari and Hamari's service-marketing perspective, arguing that its focus on "rules-based systems" is applicable to almost any interactive system and underplays the social and experiential dimensions of games. They also address meta-games (e.g., achievement systems added to existing games), arguing it is hard to classify these as something other than game design, while acknowledging this is a complex case warranting further empirical research.
+
+The authors suggest that "gamified" applications provide empirical data on "gameful" interactions, which have arguably received less research attention in HCI than playful ones. They introduce "gameful design" as a term with less baggage and therefore preferable for academic discourse. The paper concludes that identifying gamification involves a high level of subjectivity and contextuality, that a distinct quality of gamified applications is their relative openness to varying modes of engagement (gameful, playful, and instrumental), and that user data from commercial deployments will ultimately determine the validity of the distinctions introduced.
 
 # Subjective Metadata
 
@@ -181,8 +182,14 @@ This article is not directly related to the GBLS review as it focuses on the con
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary invents 'implications for library services,' which appear nowhere in the source, and frames the authors' proposed definition as a 'finding.'
+

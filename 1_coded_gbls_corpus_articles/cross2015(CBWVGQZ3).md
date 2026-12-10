@@ -42,15 +42,16 @@ Confidence: high
 
 # Summary
 
-This article by Cross, Mould, and Smith (2015) addresses the evolving landscape of game collections in academic libraries, using Carleton University Library as a primary case study. The authors argue that while earlier literature focused heavily on console video games, the current gaming ecosystem is more complex, requiring libraries to consider board games, PC games, mobile games, and massively multiplayer online (MMO) games. The study aims to examine the challenges and benefits of developing such collections, providing empirical data from Carleton’s collection established in 2008.
 
-The methodology relies on a qualitative analysis of Carleton University Library’s practices, including circulation statistics, policy reviews, and staff experiences. As of late 2014, the library held 119 board games, 550 console games, and 142 PC games. Circulation data from 2013–2014 indicated significant usage, with 1,645 console game checkouts and 521 board game checkouts. The authors distinguish between the logistical challenges of each format: board games offer clear mechanical structures for study but pose shelving and piece-loss issues; console games are popular and easy to circulate but suffer from high costs, platform exclusivity, and security concerns; PC games are hindered by Digital Rights Management (DRM), which prevents traditional lending. To address this, Carleton implemented a dedicated gaming lab where patrons can play PC games on-site rather than borrowing them.
+This article by Cross, Mould, and Smith (2015) addresses current issues and challenges in game collections in academic libraries, using Carleton University Library as a primary example. The authors argue that while earlier literature focused heavily on console video games, the current gaming ecosystem is more complex, and they discuss board games, console games, and PC games, while noting barriers to collecting mobile games and massively multiplayer online (MMO) games. The article examines the challenges and benefits of developing such collections, drawing on Carleton's collection, developed since 2008.
 
-The article highlights several critical challenges. First, censorship remains a significant issue, with faculty and community members occasionally challenging titles due to content related to violence or gender representation. A specific incident involving the game *Rage* led to a review and strengthening of the library’s challenged materials policy, emphasizing academic freedom. Second, internal resistance from library staff unfamiliar with the pedagogical value of games was encountered, particularly regarding the cost and storage of gaming accessories. The authors note that education and clear collection policies helped mitigate this resistance. Third, technical issues such as DRM, downloadable content (DLC), and preservation due to hardware obsolescence require careful planning. The authors suggest that libraries may need to rely on digital distribution platforms like Steam for PC games and consider emulation or institutional repositories for preservation.
+As of late 2014, the library held 119 board games, 550 console games, and 142 PC games. Circulation data from May 2013–April 2014 showed 1,645 console game checkouts and 521 board game checkouts. The authors distinguish between the characteristics of each format: board games offer clear mechanical structures for study but pose shelving and piece-loss issues; console games are popular and easy to circulate but raise issues of cost, platform exclusivity, and security; PC games are hindered by Digital Rights Management (DRM), which prevents traditional lending. To address this, Carleton implemented a dedicated gaming lab where patrons can play PC games on-site rather than borrowing them.
 
-Despite these challenges, the authors report substantial benefits. The game collection supports not only game development and studies programs but also interdisciplinary courses in history and women’s studies, fostering innovative teaching methods. The gaming lab serves as a dynamic space for collaborative learning and experimentation. Furthermore, the initiative improved staff morale and teamwork, leading to the formation of a library games club and opportunities for professional presentation at conferences.
+The article highlights several challenges. First, censorship remains an issue; a specific incident involving faculty complaints about the game *Rage* led to a review of the library's challenged materials policy and strengthened the Library's commitment to academic freedom. Second, internal resistance from library staff was encountered, concerning the cost of games, the content of Mature-rated games, and especially the storage, shelving, circulation and hygiene of gaming accessories; the authors suggest that an updated challenged materials policy, senior-management support, and events to educate staff can help address such issues, while acknowledging that some resistance appears unavoidable. Third, technical issues such as DRM, downloadable content (DLC), and preservation due to hardware obsolescence require planning. The authors describe using the digital distribution platform Steam for PC games, warn against overreliance on it, and point to emulation and the institutional repository (for student-created games) as preservation options.
 
-The implications for academic libraries are clear: they must develop robust collection development policies that account for the diversity of game formats and the technical constraints of digital distribution. Libraries should anticipate censorship challenges and secure institutional support to uphold academic freedom. Additionally, establishing gaming labs may be necessary to provide access to PC games restricted by DRM. The authors conclude that while managing game collections involves risk and complexity, it positions libraries at the forefront of higher education trends, enhancing their profile and fostering valuable collaborations with faculty and students.
+The authors also describe benefits. The game collection supports not only game development and game studies programs but also courses in history and women's studies. The gaming lab is presented as a dynamic space for learning and experimentation and has been used for events such as GIS Day. The initiative boosted staff morale and teamwork, leading to the formation of a library games club and a conference presentation at the Ontario Library Association.
+
+The authors recommend that libraries develop collection development policies that account for the diversity of game formats and the constraints of digital distribution, anticipate censorship challenges, and secure institutional support. They suggest that offering a gaming lab may be necessary to provide access to the full range of games. The authors conclude that while developing game collections involves risk and complexity, it places the library at the leading edge of a development in higher education, elevates its profile, and provides opportunities for collaboration with faculty and students.
 
 # Subjective Metadata
 
@@ -167,7 +168,7 @@ Contribution_Text: The article highlights the role of game collections in suppor
 ## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article discusses the social and community benefits of game collections, including increased morale and teamwork among library staff and the creation of a library games club.
 
-## Cultural Stewardship and Research
+## Games as Cultural Media and Heritage
 Contribution_Text: The article addresses the importance of preserving and providing access to games as cultural objects, including the use of digital distribution platforms and institutional repositories for preservation.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -178,8 +179,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary imposes an empirical-study frame (methodology, empirical data) on what is a practitioner discussion article with a case example, and adds unsupported details such as 'community members' challenging titles and resistance being successfully mitigated.
+

@@ -162,15 +162,14 @@ No substantial incongruence identified; no "other" schema values were assigned. 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited because Conceptual_Theme was coded medium confidence. Re-decided that field against the source: replaced educational_psychology with information_behavior_and_practice (the article's explicit grounding is ACRL Framework information literacy; Mellon and Zichermann/Cunningham are cited as practical design warrants, not learning-science engagement), retained service_ecology and conditional_benefits with stronger quoted evidence, and raised the field to high confidence. Lowered Game_Format to medium confidence and re-grounded the digital_game value in the fully browser-based 2013 iteration rather than in "supplementary tools." Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Intended_Outcome, Evidence_Confidence, and Service_Conditions_Addressed; added reason_against notes where the prior coding said "none" but a defensible counter-reading exists (Audience/young_adults; Intended_Outcome/belonging not directly measured; access_infrastructure considered and declined). Corrected and expanded Structured Extraction: 2017 enjoyment item n=66 (Figure 5) versus n=64 for the learning item (Figure 4), 2013 fun ratings described as "middling," the author's self-assessment caveat, the 42% first-generation figure, and the article's stated contribution about avoiding disruption. Revised the Summary for completeness and accuracy (added the three design iterations' specific failure modes, the ACRL frames, the corrected survey n values and the two-thirds breakdowns, the self-report limitation, cost/staffing detail, and the protection of reference service). Expanded Productive Incongruences to record the marginal digital_game fit and the unnamed "do no harm to existing service" condition. All values verified verbatim against the schema and all Target_Sections verified verbatim against the manuscript headings. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The most significant problem was attributing to this case study a general finding about game-based learning and library anxiety reduction that the source only cites from prior literature and did not itself measure.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source; the only soft point is that the 88% 'fun' figure is given in the abstract without an explicit year, though the context (post-change survey) makes the 2017 attribution reasonable.
+

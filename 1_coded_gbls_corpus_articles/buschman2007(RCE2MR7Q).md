@@ -151,15 +151,14 @@ The article's subject is library as place, drawn from urban sociology and librar
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications
-Audit_Notes: Re-decided all low/medium fields against the source. Game_Format: unspecified_game_format -> tabletop_game (chess board named; medium confidence, incidental mention). Service_Area: community_and_inclusion + programming_and_facilitation -> community_and_inclusion + space_and_infrastructure (no library-run program described; article's focus is space). Audience: educators -> general_public (prior value conflated the conference listeners with the service audience). Service_Conditions_Addressed: added evaluation_or_reflection alongside community_assessment_needed (explicit call to document and measure social benefits rather than rely on circulation and turnstile counts). Conceptual_Theme: service_ecology -> social_equity_and_access + service_ecology (leveling, cross-class mixing, marginalized users are central). Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Intended_Outcome (reformatted to single value per template), and Evidence_Confidence. Summary lightly revised and expanded for Coverage: added Habermas/Schudson framing, Pfeiffer's observational method, the three historical/press strands, and an explicit note on limited GBLS relevance; all claims checked against the source. Added two contribution blocks (Historical Continuities and the Evolving Library Mission; Libraries, Public Knowledge, and the Contemporary Information Environment), both strongly supported by the text, and verified all four Target_Sections against manuscript headings. Article retained as in-scope background rather than flagged, but the file-stem/Citation_Key mismatch (buschman2007 vs. Wiegand 2005) is noted for human bibliographic verification. Overall Coding_Confidence remains medium because GBLS relevance is indirect.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were 'demonstrate' used for a historian's argument-by-example and a slight over-reach claiming the author's position leads to 'more inclusive' services, which the source does not state.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source and attributions ('argues', 'notes', 'suggests', 'calls for') are appropriate for a conference presentation; the summary omits the Hiss discussion but does not fabricate anything.
+

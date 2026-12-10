@@ -174,8 +174,14 @@ This article is out of scope for the GBLS literature review as it does not focus
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful to this opinion/commentary piece, but it labels a normative argument about assessment a 'finding', slightly overstates the author's endorsement of portfolio assessment, and presents inferred author/date and a 'becoming obsolete' implication as if stated in the source.
+

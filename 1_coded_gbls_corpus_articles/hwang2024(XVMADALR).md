@@ -141,7 +141,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study demonstrates that adaptive computer agents in digital games can enhance EFL students' learning outcomes, including higher achievement, self-efficacy, and lower anxiety. It provides empirical evidence for the effectiveness of adaptive learning strategies in game-based environments.
 
 ## Service_Conditions_Addressed
@@ -155,8 +155,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The entire limitations-and-future-research paragraph (coronavirus constraint, small-sample caveat, machine-learning contrast, one-week duration as a limitation, recommendations for future work) has no basis in the supplied source, which is truncated before any such discussion; the core method and re
+

@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Rebecca Y. Bayeck and Joseph M. Bayeck investigates the intersection of place and game design through a qualitative analysis of two classic African board games: Songo from Cameroon and Owela from Namibia. The authors aim to expand the scope of game design research, which often focuses on digital or modern commercial games, to include indigenous and historical artifacts. They argue that these games are not merely recreational tools but are cultural texts that embody the values, environments, and philosophies of their creators.
 
-The methodology involves treating the board games as texts for in-depth analysis, supplemented by semi-structured interviews with two players who provided interpretive context regarding the games' historical and cultural significance. The authors explicitly reject the generic term "Mancala" for these games, asserting that such categorization obscures the unique design complexities and specific cultural rules inherent to each community’s version.
+This article by Rebecca Y. Bayeck and Joseph M. Bayeck explores the intersection of place and game design through a textual analysis of two classic African board games: Songo from Cameroon and Owela from Namibia. The authors aim to expand game design research, which is mainly discussed in video game and modern board game studies, to indigenous or historical games. They argue that these games embody the values, environments, and philosophies of the communities that designed them.
 
-The findings highlight a strong correlation between the physical environment ("place") and the material and structural design of the games. For Songo, played by the Ekang/Fang people in Cameroon’s tropical rainforests, the board is crafted from wood and the playing pieces are seeds from the Njansang tree, a vital non-timber forest product. The game’s structure, featuring seven holes per player, is interpreted by players as symbolizing the seven days of the week, reflecting a local philosophy that links strategic gameplay to agricultural labor and time management. Similarly, Owela, played by the Aawambo people in Namibia’s semiarid plains, originally involved digging holes directly into the ground, utilizing the flat terrain. The playing pieces, marula seeds, are referred to as "cattle," mirroring the community’s pastoral lifestyle where wealth is measured by livestock. These design choices demonstrate that the games are deeply situated in their local contexts, drawing on available materials and reflecting social practices.
+The methodology treats the board games as texts for in-depth analysis, combined with semi-structured interviews with two game players, which were treated as paratext informing the analysis. The authors decline to use the generic term "Mancala" for these games, arguing that such lumping takes away the complexities of the design and peculiar rules of each game.
 
-The authors conclude that game design is never a vacuum but an interaction with local values, heritage, and environmental constraints. They emphasize that these classic games serve as artifacts of material culture that trace social practices and beliefs. The implications for library services and education are significant: the study advocates for culturally responsive approaches to game-based learning. Educators should consider the cultural origins and design contexts of games to ensure they are relevant and meaningful to diverse learners. By recognizing how place informs design, libraries and educators can better leverage indigenous games to foster connections to history, identity, and community values, moving beyond Western-centric definitions of play and learning.
+The analysis argues for a connection between the physical environment ("place") and the material and structural design of the games. For Songo, played by the Ekang/Fang people in Cameroon's tropical lowland rainforest, the board is made of wood and the playing pieces are fruits of the Njansang tree, a nontimber forest product. The game's seven holes per player are interpreted by one player as representing the seven days of the week given to every human to strategically plan and work to reap the fruits of their labors. Similarly, Owela, played by the Aawambo people in Namibia's semiarid plains, was originally played in holes dug into the ground, which the authors link to the flatness of the land. The playing pieces, marula seeds, are called Eengobe (cattle), a reference to the Aawambo's cattle herding, where wealth is measured by livestock. The authors contend that these games are embedded in the where-ness of their creation, drawing on available materials and reflecting local practices.
+
+The authors conclude that no design process is completed in a vacuum; game design involves interaction with values, cultural practices, and objects in the place where design occurs. In their discussion of implications for learning, they suggest that researchers should pay attention to the context, place, and culture where a game is designed, and that the question of culturally relevant game-based learning should be considered when using games for teaching and learning, since some games may be more relevant than others in some contexts or cultures.
 
 # Subjective Metadata
 
@@ -139,10 +140,10 @@ Value: high
 
 # Potential Contributions to Review
 
-## Games as Cultural Media
+## Games as Cultural Media and Heritage
 Contribution_Text: This article contributes to the understanding of games as cultural media by examining how classic African board games reflect the cultural practices, values, and environments of the communities that created them. It highlights the importance of recognizing and preserving the cultural significance of indigenous games.
 
-## Service Ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The article emphasizes the interaction between place and game design, contributing to the service ecology theme by showing how the design of games is influenced by and reflects the local environment, cultural practices, and material resources available in the community.
 
 ## Conceptual Terrain: Games, Play, and Library Service
@@ -151,7 +152,7 @@ Contribution_Text: The article provides insights into the conceptual terrain of 
 ## Game Modalities in Library Contexts
 Contribution_Text: The article contributes to the understanding of game modalities by discussing the design and cultural significance of classic African board games. It can inform library services on how to select and incorporate culturally relevant games into their programs and collections.
 
-## Cultural Stewardship and Preservation
+## Games as Cultural Media and Heritage
 Contribution_Text: The article highlights the importance of cultural stewardship and preservation by examining the role of classic African board games in reflecting and preserving the cultural heritage of the communities that created them. It can inform library services on the importance of preserving and promoting culturally significant games.
 
 ## Productive Incongruences
@@ -159,8 +160,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary invents library-services relevance that appears nowhere in the source and frames an interpretive textual-analysis essay as producing 'findings' and 'correlations' that 'demonstrate' conclusions.
+

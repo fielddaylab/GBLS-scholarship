@@ -145,7 +145,7 @@ Value: high
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: This article highlights the challenges in describing tabletop roleplaying games (TTRPGs) in library catalogs and argues for the need for standardized metadata to improve their discoverability. It provides a detailed analysis of existing controlled vocabularies and their shortcomings in accurately representing TTRPGs.
 
-## Discovery_and_advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The article emphasizes the importance of accurate metadata for the discovery of TTRPGs in academic libraries. It discusses the need for controlled vocabularies that can distinguish TTRPGs from other forms of roleplay and from works about TTRPGs.
 
 ## Service_Purposes_and_Library_Functions
@@ -162,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 7
+Audit_Note: The summary fabricates the article's recommendations (consistent use of LCSH form subdivisions, long-term amendments) and a ranking of GTTG as 'most accurate,' none of which appear in the source text, which is truncated before the solutions section and in fact argues the LCSH subdivisions fail.
+

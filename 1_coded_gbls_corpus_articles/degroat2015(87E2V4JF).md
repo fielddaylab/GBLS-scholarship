@@ -41,17 +41,18 @@ Confidence: high
 
 # Summary
 
-Greta de Groat’s 2015 article, "A History of Video Game Cataloging in U.S. Libraries," provides a comprehensive historical analysis of the challenges librarians have faced in cataloging video games from the late 1970s to the present. The primary objective is to trace the evolution of descriptive cataloging rules, MARC encoding practices, and subject/genre heading policies, demonstrating how these standards have consistently lagged behind technological advancements in the gaming industry. The article argues that because video games are a relatively new material type, they have never had specific, dedicated cataloging rules, resulting in an "awkward fit" within traditional library workflows and significant inconsistency in bibliographic records.
 
-The methodology is a qualitative historical review of standard-setting documents, including Anglo-American Cataloguing Rules (AACR2), Resource Description and Access (RDA), MARC 21 formats, and Library of Congress (LC) policy statements. De Groat examines how video games were initially subsumed under rules for "machine-readable data files" in the 1978 AACR2. She details the iterative changes in Chapter 9 of AACR2, which evolved from describing physical media to focusing on electronic resources. A key finding is the instability of terminology; General Material Designations (GMDs) shifted from [machine-readable data file] to [computer file], then briefly to [interactive multimedia], and finally to [electronic resource]. This constant flux created confusion for catalogers and users alike.
+Greta de Groat's 2015 article, "A History of Video Game Cataloging in U.S. Libraries," traces the challenges librarians have faced in cataloging video games from the late 1970s onward. The article describes the history of descriptive cataloging rules, MARC coding practices, and subject/genre heading policies, describing how these standards have often lagged behind technological developments. The article argues that because video games are a relatively new material type, they have never had specific, dedicated cataloging rules, resulting in an "awkward fit" within regular library cataloging workflows and confusion and inconsistency in catalog records.
 
-Regarding physical description, the article highlights the difficulty in standardizing the representation of game carriers. While early rules attempted to specify physical units like "computer chip cartridge" or "computer laser optical disk," the introduction of "conventional terminology" options in later revisions led to a wide diversity in how CD-ROMs and DVD-ROMs were described. This lack of controlled vocabulary hinders automated searching and collocation of materials. The transition to RDA introduced content, media, and carrier types, but De Groat notes that these categories still fail to adequately capture the interactivity and complex media integration inherent in video games, treating them similarly to passive moving images.
+The article reviews standard-setting documents, including Anglo-American Cataloguing Rules (AACR2), Resource Description and Access (RDA), MARC 21 formats, and Library of Congress (LC) policy statements. De Groat describes how video games were initially subsumed under rules for "machine-readable data files" in the 1978 AACR2 and details the iterative changes in Chapter 9 of AACR2, retitled "Computer files" in 1988 and "Electronic resources" in 2001. De Groat notes the instability of terminology; General Material Designations (GMDs) shifted from [machine-readable data file] to [computer file] and then to [electronic resource], with [interactive multimedia] approved separately and still occasionally encountered in records for computer games.
 
-The analysis extends to MARC 21 encoding, noting that specific fields for computer files (such as field 008/26 for type of computer file) were often underutilized or misapplied. For instance, many catalogers continued to use "interactive multimedia" codes even after "computer games" became an available option. Furthermore, technical details like system requirements were often relegated to unindexed note fields (e.g., field 538) rather than indexed fields, limiting discoverability.
+Regarding physical description, the article highlights the difficulty in standardizing the representation of game carriers. While the 1988 rules specified physical units like "computer chip cartridge" or "computer laser optical disk," the introduction of a "conventional terminology" option in 2001 led to a wide diversity in how CD-ROMs and DVD-ROMs were described, making it very difficult to consistently identify particular classes of discs in an automated manner. The transition to RDA introduced content, media, and carrier types, but De Groat notes that these terms do not indicate interactivity or relative degree of media integration, since the same terminology is used for passive and interactive resources.
 
-A significant portion of the article addresses subject and genre cataloging. De Groat identifies a critical policy gap: while LC controls subject headings, it no longer catalogs video games within its library division, leaving policies outdated and contradictory. Game genres are largely established as topical headings (for books *about* games) rather than genre/form headings for the games themselves. This forces catalogers to use workarounds, such as applying topical headings as local genre terms, which creates inconsistency across libraries. The distinction between "computer games" and "video games" in LCSH is also criticized as unclear and unhelpful, with no clear definition provided by LC.
+The discussion of MARC 21 encoding notes that fields specific to computer files were often underused or inconsistently applied; for instance, in field 008/26 some catalogers continued to use "interactive multimedia" even after "computer games" became an available value. The indexed field 753 for system details lacked input conventions and controlled vocabulary, so many catalogers did not use it, leaving platform information accessible only in the 538 note field.
 
-Finally, the article discusses uniform title practices, noting that rules for computer programs do not explicitly cover video games. This leads to ambiguity in handling title conflicts and determining appropriate qualifiers. De Groat concludes that while descriptive cataloging has seen some improvement with RDA and updated MARC fields, subject and genre policies remain "intractable." She calls for a complete overhaul of LC’s approach to game genres and subject headings to provide the consistency and logic necessary for effective access to these complex materials. The article serves as a critical resource for understanding the structural barriers in library metadata that affect the discoverability and organization of video games.
+A significant portion of the article addresses subject and genre cataloging. De Groat identifies a policy gap: while LC controls subject headings, it no longer catalogs video games within its library division, leaving policies inadequate and contradictory. Game genre headings have been established as topical headings (for books about games) rather than genre headings for the games themselves. The article describes a little-known workaround allowing certain LC subject headings without restrictive scope notes to be coded as genres. The distinction between "computer games" and "video games" in LCSH is also criticized as undefined and unclear.
+
+Finally, the article discusses uniform/preferred title practices, noting that LC rules for computer programs do not mention video games, leading to ambiguity in handling title conflicts and determining appropriate qualifiers. De Groat concludes that while descriptive cataloging rules and MARC have somewhat improved with RDA and recent MARC 21 updates, policies for subjects, genres, and uniform/preferred titles remain "intractable," and states that the entire field of game genre headings and subdivisions needs to be completely overhauled to bring consistency and logic to them.
 
 # Subjective Metadata
 
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The summary is largely faithful but imposes a research-paper frame (a stated 'methodology', 'key finding', 'demonstrating') on a descriptive historical article and misstates the direction of change in AACR2 Chapter 9's treatment of physical media.
+

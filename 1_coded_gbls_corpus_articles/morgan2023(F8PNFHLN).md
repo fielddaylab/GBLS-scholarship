@@ -155,15 +155,14 @@ This article is out of scope for the Games-Based Library Services (GBLS) literat
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the full source text. Confirmed the out-of-scope determination by full-text check: no games, play, or library content appears anywhere in the article. Confirmed Source_Type, Evidence_Type, Library_Context, Audience, Intended_Outcome, Service_Conditions_Addressed, and Conceptual_Theme unchanged. Primary_Methodology confirmed as case_or_design_study (medium confidence retained; content_analysis and unspecified are defensible alternatives, documented in Reason_Against). Evidence_Confidence confirmed as promising_evidence with confidence raised medium -> high, since the article makes specific comparative outcome claims (descriptive vs. interpretive theme recovery; 2 vs. 23 hours) on a single-analyst, two-dataset, post-hoc basis and the author explicitly calls for a stronger confirmatory design. Game_Format and Service_Area left at low confidence but their off-lexicon/forced-fit status is now documented in a new Productive Incongruences section (Service_Area lacks any not_applicable or other value; Game_Format lacks not_applicable). Coding_Confidence raised low -> medium, because the determinative codes are high confidence and the residual low-confidence entries reflect schema inapplicability rather than uncertainty about the source. Summary revised for accuracy and coverage: corrected the query count (four displayed queries per dataset, plus two further unshown queries for the second dataset, rather than "four basic queries per dataset"), added the ATLAS.ti/MAXQDA framing, the Neal & Hammer (2007) provenance of the second dataset, the accommodation/flexibility responses, the absence of comparable timing data for the second dataset, Morgan's reasoning that the discrepancies were analyst-level judgments, the Tesch (1990) dating of coding's dominance, and an explicit closing note that the article has no games or library content. Not flagged for human review; the coding is secure and the only open question is a schema-coverage issue, not an evidentiary one.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary is factually faithful to the source (participant counts, focus-group numbers, findings, and limitations all check out); the only issues were a few attribution verbs stronger than this single-analyst exploratory study supports.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source: participant counts (24 in six groups; 73 in 19 groups), the descriptive-vs-interpretive finding, ease of use, failure to reproduce overarching themes, the 'raw material' framing, and the bias/hallucination limitations are all explicitly stated by the author.
+

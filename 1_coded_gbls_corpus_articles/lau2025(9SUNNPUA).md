@@ -146,15 +146,14 @@ Finally, the paper makes no outcome claims of its own and addresses implementati
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by four medium-confidence fields. Verified all extraction sections and the four flagged codes against the source. Revisions: Library_Context `unspecified_library_context` -> `cultural_heritage_institution` (sustained archival/heritage/memory-institution framing and museum exemplars); Game_Format added `virtual_or_augmented_reality` alongside `toy_or_open_play` (the IVE medium was central to the paper but unrepresented); Audience `educators` -> `general_public` (Service_Audience describes the service's visitors, not the paper's librarian readership); Service_Conditions_Addressed added `community_assessment_needed` (casual-vs-serious visitor analysis). Confirmed without change: Source_Type, Evidence_Type, Primary_Methodology, Service_Area, Intended_Outcome, Evidence_Confidence, Conceptual_Theme. Added Reason_Against text to Source_Type (viewpoint genre) and Primary_Methodology left as "none." All three Target_Sections verified as exact manuscript headings; contribution texts lightly expanded with verbatim source support. Summary revised for coverage and to foreground that the paper is a viewpoint reporting no original results (Findings extraction amended likewise); two paragraphs gained direct quotations and the Shanghai reconstruction project and institutional-openness caveat were added. Overall Coding_Confidence left at medium because Game_Format and Audience remain genuinely underdetermined by the source. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful and used appropriately hedged verbs (argues, suggests, implies); the only issue was a minor unsupported purpose clause linking telepresence experiences to facilitating study, which was removed.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source abstract, Sections 3-5 and the Conclusion, and attributions (highlights, argues, suggests, implies, acknowledges) are appropriate for a viewpoint paper with no empirical results.
+

@@ -37,17 +37,8 @@ Confidence: medium
 
 # Summary
 
-The provided source text is a structured summary and resource compilation for a live-streamed playtest session of the micro-RPG *To the Bitter End!*, authored by Takuma Okada and published in 2024. The document functions as a retrospective overview of a GameRT (Gaming Round Table) event, detailing the procedural flow of the stream, the participants involved, and the thematic focus of the post-game discussion. It does not constitute a traditional empirical study with quantitative data but rather serves as a qualitative record of a library-related gaming initiative.
 
-The primary objective of the session, as outlined in the "Stream Summary," was to demonstrate the mechanics of *To the Bitter End!*, a game found in *The Ultimate Micro-RPG Book* edited by James D’amato. The stream was divided into three distinct parts: an introduction and rules breakdown, an actual play demonstration, and a discussion segment. The introduction covered character creation and the flow of play, setting the stage for the interactive component. The actual play featured two participants, Russell and Danielle, who assumed roles characterized as "Low Stress" and "High Mayhem," respectively. This dichotomy suggests an exploration of contrasting player archetypes or narrative tones within the game’s framework.
-
-The methodology employed was observational and participatory, typical of "Actual Play" formats used in tabletop role-playing game (TTRPG) communities. The session began with a technical check on Twitch, followed by the gameplay itself. Post-game, the discussion focused on several key areas: figuring out rules through playtesting, identifying enjoyable aspects of the game, evaluating programming potential for library settings, and considering safety tools. The text explicitly lists resources such as "Script Change" by Beau Jágr Sheldon and "The Door is Open" by Eirik Fatland, indicating a deliberate integration of community care practices into the gaming session.
-
-Regarding population and data, the participants were limited to the host and two named players, with an unspecified audience engaging via Twitch chat. The data generated was qualitative, consisting of rule interpretations, player experiences, and audience feedback. No statistical analysis or large-scale sampling is present; therefore, the findings are anecdotal and specific to this single session. The text notes that the group discussed "Parts We Really Enjoyed" and "Programing Potential," implying positive reception and feasibility for future library programming, though specific details of these discussions are not elaborated in the summary.
-
-The implications for Games-Based Library Services (GBLS) are significant. The explicit mention of "Programing Potential" suggests that micro-RPGs can be effectively utilized in library contexts due to their brevity and accessibility. Furthermore, the inclusion of safety tools and a strict Twitch policy emphasizing respect and zero tolerance for hate speech underscores the importance of creating inclusive and safe environments for gaming activities in public libraries. The document serves as a practical example of how librarians and gaming professionals can structure playtest sessions, integrate safety protocols, and engage community members through interactive storytelling.
-
-In conclusion, this text provides a faithful record of a specific GBLS-related event. It highlights the procedural aspects of hosting a TTRPG stream, the importance of participant diversity in play styles, and the necessity of safety considerations. While it lacks empirical rigor in terms of data collection, it offers valuable insights into the practical implementation of games-based services in library settings.
+The source is a handout/outline for a GameRT Twitch stream session playing the micro-RPG *To the Bitter End!* by Takuma Okada, found in *The Ultimate Micro-RPG Book* edited by James D'amato. It links to the VOD of the session and to the creators' pages, lists 'Play Alikes' under 'Versus Vibes' (Halo 'n' Horns, First Dig Two Graves, Swords as Subtext, High Noon, A Duel with Shadows, Gunslingin' In Space), and lists extra resources on safety tools: Script Change by Beau Jágr Sheldon, The Door is Open by Eirik Fatland (with blogs by Lizzie Stark and Eirik Fatland), and the TTRPG Safety Toolkit collected by Kienna Shaw and Lauren Bryant-Monk. It states a Twitch chat policy (be kind and respectful; hate speech will not be tolerated; mods may remove anyone; notify a GameRT mod if harassed; direct messages available) and gives GameRT blog, Facebook, resource, and website links plus the email gamert@ala.org. The 'Stream Summary' outlines the planned structure: a tech check; Part 1, intro and rules (who we are, breakdown of stream, breakdown of game including character creation and flow of play); Part 2, actual play; Part 3, discussion (figuring out rules and playtesting, parts we really enjoyed, programming potential, safety tools considerations, chat questions and comments); and an ending inviting viewers back, with sign-offs 'Russell: Low Stress' and 'Danielle: High Mayhem.' No date, participant count, outcomes, or conclusions are given in the source.
 
 # Subjective Metadata
 
@@ -141,7 +132,7 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This source provides a practical example of how micro-RPGs can be used in library programming, highlighting the importance of facilitation and safety tools in creating inclusive and engaging experiences.
 
 ## Service_Conditions_Addressed
@@ -161,8 +152,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 18
+Audit_Note: The summary invents a publication year, converts two sign-off taglines into named players with assigned roles, and fabricates methodology, data, findings and implications for what is only a stream agenda and resource list.
+

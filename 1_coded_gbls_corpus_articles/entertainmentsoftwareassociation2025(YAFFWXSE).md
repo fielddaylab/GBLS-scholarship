@@ -41,17 +41,18 @@ Confidence: medium
 
 # Summary
 
-The *Essential Facts About the U.S. Video Game Industry* (2025), published by the Entertainment Software Association (ESA), presents a comprehensive statistical overview of video game consumption, demographics, and economic impact in the United States. The primary objective of the report is to demonstrate the ubiquity of gaming across all demographic segments and to highlight its positive social, cognitive, and economic contributions. The data is derived from a quantitative online survey conducted by YouGov between February 11 and 25, 2025, involving 5,000 respondents (4,000 gamers and 1,000 non-gamers). The sample was weighted to reflect the broader U.S. population in terms of age, gender, ethnicity, and education.
 
-The findings indicate that video games are a dominant form of entertainment, with an estimated 205.1 million Americans (ages 5–90) playing regularly. Crucially for library services, gaming is not limited to youth; while 83% of Gen Alpha (ages 5–12) play weekly, significant portions of older generations also engage: 52% of Gen X, 49% of Boomers, and 36% of the Silent Generation. The average age of a player is 36 years old. This broad demographic reach suggests that games-based services can appeal to a wide audience, including adult patrons who may not traditionally identify as "gamers."
+The *Essential Facts About the U.S. Video Game Industry* (2025), published by the Entertainment Software Association (ESA), presents a statistical overview of video game consumption, demographics, and spending in the United States. The data is derived from a 20-minute online survey conducted by YouGov between February 11 and 25, 2025, involving 5,000 respondents (4,000 gamers and 1,000 non-gamers), weighted to reflect the U.S. population in terms of age, gender, ethnicity, education, census region, and the distribution of players vs. non-players.
 
-Regarding perceptions and attitudes, the report highlights strong positive associations with gaming. Among adults, 81% agree that video games provide mental stimulation, 79% cite stress relief, and 76% believe they help improve cognitive skills. Furthermore, 67% of parents perceive gaming as offering more potential benefits for their children than social media. This perception is supported by behavioral data showing that 82% of parents who play games do so with their children, often to socialize or spend quality time together. For library programs, this underscores the potential for intergenerational gaming events and family-oriented game nights as effective community engagement tools.
+The report states that video games are "America's favorite pastime," with an estimated 205.1 million Americans (ages 5–90) playing at least one hour per week. Gaming is not limited to youth: while 83% of Gen Alpha (ages 5–12) play weekly, 52% of Gen X, 49% of Boomers, and 36% of the Silent Generation also do. The average age of a player is 36.
 
-Social connectivity is another key finding. 72% of players have played with others, and 55% do so weekly. Younger generations, particularly Gen Z (70%) and Millennials (61%), report meeting people through video games they would not have otherwise met. This supports the use of gaming as a mechanism for building community and fostering social interaction in library settings. Additionally, 89% of players have played online, indicating a high level of digital literacy and comfort with networked environments.
+Regarding perceptions and attitudes, the report states that games "support mental, social, and emotional health," with majorities of U.S. adults agreeing that games provide mental stimulation, stress relief, and help improve cognitive skills. 67% of parents agree that playing video games offers more potential benefits for their children than social media. 82% of parents who play games play with their children, citing reasons such as fun for all, socializing with their children, and family time together.
 
-The report also addresses accessibility, noting that 21% of adult players report having a disability. While more than half of these players believe video games are very accessible, 49% rate overall accessibility as extremely or very important. Desired features include adjustable text size (50%) and difficulty levels (39%). This data implies that libraries should prioritize acquiring games with robust accessibility options to ensure inclusive service provision.
+The report also reports on social play: 72% of players have played with others, and 55% do so weekly. Gen Z (70%) and Millennials (61%) report meeting people through video games they would not have otherwise met. 89% of players have played online.
 
-Economically, the industry remains robust, with total consumer spending reaching $59.3 billion in 2024, a 32% increase since 2019. This financial scale reinforces the cultural significance of gaming and justifies institutional investment in games-based resources. The report concludes that video games are transforming beyond mere entertainment into tools for education, social connection, and innovation, providing a strong evidence base for libraries to integrate gaming into their core services.
+On accessibility, the report notes that 21% of adult players report having a disability. More than half of these players think video games are very accessible, and 49% rate overall accessibility as extremely or very important. Among the latter group, the most important accessibility types include adjustable text size (50%) and adjustable difficulty levels (39%).
+
+On spending, the report cites Circana data showing total consumer spending of $59.3 billion in 2024, and states that U.S. video game sales are up 32% since 2019. The CEO's foreword asserts that video games are now pushing beyond entertainment into areas such as movies, music, TV, sports, classrooms, and doctor's offices.
 
 # Subjective Metadata
 
@@ -179,8 +180,14 @@ This article is within the scope of the GBLS literature review as it provides re
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary repeatedly fabricates library-relevance implications absent from the source and attributes specific adult-agreement percentages (79%, 76%) to attitude statements that cannot be traced to the report's figures.
+

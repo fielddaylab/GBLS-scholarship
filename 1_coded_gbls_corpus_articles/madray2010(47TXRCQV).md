@@ -159,7 +159,7 @@ Contribution_Text: This article contributes to the understanding of how games an
 ## Libraries as Playful Spaces and Service Environments
 Contribution_Text: The article discusses how academic libraries can serve as playful spaces that support learning and development through the use of games and toys. It emphasizes the role of CMC librarians in facilitating the use of these materials in the classroom.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides a conceptual framework for understanding the role of play in cognitive, social, and emotional development. It discusses how games and toys can be used to support learning and literacy in various subject areas.
 
 ## Service Purposes and Library Functions
@@ -176,8 +176,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary is largely faithful to this professional essay but upgrades several cited assertions to 'found'/'establishes' and adds a concluding claim about 'improved student outcomes' and 'evidence-based' practice that the source does not make.
+

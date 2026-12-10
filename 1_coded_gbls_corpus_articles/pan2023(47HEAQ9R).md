@@ -139,7 +139,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study provides empirical evidence that procedural modeling supports are particularly effective for immediate math performance gains in GBL contexts and that such supports can be integrated without compromising the player's flow experience.
 
 ## Service_Conditions_Addressed
@@ -150,8 +150,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary is faithful to the experimental article in design, numbers, and findings; the only issues are a slightly over-definite causal attribution to cognitive load theory and an unmeasured 'enjoyment' outcome inserted into the game-flow finding.
+

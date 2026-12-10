@@ -146,7 +146,7 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the understanding of how games can be used to support learning and literacy in academic libraries. It demonstrates how formative assessment can be embedded in educational library games to enhance student learning and engagement.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides evidence of how games can be used to support learning and literacy in academic libraries. It identifies eight shared elements between formative assessment and game-based learning, which can inform the design of library games.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -155,7 +155,7 @@ Contribution_Text: The article highlights the importance of skilled facilitation
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article provides insights into the institutional context of games-based library services, specifically in an academic library setting. It discusses the design and implementation of games for students in a small liberal arts college.
 
-## Evaluation, Adapt, and Decide What to Sustain
+## Evaluate, Adapt, and Decide What to Sustain
 Contribution_Text: The article emphasizes the importance of evaluation and reflection in the implementation of games-based library services. It discusses the need for assessment and debriefing activities to ensure effective outcomes.
 
 ## Productive Incongruences
@@ -163,8 +163,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary imposes an empirical-study structure (methodology, population, quantitative/qualitative data, key findings) on what is an argumentative perspective piece that illustrates a literature-based argument with two locally developed games, and slightly overstates survey and usage evidence.
+

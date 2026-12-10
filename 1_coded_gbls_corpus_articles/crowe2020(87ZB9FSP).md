@@ -199,14 +199,14 @@ The schema template specifies a single `Intended_Outcome` value, which an edited
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain classification (Conceptual_Theme was medium). Re-decided Conceptual_Theme against the source: confirmed `multiple_themes` and raised Confidence medium -> high, replacing the thin evidence line with explicit conceptual passages (Brunk and Monobe's medical vs. social models of disability and endorsement of the social model; the editors' backward-design/conditional-benefit conclusion; Baron's service-ecology framing and use of twenty-first-century learning skills, threshold concepts, and formative assessment). Added two Service_Conditions_Addressed values, `evaluation_or_reflection` (UNO's post-semester participant surveys and explicit ROI/adjust cycle; Morning's playtesting and feedback solicitation) and `access_infrastructure_required` (reliance on staff/student-owned consoles, Oculus Rift and HTC Vive hardware, adaptive-technology workstations and accessible routes, staff-area game storage due to space limits), and quoted evidence for all six. Strengthened Reason_Against lines on Source_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, Audience, Intended_Outcome, and Evidence_Confidence; all other values confirmed unchanged. Revised Findings to record the volume's negative and null results (UNO discontinued monthly game nights; second console event drew one student; failed student-club partnership;
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The most significant problem was framing an edited collection of descriptive case studies as 'research' and claiming escape rooms and gamified instruction 'have been shown to be effective,' which overstates evidence the source never presents.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the introduction, table of contents, or the Oxford College Library chapter, and attributions use descriptive language (explores, states, suggests, emphasizes) appropriate to an edited collection of case studies rather than an empirical study.
+

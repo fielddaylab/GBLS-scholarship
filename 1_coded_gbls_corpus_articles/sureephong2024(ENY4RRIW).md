@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This study by Sureephong et al. (2024) evaluates the efficacy of a Gamified Metaverse platform in enhancing library services, specifically focusing on knowledge acquisition and the mitigation of library anxiety among university students. The research addresses the growing need for libraries to adapt to digital engagement strategies while addressing student apprehensions related to library use.
 
-The methodology employed an explanatory sequential mixed-methods design involving a randomized controlled trial with 80 first-year students at Chiang Mai University who had no prior library experience. Participants were randomly assigned to either a traditional library orientation group (n=40) or a Metaverse-based experimental group (n=40). The experimental group utilized Meta Quest 2 VR headsets to interact with a digital twin of the university’s humanities library, developed using Unity and photogrammetry. This virtual environment incorporated gamification elements such as points, leaderboards, levels, and badges across four service areas: orientation, research support, book borrowing, and technology services. The control group participated in a standard physical tour led by librarians. Data were collected via pre- and post-tests measuring library knowledge and anxiety (using a modified Bostick scale), followed by open-ended qualitative surveys for the Metaverse group.
+This study by Sureephong et al. (2024) evaluates the efficacy of a Gamified Metaverse platform in enhancing library services, specifically focusing on knowledge acquisition and the mitigation of library anxiety among university students. The research addresses the need for libraries to adapt to digital engagement strategies while addressing student apprehensions related to library use.
 
-Quantitative findings revealed that both interventions significantly improved participants' knowledge of library resources and services. However, statistical analysis showed no significant difference in knowledge acquisition between the traditional and Metaverse groups (p = .677; Cohen’s d = .244), indicating that the immersive virtual environment did not offer a superior advantage over traditional instruction for learning factual library information.
+The methodology employed an explanatory sequential mixed-methods design involving a randomized controlled trial with 80 first-year students at Chiang Mai University who had never used the university library. Participants were randomly assigned to either a traditional library program group (n=40) or a Metaverse-based experimental group (n=40). The experimental group utilized Meta Quest 2 VR headsets to interact with a digital twin of the Faculty of Humanities library, developed using Unity and photogrammetry. This virtual environment incorporated gamification elements such as points, leaderboards, levels, and badges across four service areas: library orientation, research support, book borrowing, and technology services. The control group participated in a physical tour led by librarians. Data were collected via pre- and post-tests measuring library knowledge and anxiety (using Kannegiser's modified version of the Bostick scale), followed by open-ended qualitative surveys for the Metaverse group only.
 
-Regarding library anxiety, the results diverged significantly. The traditional program demonstrated significant reductions in four of five anxiety dimensions, including comfort in asking librarians for help and feeling welcome in the library space. In contrast, the Metaverse program only significantly reduced anxiety related to feeling overwhelmed by the physical space and utilizing resources. It failed to significantly reduce anxiety associated with interacting with staff or feeling comfortable in the library environment. Qualitative data clarified this discrepancy: students reported that while the gamified elements (leaderboards, quests) were engaging and motivating, the virtual librains were non-player characters (NPCs) with limited, predefined responses. Participants felt these avatars lacked empathy and personal touch, failing to alleviate social anxiety or build confidence in seeking human assistance. Additionally, some users experienced physical discomfort, such as nausea and dizziness, attributed to VR usage.
+Quantitative findings indicated that both interventions significantly improved participants' knowledge of library resources and services. However, the comparison of pre–post differences between the traditional and Metaverse groups was not statistically significant (p = .677; Cohen’s d = .244), indicating that the immersive virtual environment did not offer a superior advantage over traditional instruction for knowledge acquisition.
 
-The authors conclude that while the Gamified Metaverse is a viable tool for engaging students and facilitating knowledge transfer, it is not a substitute for traditional library orientations when the goal is reducing interpersonal anxiety. The high costs of development and hardware, combined with potential health side effects, suggest that such platforms are best utilized as supplementary tools for specific demographics or larger institutions. The study highlights the critical role of human interaction in alleviating library anxiety, suggesting that future iterations should integrate AI-driven assistants capable of more dynamic and empathetic communication to bridge the gap between virtual immersion and social support.
+Regarding library anxiety, the results diverged. The traditional program showed significant reductions in four of five anxiety items, including comfort in asking librarians for help and perceiving libraries as welcoming places. In contrast, the Metaverse program only significantly reduced anxiety related to feeling overwhelmed in the library and knowing how to utilize library services and resources. It did not significantly reduce anxiety associated with asking librarians for help, feeling comfortable in the library, or the availability of librarians for research and technology support. Qualitative data contextualized this: students reported finding the gamified platform engaging and motivating, but the virtual librarians were non-player characters (NPCs) with predefined responses. Some participants felt these avatars lacked the personal touch and empathy of a real librarian and could not adequately answer their questions, so the platform could not reduce anxiety related to unfamiliarity with library staff. Additionally, some users experienced symptoms such as nausea, dizziness, and loss of balance, indicating potential health risks associated with VR use, and some raised concerns about the cost and accessibility of the required equipment.
+
+The authors conclude that while the Gamified Metaverse is a useful tool for promoting library services and enhancing knowledge acquisition, it is not as effective as the traditional program in reducing library anxiety, particularly regarding interaction with librarians and staff. The high costs and potential side effects of virtual reality suggest that such platforms are more suitable as an additional tool for promoting library services, taking into account feasibility and potential benefits for specific student populations and larger libraries.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary invents a forward-looking recommendation about AI-driven assistants that is not present in the source; all other methodological details, statistics, and findings trace to the article.
+

@@ -35,13 +35,14 @@ Confidence: high
 # Summary
 
 
+
 Games are often dismissed as trivial or indulgent, but C. Thi Nguyen argues that they are a distinctive art form because they allow players to adopt specific modes of agency. These modes of agency are not arbitrary but are defined by the rules and goals of the game, which are designed to shape the player's experience. Nguyen uses the example of *Sign*, a live-action role-playing game about inventing language, to illustrate how games can create intense, emotionally engaging experiences through the adoption of specific agencies. In *Sign*, players must communicate through signs they invent, leading to a painful and slow process of understanding and connection. This experience is only possible if players temporarily commit to the goal of expressing their inner truth, absorbing themselves in the practical details of communication within the severe restrictions of the game.
 
 Nguyen critiques the tendency to classify games as subcategories of other art forms, such as fiction or cinema, and instead proposes that games have their own unique medium. This medium is not defined by the physical materials of the game but by the "technical resources" that allow players to engage in specific forms of practical activity. These resources include the game's goals, rules, and the practical environment in which the player operates. Nguyen argues that the rules and goals of games are not just obstacles to be overcome but are central to the experience of the game, shaping the player's agency in a way that is both temporary and fluid.
 
 The author distinguishes between two types of game play: "achievement play," where the goal is to win, and "striving play," where the goal is the struggle itself. Nguyen proposes that striving play can be undertaken for aesthetic experiences rooted in the process of striving rather than the outcome. Nguyen suggests that the aesthetic value of such games lies in the experience of practical engagement, where players are fully absorbed in the activity of overcoming obstacles and achieving goals. This experience is not just about winning but about the harmony between the player's abilities and the challenges they face.
 
-Nguyen also addresses the philosophical implications of this view, arguing that games reveal something remarkable about human agency: that it is more fluid and modular than previously thought. Players can temporarily adopt new agencies, such as the goal of winning, and then abandon them once the game is over. Nguyen argues that this capacity for temporary agency is what makes games both a unique art form and a valuable tool for human self-development. The author concludes that games are the "art of agency," a medium that allows players to experience and explore different ways of being and acting.
+Nguyen also addresses the philosophical implications of this view, arguing that games reveal something remarkable about human agency: that it is more fluid and modular than we might have thought. Players can temporarily adopt new agencies, such as the goal of winning, and then abandon them once the game is over. Nguyen argues that this capacity for temporary agency is central to what makes games both a unique art form and a valuable tool for human self-development. Nguyen proposes the slogan that games are the "art of agency": agency is the medium, though not necessarily the experiential purpose, of aesthetic striving games.
 
 # Subjective Metadata
 
@@ -153,15 +154,14 @@ The article is a work of philosophy published in *Philosophical Review* with no 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence Game_Format. Verified all four Game_Format values against the source (Sign named as live-action role-playing game; Fiasco named as tabletop role-playing game; Portal/Super Mario/PewPew as digital; chess, Monopoly, Twister, board game night as tabletop) and raised Confidence from medium to high; added a note that the schema lacks a value for the sports and climbing examples that also carry the argument. Added game_literacy as a second Conceptual_Theme given the article's sustained analysis of rules, scoring systems, and how differently positioned players construe the same game; retained games_as_cultural_media as dominant. Strengthened Library_Context Reason_Against to document why non_library_context was preferred over unspecified_library_context. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Service_Area, Audience, Intended_Outcome, Evidence_Confidence, and Service_Conditions_Addressed as coded. Summary revised for coverage: added Nguyen's rejection of rival art-form theories, his rejection of Suits's completeness claim, the Suitsian technical vocabulary and "disposable ends" board-game illustration, Juul's half-real analysis, Parsons and Carlson on functional beauty, the "existential balm" point, and an explicit note that the article never discusses libraries. Added a third contribution block, "Games as Mainstream Cultural Media," and expanded the other two; verified all three Target_Sections are verbatim manuscript headings. Expanded Productive Incongruences to record the Game_Format gap. No flag needed; coding is well supported by the source.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful and used appropriate argumentative verbs; the only issues were two evaluative claims stated as fact rather than attributed to Nguyen, and one paraphrase ('exploring and shaping human experience') that drifted from the source's stated claim about self-development.
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary is largely faithful; its only notable slip is a closing gloss that presents experiencing alternate agency as the point of games, a view Nguyen explicitly disclaims in favor of agency as medium.
+

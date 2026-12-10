@@ -176,15 +176,14 @@ The schema's Game_Format and Service_Area vocabularies are oriented toward games
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for a medium-confidence field (Conceptual_Theme). Removed `conditional_benefits`, which was supported only by a statement about instrument maturity ("the game needed slight modifications before solid conclusions could be drawn") rather than by any conceptual argument about context-dependent effects; retained `educational_psychology` at medium confidence with strengthened Prensky/Gee evidence. Added `practitioner_reflection` to Evidence_Type (the "Recommendations" section is explicit lessons-learned), `game_creation` to Game_Format and `professional_capacity` to Service_Area (library-side game production and capacity transfer dominate the text). Verified all quantitative claims against the source: the OCR'd tables have garbled post-test cells, so the previously asserted post-test values of 71.14% (call numbers) and 46.01% (catalog searching) were not verifiable and have been replaced with the pre-test values and reported percent changes in Findings and Summary; also disentangled the -6.74% Table 4 figure (identifying a journal title) from the separately stated 16% decline in defining a citation. Confirmed Source_Type, Primary_Methodology, Library_Context, Audience, Intended_Outcome, Evidence_Confidence, and Service_Conditions_Addressed. Summary expanded and corrected for numeric accuracy and for coverage of the board game, design/contracting process, testing, and recommendations. Contribution targets re-checked against manuscript headings: replaced "Games for Learning, Health and Well Being" (an introductory section about games generally) with the exact heading "Instruction, Orientation, and Information Literacy", and added "Game Design Workshops, Jams, and Participatory Creation" as a contrast case; all five targets are verbatim manuscript headings. Productive Incongruences rewritten to record the staff-as-creator mismatch and the OCR limitation.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 8
-Forbidden_Sections: none
-Audit_Note: The most significant problems were misattributed causes and sequence — crediting delays to communication/documentation and attributing version 1.1 features to student-worker feedback — along with an unsupported claim that the team produced all three Rollings/Adams design documents.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim in the summary traces to the source, attributions are appropriately hedged ('the authors report', 'indicated'), and the limitations (16% decrease on citation definition, five-month overrun) are preserved; the only quibble is that 'Initially' slightly understates that an online game was t
+

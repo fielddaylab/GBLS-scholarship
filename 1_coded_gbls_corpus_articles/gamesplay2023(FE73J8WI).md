@@ -173,8 +173,14 @@ This article is not out of scope as it provides a curated list of resources that
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary correctly identifies the source as a bibliographic resource list, reproduces titles/authors/dates accurately, and explicitly declines to assert findings or methods; the only soft spots are hedged inferences ('suggest a focus on pedagogical integration', 'may be part of a larger libguide'
+

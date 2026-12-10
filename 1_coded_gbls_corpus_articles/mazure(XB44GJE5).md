@@ -171,15 +171,14 @@ No "other" values were assigned. Two schema frictions are worth recording. First
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Quality-sample audit against the full source text. Revised Source_Type conference_paper -> book_chapter (running heads and continuous pagination indicate a signed chapter in the edited volume "Gaming in Academic Libraries"; set to medium confidence because the text itself names no publisher or editors). Revised Evidence_Confidence promising_evidence -> practitioner_knowledge (success claims rest entirely on informal feedback, staff observation, and a volunteer debrief; no instrument, baseline, or usage data), and replaced that field's Evidence line, which had quoted the article's own summary rather than the source. Added community_and_inclusion to Service_Area (icebreaker and international-student use) and evaluation_or_reflection to Service_Conditions_Addressed ("evaluation meeting" producing design changes). Kept the Game_Format value set but lowered confidence to medium, corrected the internally inconsistent Reason_Against (gamification was already an assigned value yet appeared as a counterargument), and documented the midway-game gap under Productive Incongruences. Expanded Method and Findings extractions to record the absence of formal measures and the post-event evaluation. Summary revised for coverage and usefulness: added the local-culture rationale for theme selection, Wii lending and inventory procedures, itemized budget and staffing figures, the full list of murder-mystery resource clues and the reference-desk verification mechanism, the marketing-channel comparison, and an explicit statement that evidence is practitioner judgment rather than measured effect. Added two contribution blocks (Circulating and In-Library Game Collections; Instruction, Orientation, and Information Literacy) and verified all five Target_Sections against the manuscript headings. Citation_Key normalized to drop the Zotero key. No human review needed.
-Sampled_For_Quality: yes
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were a misstated carnival timeline and a closing sentence that overstated the authors' claims about future effectiveness.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source and attributions ('describe', 'report', 'believe') are appropriate for a practitioner report.
+

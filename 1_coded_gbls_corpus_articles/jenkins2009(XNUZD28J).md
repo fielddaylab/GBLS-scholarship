@@ -248,7 +248,7 @@ Contribution_Text: The article discusses the cross-cutting conditions for effect
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article discusses the ground services in purpose, audience, and institutional context, which is relevant to the discussion on ground services in purpose, audience, and institutional context.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: The article discusses the importance of selecting, describing, and providing access to appropriate games, which is relevant to the discussion on selecting, describing, and providing access to appropriate games.
 
 ## Facilitate Inclusive and Meaningful Participation

@@ -152,15 +152,14 @@ Three mismatches are worth recording. (1) Audience is dual: the article's reader
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence fields (Audience, Intended_Outcome, Service_Conditions_Addressed, Conceptual_Theme). Changes against the source text: Audience educators -> general_public (high) because the source states the author invited "the public to attend" and the field codes program audience, not readership. Intended_Outcome reduced from two values to the single value the template allows, engagement_and_participation (medium), with the competing labels documented. Service_Conditions_Addressed gained access_infrastructure_required (most of the article is equipment and cost detail) and confidence raised to high; added the observation that evaluation_or_reflection is explicitly absent. Conceptual_Theme not_identified confirmed and raised to high. Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, and Evidence_Confidence confirmed, with Reason_Against strengthened where it read "None" without justification. Extraction sections confirmed and augmented with the author's explicit rejection of attendance as a success measure and the public-attendance detail. Summary revised for coverage (added the public invitation, DM delegation, the "success won't be measured by large attendance figures" caveat, specific costs, the ages 12+ ratings, the tie-in fiction and "Library Use" details) and for accuracy ("public librarians" -> "librarians," since SLJ serves school and youth librarians while the author works in a public library). Added two contribution targets that are exact manuscript headings and clearly supported: "Tabletop Role-Playing and Live-Action Role-Playing Programs" and "Circulating and In-Library Game Collections." Noted a Vos/Vose byline discrepancy in the source for human verification; this does not affect coding. Overall Coding_Confidence remains high; not flagged.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary was essentially faithful to the source; only a minor mischaracterization of the role of dice and one slightly elevated verb were corrected.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source article (a School Library Journal guidance column) and attribution verbs (recommends, suggests, notes, mentions) are appropriate for a guidance piece.
+

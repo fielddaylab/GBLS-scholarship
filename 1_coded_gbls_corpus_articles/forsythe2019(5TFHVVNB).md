@@ -163,7 +163,7 @@ Contribution_Text: Forsythe (2019) consolidates the pre-2020 practitioner litera
 ## Circulating and In-Library Game Collections
 Contribution_Text: Forsythe synthesizes the collection-development side of TTRPG service, foregrounding Schneider and Hutchison's (2015) OCLC finding that roughly nine in ten libraries hold no circulating TTRPG materials and that D&D dominates the holdings that do exist. She reviews the disputed theft rationale—unsubstantiated in Schneider and Hutchison, but asserted by Torres-Roman and Snow as both collector theft and patrons removing "corrupting" material—and translates the literature into concrete practice: policies for selection and challenges before purchase; core rulebooks as the minimum with optional supplements, adventures, and accessories; budget tiers of roughly $200, $1,000, and $5,000+ by library size; face-out display near teen and young adult collections with boxed sets held at the desk; genre variety and generic systems for flexibility; attention to edition incompatibility; and acceptance that heavier circulation shortens shelf life. She also argues collections should be built to drive use of existing holdings through read-alike lists and fandom tie-ins.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: The report offers an early, practical statement of selection criteria for library game collections: verify that titles "are appropriate and will be used by the anticipated patrons," consult local RPG groups and friendly local game stores for first-hand reviews and pre-purchase play-testing, use review sites (RPG Geek, RPG.net) to compare settings, play styles, requirements, and systems, and use free, pay-what-you-can, and quick-start downloads (DriveThruRPG, D&D Basic Rules) to trial systems before investing. It supplies an annotated, priced title list organized by rules weight, with genre, dice requirements, and literary pairings—an unusually explicit advisory artifact for the period.
 
 ## Community, Belonging, Wellness, and the Public Commons
@@ -183,14 +183,14 @@ Three mismatches with the schema are worth recording. First, Source_Type: the do
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited for uncertain (low/medium confidence) fields against the source text. Title line corrected: the prior citation asserted "Simmons University," which the source does not state (the title page names only LIS 9410 and supervisor Dr. Heather Hill, and the reference list contains both Simmons and UWO proxy links); the institution claim was removed r
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issue was attributing libraries' non-collection of TTRPGs to material cost, which the source does not claim (it names only theft concerns).
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to the source paper; attributions are appropriately hedged ('cites research that reports', 'suggests', 'notes') and no unsupported numbers, names, or findings were introduced.
+

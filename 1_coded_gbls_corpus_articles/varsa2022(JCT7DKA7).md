@@ -156,19 +156,19 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a descriptive account of a public library's inaugural FanFest, which included a variety of programming such as live music, author appearances, gaming, and workshops. It highlights the library's role in facilitating community engagement through pop-culture events.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article illustrates how a public library can use pop-culture events to foster community inclusion and engagement by showcasing local talent and involving diverse community partners.
 
-## Outreach_and_Partnerhips
+## Outreach, Participation, and New Audiences
 Contribution_Text: The article describes the library's successful collaboration with local organizations, educational institutions, and community partners to host a free, all-ages event, demonstrating the importance of outreach and partnerships in library programming.
 
 ## Fandom_Festivals_and_Pop-Culture_Events
 Contribution_Text: This article serves as a case study of a library-hosted fandom festival, providing insights into the structure, content, and community response to such events, which can inform the development of similar initiatives in other library settings.
 
-## Game_Creation
+## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: The article mentions the involvement of the University of Georgia Student Board Game Club, indicating that game creation and participation are part of the library's programming and community engagement efforts.
 
 ## Productive Incongruences
@@ -176,8 +176,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 12
+Audit_Note: The summary's factual event details are accurate, but it wraps a short news-style event report in a fabricated research framing (methodology, population, findings) and invents an entire 'Games-Based Library Services' implications analysis that appears nowhere in the source.
+

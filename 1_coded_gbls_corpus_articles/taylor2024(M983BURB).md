@@ -141,16 +141,16 @@ Value: high
 
 # Potential Contributions to Review
 
-## Games as Cultural Media
+## Games as Cultural Media and Heritage
 Contribution_Text: This article contributes to the discussion on games as cultural media by examining how libraries and library use are depicted in video games. The study highlights the role of libraries in supporting learning and literacy, and how these depictions can reflect real-world user needs and desires.
 
 ## Service Purposes and Library Functions
 Contribution_Text: The study contributes to the understanding of service purposes and library functions by emphasizing the importance of library services and spaces that help users address short-term problems and immerse themselves in local concerns.
 
-## Information Behavior and Practice
+## Libraries, Public Knowledge, and the Contemporary Information Environment
 Contribution_Text: This article contributes to the understanding of information behavior and practice by analyzing how fictional users in video games seek and use information in libraries. The study provides insights into the information behavior of users in both fictional and real-world contexts.
 
-## Service Ecologies
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The study contributes to the discussion on service ecologies by highlighting the importance of designing library services and spaces that support both short-term problem-solving and long-term immersion in local concerns.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -161,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary imports literature-review concepts (Estill's mind/body dichotomy, library anxiety) and invents implications (onboarding processes, individual/collaborative space design) and an 'information behaviour is streamlined' characterisation that are not findings or conclusions of this study.
+

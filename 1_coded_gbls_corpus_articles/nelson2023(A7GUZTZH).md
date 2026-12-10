@@ -143,7 +143,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This review highlights the practical challenges of implementing TTRPGs in libraries and provides a resource that addresses these challenges, including institutional support, marketing, and session management. It is a valuable guide for librarians seeking to facilitate engaging game-based programs.
 
 ## Service_Purposes_and_Library_Functions
@@ -166,8 +166,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The core description of the Maxwell review is accurate, but the summary misrepresents a five-review column as a single review and appends a fabricated 'implications for GBLS literature' section attributing claims (viability, pedagogical aspects, advocacy/crowd-management skills, encouraging broader 
+

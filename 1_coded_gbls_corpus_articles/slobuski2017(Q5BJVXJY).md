@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
+
 This article presents the findings of a survey conducted by Slobuski, Robson, and Bentley to investigate library practices surrounding tabletop game collections. The study addresses a gap in professional literature, noting that while video game collections are well-documented, tabletop games (including board games, card games, and role-playing games) lack standardized guidance for acquisition, cataloguing, processing, and circulation.
 
 The methodology involved an online survey distributed via snowball sampling through librarian discussion lists and electronic outlets in June and July 2015. The final sample comprised 119 libraries, predominantly public (66%) and academic (28%). Of these respondents, 81% maintained a tabletop game collection. The study aimed to determine how these collections are managed and what barriers exist to their integration.
 
-Key findings reveal significant fragmentation in library practices. In terms of cataloguing, only 31% of libraries create bibliographic records for tabletop games, with 51% not cataloguing them at all. Among those that do, board games are the most frequently recorded item type. The authors note a dissatisfaction with standard Library of Congress subject headings, with many librarians resorting to local headings or external resources like Board Game Geek to ensure discoverability. Processing practices are similarly inconsistent; less than half of the libraries create item records with barcodes, and preservation measures such as sleeving cards are rare (6%).
+Key findings reveal significant fragmentation in library practices. In terms of cataloguing, only 31% of responding libraries create bibliographic records for tabletop games, with 51% not cataloguing them at all. Among those that do, board games are the most frequently recorded item type. The authors note a dissatisfaction with standard Library of Congress subject headings, with many librarians resorting to local headings or external resources like Board Game Geek to ensure discoverability. Processing practices are similarly inconsistent; less than half of the libraries create item records with barcodes, and preservation measures such as sleeving cards are rare (6%).
 
-Regarding circulation, 65% of libraries restrict tabletop games to in-house use only, while 34% lend them externally. For those that circulate, loan periods typically exceed 14 days, and most allow holds and renewals. A primary concern for librarians is the loss of game pieces; however, the data suggests this fear is often misplaced. Respondents reported low instances of missing components, and most libraries do not charge patrons for replacements. Instead, many rely on informal inventory checks or community support.
+Regarding circulation, 65% of libraries restrict tabletop games to in-house use only, while 34% lend them externally. For those that circulate, the most common loan period (35%) was 14+ days, and most allow holds and renewals. A leading concern for librarians is the loss of game pieces; however, the authors argue this fear is often misplaced. Respondents reported low instances of missing components, and most libraries do not charge patrons for replacements. Inventory practices vary, with 48% counting pieces at each return and 28% never counting.
 
-Programming emerged as a central function of these collections, with 71% of libraries offering gaming events such as teen nights, family game days, and tournaments. These programs often leverage external partnerships with local game stores and volunteers. The authors conclude that while best practices are needed to standardize workflows and alleviate librarian anxiety, the current evidence shows that tabletop games can be successfully integrated into library services without waiting for formal codification. The study advocates for a shift in attitude toward these materials, emphasizing that they meet cultural and recreational user needs effectively despite the lack of traditional library standards.
+Programming emerged as a key element of these collections, with 71% of libraries offering gaming events such as teen gaming events, family board game events, and tournaments. Many of these libraries elicit help from staff and faculty, student clubs, local board game meetups, and game retailers. The authors conclude that while best practices are needed to standardize workflows and ease unwarranted fears, libraries do not need to wait for codified standards to launch tabletop game collections. The study advocates for a shift in attitude toward these materials, arguing that libraries should be meeting the cultural, recreational, and educational needs of their users through this format but are falling behind.
 
 # Subjective Metadata
 
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary generally tracks the source closely but overstates several plurality or minority figures as typical (loan periods, game-store partnerships) and attributes to the 'evidence' a conclusion the authors present as argument.
+

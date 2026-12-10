@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article reports on a qualitative study utilizing game-based inquiry to explore how recently housed young people envision the future of "third places"—community settings such as libraries, parks, and community centers. The authors argue that while third places are theoretically important for social connection, they often fail marginalized youth, particularly those with histories of homelessness, due to exclusionary practices and hostile architecture. To address this gap, the researchers partnered with 21 young adult residents (ages 18–24) from a permanent supportive housing program in Grand Junction, Colorado. The study employed an original board game, the "Future of Third Places Game," designed through an iterative co-creation process involving residents and design experts.
 
-The methodology centered on six game sessions where participants responded to "community request cards" depicting common pain points experienced by unhoused youth (e.g., lack of safe resting spots, exclusion from age-restricted venues). Using craft supplies, participants designed physical or social interventions to address these needs. The researchers analyzed transcripts of these sessions using thematic analysis, guided by Oldenburg and Brissett’s classic tenets of third places but adapted to capture constructivist perspectives on power and inclusion.
+This article reports on a qualitative study utilizing game-based inquiry to explore how recently housed young people would (re)imagine the future of "third places"—public and community settings such as parks, libraries, and community centers. The authors argue that while third places are theorized as sources of social connection, young people who hold marginalized identities, particularly those with histories of homelessness and housing instability, often endure discrimination in these settings, including through anti-loitering policies and hostile architecture. The researchers partnered with 21 residents of Laurel House Apartments, a permanent supportive housing program for young adults (leaseholders aged 18–24 at lease signing) in Grand Junction, Colorado. The study employed an original board game, the "Future of Third Places Game," designed through an iterative process including brainstorming with residents and staff, prototyping with game design experts and colleagues, and pilot sessions.
 
-The findings revealed that participants prioritized three core tenets for affirming third places: agency and individualization, explicit inclusion, and the meeting of everyday needs. Unlike traditional theory which views third places as neutral social hubs, participants envisioned spaces that actively subvert oppressive hierarchies and provide essential resources. Specific qualities identified included multifunctional spaces that allow for various activities (from dancing to quiet rest), portable and adaptable infrastructure (such as mobile community centers or pods with retractable roofs), and freedom to choose how to engage in play. Participants also emphasized the importance of privacy options, the presence of supportive but non-authoritative adults, and free amenities like food and hygiene items.
+Data came from six recorded game sessions in October 2022 in which participants responded to "community request cards" describing pain points in present-day third places (e.g., wanting to eat in a park without being stared at, seeking a place to gather without spending money, needing a place to rest without being seen as loitering). Using craft supplies, participants designed physical or social elements to address these requests. The researchers analyzed transcripts using thematic analysis, with Oldenburg and Brissett's tenets of third places as an a priori coding scheme, adapted to capture a constructivist lens on power and inclusion, plus a code for ideas outside the original framework.
 
-The authors discuss these findings as a necessary expansion of third place theory, arguing that for marginalized youth, third places must function as sites of survival and safety, not just socialization. The study highlights the potential of game-based inquiry as a tool for participatory community planning, enabling stakeholders to co-design inclusive environments. Limitations noted include the small sample size (N=21), the lack of systematic demographic data collection which limits intersectional analysis, and the possibility that the game’s design cards may have primed certain responses related to rest and safety. The authors recommend future research explore these tenets across diverse geographic and identity groups and suggest that libraries and community centers adopt these youth-centered principles to better serve vulnerable populations.
+Participants suggested three tenets that must be present in third places: agency and individualization, explicit inclusion, and meeting everyday needs. Unlike Oldenburg and Brissett's conceptualization of third places as adjunctive to first and second places, participants imagined third places that could fulfill everyday needs such as food and sleep. Physical and relational qualities identified included places that meet many needs and do many things; portable and adaptable physical spaces (such as a mobile community center or sleeping pods with retractable roofs); freedom to choose how to play; choice for privacy or connection; attending to and subverting oppressive social hierarchies, including adults who are present but not in charge; knowing people will be around; and free amenities.
+
+The authors state that these findings challenge prior theoretical work on third places when considering youth, and that they have implications for theoretical development, practices in present and future third places, and methodological development of games in research. They note that intentionally no systematic demographic information was collected from game participants.
 
 # Subjective Metadata
 
@@ -140,10 +141,10 @@ Value: high
 
 # Potential Contributions to Review
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: This article contributes to the understanding of how to create inclusive community spaces for marginalized youth by identifying key tenets such as explicit inclusion, meeting everyday needs, and providing opportunities for agency and individualization. The study highlights the importance of designing spaces that are accessible, adaptable, and responsive to the needs of recently housed young people.
 
-## Service_ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The study emphasizes the interconnections among various elements of service ecology, such as the need for portable and adaptable physical spaces, the role of skilled facilitation, and the importance of inclusive design. These insights can inform the development of holistic service models that address multiple aspects of community needs.
 
 ## Conceptual_Terrain: Games, Play, and Library Service
@@ -160,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 8
+Audit_Note: The summary fabricates an entire limitations paragraph (including a 'priming' concern) and specific recommendations to libraries and community centers that do not appear in the source, which is truncated before any Discussion section.
+

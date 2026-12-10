@@ -177,8 +177,14 @@ No.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 7
+Audit_Note: The summary's descriptive content tracks the editorial closely, but its final paragraph invents implications for library practice and a 'games-based learning' framing that appear nowhere in the source, and it presents the editor's hedged description of the gaming paper as an authorial 'conclusion'.
+

@@ -153,15 +153,14 @@ This article is out of scope for the Games-Based Library Services (GBLS) literat
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the full source text. Confirmed: Source_Type (unpublished_document — arXiv preprint), Evidence_Type, Library_Context, Audience, Intended_Outcome, Service_Conditions_Addressed, Conceptual_Theme, and the out-of-scope determination. Revised Primary_Methodology case_or_design_study -> content_analysis, since the article's actual empirical procedure is systematic theme-oriented analysis of a 4,672-document text corpus (confidence medium; schema has no instrument-development methodology value). Confirmed Evidence_Confidence as promising_evidence and clarified that the residual ambiguity is about the field's scope (methodological vs. service claims) rather than the strength of the evidence. Retained Game_Format (unspecified_game_format) and Service_Area (professional_capacity) as forced placeholders at low confidence and documented both under a new Productive Incongruences section, since neither field offers a not_applicable value. Raised Coding_Confidence low -> medium to reflect that the out-of-scope judgment itself is well supported even though two fields are inapplicable. Summary revised for factual precision: the 232 -> 159 simplification and the separately reported 80/75-code comparison figure are now distinguished, with a note that the source does not reconcile them; added the APM category breakdown, the literature-review framing (prior LLM work was deductive), the EECS/topic-model comparison, the humans-in-the-loop argument, and an explicit closing note that the article contains no games or library content. Structured Extraction Findings updated to match. Not flagged for human review; the source is unambiguously outside the GBLS domain.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 4
-Downgraded_Attributions: 7
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the closing paragraph's claim that the study 'demonstrates' the potential to 'transform' qualitative analysis and that the workflow 'can be applied' to essays and records, when the source only speculates about this and explicitly calls it an open question.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source; the method steps, the 5,000-SET corpus, HDBSCAN, RAG, codebook simplification, the Content and Sequence finding, the human-in-the-loop caveat, and the future-work statements are all present in the paper.
+

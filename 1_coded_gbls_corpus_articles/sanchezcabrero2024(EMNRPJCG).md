@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Roberto Sánchez-Cabrero (2024) investigates the potential of "Lore"—the intricate, secondary narratives and world-building elements characteristic of video games—as a resource for formal education. The study addresses whether trends in digital leisure can be successfully translated into pedagogical tools, similar to how gamification and serious games have been adopted. The primary objective is to evaluate the feasibility of using Lore in educational settings by reviewing existing academic literature and identifying structural parallels between Lore and contemporary educational methodologies.
 
-The methodology employed is a theoretical review following the PRISMA protocol for systematic literature exploration. Searches were conducted in October 2023 across Web of Science and Scopus databases using specific Boolean combinations related to "Lore," "video games," and "education." From an initial pool of 29 records, six publications published between 2016 and 2023 were selected for detailed analysis based on their explicit connection between video game Lore and educational application. Additionally, the author conducted a broader review of ludic-didactic methodologies (gamification, game-based learning, serious games) to understand precedents for cross-disciplinary adaptation.
+This article by Roberto Sánchez-Cabrero (2024) addresses the potential of "Lore"—the secondary or structural narratives that underpin the fantasy world of a video game—as a resource for formal education. The study asks whether, as has happened with other digital-leisure trends such as role-playing games, gamification and escape games, Lore could be adapted and used in formal educational contexts. Its objectives are to review the academic literature on educational use of video game Lore, to examine precedents of ludic methodologies transferred from digital leisure to education, and to identify structural or process parallels between Lore and current educational methodologies.
 
-The findings indicate that while only six studies have explicitly addressed this topic, the results are promising. Key empirical insights from the reviewed literature include: Mora-Cantallops and Sicilia (2016) found that Lore in *League of Legends* significantly motivated users to read and deepen their knowledge; Musabirov et al. (2017) demonstrated that Lore in *Dota 2* facilitated the construction of collective values and prosocial behaviors; Anderson (2019) highlighted the potential of Lore for tangential history learning through "interactive museums"; and Landa and Thompson (2023) showed how Lore can foster interest in archaeology. The qualitative analysis revealed strong affinities between Lore and modern educational paradigms such as Connectivism, Universal Design for Learning (UDL), Multi-level Teaching, Student-Centered Learning, Personal Learning Environments (PLEs), Learning Landscapes, Design Thinking, Problem-Based Learning (PBL), Challenge-Based Learning (CBL), and the Maker Movement. These methodologies share core principles with Lore, including personalization, learner autonomy, optional engagement, and non-linear progression.
+The methodology is a theoretical review following the PRISMA protocol. Searches were conducted in October 2023 in Web of Science and Scopus using Boolean combinations of "Lore," "video games"/"gaming"/"gamer," and education-related terms. From 29 records after removing duplicates, six publications dated 2016–2023 were retained for directly linking video game Lore to educational use. The author also reviewed studies linking digital leisure and formal education over the last ten years, reporting gamification (>50%), game-based learning (>20%) and serious games (>10%) as the most represented ludic-didactic methodologies, and carried out a qualitative comparison of Lore with current educational methodologies selected for their personalization, interactivity and unattended structure.
 
-The author concludes that integrating Lore into formal education is feasible and beneficial for fostering intrinsic motivation and deep engagement without causing learner reactance. However, this approach presents significant challenges, primarily the high initial cost and effort required for design and production. Unlike traditional methods where content delivery is ongoing, Lore requires upfront investment to embed all potential learning paths. Once established, however, it operates in an "unattended" manner, reducing long-term teacher workload and allowing simultaneous access for multiple students. The article suggests that emerging technologies, particularly artificial intelligence, may lower these barriers in the future. The study positions Lore as a valuable, albeit underexplored, resource for creating inclusive, personalized, and motivating educational experiences, warranting further scientific investigation.
+The review reports six studies explicitly addressing the topic. Mora-Cantallops and Sicilia (2016) reported a great impact of League of Legends Lore events on users' motivation to read and deepen their knowledge; Musabirov et al. (2017) analysed cosmetic items in Dota 2 and, according to the author, showed that Lore can build socio-emotional bonds and prosocial values among players; Rodrigues et al. (2019) used Lore in a gamified civic app with positive results; Anderson (2019) proposed the "interactive museum" concept and the potential of Lore for tangential history learning; Chirchiano (2021) examined Lore and historical coherence while warning about tensions with current social values; and Landa and Thompson (2023) concluded that users learn history and archaeology through League of Legends Lore. The author's qualitative analysis identifies affinities between Lore and Connectivism, Universal Design for Learning, Multi-level Teaching, Student-Centered Learning, Personal Learning Environments, Learning Landscapes, Design Thinking, Problem-Based Learning, Challenge-Based Learning and the Maker Movement, based on shared emphasis on personalization, learner autonomy and optional, unattended engagement.
+
+The author concludes that leveraging Lore in formal education is feasible, though it requires a large initial production effort and cost, since all potential content must be made explicit in advance. Once implemented, however, the system operates in an unattended manner, offsetting the investment through savings in time and effort, long-term reuse, and—in contrast with Student-Centered Learning—simultaneous access to the content by several learners.
 
 # Subjective Metadata
 
@@ -147,7 +148,7 @@ Value: high
 ## Game Modalities in Library Contexts
 Contribution_Text: This article contributes to the understanding of how digital game elements, such as Lore, can be adapted for educational purposes. It highlights the potential of using Lore in video games to enhance learning and literacy, which can be relevant to library contexts that incorporate digital games for educational purposes.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides insights into how Lore in video games can be used to support learning and literacy. It discusses the potential of using Lore to enhance intrinsic motivation and deep engagement in learning, which is relevant to the service area of learning and literacy in library contexts.
 
 ## Service Purposes and Library Functions
@@ -167,8 +168,14 @@ This article is not directly about library services, but it provides insights in
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The conclusion paragraph adds several unsupported embellishments (learner reactance, AI lowering barriers, call for further research) not present in the source, and some empirical verbs overstate what is a narrative review reporting other studies.
+

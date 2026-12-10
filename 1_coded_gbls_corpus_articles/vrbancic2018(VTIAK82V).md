@@ -178,15 +178,14 @@ Conceptual_Theme was revised at audit from educational_psychology to information
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by the medium-confidence Conceptual_Theme field. Read the source in full before the coded file. Revised Conceptual_Theme from educational_psychology + conditional_benefits to information_behavior_and_practice + conditional_benefits, because the article's cited frameworks (Bostick's Library Anxiety Scale, Head 2013, Van Scoyoc 2003) concern information seeking and help-seeking anxiety rather than learning science; retained conditional_benefits, since the article's thesis is that the benefit depends on human facilitation and does not survive the move online. Added gamification to Game_Format (tile/point/prize structure applied to orientation) and lowered that field's confidence from high to medium to reflect the hybrid design. Added professional_capacity to Service_Area and evaluation_or_reflection to Service_Conditions_Addressed, both strongly supported by the staff survey and the feedback-to-revision cycle that occupies half the article. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience, Intended_Outcome, and Evidence_Confidence against the source; verified all figures (146/503, 13/20, 88.36%, 94.52%, 11 of 13, ~40% in fall 2015, 11,299 FTE, seven stations reduced to six). Expanded Method, Population and Data, Findings, and Implications with source-verified detail (paper forms 2011–2013, survey distribution and timing, facilitator experience breakdown, improvement recommendations). Revised the summary for coverage: added the pre-2014 paper feedback forms, the program rationale of assessable learning outcomes, the library anxiety grounding, the staff meeting that considered discontinuing the game, and the specific script/space updates; all added claims are quoted or paraphrased from the source. Strengthened and fact-checked all six contribution blocks; all Target_Section headings verified verbatim against the manuscript. Documented the Game_Format hybrid, the multi-value Intended_Outcome, and the Conceptual_Theme change under Productive Incongruences. No human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issue was presenting anxiety reduction and non-scalability as established study findings when the source only reports staff beliefs and ongoing scalability concerns.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims, figures (503 participants, 146 respondents, 13 of 20 staff, 88.36%, 94.52%), method details, and conclusions trace directly to the source article, and attributions are appropriately hedged for a survey-based descriptive study.
+

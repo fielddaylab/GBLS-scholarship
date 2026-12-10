@@ -163,7 +163,7 @@ Contribution_Text: Gick describes the programming dimension of the games service
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The chapter illustrates several cross-cutting conditions through its case: institutional partnerships and funding continuity (the 2004 joint SIAT/Library proposal, ongoing acquisitions allocation, inexpensive replacement and backup consoles); community input into collection development (the Games Research Cluster, a shared wiki, and faculty, graduate, and undergraduate requests "accommodated, budget allowing"); responsive and iteratively revised policy (loan rules rewritten when the campus diversified, three successive PC software-management models, and a code of conduct co-drafted with student representatives and communicated by them to peers); inclusive design (recognition that a tight-knit group of "primarily male users... can unintentionally appear intimidating to new people," and responses including purchasing games of interest to women, open programming, and planned women's nights); and infrastructure (soundproofing, cooling, cable locks, a student-accessible laptop hub, and space that proved inadequate once motion-based Wii play arrived). Gick's reflection that "a student-library consensus is generally better accepted by students than a straight library directive" and her account of closing the room after repeated unauthorized network access provide honest evidence that implementation requires continuing negotiation and adaptation rather than one-time setup.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: The chapter details selection practices that combine user requests (faculty requesting titles for specific courses, graduate students requesting ten to twenty titles for genre research, undergraduates requesting new releases) with librarian selection and published review sources—Metacritic, the Game Developers Choice Awards, the BAFTA video game awards, and *School Library Journal* reviews—on the explicit principle that user requests are welcomed "but as with our print collection they are not relied on exclusively." It describes purchasing on a title-by-title basis through multiple channels (Amazon, EB Games, Baker and Taylor, telephone orders to retail outlets, eBay for an out-of-print course title, walk-in purchases for urgent needs), the practical need to specify exact version and platform in orders to avoid acquisitions errors, and cross-border shipping restrictions that blocked some orders. Together with the platform and game-key cataloguing work, these practices form a complete, transferable account of selecting, describing, and providing access to a game collection in an academic library.
 
 ## Productive Incongruences
@@ -173,15 +173,14 @@ No other substantial incongruence identified. Conceptual_Theme was reduced to se
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence Intended_Outcome and Conceptual_Theme. Verified all labels against the source text. Revisions: Intended_Outcome changed from a three-value list (equitable_access, learning_and_literacy, engagement_and_participation) to the single schema-permitted value learning_and_literacy, with the displaced values documented under Productive Incongruences; Conceptual_Theme reduced from (service_ecology, conditional_benefits) to service_ecology, since the chapter never distinguishes universal from conditional benefit claims; Service_Area gained outreach_and_partnerships, which the chapter supports strongly via its "Partnerships and Collaboration" section and high-school recruitment programming. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Evidence_Confidence, Service_Conditions_Addressed, and Coding_Confidence (high). Strengthened Evidence/Reason lines on Service_Conditions_Addressed, Evidence_Confidence, and Service_Area with verbatim source support. Added quoted evidence to the Method and Findings extraction subsections. Expanded the summary to include the SIAT/Media Arts academic context, the 2004 funding proposal language, specialized interface equipment and maintenance practices, online/multiplayer bandwidth restrictions, the High School Gaming Nights and their publicity shortfall, and the code-of-conduct outcome, all verified against the source (Coverage previously ~3-4). Verified all six Target_Section headings against the manuscript and added "## Existing Library Information Systems" as an exact-match target. No human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is largely faithful; the main problems were a minor invented solution ('expanding the space') and an overgeneralized claim about the Wii's popularity, plus small precision fixes ('about 500 games', 'one future goal').
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every statement in the summary traces to the source case study; the summary uses descriptive attribution appropriate to a narrative case study and introduces no numbers, names, dates or implications absent from the text.
+

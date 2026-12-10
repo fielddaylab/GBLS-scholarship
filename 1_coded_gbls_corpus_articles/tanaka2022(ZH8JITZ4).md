@@ -154,7 +154,7 @@ Contribution_Text: The article discusses the role of libraries in providing equi
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: The article addresses the challenges of including Indigenous video games in library collections and proposes strategies for improving equitable access to these games.
 
-## Cultural Stewardship and Preservation
+## Games as Cultural Media and Heritage
 Contribution_Text: The article emphasizes the importance of preserving and representing Indigenous video games as part of cultural heritage and library stewardship.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -168,8 +168,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary inserts developer names (E-Line Media, Upper One Games) for Never Alone that appear nowhere in the source and misattributes LaPensée's 'from the code up' quotation to Tanaka, but otherwise tracks the position paper's argument and eight recommendations accurately.
+

@@ -161,15 +161,14 @@ Scope and source-file notes: the setting is a highly resourced, specialised acad
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Full re-read of the source (pp. 218–222; adjacent-article OCR spillover in the source file ignored). Revised four labels: Source_Type peer_reviewed_journal_article -> professional_publication (BIALL practitioner journal; conference-talk write-up; medium confidence, alternative documented); Primary_Methodology case_or_design_study -> none (no research design present, consistent with the Method extraction); Evidence_Confidence promising_evidence -> practitioner_knowledge (author explicitly disclaims any outcome study; claims rest on staff judgement and experience-based recommendations); Conceptual_Theme educational_psychology + conditional_benefits -> not_identified (no theory or literature invoked). Added access_infrastructure_required to Service_Conditions_Addressed, which the source supports through dedicated Space/Props/Technology sections (including providing a PC for students without devices), and raised that field's confidence from medium to high. Confirmed Evidence_Type, Library_Context, Game_Format, Service_Area, Audience, and Intended_Outcome against the text. Corrected plural "the authors" to the single author throughout, since the article has one named author writing in the library team's "we." Expanded the Structured Extraction Method/Population entries for precision and enriched the summary with the staff-interest rationale, the 46%-new-students context, on-site space reasoning, briefing/reset timing, capacity limits, and an explicit note on the absence of outcome evaluation. Added a fourth contribution block under the exact heading "Evaluate, Adapt, and Decide What to Sustain" and rewrote Productive Incongruences to record the venue-type and Evidence_Type/Methodology tensions, the theme downgrade, and the source-file OCR issue. Overall Coding_Confidence left at medium because Source_Type and Conceptual_Theme remain genuinely arguable; no human review required.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the invented claim that orientation tours are attended by only a fraction of students, which contradicts the source's statement that most students attend; otherwise the summary was largely faithful and only needed attribution softened to practitioner-report register.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source article and attributions are appropriately hedged ('reports', 'describes', 'considers') for a practitioner report; the stray fragments of adjacent articles in the source are correctly ignored.
+

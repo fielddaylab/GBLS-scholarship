@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-Aaron J. Elkins’s 2015 article, "Play! Why School Librarians Should Embrace Gaming in the Library," serves as a persuasive argument for integrating video games into school library collections and programming. The primary objective is to demonstrate that gaming is a powerful tool for developing 21st-century literacies, including critical thinking, problem-solving, collaboration, and information literacy. Elkins challenges the prevailing stereotype of gamers as exclusively young males, citing research indicating that adult women now constitute a significant portion of the gaming demographic (Santovec 2011). The article posits that by engaging with games, librarians can share common experiences with patrons, thereby fostering deeper relationships and better understanding of student interests.
 
-The methodology is non-empirical; it functions as a professional guide grounded in a review of existing literature on game-based learning and library science. Elkins draws on the work of scholars such as James Paul Gee, who argues that libraries should provide access to digital media with the same intent as they do print materials, to support informal learning environments (Gee 2012). The article asserts that games offer "low price for failure" environments where learners can take risks and engage actively rather than passively receiving information (Gee 2008). It further claims that multiplayer gaming fosters collaboration that extends beyond the digital space, leading players to create modifications, strategy guides, and wiki pages, thus enhancing media creation and analysis skills (Hobbs and Rowe 2011; Gee 2003, 2005, 2012).
+Aaron J. Elkins's 2015 Knowledge Quest article, "Let's Play! Why School Librarians Should Embrace Gaming in the Library," is a persuasive argument for integrating video games into school library collections and programming. Elkins argues that games have tremendous potential to enhance 21st-century literacies, including critical thinking, problem-solving, collaboration, and information and media literacy. He challenges the popular image of gamers as young males, citing Santovec (2011) that more adult women now play games than do young males. The article posits that by playing games, librarians can share common experiences with patrons and use this shared experience to develop stronger relationships with them.
 
-A significant portion of the article is dedicated to practical implementation. Elkins addresses the barrier of cost and accessibility by recommending specific games that do not require expensive consoles, such as *The Cave*, *Cogs*, *Monster Loves You!*, *Spaceteam*, and *World of Goo*. These titles are selected for their ability to target specific cognitive skills like spatial reasoning, moral decision-making, and collaborative problem-solving. The article emphasizes the equity implications of gaming in libraries, noting that providing access to these resources can help socioeconomically disadvantaged students who may not have opportunities to develop these literacies at home.
+Elkins draws on the work of scholars such as James Paul Gee, who has argued that just as school libraries provide access to print materials to foster traditional literacy, they should also provide access to digital media—and the mentoring to engage with them—to foster 21st-century literacies (Gee 2012). The article asserts that games offer a "low price for failure," allowing learners to take risks and engage actively rather than passively receiving information (Gee 2008). It further claims that multiplayer gaming develops collaboration that extends outside the game environment, with gamers creating mods, tools, strategy guides, gameplay videos, and wiki pages (Gee 2003, 2005, 2012; Gee and Hayes 2010), and that playing and learning online fosters the creation and analysis of media (Hobbs and Rowe 2011).
 
-Elkins provides a framework for librarians to consider when starting a gaming program, including questions about collection development, circulation policies, and programming options. He suggests that strategy guides can serve as an entry point for reluctant readers and a way to gauge interest before investing in hardware. The article concludes with recommendations for further reading, citing works by Gallaway, Neiburger, and Nicholson, and urges librarians to "get their game on" by playing games themselves. This personal engagement is presented as essential for understanding the medium’s potential to enhance information literacy and capitalize on learners’ intrinsic motivation. The overall tone is encouraging and practical, aiming to demystify gaming for library professionals and position it as a vital component of modern library services.
+A significant portion of the article is dedicated to practical implementation. Elkins addresses cost and accessibility by recommending specific games that do not require a console and are free or inexpensive: *The Cave*, *Cogs*, *Monster Loves You!*, *Spaceteam*, and *World of Goo*. Each is described as addressing a particular aspect of 21st-century literacies, such as spatial reasoning, acting in a moral universe, and collaboration. The article also states that providing gaming in the library program is a way to help socioeconomically disadvantaged children who may not have the same opportunities as more affluent students to develop 21st-century literacies.
+
+Elkins poses questions for librarians to consider when getting started, covering what gaming materials to add to the collection, how to circulate them, and what programming to support. He suggests that strategy guides, being cheaper and closer to traditional library fare, may be a good entry point, a way to draw in reluctant readers, and a way to gauge interest in gaming-related programming. He points to further resources by Gallaway, Neiburger, and Nicholson. The article closes by urging school librarians to familiarize themselves with gaming by playing games themselves—to "get their game on"—in order to share common experiences with patrons and capitalize on learners' interest in these informal learning environments to develop information-literacy skills.
 
 # Subjective Metadata
 
@@ -163,8 +164,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 7
+Audit_Note: The summary imposes a methodology framing on an advocacy feature article and adds small inferential embellishments ('at home', 'before investing in hardware', 'essential', 'vital') not present in the source.
+

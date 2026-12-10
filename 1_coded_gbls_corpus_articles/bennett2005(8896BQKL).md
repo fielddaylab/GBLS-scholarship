@@ -160,15 +160,14 @@ The chapter may still have value to the project as background citation for the g
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary, confirmed out of scope
-Audit_Notes: Re-read the Bennett chapter (pp. 10–24) against the schema. Revised Audience (educators -> students; the prior code conflated the publication's professional readership with the service audience) and lowered Primary_Methodology confidence (high -> medium) because Bennett reinterprets data collected by O'Connor and presents the quantitative and qualitative strands sequentially, making theoretical_or_conceptual a live alternative. Confirmed Source_Type, Evidence_Type, Library_Context, Service_Area, Intended_Outcome, Evidence_Confidence, Service_Conditions_Addressed, and Conceptual_Theme, adding sharper Reason_Against text (alternatives considered: digital_game, learning_and_literacy, not_applicable, conditional_benefits, skilled_facilitation_required). Raised overall Coding_Confidence from low to medium: the uncertainty is about schema fit for an out-of-scope article, not about the article's content, which is unambiguous. Verified that the "ludotheque / game library" passage in the source text file belongs to Sam Demas's separate chapter and must not be attributed to Bennett; added that caution to Productive Incongruences and the Summary. Expanded and corrected the Summary (added Hartman quotation, the 31 percent faculty-teaching figure and Bennett's "probably overstated" caveat, Bruffee's foundational/nonfoundational distinction, the 65 percent affirmative response rate, the information-commons contrast, and an explicit note on the absence of games content) so it meets 5/5 on Factual Accuracy, Coverage, and Clarity. Out-of-scope determination confirmed, not flagged as uncodeable.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is a near-verbatim reproduction of the opening of Scott Bennett's essay 'Righting the Balance' only, ignoring the five other essays and preface in the compilation; the one small expansion about 'intended outcomes' was corrected and the unattributed Barr and Tagg quotation was credited, b
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every sentence traces nearly verbatim to the opening of Scott Bennett's essay 'Righting the Balance' (pp. 10-12), including the Hartman and Barr-and-Tagg quotations and the Bennett 2003 survey figures (240 projects, 85/41/31 percent); the only limitation is that the summary covers just one essay of 
+

@@ -156,7 +156,7 @@ Contribution_Text: The thesis documents the Skins project of Aboriginal Territor
 ## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: Lagace gives a usable account of a recurring, community-grounded game-design workshop model: four iterations over five years, elders and storytellers supplying and vetting the source narratives, youth handling art, audio, and programming, and explicit discussion of "which stories were appropriate for such remediation." He reports that the discussion of the stories alongside technical instruction "provided substantial motivation for both further inquiries into the stories and greater participation in the skills development," and that time constraints limited the first workshop to a single level that later iterations carried forward. For a review section on design workshops and jams, this supplies both a facilitation model and realistic notes on scope and continuity.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: Although written outside library contexts, the thesis offers concrete criteria for judging representational quality in games that libraries circulate, display, and recommend. Lagace distinguishes games that present pan-Indian iconography "regardless of the national tribal identity of origin" (Westerado) and that strip a figure such as the Wendigo of its cultural teaching (Until Dawn) from games developed with community consent and consultation (Never Alone, and in part Assassin's Creed 3, where Mohawk consultant Thomas Deer determined what could and could not be depicted). His insistence that a single title can be both stereotypical and culturally generative cautions against simple include/exclude judgments in selection and advisory work.
 
 ## Community, Belonging, Wellness, and the Public Commons
@@ -174,15 +174,14 @@ Second, an `other` value was assigned under Service_Conditions_Addressed. The th
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Library_Context, Game_Format, Evidence_Confidence, and Conceptual_Theme. Lowered Primary_Methodology confidence from high to medium (interpretive humanities criticism rather than systematic coded content analysis; value retained as content_analysis since the game texts carry the argument). Reduced Audience from three values to one single schema value (students/educators/general_public -> underserved_or_special_population, reflecting the Indigenous youth and communities served by the programs the thesis documents) and Intended_Outcome from three to one (-> cultural_stewardship_and_preservation, the thesis's overarching stated purpose), per the schema's single-value requirement for those fields. Added `other` to Service_Conditions_Addressed to capture community consent, cultural protocol, and community authority over traditional knowledge — a condition the thesis treats as decisive (story recorded before adaptation; permission sought to change the protagonist's gender; consultant barring depiction of false face masks) and which no existing schema value covers; documented under Productive Incongruences. Confirmed the article is in scope as conceptual grounding despite the non-library setting. Verified all six Target_Section headings are exact manuscript headings and added two (Game Design Workshops, Jams, and Participatory Creation; Select, Describe, and Provide Access to Appropriate Games) where the article offers clear, review-ready material. Expanded Method, Population and Data, Findings, and Implications extraction with supporting quotations. Revised the summary to add the Indigitalgames.com basis of Chapter Two, the explicit non-empirical method, Loft's media cosmology, the ethical-consultation process behind Never Alone, Westerado's branching anti-colonial option, AbTeC's unmet third goal, and a closing paragraph stating plainly that GBLS relevance is conceptual rather than operational. Overall Coding_Confidence left at medium because the service-facing fields remain analogical mappings from a non-library source.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary closely tracks the abstract and introduction; the only real problem was a duplicated, slightly inflated claim that the thesis calls for Indigenous communities to have a 'greater role' to 'ensure accurate and respectful' representations, which the source does not state in those terms.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the abstract, introduction, and Chapter 1 of the thesis, and attributions ('asserts', 'suggests', 'argues', 'discusses') match the source's own argumentative register without overstating empirical findings.
+

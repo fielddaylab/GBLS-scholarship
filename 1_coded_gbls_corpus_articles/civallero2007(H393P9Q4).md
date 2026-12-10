@@ -194,15 +194,14 @@ Recommendation: exclude from the review, retaining this coded record so the excl
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text for the two flagged fields and the scope determination. Revised Game_Format from tabletop_game (low) to unspecified_game_format (medium) — nothing in the source identifies a play format; the sole mention is the word "games" in a list of recorded oral-tradition content. Revised Library_Context from a three-value listing (public_library / school_library / non_library_context) to the single value multiple_library_types, since the field takes one value and the paper spans school, public, academic, and cultural-heritage settings. Confirmed Primary_Methodology as case_or_design_study at medium confidence (no stated design; action-research is recommended prospectively, not used). Added theoretical_or_conceptual to Evidence_Type, as the opening sections build a conceptual argument on culture, identity, and exclusion via Giddens, Kleymeyer, Honneth, and UNESCO. Added sustainable_operations to Service_Conditions_Addressed, supported by the conclusion's remarks on scarce institutional support, few trained librarians, and inadequate thesauri/codes. Reformatted Coding_Confidence to a bare schema value and reset it from low to medium: the descriptive codes are well evidenced, and the real problem is scope, which now lives in Productive Incongruences and Out of Scope. Confirmed Source_Type, Service_Area, Audience, Intended_Outcome, Evidence_Confidence, and Conceptual_Theme. Expanded Method, Population and Data, Findings, and Implications with source-grounded detail (conceptual framing, regional panorama, digitization, community ownership, stated gaps). Revised the summary: added the conceptual/theoretical framing and the author's stated field-level gaps, corrected the attribution to "Honneth" without the source's slip of first name, and added an explicit closing note on the article's minimal relevance to games-based library services. Out-of-scope determination confirmed and given an explicit exclusion recommendation. Not flagged for human review; the coding is defensible as it stands, though the exclude/retain decision is ultimately editorial.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: Identity, exclusion and libraries (a conceptual-background section heading copied from the source; not among the permitted sections Purpose, Method, Population and Data, Findings, Implications – heading removed, supported content retained)
-Audit_Note: The summary is a near-verbatim reproduction of the source's abstract and first section, so every statement is traceable and no attribution is raised above the source's own claims; the only issue is the non-permitted 'Identity, exclusion and libraries' section heading, which was removed.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary is a verbatim reproduction of the source's abstract and first section ('Identity, exclusion and libraries'); every statement, quotation, citation and attribution traces directly to the source text, though it omits the good-practices panorama and the Argentine project details that make up
+

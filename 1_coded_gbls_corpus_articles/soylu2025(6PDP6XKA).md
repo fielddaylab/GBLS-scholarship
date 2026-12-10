@@ -156,7 +156,7 @@ Value: high
 ## Game Modalities in Library Contexts
 Contribution_Text: This article provides a detailed case study of an escape room game designed for academic libraries, offering practical insights into how such games can be used to enhance information literacy and user engagement. The design framework and specific tasks included in the game provide a valuable resource for librarians looking to implement similar initiatives.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article highlights how escape room games can be used as gamified pedagogical tools to improve information literacy skills. It describes a structured approach to integrating library skills such as catalog searching, classification, and information verification into an engaging, interactive format.
 
 ## Collections, Circulation, and Equitable Access

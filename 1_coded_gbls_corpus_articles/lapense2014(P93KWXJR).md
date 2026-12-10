@@ -169,15 +169,14 @@ The article is fundamentally about social impact game design and Indigenous game
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text because several fields were coded low/medium. Confirmed Source_Type, Library_Context, Conceptual_Theme, and Service_Area values (Service_Area confidence raised low -> medium; the analogical mapping is documented rather than removed). Revisions: Evidence_Type evidence_synthesis -> implementation_case (only two purposively chosen comparison cases, while Survivance is documented as a design effort in practice); Primary_Methodology theoretical_or_conceptual -> case_or_design_study (substantive content is an in-depth design/implementation case with quoted player material); Game_Format added pervasive_game (quests explicitly "take place in the real world" and are playable without technology); Audience confidence medium -> high; Intended_Outcome reduced from three values to wellness_and_resilience per the template's single-value field, with the dropped values recorded in Reason_Against and Productive Incongruences; Evidence_Confidence theoretical_or_conceptual -> descriptive_only (implementation account with potential-framed outcome claims); Service_Conditions_Addressed removed skilled_facilitation_required (weakly supported; emphasis is on design expertise, not facilitation of play) and added access_infrastructure_required and evaluation_or_reflection (both strongly evidenced). Also corrected Method and Population/Data extractions to note that detailed Survivance findings are deferred to forthcoming articles. Summary revised for factual precision (Toma Villa donated a print to the festival auction rather than exhibiting at the festival; The Elder phase exists beyond gameplay; Smoke? team based in Wellington), for coverage (deliberate low-bandwidth delivery, social-network integration, Idle No More circulation, the rejection of "objectivity," Yegna's lack of a formal outcome study, deferral of Survivance findings), and for a closing note on non-library setting and GBLS relevance. Contribution targets verified as exact manuscript headings. Article remains in scope as a transferable-conditions source. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 4
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary's closing paragraph blended the cited Smoke? finding and the author's Survivance-specific claim into generalized conclusions about social impact games and 'authenticity and impact' that the source does not make; otherwise the descriptive content was accurate.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source; the only slight compression is calling social impact games 'a subset of serious games', which the source supports transitively (social impact games largely belong to Games for Change, which is considered a subset of serious games).
+

@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Watson et al. (2024) presents a proof-of-concept study detailing the development of a custom tabletop role-playing game (TTRPG) adventure module designed for library outreach and instruction. The authors, five academic librarians from the University of Mississippi, sought to explore the pedagogical potential of bespoke TTRPG content within an academic library setting. While libraries have historically hosted TTRPGs as recreational activities, this project aimed to combine community engagement with explicit library skill instruction, a gap the authors identified in existing literature.
 
-The methodology involved a collaborative design process over one semester. The team, comprising librarians with expertise in game mastering, mapping, and graphic design, held weekly brainstorming sessions to develop a "one-shot" module set in a fantasy version of the J.D. Williams Library’s first floor. Due to licensing controversies surrounding Dungeons & Dragons (D&D) at the time, the team opted for the Pathfinder 1st edition ruleset, which offered an open license and compatibility with D&D mechanics. The development process included creating a detailed fantasy map using DungeonDraft, writing quests based on real-world library tasks (such as locating books via Dewey Decimal or Library of Congress systems, using microfilm, and operating 3D printers), and designing simplified character sheets in a "zine" format. Additionally, the team utilized the library’s IDEALab makerspace to 3D-print miniatures and dice, intending to showcase these resources to potential users.
+This article by Watson et al. (2024) details the proof-of-concept development of a custom tabletop role-playing game (TTRPG) one-shot adventure module designed for library outreach and library skills. The authors, five academic librarians from the University of Mississippi, sought to explore the pedagogical potential of bespoke TTRPG content within an academic library setting. While libraries have historically hosted TTRPGs as recreational activities, this project aimed to combine the TTRPG as outreach tool with the game as learning facilitator, a gap the authors identified in existing literature.
 
-A critical limitation of this study is the absence of empirical data from end-users. The authors initially planned to playtest the module with the Ole Miss Gamers Association (OMGA), a student organization. However, due to scheduling conflicts, illness among key liaisons, and the end of the academic semester, the playtesting phase was cancelled. Consequently, the "results" section reports on the successful completion of the artifact rather than user outcomes or learning metrics. The authors note that the project was more labor-intensive than anticipated, particularly regarding the creation of a high-resolution map (800 MB file size) and the writing of extensive module text to accommodate novice players.
+The development process unfolded over just over one semester. The team, comprising librarians with experience in game mastering, mapping, and graphic design, held weekly brainstorming meetings to develop a "one-shot" module set in a fantasy version of the J.D. Williams Library's first floor. Due to the 2023 licensing controversy surrounding Dungeons & Dragons (D&D), the team opted for the Pathfinder 1st edition ruleset, which offered an open license and broad compatibility with D&D mechanics. The process included creating a detailed fantasy map using DungeonDraft, writing quests based on real-life library tasks (finding a book with a known title, finding a book on a known subject, scanning and printing a chapter, finding a newspaper article on microfilm, and making a 3D print), and designing simplified character sheets in a folding "zine" format. Additionally, the team used the library's IDEALab makerspace to 3D-print miniatures and dice, intending to showcase these resources to potential users.
 
-Despite the lack of playtesting, the authors present several qualitative findings and implications. They argue that the feasibility of creating such modules is established, noting that the artifact attracted positive attention at the American Library Association conference. The study suggests that custom TTRPGs can serve multiple functions: highlighting makerspace capabilities (the "halo effect"), attracting novice library users through gamification, and engaging experienced gamers who may not otherwise utilize library services. The authors recommend that future iterations adopt more modest scopes, simpler maps, and relaxed timelines to facilitate proper playtesting. They also propose using established educational frameworks, such as Bloom’s Taxonomy or Gee’s learning theories, to evaluate the efficacy of such interventions in future research. Ultimately, the article serves as a practical guide for librarians interested in leveraging TTRPGs for instructional purposes, emphasizing the need for careful planning and realistic scope management.
+The module was not playtested. The authors initially planned to playtest with the Ole Miss Gamers Association (OMGA), a student organization, but due to scheduling problems, the illness of the primary liaison, and the end of the academic semester, playtesting was moved to a future goal. Consequently, the results section reports on the completion of the artifact rather than user outcomes. The authors note that the project was more labor-intensive than anticipated, particularly regarding the creation of a large-scale map (an 800 MB file) and the writing of extensive module text to accommodate players unfamiliar with TTRPG rules.
+
+The authors state that the possibility of creating such a module has been established by the proof of concept, noting that the map and zine-style character sheets attracted notice from attendees at the American Library Association 2024 conference. They list possible scholarly/pedagogical uses that suggested themselves: highlighting makerspace capabilities (a "halo effect"), enticing novice library users, attracting experienced TTRPG players who are not heavy library users, and teaching basic library skills to small groups. They suggest that future efforts adopt more modest goals, a smaller map and simpler module, and a less aggressive timeline to allow for playtesting, and they mention Bloom's Taxonomy and Gee's work on video games and learning as possible frameworks for evaluating efficacy in future work, while acknowledging that efficacy remains undetermined.
 
 # Subjective Metadata
 
@@ -167,8 +168,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary invents that the library quests involved locating books via Dewey Decimal or Library of Congress systems, a detail that appears nowhere in the source and seems extrapolated from the article's title.
+

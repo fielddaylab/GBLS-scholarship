@@ -141,7 +141,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Learning_and_Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: This study provides evidence that an adaptive, game-based digital learning tool can improve early math skills for kindergarten and first-grade students, particularly those from low-socioeconomic backgrounds. The findings support the integration of such tools into early childhood education to enhance engagement and mastery of foundational math concepts.
 
 ## Service_Area
@@ -155,8 +155,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The entire limitations paragraph (including a specific 'school district strike' explanation for the 12-week duration, an English-proficiency data limitation, and a generalizability critique of the researcher-developed assessment) has no basis in the source text, which does not contain a limitations 
+

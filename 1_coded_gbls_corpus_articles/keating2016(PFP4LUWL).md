@@ -41,15 +41,16 @@ Confidence: high
 
 # Summary
 
-This article presents a case study evaluating the suitability of CollectiveAccess (CA), an open-source collection management software, for organizing complex video game metadata. The primary objective was to determine if off-the-shelf applications like CA can effectively manage specialized digital cultural heritage collections with intricate attributes and relationships, and to identify necessary improvements for such software. The study was conducted by implementing the Video Game Metadata Schema (VGMS), developed by the GAme MEtadata Research Group (GAMER) at the University of Washington, into the CA system.
 
-The methodology relied on a qualitative assessment of the software’s performance against specific criteria derived from existing literature. Lee et al. (2015) provided standards for evaluating metadata handling and relationships, while design principles from Norman (2013) and Bates (2011) were applied to assess ease of use. The evaluation focused on three core dimensions: the adequacy of schema management, the consistency of modularity, and the reactivity of the system to user inputs.
+This poster presents a case study evaluating the suitability of CollectiveAccess (CA), an open-source collection management software, for organizing complex video game metadata. The research questions were whether off-the-shelf applications like CA can be successfully used for representing specialized digital cultural heritage collections with complex attributes and relationships, and how such software could be made more applicable to such collections. The study was conducted by implementing the Video Game Metadata Schema (VGMS), developed by the GAme MEtadata Research Group (GAMER) at the University of Washington, in CA.
 
-The findings highlight significant limitations in CA’s current architecture regarding specialized metadata needs. While the software allows for easy modification of individual element codes and labels, it struggles with complex relational structures. A critical issue identified is the rigidity of relationship modeling; top-level relationships in CA are established at the outset and cannot be modified without code-level intervention. This hierarchical constraint prevents the system from accommodating the non-hierarchical, semantic linking required by the GAMER group’s CORE standards. Consequently, the software was deemed insufficient for long-term video game organization because it cannot adequately connect metadata relationships at a granular level.
+The assessment followed Lee et al. (2015) for evaluating CA's handling of metadata and relationships, while design criteria from Norman (2013) and Bates (2011) were used to evaluate ease of use. The evaluation focused on three criteria: whether CA adequately managed the special collection schema, whether it was consistently modular, and whether it was highly reactive to user inputs.
 
-Furthermore, the study addresses issues of modularity and reactivity. Although CA provides a modular interface for high-level functions, this modularity does not extend to lower-level functionalities where semantic linking is necessary. This inconsistency creates barriers for administrators attempting to manage complex data structures. Additionally, the system’s reactivity to user inputs was found to be lacking. The search mechanisms are described as obfuscated, leading to user frustration even during simple known-item searches, particularly when utilizing the Pawtucket web-publishing tool.
+The author reports limitations in CA regarding specialized metadata needs. While the software makes changing an element code or label trivial, creating linked relationships through the default UI is non-trivial. Top-level relationships in CA are established at the outset and cannot be modified without code-level modifications, and relationships are hierarchically organized and do not function with non-hierarchically modeled information, making it difficult to structure relationships in the manner set out by the GAMER group's CORE standards. The system was ultimately deemed insufficient for the needs of the VGMS due to its inability to connect relationships to one another at a relationship-to-relationship level.
 
-The implications of this study suggest that while CA is a popular tool for general digital collections, it requires substantial retooling to serve specialized domains like video game archives effectively. The author recommends the development of a consistent, modular web-based UI that allows for more flexible management of metadata elements and relationships. Without these enhancements—specifically in relationship-level linking and interface modularity—CA remains an inadequate solution for the complex organizational needs of video game metadata. This case study contributes to the broader discourse on digital library services by illustrating the gap between general-purpose cataloging software and the specific requirements of emerging digital cultural heritage formats.
+The poster also addresses modularity and reactivity. Although CA provides a modular interface for higher-level functionalities, the GAMER schema needed lower-level functionality to link certain relationships semantically, where these features were unavailable. The author describes CA's reactivity to user inputs as lacking: CA obfuscates how it performs searches for end-users, creating frustrating situations where even known-item searches are difficult, particularly when using the Pawtucket web-publishing tool.
+
+The author concludes that, while CA is used by many organizations worldwide, resolving these issues would require some amount of retooling of CA's design and programming. A consistent, modular web-based UI whose primary purpose is making changes to the interface overall is suggested as likely helpful for CA or other organizational database systems, with Providence's metadata modification UI cited as an example of good design that could be extended more widely. Were modularity to become a bigger part of CA and relationship-level linking possible, CA could become a viable candidate for specialized digital cultural collections. The author presents the questions as relevant for designing future digital library/cataloging software.
 
 # Subjective Metadata
 
@@ -155,7 +156,7 @@ Contribution_Text: The article provides insights into the affordances and limita
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: The study highlights the importance of metadata management in ensuring equitable access to digital cultural heritage collections, which is a key concern for library collections and circulation services.
 
-## Cultural Heritage and Research
+## Games as Cultural Media and Heritage
 Contribution_Text: The article contributes to the discussion on the role of libraries and cultural heritage institutions in managing and preserving digital cultural heritage, including video games, through the use of appropriate metadata systems.
 
 ## Existing Library Information Systems
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary is largely faithful but inflates 'some amount of retooling' to 'substantial retooling', labels the assessment 'qualitative', and appends an unsourced claim about contributing to broader digital library discourse.
+

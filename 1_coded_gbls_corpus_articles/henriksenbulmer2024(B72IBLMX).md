@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-Henriksen-Bulmer et al. (2024) present a case study detailing the development and evaluation of a bespoke board game designed to educate young people on digital privacy and online safety. The authors argue that while young people are heavy users of social media, they often lack awareness of the long-term consequences of their digital footprints, such as data breaches, cyberbullying, and identity theft. Existing educational tools are limited, prompting the creation of a game-based learning (GBL) intervention aimed at passively teaching privacy concepts through interactive play.
 
-The study utilized a mixed-methods approach within a case study framework. Initially, the researchers conducted a literature review to identify key privacy risks, categorizing them into five areas: managing information, self-identity and well-being, cyberbullying and trolling, relationships and reputation, and privacy and security. To inform the game’s design, an online survey was administered via Prolific to 90 adults (educators/parents) and 91 young people (aged 18–25). The survey results highlighted a disconnect in risk perception: educators were most concerned about cyberbullying and predators, whereas young people prioritized concerns regarding privacy settings, phishing, scams, and hacking. These insights guided the creation of question cards for each category.
+Henriksen-Bulmer et al. (2024) present a case study detailing the development and evaluation of a bespoke board game designed to educate young people on digital privacy and online safety. The authors argue that while young people are heavy users of social media, they often lack awareness of the consequences of their digital footprints, such as data breaches and cyberbullying. Very few existing games address privacy, prompting the creation of a game-based learning (GBL) intervention aimed at passively teaching privacy concepts through interactive play.
 
-The game prototype combined mechanics from *Snakes and Ladders* and *Trivial Pursuit*, featuring a circular board, category tokens, and shield tokens to modify gameplay. The evaluation phase involved 27 undergraduate students (aged 18–25) from Bournemouth University, who participated in focus groups of 4–5 players. Participants completed pre- and post-game questionnaires assessing their confidence and knowledge across the five privacy categories.
+The study followed a case study methodology. Initially, the researchers conducted a literature review to identify key privacy risks, categorizing them into five areas: managing information, self-identity and well-being, cyberbullying and trolling, relationships and reputation, and privacy and security. To inform the game's design, an online survey was administered via Prolific to 90 adults (educators/parents) and 91 young people (aged 18–25). The survey results highlighted a disconnect in risk perception: adults were most concerned about cyberbullying and sexual predators, whereas young people prioritized privacy and security, phishing, scams, location tracking, and hacking. These insights guided the creation of question cards for each category.
 
-The findings indicated that the game successfully achieved its intended learning outcomes. All participants reported increased confidence after playing. Statistical analysis using the Wilcoxon test revealed significant improvements in self-rated knowledge, particularly in "managing your information" and "relationships and reputation" (p < 0.01), as well as "cyber-bullying and trolling" and "self-identity and well-being" (p < 0.05). Qualitative feedback suggested that the game was engaging, easy to use, and facilitated valuable peer discussions about online safety, thereby reinforcing passive learning.
+The game prototype combined mechanics from *Snakes and Ladders* and *Trivial Pursuit*, featuring a circular board, category tokens, and shield tokens to modify gameplay. The evaluation phase involved 27 undergraduate students (aged 18–25) from Bournemouth University, who participated in focus groups of 4–5 players. Participants completed pre- and post-game questionnaires assessing their confidence across the five privacy categories.
 
-The authors acknowledge significant limitations, primarily driven by the COVID-19 pandemic. The inability to access younger participants or diverse educational settings meant the evaluation was restricted to university students, limiting the generalizability of the findings to the broader 16–25 demographic. Additionally, the original plan to develop a digital version of the game was delayed. Despite these constraints, the study demonstrates that GBL can be an effective pedagogical tool for raising awareness of digital privacy risks in a non-threatening environment. The authors recommend future iterations include digital formats and expanded testing with younger cohorts and educators to validate the tool’s efficacy across different age groups and contexts.
+The authors report that the game achieved its intended learning outcomes. All participants reported increased confidence after playing. A Wilcoxon test showed improvements in self-rated knowledge, particularly in "managing your information" and "relationships and reputation" (p < 0.01), as well as "cyber-bullying and trolling" and "self-identity and well-being" (p < 0.05). Players agreed the game was easy to play and not too complex, one player described it as engaging, and most groups discussed potential answers to questions, which the authors interpret as reinforcing passive learning.
+
+The authors acknowledge limitations driven by the COVID-19 pandemic. The inability to access younger participants meant the evaluation was restricted to university students; the authors note the question level may be better suited to the younger end of the 16–25 demographic but this could not be tested. The original plan to develop a digital version of the game was also not possible at the time. The authors conclude that GBL can be an effective way to raise awareness of digital privacy risks in a non-threatening manner. Future work includes a digital version of the game, further focus groups with younger players and educators to diversify perspectives, and revised question sets for other demographics.
 
 # Subjective Metadata
 
@@ -161,8 +162,14 @@ Contribution_Text: The article contributes to the discussion on cross-cutting co
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary is largely faithful but adds an unsupported method label ('mixed-methods'), an invented risk example ('identity theft'), and inferential language about generalizability and validation not present in the source.
+

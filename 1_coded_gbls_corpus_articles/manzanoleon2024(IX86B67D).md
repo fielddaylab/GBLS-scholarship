@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-This qualitative study by Manzano-León et al. (2024) investigates the efficacy of Digital Game-Based Learning (DGBL) in raising awareness about transgender and gender diverse (TGD) individuals among undergraduate Social Education students in Spain. The research addresses the broader context of transphobia and stigma, which are rooted in rigid binary conceptions of gender and contribute to significant mental health challenges for TGD populations. The authors posit that traditional educational methods, such as lectures and debates, may be insufficient for changing deep-seated prejudices, whereas immersive methodologies like video games can foster empathy and understanding through narrative engagement.
 
-The primary objective was to evaluate whether the narrative video game "A Normal Lost Phone" could enhance students' sensitivity to TGD issues and develop relevant professional competencies. The study employed a qualitative design involving five focus groups and participant observation. The sample consisted of 35 undergraduate students (29 female, 5 male, 1 non-binary) with a mean age of 20.52 years, selected via convenience sampling from a mandatory Social Education course. Participation in the specific game-based activity was voluntary. The intervention comprised two 2-hour sessions where students played the game cooperatively in teams, followed by a critical essay and optional focus groups to discuss their experiences.
+This qualitative study by Manzano-León et al. (2024) explores the potential of Digital Game-Based Learning (DGBL) in raising awareness about transgender and gender diverse (TGD) individuals among undergraduate Social Education students in Spain. The research addresses the broader context of transphobia and stigma, which the authors describe as rooted in rigid binary conceptions of gender and as contributing to mental health challenges for TGD populations. The authors note that traditional talks, training and debates have been used against stigma, and that emerging methodologies such as DGBL also have a capacity to favor change in stereotypes and prejudices, citing the immersion produced by narrative and game mechanics.
 
-The video game "A Normal Lost Phone" was selected for its trans-friendly narrative, which follows a transgender protagonist navigating identity concealment, family intolerance, and social support systems. The researchers conducted a thematic analysis of the focus group data using ATLAS.ti software, establishing a threshold of at least three instances for including sub-themes to ensure relevance.
+The objective was to explore whether the narrative video game "A Normal Lost Phone" could raise awareness of TGD people and whether students could acquire professional competencies through video games in the classroom. The study employed a qualitative design involving five focus groups and participant observation. The sample consisted of 35 undergraduate students (29 female, 5 male, 1 non-binary) with a mean age of 20.52 years, selected via convenience sampling from a mandatory Social Education course. Participation in the specific game-based activity was voluntary. The intervention comprised two 2-hour sessions where students played the game cooperatively in teams, followed by a critical essay and optional focus groups to discuss their experiences.
 
-The findings were categorized into three main themes: narrative and gameplay elements, training through the video game, and raising awareness towards TGD people. Quantitative summaries of qualitative responses indicated high levels of student engagement; 97.3% of participants reported high interest and motivation, describing the experience as fun, creative, and distinct from traditional learning methods. Regarding professional development, 91.9% of students perceived the activity as beneficial for their Social Education training, with 73.0% noting specific improvements in understanding how to treat TGD individuals professionally. Furthermore, 94.6% of participants reported a heightened awareness of the social realities faced by TGD people, citing the game's ability to simulate lived experiences and foster empathy. Additionally, 59.5% highlighted the game's potential in preventing violence and harassment against gender minorities.
+The video game "A Normal Lost Phone" was selected for its trans-friendly perspective, relation to the subject matter, and low price; its narrative follows a transgender protagonist navigating identity concealment, family intolerance, and supportive relationships. The researchers conducted a thematic analysis of the focus group data using ATLAS.ti software, establishing a threshold of at least three instances for including sub-themes.
 
-The authors discuss these results as evidence that video games can serve as effective pedagogical tools for promoting sensitivity and reducing stigma. The immersive nature of the game allowed students to internalize perspectives different from their own, which is crucial for future social educators who will work with vulnerable populations. The study suggests that such methodologies can enhance student engagement and learning outcomes more effectively than traditional instruction.
+The results were categorized into three main themes: narrative and gameplay elements, training through the video game, and raising awareness towards TGD people. Frequencies of sub-themes indicated high levels of student engagement; 97.3% of participants showed high interest in learning and motivation, with students also describing the experience as fun and creative. Regarding professional development, 91.9% of students perceived the activity as beneficial for their Social Education training, with 73.0% referring to specific training on professional treatment of the TGD collective. Furthermore, 94.6% of participants referred to the social reality of TGD people, citing the game's ability to let them "experience that reality." Additionally, 59.5% referred to violence prevention.
 
-However, the authors acknowledge several limitations. The sample size was relatively small and demographically homogeneous (predominantly young women), limiting the generalizability of the findings to other age groups, genders, or professional sectors. The voluntary nature of the participation may have introduced selection bias, as students with pre-existing positive attitudes toward gaming or TGD issues might have been more likely to participate. Additionally, the study did not measure participants' prior knowledge or experiences with TGD topics, which could have influenced their responses. Finally, the short duration of the intervention (four hours) prevented the assessment of long-term retention or behavioral changes. The authors recommend future longitudinal studies and quasi-experimental designs to further validate the effectiveness of DGBL in educational settings.
+The authors suggest these results indicate that video games may promote sensitivity and understanding of sexual and gender diversity among university students and have the potential to be an effective tool for this purpose, which they argue is relevant for future professionals in the social and health fields. Students perceived the workshop as valuable for their professional development, and to a minor degree noted that the cooperative approach helped them engage with peers and enhance social skills.
+
+The authors acknowledge several limitations. The sample size was relatively small and consisted mainly of women between 20 and 25 years old, limiting generalization and preventing gender and age analyses. The voluntary nature of the workshop may have constrained representativeness and led to selection bias. The study did not collect data on participants' prior knowledge or experiences with TGD issues, which may have influenced their responses. Finally, the program was applied over four hours, so long-term effects could not be determined. The authors recommend future longitudinal studies, quasi-experimental designs, and comparisons with other interventions.
 
 # Subjective Metadata
 
@@ -150,10 +151,10 @@ Contribution_Text: This study highlights the potential of digital game-based lea
 ## Service Purposes and Library Functions
 Contribution_Text: The study demonstrates how games can be used to support learning and community inclusion, aligning with library functions that aim to promote social equity and access. The use of DGBL in higher education settings can inform library services that seek to enhance learning outcomes and foster inclusive environments.
 
-## Learning_and_Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study provides evidence that digital games can be used to support learning and literacy, particularly in the context of raising awareness about transgender and gender diverse (TGD) issues. This contributes to the understanding of how games can be integrated into educational curricula to enhance learning outcomes.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The study emphasizes the role of games in promoting community inclusion and social equity. It highlights the potential of DGBL to foster empathy and understanding among students, which can be applied to library services that aim to create inclusive and supportive environments for marginalized communities.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -167,8 +168,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary attributes to the authors a comparative claim that DGBL outperforms traditional instruction and a claim that traditional methods are insufficient, neither of which the source makes; the percentages and design details are otherwise accurate.
+

@@ -160,15 +160,14 @@ No "other" schema values were assigned. One residual tension is worth recording:
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Service_Conditions_Addressed (was medium): removed community_assessment_needed (unsupported—no local needs assessment is described) and added evaluation_or_reflection (explicit "Lessons" sections plus repeated statements that effectiveness has not been determined); confidence raised to high. Conceptual_Theme (was medium): removed service_ecology as operational description rather than conceptual grounding, retained games_as_cultural_media, which is sustained and explicit in the final two sections; confidence raised to high. Also revised two high-confidence fields: Evidence_Confidence promising_evidence -> practitioner_knowledge (claims rest on informal observation; no figures, instruments, or comparisons, and the authors disclaim conclusions), and Service_Area added space_and_infrastructure (the Systems and Set-up section on consoles, cabling, and security configuration is a major component). Source_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Intended_Outcome, and Evidence_Type confirmed. Extraction Findings and Implications expanded to include the booking-module problem, the LCSH genre gap, and console-replacement planning. Summary revised for coverage (extra controllers for group play, MARC 753 and platform searching, console access needed for original cataloging, parental-control lockout risk, patron-data handling, expedited-shipping cost) and to flag that the popularity and cost claims are practitioner observation rather than assessment. Two contributions added using exact manuscript headings (Build Institutional Capacity and Sustainable Service Models; Games as Cultural Media and Heritage) and existing contribution texts strengthened with source detail. Year left as "unknown" because the source text does not state it. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary's content is well supported by the source; the only issue was two uses of 'found' for what is a practitioner's experiential account, which were downgraded to 'report'.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source and attributions (report, note, suggest, argue) are appropriate for a practitioner report; the only omission is that the three-day loan was later changed to a sixty-hour period, which the summary does not misstate.
+

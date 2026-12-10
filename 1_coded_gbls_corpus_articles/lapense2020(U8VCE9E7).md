@@ -164,15 +164,14 @@ The article operates entirely outside library contexts: it is a contribution to 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain (low/medium-confidence) fields against the source text. Revisions: Audience general_public -> underserved_or_special_population (article explicitly centers Indigenous players and aspiring Indigenous developers; general_public understated this). Intended_Outcome reduced from two values to the single template-compliant primary value creativity_and_production, with equitable_access rationale retained in Reason_Against and captured under Service_Conditions_Addressed and Conceptual_Theme. Conceptual_Theme: removed redundant multiple_themes and added games_as_cultural_media alongside the two named themes, since the traditions can be identified individually. Service_Area: added cultural_heritage_and_research to creation_and_making (games as carriers of story, language, and teachings), confidence held at medium because the mapping is analogical. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Evidence_Confidence, and the four Service_Conditions_Addressed values; evaluation_or_reflection considered and rejected (playtesting is design refinement, not outcome assessment). Strengthened Evidence lines in Structured Extraction with verbatim quotes and added the author's stated limitation to Implications. Summary lightly expanded for coverage: added the Indigenous-cultural-games vs. tokenization distinction, the biskaabiiyang giving-back rationale for free/offline distribution, fuller gameplay detail, the comparative games' grant dependence and reliance on outside programmers, and the author's explicit limitation and non-prescriptive stance. Verified all four Target_Section headings are exact manuscript headings. Noted the source's internal Advocacy/Agency acronym inconsistency and corrected the OCR-garbled DOI in the title line. Overall Coding_Confidence remains medium because the service-oriented fields are mapped by analogy from a non-library source; not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 0
-Forbidden_Sections: Thunderbird Strike (source heading reproduced as a section); Indigenous cultural games (source heading reproduced as an empty section); Figure 1 / Figure 2 caption blocks
-Audit_Note: The summary is a near-verbatim, truncated copy of the source's abstract, introduction and Thunderbird Strike sections rather than a summary; its claims are all supported and attribution is not overstated, but it reproduced source section headings and figure captions that do not belong in a prose sum
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary is a near-verbatim extraction of the source's abstract, introduction, and Thunderbird Strike section; every statement traces directly to the source, and the only deviation is correcting the source's typo 'case' to 'cause'.
+

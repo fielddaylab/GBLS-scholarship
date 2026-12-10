@@ -53,15 +53,16 @@ Confidence: high
 
 # Summary
 
-This qualitative study by Khademi Zare, Varnaseri, and Bayati (2024) investigates the potential applications of gamification for attracting audiences to public libraries, with a specific contextual focus on Iran. The authors posit that despite adherence to international standards, public libraries face challenges in engaging diverse populations, particularly youth and women in rural areas, due to low awareness and utilization rates. To address this, the study aims to identify how gamification—a strategy involving the use of game design elements in non-game contexts—can enhance library services, foster community involvement, and improve competitive appeal in the digital era.
 
-The methodology employed a qualitative approach, utilizing semi-structured interviews with experts in gamification and game design. Participants were selected through purposive and snowball sampling techniques, resulting in a final sample of 13 experts who had at least two years of experience in the industry. Data saturation was achieved to ensure comprehensive coverage of perspectives. The collected interview transcripts were analyzed using content analysis, following the six-step thematic process defined by Braun and Clarke (2006). This rigorous analytical framework allowed for the identification of patterns and themes related to gamification applications in library settings.
+This qualitative study by Khademi Zare, Varnaseri, and Bayati (2024) investigates the potential applications of gamification for attracting audiences to public libraries, with a specific contextual focus on Iran. The authors posit that despite alignment with IFLA standards, Iranian public libraries face relatively low reading and user engagement, and that gamification approaches should focus on making libraries more appealing particularly for youth and for women with less access to resources, especially in rural areas. The study aims to identify how gamification—incorporating game elements into non-gaming contexts—can enhance library services, foster community involvement, and improve competitive appeal in the digital era, and to draw policymakers' attention to gamified experiences.
 
-The findings revealed 16 main themes and 56 sub-themes categorizing the benefits and applications of gamification in public libraries. Key areas identified include promoting reading habits by creating enjoyable and motivating experiences; enhancing book lending rates through attractive processes and incentives; and improving user experience by simplifying administrative tasks such as membership registration and seat reservation. The study highlights that gamification can transform library spaces into interactive environments that foster social recognition, intrinsic motivation, and a sense of achievement. Specific applications include using badges and leaderboards to encourage reading, progress bars to visualize volunteer contributions, and ranking systems to promote responsible behavior regarding the timely return of borrowed resources.
+The methodology employed a qualitative approach, utilizing semi-structured interviews with gamification experts. Participants were selected through purposive and snowball sampling, resulting in a final sample of 13 experts who had experience implementing gamification or at least two consecutive years working in the gamification industry. The sample was expanded from an initial seven until data saturation was reached. Interview transcripts were analyzed using content analysis, following the six-step process of Braun and Clarke (2006).
 
-Furthermore, the authors emphasize the role of gamification in marketing and brand loyalty. By leveraging user networks through invitation links and social sharing, libraries can expand their reach via word-of-mouth strategies. Gamification also supports educational activities by reducing learner fatigue and increasing engagement through team-building and reward mechanisms. The study suggests that implementing a dedicated digital platform or application is essential for effectively integrating these gamified elements, allowing for personalized interactions and real-time feedback.
+The analysis identified 16 main themes and 56 sub-themes (the body of the article reports 54) categorizing applications of gamification in public libraries. Key areas identified include promoting reading habits by creating enjoyable and motivating experiences; improving book lending rates through attractive processes and incentives; and improving user experience by gamifying processes such as membership card issuance and reserving favorite seats. The authors assert that gamification has the potential to make library interaction spaces more attractive, tapping into intrinsic and extrinsic motivation and fostering a sense of achievement and social recognition. Specific applications described include badges, points and leaderboards to encourage reading, progress bars to visualize volunteer contributions (e.g., book donation drives), and ranking systems to promote responsible behavior regarding the timely return of borrowed resources.
 
-The implications of this research are significant for library policymakers and practitioners. The authors argue that gamification can help libraries remain relevant by transforming them into dynamic hubs for cultural, scientific, and social activities. They recommend further empirical research to test the effectiveness of specific gamification prototypes in controlled settings, comparing outcomes such as engagement, knowledge retention, and user satisfaction against traditional non-gamified systems. While the study provides a robust theoretical framework and expert-derived applications, it acknowledges that the precise adaptation of game elements to local cultural contexts requires additional investigation. Overall, the article contributes to the growing body of literature on games-based library services by offering a detailed, expert-informed roadmap for implementing gamification to enhance audience attraction and service quality in public libraries.
+The authors also discuss gamification's role in brand loyalty (e.g., feedback icons, fortune wheels, prizes and discounts for active users) and in marketing, noting that a large community of library members is a valuable marketing capacity. They state that gamification can support educational activities by reducing learner fatigue and increasing engagement through team-building, inter-team competition and reward mechanisms. The abstract suggests that a dedicated gamification platform and system could enable libraries to engage visitors.
+
+The authors argue that gamification can help libraries remain relevant and competitive in the digital landscape, and present the study as highlighting its role in advancing public libraries and improving services. They acknowledge that the precise adaptation of game elements to Persian culture and its subcultures is beyond the scope of the research and requires further investigation with local experts and community members, and state that further research is needed to continue building knowledge in this emerging area.
 
 # Subjective Metadata
 
@@ -188,8 +189,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 7
+Audit_Note: The summary fabricates specific future-research recommendations (controlled prototype testing with named outcome measures) and marketing mechanisms (invitation links, social sharing, word-of-mouth) that do not appear in the source; also note the source itself is inconsistent on sub-theme count (56 i
+

@@ -37,13 +37,14 @@ Confidence: high
 
 # Summary
 
-Ryan Buller’s 2017 article, "Lending Video Game Consoles in an Academic Library," presents a case study of the University of Denver’s decision to implement a video game console lending service. The initiative was driven by the need to support the Emergent Digital Practices program, an interdepartmental curriculum focused on video game design and creation. Funded partially by a grant awarded to a professor in the program, the project aimed to provide students with access to hardware necessary for analyzing games across different platforms and generations, addressing a gap where traditional library resources failed to meet the specific technical needs of game design students.
 
-The article details the decision-making process that led to choosing circulation over establishing a dedicated gaming space within the library. While a dedicated space would have offered greater control over equipment and eliminated barriers for students lacking televisions, the University of Denver’s limited physical space in its Academic Commons model made this impractical. Furthermore, the academic goal required students to have extended access to hardware for comparative analysis, which circulation facilitated more effectively than restricted in-library use. The library purchased current and previous generation consoles from Sony, Microsoft, and Nintendo, along with GAEMS Personal Gaming Environments to ensure portability and protection, allowing students to use the devices off-campus with built-in screens.
+Ryan Buller’s 2017 article, "Lending Video Game Consoles in an Academic Library," outlines the process and discussions behind the University of Denver’s decision to implement a video game console lending service. The initiative was driven by the need to support the Emergent Digital Practices program, an interdepartmental curriculum focused on video game design and creation. Aided by a grant awarded to a professor in the program, the project aimed to provide students with access to hardware necessary for analyzing games across different platforms and generations, addressing a gap where traditional library text resources did not meet the needs of game design students.
 
-Implementation presented several challenges, primarily concerning patron accountability and software security. To address accountability, the library developed extensive check-in forms with images of all components to ensure complete returns and maintained detailed serial number records for internal hardware parts to prevent component swapping or theft. Software security was managed by creating default library accounts that prevented users from locking out other patrons or storing credit card information on the devices. Staff verified that all user profiles were logged out upon return, a process that slowed circulation but ensured system integrity and patron privacy.
+The article details the decision-making process that led to choosing circulation over establishing a dedicated gaming space within the library. While a dedicated space would have offered greater control over equipment and eliminated barriers for students lacking televisions, the University of Denver’s limited physical space in its Academic Commons model made this impractical. Furthermore, the academic goal required students to have extended access to hardware for comparative analysis, which circulation facilitated more effectively than restricted in-library use. The library purchased current and previous generation consoles from Sony, Microsoft, and Nintendo, along with GAEMS Personal Gaming Environments to ensure portability and protection, allowing students to use the devices outside the library with built-in screens.
 
-The article also addresses internal resistance from library staff who questioned the appropriateness of lending non-traditional materials. This was mitigated by framing the service as a direct response to demonstrated curricular needs rather than a general attempt to attract patrons. The outcome has been positive: circulation numbers met expectations without formal marketing, and feedback led to the addition of extra controllers. The project is cited as evidence that academic libraries can successfully expand their collections to include hardware, thereby reinforcing their role as active partners in supporting evolving academic disciplines.
+Implementation presented several challenges, primarily concerning patron accountability and software security. To address accountability, the library developed check-in forms with images of all components to ensure complete returns and maintained serial number records for internal hardware parts to prevent component swapping or resale. Software security was managed by creating library-maintained accounts on each console, set up to prevent additional accounts from locking out the default library accounts. Staff verified that all user profiles were logged out upon return, since some users store credit card information on their profiles; this process slowed circulation but was deemed necessary to protect the consoles and patrons.
+
+The article also addresses internal resistance from library staff who questioned the appropriateness of lending non-traditional materials, citing start-up costs and the shift away from traditional collecting. This was mitigated by comparing costs and circulation of other library materials and by framing the service as a direct response to demonstrated curricular needs rather than an attempt to attract patrons. The author reports the outcome as positive: circulation numbers met expectations without a formal publicity campaign, student feedback led to the addition of extra controllers, and the faculty member received an additional grant to expand holdings. The author presents the project as showing that the library could expand its collection to include hardware while remaining rooted in its mission to support the curricular needs of the campus community.
 
 # Subjective Metadata
 
@@ -168,8 +169,14 @@ No section.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary misstates the software-security measure, claiming library accounts prevented credit-card storage when the source describes only lock-out prevention plus staff logging out profiles at return; otherwise the summary tracks the source closely.
+

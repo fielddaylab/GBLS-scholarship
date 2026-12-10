@@ -155,15 +155,14 @@ Two schema fields required single values where the original coding supplied two,
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text because Coding_Confidence was medium with low/medium fields (Service_Conditions_Addressed, Conceptual_Theme). Corrections to classifications: Library_Context public_library + school_library -> multiple_library_types (single-value field); Audience teens + students -> students; Intended_Outcome learning_and_literacy + engagement_and_participation -> learning_and_literacy; Game_Format dropped game_creation; Service_Area added discovery_and_advisory; Service_Conditions_Addressed skilled_facilitation_required confidence medium -> high (three explicit facilitation mentions); Conceptual_Theme educational_psychology + conditional_benefits -> not_identified (no theory named or cited); overall Coding_Confidence medium -> high. Factual fixes verified against source: publication month November -> December 2007; *Chrononauts* grade level 5 -> 6; *Nanofictionary* price removed (OCR ambiguous); *SET* publisher rendered as Set Enterprises with transparencies noted. Summary expanded to include the CCG/miniatures typology, *Early American Chrononauts*, *Once Upon a Time*, *Beyond Balderdash*, *Go*/*Blokus*, and the explicit absence of outcome evidence. Contributions restructured: withdrew "Games as Cultural Media and Heritage" (unsupported) and added "Game Modalities in Library Contexts," "Description, Discovery, and Games Advisory," and "Instruction, Orientation, and Information Literacy"; all four targets verified verbatim against manuscript headings.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary is a near-verbatim reproduction of the source's opening sections with no unsupported claims; the only correction was restoring the author's personal framing ('When I was in school') rather than presenting the test-review anecdote as a general fact, and restoring 'Many' to the claim about
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary is a near-verbatim, OCR-corrected transcription of the article's introductory sections; every statement traces directly to the source and no attributions overstate the author's assertions.
+

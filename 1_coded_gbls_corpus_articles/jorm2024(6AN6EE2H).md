@@ -152,15 +152,14 @@ On audit, three schema fits were adjusted and remain imperfect. (1) `Game_Format
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain (medium-confidence) fields against the source text. Game_Format revised (escape_room_or_breakout_box + tabletop_roleplaying_game -> escape_room_or_breakout_box only; the roleplaying reference is a single item in a cited list of active learning strategies and murder mysteries are not described as roleplay) and confidence raised medium -> high. Evidence_Confidence revised (promising_evidence -> practitioner_knowledge; the article conducts no assessment and its outcome claims are relayed from cited reviews, while its own contribution is professional recommendation) with the labelling tension documented. Service_Conditions_Addressed revised (community_assessment_needed removed as unsupported; evaluation_or_reflection added for the article's insistence that feedback and reflection be designed in), confidence remains medium given the schema-definition stretch. Primary_Methodology confirmed as evidence_synthesis but confidence lowered high -> medium (non-systematic professional review that also advances a design framework). Intended_Outcome trimmed to the single dominant value to match the template's one-value field, with the other supported outcomes recorded under Productive Incongruences. Source_Type, Evidence_Type, Library_Context, Service_Area, Audience, and Conceptual_Theme confirmed. Structured Extraction Method section reworded so it no longer reads "None" while Primary_Methodology is evidence_synthesis; Purpose, Population and Data, Findings, and Implications expanded with verbatim evidence. Summary revised: corrected pronoun use (the author bio uses "they," the prior summary used "she"), added explicit statement that all outcome claims are relayed rather than original, and added the escape room definition, the Fotaris & Mastoras-identified production challenges, and the specific Peleg et al. results. All three contribution targets verified as exact manuscript headings. Overall Coding_Confidence remains high; not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The summary is largely a faithful near-verbatim reproduction of the article's opening pages; the main issue was presenting the author's conceptual claims and second-hand research citations as established findings rather than as what this theoretical piece argues or cites.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary closely paraphrases the source, attributes cited research to the cited authors ('cites... as reporting'), and frames the author's own positions as arguments rather than findings; no unsupported claims were identified.
+

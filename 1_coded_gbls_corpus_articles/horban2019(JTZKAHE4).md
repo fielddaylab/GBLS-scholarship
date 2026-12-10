@@ -150,10 +150,10 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the review by demonstrating how games and gamification are used in academic libraries to enhance information literacy and prevent plagiarism. It provides specific examples of digital games developed by libraries in the US, Canada, and Portugal, highlighting their design and effectiveness in teaching students about academic integrity.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article offers insights into the use of games for learning and literacy, particularly in the context of information literacy and academic integrity. It describes various digital games that help students understand and avoid plagiarism, providing evidence of their effectiveness in improving knowledge levels.
 
-## Service Conditions and Institutional Context
+## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article addresses service conditions such as the need for skilled facilitation and evaluation or reflection in game-based learning. It emphasizes the importance of these factors in ensuring the success of gamification initiatives in academic libraries.
 
 ## Game Modalities in Library Contexts
@@ -167,8 +167,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary is largely faithful but presents a secondarily cited motivational theory (Self-Determination Theory) as the article's own 'findings' and imposes a categorization scheme and evaluative framing not found in the source.
+

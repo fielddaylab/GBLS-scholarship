@@ -145,7 +145,7 @@ Value: high
 ## Games as Participatory and Expressive Media
 Contribution_Text: This article contributes to the discussion on how gamification can be used as a participatory and expressive medium in library settings, enhancing user engagement and learning outcomes through interactive and immersive experiences.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides insights into the use of gamification in library services to support learning and literacy, particularly in the context of information and media literacy instruction.
 
 ## Service Purposes and Library Functions
@@ -162,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful to this descriptive literature review, but it names PRISMA where the source does not, slightly misstates how the 49 documents were assembled, and adds Minecraft to the platform list from reference titles rather than the text.
+

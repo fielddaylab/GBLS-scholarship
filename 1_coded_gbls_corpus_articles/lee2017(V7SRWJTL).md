@@ -145,10 +145,10 @@ Value: high
 ## Game Evaluations are Not Without Concern
 Contribution_Text: This article provides insights into the appeals of video games that can be used to improve readers' advisory services in libraries. The study identifies sixteen different appeals that users have for video games and explores how these appeals relate to existing video game genres. These findings can help librarians better understand user preferences and make more informed recommendations.
 
-## Discovery and Advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The study identifies sixteen different appeals that users have for video games and explores how these appeals relate to existing video game genres. These findings can help librarians better understand user preferences and make more informed recommendations.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study discusses the importance of understanding the appeals of video games for improving learning and literacy in libraries. The findings suggest that video games can be used as a tool for learning and education, and that understanding the appeals of video games can help librarians better support these goals.
 
 ## Service Purposes and Library Functions
@@ -162,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 6
+Audit_Note: The summary invents specific conclusions and recommendations (crowdsourced metadata, proportional appeal displays, 'whole-collection' approach) and genre-appeal examples not present in the (truncated) source, though its account of the survey method and sixteen appeals is accurate.
+

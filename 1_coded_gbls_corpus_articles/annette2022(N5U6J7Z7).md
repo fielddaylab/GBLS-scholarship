@@ -157,15 +157,14 @@ The article's subject is a broader outreach series in which games are one recurr
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Library_Context, Audience, Intended_Outcome, and Service_Area. Confirmed Primary_Methodology (case_or_design_study) at medium, documenting `none` as the live alternative. Game_Format revised: removed `gamification` (raffle incentive is not game-element application) and added `digital_game` for the Zoom/Jeopardy Labs/browser-generator sessions, retaining `tabletop_game`. Evidence_Confidence confirmed as promising_evidence, confidence raised medium -> high because the 91% self-report, single-site survey matches the schema definition exactly. Service_Conditions_Addressed revised: removed `skilled_facilitation_required` (facilitation skill never examined; staffing capacity covered by sustainable_operations) and added `evaluation_or_reflection` (explicit in-event survey system) and `access_infrastructure_required` (IT/Zoom logistics and the permanent-space goal). Conceptual_Theme reduced to `conditional_benefits`; `social_equity_and_access` removed as unsupported. Summary expanded and corrected: added the authors' titles, the GYGO baseline and virtual tooling, the verbatim mission statement, the survey instrument and incentive, the mixed-results events (Oscars Night, land yacht regatta, Family Weekend), and an explicit note of GBLS relevance. Corrected the Programming Formats contribution, which had claimed board games and bingo both worked online and in person; the source supports bingo across modalities and board games as an in-person staple. Overall Coding_Confidence remains medium because Primary_Methodology, Game_Format, and Conceptual_Theme are judgment calls on a narrative column. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 6
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issue was overstating self-reported survey quotes as evidence of a demonstrated positive impact on well-being and connections, which the source does not quantify.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to specific passages in the source, including the 91% survey figure, the list of most popular virtual events, the mission statement, and the future goal of a permanent space, with attributions appropriately hedged as the authors' reports.
+

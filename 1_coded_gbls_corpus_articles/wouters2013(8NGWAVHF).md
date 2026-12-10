@@ -37,17 +37,16 @@ Confidence: high
 
 # Summary
 
-This meta-analysis by Wouters et al. (2013) investigates the cognitive and motivational effects of serious games compared to conventional instruction methods. The study addresses previous ambiguous results in the literature by statistically summarizing effect sizes from 38 empirical studies published between 1990 and 2012. The primary objective was to determine if serious games enhance learning and motivation more effectively than traditional methods, and to identify moderating variables such as instructional design, group size, and game realism.
 
-The methodology involved a comprehensive literature search yielding 77 pairwise comparisons for learning outcomes (N = 5,547), 17 for retention (N = 499), and 31 for motivation (N = 2,216). The authors employed a random-effects model to calculate Cohen’s d effect sizes. Inclusion criteria required studies to compare serious games against conventional instruction with the same learning content and to report sufficient data for effect size estimation.
+This meta-analysis by Wouters et al. (2013) investigates the cognitive and motivational effects of serious games compared to conventional instruction methods. The study addresses previous ambiguous results in the literature by statistically summarizing effect sizes from 38 studies that met inclusion criteria, covering the period 1990 to 2012. The primary objective was to determine if serious games are more effective in terms of learning and more motivating than conventional instruction methods, and to identify moderating variables such as the learning arrangement of the comparison group, supplemental instruction, number of sessions, group size, instructional domain, age, level of realism, and narrative.
 
-The key findings indicate that serious games are significantly more effective than conventional instruction in terms of immediate learning (d = 0.29, p < .01) and long-term retention (d = 0.36, p < .01). This benefit applied to both knowledge acquisition and cognitive skills. However, contrary to initial hypotheses, serious games did not demonstrate a statistically significant advantage in motivation (d = 0.26, p > .05) compared to conventional methods.
+The methodology involved a literature search yielding 77 pairwise comparisons for learning outcomes (N = 5,547), 17 for retention, and 31 for motivation (N = 2,216). The authors employed a random-effects model with Cohen's d as the effect size indicator. Inclusion criteria required studies to compare a serious game group against a comparison group receiving the same learning content, to report sufficient data for effect size estimation, and to involve nondisabled participants.
 
-Moderator analyses revealed critical contextual factors influencing learning outcomes. First, the positive effect of serious games was significantly larger when they were supplemented with other instructional methods (e.g., discussion, explicit practice) rather than used exclusively. This suggests that while games foster intuitive understanding, supplemental instruction helps learners articulate and integrate this knowledge. Second, multiple training sessions yielded higher learning gains than single sessions, indicating that the complexity of game environments may require time for players to adapt. Third, contrary to the hypothesis that individual play would be superior, group play resulted in significantly higher learning gains (d = 0.66) compared to individual play (d = 0.22), likely due to collaborative articulation of knowledge.
+The key findings indicate that serious games were more effective than conventional instruction in terms of learning (d = 0.29, p < .01) and retention (d = 0.36, p < .01). The benefit held for both knowledge and cognitive skills, with no significant difference between the two outcomes. However, serious games were not more motivating (d = 0.26, p > .05) than conventional methods.
 
-Additional moderators showed that schematic games were more effective for learning than cartoon-like or photorealistic games, suggesting that visual fidelity is less important than instructional design. Furthermore, the beneficial effect of serious games was attenuated in studies with random assignment, raising questions about methodological rigor and potential biases in non-randomized designs. Domain analysis indicated particularly strong effects for language learning.
+Moderator analyses on the learning effects revealed that learners in serious games learned more, relative to those taught with conventional instruction methods, when the game was supplemented with other instruction methods (d = 0.41 vs. d = 0.20 when used alone), when multiple training sessions were involved, and when players worked in groups; the group-size result ran contrary to the authors' hypothesis that single users would show higher gains. The hypothesis that serious games would yield a larger benefit against passive than active comparison instruction was not confirmed; the benefit was larger against mixed instruction than against passive instruction. In their theoretical framework the authors suggest that game play may produce intuitive learning and that supplemental instruction may support the articulation of knowledge.
 
-The authors conclude that serious games are a viable educational tool, primarily for cognitive gains rather than motivational enhancement. They recommend integrating serious games with traditional pedagogical strategies, such as debriefing and reflection, to maximize learning outcomes. The study highlights the importance of instructional context over game aesthetics, advising designers to prioritize content alignment and interactive support systems rather than high-fidelity graphics. These findings provide empirical support for the strategic use of serious games in educational settings, emphasizing a blended approach that leverages both game-based engagement and conventional instructional scaffolding.
+The authors conclude that serious games were more effective for learning and retention than conventional instruction methods, but not more motivating.
 
 # Subjective Metadata
 
@@ -163,8 +162,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 11
+Audit_Note: The summary invents specific moderator results (group d = 0.66 vs 0.22, realism, randomization, language domain) and author recommendations that do not appear in the source, which is truncated before the moderator table and discussion.
+

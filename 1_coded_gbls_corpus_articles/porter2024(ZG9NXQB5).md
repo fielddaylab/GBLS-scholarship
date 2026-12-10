@@ -37,17 +37,18 @@ Confidence: medium
 
 # Summary
 
-The provided source text is not an empirical research article but rather a promotional and informational document associated with the Games Round Table (GameRT) of the American Library Association (ALA). Authored by Molly Porter, Amber Sewell, George Bergstrom, and Danielle Costello in 2024, the text functions as a resource guide for International Games Month (IGM). It does not present a hypothesis, methodology, or data analysis; therefore, it contains no empirical findings regarding games-based library services. Instead, its primary objective is to aggregate and disseminate links to relevant digital resources, community standards, and contact information for librarians interested in gaming initiatives.
 
-The document begins by identifying the authors and the central theme: International Games Month. It provides a direct link to the official IGM website hosted on the ALA domain. Following this, it lists several "Game RT Articles," specifically referencing check-in posts and wrap-up reports from previous iterations of the event, including 2019 and 2020. These links suggest a historical continuity of the event and offer readers access to past reflections on its execution, particularly noting the transition to virtual formats in 2020.
+The provided source text is not an empirical research article but a short resource handout associated with the Games Round Table (GameRT) of the American Library Association (ALA), titled "Round Table: International Games Month" and presented with Molly Porter, Amber Sewell, George Bergstrom, and Danielle Costello. It does not present a hypothesis, methodology, or data analysis and contains no findings regarding games-based library services. Its content consists of links to digital resources, a community conduct policy, and contact information.
 
-A significant portion of the text is dedicated to showcasing "Selection of Past IGM Events." This section includes URLs to various external platforms and library-specific guides. Examples include an itch.io game jam, event pages from the Erie County Public Library, Middlesex Community College, Brookline Library, Valencia College, and Nottingham City Libraries. These links serve as practical examples of how different institutions have implemented games-based programming, ranging from digital game creation jams to physical library clubs. This curation provides a snapshot of diverse implementation strategies across academic, public, and international contexts, although the text itself does not analyze or compare these implementations.
+The document provides a link to the IGM website on the ALA games domain. It then lists three "Game RT Articles" whose URLs reference an International Games Month check-in, an "International Games Week 2020 — a virtual success" post, and an International Games Week 2019 wrap-up.
 
-The document also establishes community norms through a "GameRT Twitch Policy." This five-point policy outlines behavioral expectations for online interactions, emphasizing kindness, respect, and zero tolerance for hate speech. It grants moderators the authority to remove disruptive users and provides mechanisms for reporting harassment. This section highlights the importance of maintaining safe and inclusive digital spaces within library-led gaming communities, particularly on streaming platforms like Twitch.
+Under "Selection of Past IGM Events," it lists six URLs: an itch.io jam page for International Games Month, a games-month page at ecpubliclibrary.info, a LibGuide at mdc.edu, a 2022 Brookline Library post on International Games Month, a Valencia College LibGuide, and a Nottingham City Libraries page on games clubs in libraries. The text does not describe, analyze, or compare these events.
 
-Finally, the text offers multiple avenues for further engagement and support. It lists resources for the GameRT blog, Facebook groups, public resources, and the main website. A specific resource document link is provided, along with an email address (gamert@ala.org) for inquiries. The inclusion of these contact points underscores the role of the Games Round Table as a central hub for information and support for librarians involved in games-based services.
+The document also states a five-point "GameRT Twitch Policy": be kind and respectful; hate speech of any type will not be tolerated; GameRT reserves the right to remove anyone from the chat for any reason; anyone feeling harassed should notify a GameRT Twitch mod; and private concerns can be sent by direct message.
 
-In the context of a literature review on Games-Based Library Services, this source is relevant not for empirical data but for its role as a primary resource directory. It illustrates the organizational infrastructure supporting IGM and provides direct access to case studies and community guidelines. However, it does not contribute original research findings, statistical data, or theoretical arguments regarding the efficacy or impact of games in libraries. Its value lies in its utility as a navigational tool for practitioners seeking to implement or learn about games-based programming.
+Finally, under "Learn More About GameRT," it gives short links for the GameRT blog, two Facebook links, public resources, and the website, along with the email gamert@ala.org for questions and a resource document link.
+
+For a literature review on Games-Based Library Services, this source offers no original research findings, statistical data, or theoretical arguments; it functions only as a directory of links and a conduct policy for the GameRT International Games Month program.
 
 # Subjective Metadata
 
@@ -158,13 +159,13 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a curated list of resources and community guidelines for implementing games-based programming in libraries, including links to past events and examples of successful initiatives.
 
-## Outreach_and_Partnerships
+## Outreach, Participation, and New Audiences
 Contribution_Text: The article serves as a resource for librarians interested in outreach and partnerships related to games-based library services, offering links to community guidelines and contact information.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article highlights the importance of community and inclusion in games-based library services through its community guidelines and policies for online interactions.
 
 ## Service_Conditions_Addressed
@@ -181,8 +182,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary invents a publication year (2024) and two institution names (Erie County Public Library, Middlesex Community College) that do not appear in the source and are contradicted by the URLs themselves.
+

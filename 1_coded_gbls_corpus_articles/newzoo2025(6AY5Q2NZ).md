@@ -267,7 +267,7 @@ Contribution_Text: The report discusses the importance of different game formats
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The report discusses the importance of different game formats, including virtual reality and augmented reality, which can be relevant to discussions on the ground services in purpose, audience, and institutional context for games-based library services.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: The report discusses the importance of equitable access to games, which can be relevant to discussions on how libraries can select, describe, and provide access to appropriate games.
 
 ## Facilitate Inclusive and Meaningful Participation

@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-This project report by Yap and Peñaflor (2020) examines the implementation of game-based learning (GBL) and gamification strategies in two Asian academic libraries—Nazarbayev University in Kazakhstan and De La Salle University in the Philippines—to enhance students' Media and Information Literacy (MIL) skills. The authors argue that in an era characterized by disinformation and changing learner behaviors, traditional library instruction methods are insufficient for engaging post-millennial students. Consequently, libraries must adopt creative, interactive approaches to teach essential competencies such as information retrieval, critical evaluation, and ethical use of media.
 
-The study utilizes an illustrative case study methodology to describe two specific initiatives: the "InfoLit Race" at Nazarbayev University and the "IamInfoSMART Amazing Race" at De La Salle University. Both programs are grounded in UNESCO’s Global Media and Information Literacy Assessment Framework, which categorizes MIL into three components: recognizing/searching for information, understanding/evaluating information, and creating/utilizing information ethically.
+This project report by Yap and Peñaflor (2020) describes how two academic libraries in Asia—Nazarbayev University in Kazakhstan and De La Salle University in the Philippines—have used game-based learning (GBL) and problem-based learning to promote and teach students' Media and Information Literacy (MIL) skills. The authors argue that in a time of disinformation and misinformation, and with changed learner expectations and behaviours, librarians need to be more creative in motivating post-millennial students and should make learning more fun and interactive.
 
-In Kazakhstan, Nazarbayev University integrated free online GBL tools, such as Mentimeter and Socrative, into its Information Literacy sessions starting in July 2018. These student-response systems allowed for anonymous participation, which the authors note was particularly beneficial for shy students who might otherwise hesitate to speak up. The InfoLit Race, introduced in 2018, involved a series of "pit stop" challenges designed to test specific MIL competencies. Tasks included arranging books by classification number, identifying plagiarism scenarios, and using library portals to find research information. The authors observed that these activities successfully increased student engagement and provided immediate feedback on knowledge consolidation.
+The paper uses an illustrative case study method to describe two initiatives: the Library InfoLit Race at Nazarbayev University and the IamInfoSMART Amazing Race at De La Salle University. The authors adapted the three MIL components from UNESCO's Global Media and Information Literacy Assessment Framework (2013)—recognizing/searching for and retrieving information; understanding, assessing and evaluating information; and creating, utilizing and monitoring information—and used them to map the race challenges.
 
-In the Philippines, De La Salle University Libraries launched the IamInfoSMART campaign in 2013, culminating in an annual Amazing Race event during Library and Information Services Month. This event involved approximately eight teams of three students each (24 participants annually). The race required teams to navigate different sections of the library, completing tasks that mirrored real-world information challenges. These included locating specific media formats (DVDs, magazines, theses), conducting online scavenger hunts to identify library services and databases, and distinguishing between trustworthy sources and fake news. A notable challenge involved identifying satirical or biased articles, directly addressing the contemporary issue of misinformation. Another task required students to format citations correctly using APA or MLA styles, reinforcing ethical information use.
+In Kazakhstan, free online GBL tools (student-response systems such as Kahoot, Mentimeter and Socrative) have been integrated into some Nazarbayev University IL sessions since July 2018; for instance, one subject librarian uses Mentimeter. The authors cite literature stating that GBL enhances participation, especially among students shy to speak. The InfoLit Race, introduced in 2018, consists of pit stop challenges including arranging books by class number, deciding whether paraphrased texts need citation and re-arranging APA reference components, and courteously requesting research information via the library portal. The race is open to all interested students and prizes go to the top three teams.
 
-The findings from both cases suggest that GBL effectively bridges the gap between theoretical MIL concepts and practical application. Observations indicated that students who frequently utilized library resources completed tasks more efficiently than those who did not, suggesting that familiarity with library services is a key determinant of success in these games. The authors emphasize that while the games are competitive, they also foster collaboration and reduce the fear of failure associated with traditional assessments.
+In the Philippines, the DLSU Libraries launched the IamInfoSMART campaign in 2013, held annually in November during Library and Information Services Month; the Amazing Race is one of its main events. The race is open to students and staff, in teams of three; each year there are around eight teams or 24 participants. Teams move through sections of the library completing tasks such as locating specific items (a Filipino musical instrument, a DVD, a board game, a magazine, a thesis), an online scavenger hunt on library services and databases, a citation challenge formatting APA or MLA citations, a 'Copy Face' creative task, and a 'Don't Fake It!' challenge in which teams judge whether actual online articles are trustworthy.
 
-The implications for library practice are significant. Yap and Peñaflor conclude that gamification and problem-based learning offer a viable pathway to make MIL instruction more dynamic and relevant. By transforming passive learning into active participation, libraries can better equip students with the critical thinking skills necessary to navigate the complex digital information landscape. The report serves as a practical guide for other institutions looking to implement similar strategies, highlighting the importance of aligning game mechanics with specific learning outcomes to ensure educational value beyond mere entertainment.
+The authors state that the Amazing Race appears to be an enjoyable experience combining physical and intellectual challenge, and observe that participants who regularly visit the library and use its resources finished most tasks faster than those who did not; they assert that the library's goal of offering a fun, interactive and engaging way to teach MIL is achieved.
+
+The authors conclude that problem- and game-based learning like the Library InfoLit Race and Library Amazing Race provide libraries with the opportunity to make learning interactive, fun and meaningful, and allow the library to integrate various IL competencies. They suggest other libraries may gain insights and best practices from these cases.
 
 # Subjective Metadata
 
@@ -170,8 +171,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 11
+Audit_Note: The summary invents a findings paragraph (GBL 'bridges the gap' between theory and practice, increased engagement and knowledge consolidation at NU) for a descriptive project report that presents no outcome data and offers only a single informal observation about the Philippine race.
+

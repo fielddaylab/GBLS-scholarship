@@ -41,15 +41,16 @@ Confidence: high
 
 # Summary
 
-Christina Boyle’s 2018 article, "Play Time: Why Video Games are Essential to Urban Academic Libraries," presents a theoretical argument for the integration of video games into the collections and programming of urban academic libraries. The author posits that while the benefits of video games in general library settings have been discussed, there is a distinct lack of discourse regarding their specific necessity in *urban* academic contexts, which often serve large populations of commuter students. Boyle argues that video games are indispensable tools for fostering community and driving engagement with library services.
 
-The article begins by challenging prevailing stereotypes about gamers, citing demographic data from the Entertainment Software Association (2016) and Pew Research Center (Duggan, 2015). These sources indicate that the average gamer is 35 years old, with a near-even gender split (59% male, 41% female), and that nearly half of U.S. adults play video games. This data establishes the relevance of video games to the adult demographic served by academic institutions. Boyle contends that despite this prevalence, many libraries remain hesitant to view video games as valuable intellectual materials.
+Christina Boyle’s 2018 article, "Play Time: Why Video Games are Essential to Urban Academic Libraries," presents an argument for the integration of video games into the collections and programming of urban academic libraries. The author posits that while the benefits of video games in academic library settings have been discussed, there is a lack of discourse regarding their specific necessity in *urban* academic contexts, which often serve large populations of commuter students. Boyle argues that video games are indispensable tools for fostering community and driving engagement with library sources and services.
 
-The core of the argument rests on two pillars: community building and catalyzing information seeking. Regarding community, Boyle draws on literature from Nicholson (2009), Brown and Kasper (2013), and Adams (2009a) to assert that video games facilitate social interaction and collaboration. In urban settings, where students are often commuters with limited time on campus, the library can serve as a critical hub for social connection. Video game clubs and events provide a low-stakes environment for students to interact with peers and staff, thereby reducing the "mental distance" caused by commuting and fostering a sense of belonging. Boyle notes that collaborative gaming naturally develops skills applicable to academic teamwork and helps break down barriers between librarians and patrons.
+The article begins by challenging prevailing stereotypes about gamers, citing demographic data from the Entertainment Software Association (2016) and Pew Research Center (Duggan, 2015). These sources indicate that the average gamer is 35 years old, with a gender split of 59% male and 41% female, and that almost half of U.S. adults play video games. Boyle uses this data to argue the relevance of video games to a large portion of the population, including those who are college-aged. Boyle contends that despite this prevalence, there is still some hesitance to accept video games as valuable materials for academic library collections.
 
-Secondly, Boyle argues that video games act as catalysts for increased usage of library resources. Citing Nicholson (2009), she highlights that gamers who attend library gaming events often return for non-gaming activities, effectively using games as a "gateway" to other services. The article suggests practical strategies for librarians to leverage this interest, such as creating displays that link game themes to academic subjects (e.g., connecting *The Elder Scrolls* to Nordic history resources) or using gaming interactions as entry points for information literacy instruction. Boyle references Waelchli (2010) and Margino (2013) to support the idea that the problem-solving nature of video games mirrors the research process, making them effective tools for teaching information literacy. Furthermore, Adams (2009a) is cited to show that gamers frequently seek out materials related to the subject matter of the games they play, indicating an organic link between gaming and broader information seeking.
+The core of the argument rests on two pillars: community building and catalyzing information seeking. Regarding community, Boyle draws on literature from Nicholson (2009), Brown and Kasper (2013), and Adams (2009a) to assert that video games facilitate social interaction and collaboration. In urban settings, where students are often commuters, the library can serve as a hub for social connection. Video game clubs and events provide a low-stakes environment for students to interact with peers and staff, thereby reducing the "mental distance" caused by commuting. Boyle contends that collaborative gaming organically develops collaboration skills applicable to students' academic careers and helps break down walls between librarians and patrons.
 
-The article concludes by emphasizing the ethical and practical imperative for urban academic libraries to provide access to video games. Boyle argues that these institutions have a responsibility to mitigate the "digital divide" for students who may lack access to gaming technology at home. By providing these resources, libraries not only support recreational needs but also enhance educational outcomes through increased engagement with library spaces and services. The author asserts that video games are not merely a fad or a pretense for attracting foot traffic, but are essential components of a modern academic library collection that supports diverse learning formats and community building.
+Secondly, Boyle argues that video games act as catalysts for increased usage of library resources. Citing Nicholson (2009), she highlights that gamers who attend library gaming events returned for non-gaming activities, with games serving as a "gateway" to other library services. The article suggests practical strategies for librarians to leverage this interest, such as creating displays that link game themes to academic subjects (e.g., connecting *The Elder Scrolls V: Skyrim* to Nordic history resources) or using gaming interactions as entry points for information literacy instruction. Boyle references Waelchli (2010) and Margino (2013) to support the idea that playing a video game mirrors the research process, since it requires effort and information gathering to achieve a goal. Furthermore, Adams (2009a) is cited for the finding that gamers frequently check out materials related to the subject matter of the games they play, indicating a link between gaming and broader information seeking.
+
+The article concludes by emphasizing that urban academic libraries, which serve diverse users, have a special responsibility as equalizers to help lessen the "digital divide" for students who lack computers with Internet access and gaming resources. By providing these resources, Boyle argues, libraries can better fulfill their duty to provide access to various formats of information and opportunities for information literacy and collaboration. The author states that her intention is not to categorize video games as merely a pretense for attracting students into the library, and asserts that video games are essential and indispensable informational tools for urban academic libraries.
 
 # Subjective Metadata
 
@@ -171,8 +172,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful to this argumentative position paper; the only problems are small embellishments (ethical imperative, 'fad', 'many libraries', 'educational outcomes') not present in the source.
+

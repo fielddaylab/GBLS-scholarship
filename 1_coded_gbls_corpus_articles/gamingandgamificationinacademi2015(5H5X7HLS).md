@@ -165,15 +165,14 @@ No "other" schema values were assigned. The chief mismatch is one of scope and c
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium confidence on Service_Conditions_Addressed. Re-decided that field against the source: confirmed skilled_facilitation_required, sustainable_operations, and evaluation_or_reflection (each directly quotable), and added access_infrastructure_required based on the paper's sustained BYOD/mobile-device/console discussion and Hayman and Smith's hardware-software-staffing point; confidence raised medium -> high with revised Reason_For/Reason_Against. Spot-checked all other labels against the source and confirmed them unchanged (Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Service_Area, Audience, Intended_Outcome, Evidence_Confidence, Conceptual_Theme); strengthened evidence quotes and Reason_Against text on several for internal consistency. Expanded Structured Extraction (Findings, Implications, Population and Data) to capture cost/staffing constraints, staff professional development, and the flow/leisure argument previously omitted. Revised the summary for Coverage (added the organizational-infrastructure survey, Ulicsak and Wright's caution, staff development via Stephens and Johns, Csikszentmihalyi's flow and the "leisure-only is insufficient" claim, the retirement of SCVNGR, Kapp's "bolt on" warning, and attribution of the Brandel orientation adaptation to the authors themselves) and verified every claim against the source. Added a fourth contribution block targeting "Build Institutional Capacity and Sustainable Service Models" and expanded the other blocks; all four Target_Sections verified as exact manuscript headings. Expanded Productive Incongruences to flag the paper's digital-only scope and its normative stance against leisure-only provision. Overall Coding_Confidence remains high; no human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 4
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issue was the final evaluative sentence asserting the methods' potential to 'transform' learning and a conflation of the source's separate points about 'educational' games and console versus online games.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source bibliographic overview; attributions use 'notes', 'suggests', 'emphasizes', 'concludes' appropriately for a literature review, and no genre-inappropriate sections are present.
+

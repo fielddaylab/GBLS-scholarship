@@ -39,7 +39,8 @@ Confidence: high
 # Summary
 
 
-This article explores how game jams, a rapid collaborative game production format, can support the revitalisation of Indigenous self-narratives in the context of Sámi culture. The study focuses on the Sami Game Jam, an event held in Utsjoki, Northern Finland, in February 2018. Using an ethnographic method including participatory observation, video interviews with Sámi participants, and textual video game analysis, the study discusses the event design, the process of collaborative game development, and the games created during the game jam. The study reported that the Sami Game Jam provided a platform for Sámi participants to express their cultural identity and experiences through game design. The variety of themes selected for the jam reflected the diversity of concerns present in contemporary Sámi society and the need to reflect them in media. The collaborative process of game development allowed for a dialogic exploration of Sámi experiences, highlighting the positionality and diversity of Sámi creators. The study suggests that game jamming as a cultural practice can be appropriated for the purpose of sustaining intangible cultural heritage. The study also raises questions about the extent to which the investment in the comfort of non-Sámi jammers may have expended resources which could have been invested elsewhere.
+
+This article explores how game jams, a rapid collaborative game production format, can support the revitalisation of Indigenous self-narratives in the context of Sámi culture. The study focuses on the Sami Game Jam, an event held in Utsjoki, Northern Finland, in February 2018. Using an ethnographic method including participatory observation, video interviews with Sámi participants, and textual video game analysis, the study discusses the event design, the process of collaborative game development, and the games created during the game jam. The authors argue that the Sami Game Jam provided a platform for Sámi participants to express their cultural identity and experiences through game design. The variety of themes selected for the jam reflected the diversity of concerns present in contemporary Sámi society and the need to reflect them in media. The collaborative process of game development allowed for a dialogic exploration of Sámi experiences, highlighting the positionality and diversity of Sámi creators. The study suggests that game jamming as a cultural practice can be appropriated for the purpose of sustaining intangible cultural heritage. The study also raises questions about the extent to which the investment in the comfort of non-Sámi jammers may have expended resources which could have been invested elsewhere.
 
 # Subjective Metadata
 
@@ -160,15 +161,14 @@ The article operates entirely outside a library context, situated instead in her
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed) and overall medium Coding_Confidence. Revised Primary_Methodology from mixed_methods to qualitative_study — the source has no quantitative strand and self-describes as ethnographic (participatory observation, qualitative interviewing, qualitative content analysis); mixed_methods was unsupported. Added implementation_case to Evidence_Type (the article devotes a full section to designing and evaluating the event as an intervention) and evaluation_or_reflection to Service_Conditions_Addressed (lávvu daily reflections, self-reflection questionnaire, and the authors' critical limitations analysis). Raised Audience confidence to high (the article states its intention to prioritise Sámi voices) and Service_Conditions confidence to high. Confirmed Source_Type, Library_Context (non_library_context; strengthened Reason_Against re: the Áilegas cultural centre venue and exhibition), Game_Format, Evidence_Confidence, and Conceptual_Theme. Retained creativity_and_production for Intended_Outcome at medium confidence and documented the schema limitation in Productive Incongruences. Expanded Method, Population and Data, Findings, and Implications with verifiable source detail. Revised the summary: corrected attribution of "digital camp fire" (cited to Laiti and Frangou 2019, not coined by these authors), added the exhibition-driven performance pressure, the community review of themes, the Sámi Parliament's adoption of the games as educational materials, the Sáhkku/historical games background, and an explicit note that the article does not address libraries. Added a fourth contribution block under the exact manuscript heading "## Facilitate Inclusive and Meaningful Participation." Overall Coding_Confidence left at medium because the service-oriented codes remain analogical for a non-library source. No human review flag needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary misattributed to the games a claim the source makes about the selected jam themes; otherwise it tracks the source closely and contains no forbidden sections.
+Audit_Severity: minor
+Audit_Removed_Claims: 0
+Audit_Note: The summary tracks the source's abstract and discussion closely; the only issue is framing the authors' interpretive argument about the jam as a 'platform' for cultural expression as a reported finding.
+

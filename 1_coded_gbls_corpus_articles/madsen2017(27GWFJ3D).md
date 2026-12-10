@@ -149,7 +149,7 @@ Contribution_Text: Madsen provides a sustained demonstration that games are expr
 ## Games as Cultural Media and Heritage
 Contribution_Text: The article supplies conceptual grounding for treating games as cultural media and as vehicles of living heritage rather than museumized artifacts. *Never Alone* retells the traditional story "Kunuuksaayuka," narrated in Iñupiaq with subtitles in ten languages, and embeds twenty-four unlockable "Cultural Insights" documentary videos with elders that deliver knowledge players must then act upon. Madsen argues that the game's digital form itself refutes "the colonial mythology of Indigenous peoples as doomed and vanishing" and that its oral narration "gives the lie to the extinction of traditional Indigenous orature," quoting cultural ambassador Amy Fredeen's insistence that "we aren't a museum piece. The Iñupiat people are a living people, and a living culture." This offers the review language for distinguishing preservation of games as objects from games as active carriers of community knowledge, and a caution about heritage framings that locate source communities in the past.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: Although Madsen writes about game design rather than library practice, her analysis yields an articulable selection and description criterion: the distinction between games that deploy "pan-Indian" characters "not actually represented in relation to land and communities and elders" and "Indigenously-determined" games whose mechanics are generated from Indigenous epistemologies and whose development is governed by community knowledge holders. For libraries selecting, describing, or interpreting culturally specific games, this suggests that provenance and governance of development — who designed it, with whose authority, and whether cultural values are embedded in gameplay or only in art and character — matter more than thematic subject headings alone. The article also notes a concrete access condition relevant to collection and platform decisions: LaPensée deliberately targets mobile, web, and museum platforms because broadband access in many communities is severely limited. These are inferences the review would draw; Madsen herself makes no library recommendations.
 
 ## Productive Incongruences
@@ -163,15 +163,14 @@ No `other` values were assigned.
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain/low-confidence fields and a flagged scope conflict. Read the full source text first. (1) Reversed the prior "Out of Scope" determination and deleted that section: the article has no library content, but it is a framing source of the type the manuscript's sections on games as mainstream, participatory, expressive, and heritage media require, and the review's own source-base discussion accommodates such sources. Added three contribution blocks (Games as Participatory and Expressive Media; Games as Cultural Media and Heritage; Select, Describe, and Provide Access to Appropriate Games), each explicitly marking which implications are the review's inference rather than Madsen's claim. (2) Corrected a schema violation: `Service_Area` had been coded `not_applicable`, which is not a permitted Service_Area value; substituted `cultural_heritage_and_research` (medium confidence) and documented the schema gap. (3) Replaced `Service_Conditions_Addressed: not_applicable` with `access_infrastructure_required` and `community_assessment_needed` (medium), grounded in LaPensée's limited-bandwidth design rationale and the Iñupiaq community's veto over the spirit-realm mechanic; noted these are development rather than library-service conditions. (4) `Conceptual_Theme`: added `game_literacy` (the article's explicit object is critical reading of game systems, rules, and player meaning-making) and raised confidence from medium to high. (5) Confirmed unchanged: Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Intended_Outcome, Evidence_Confidence; strengthened Evidence and Reason_Against lines throughout with verbatim source quotations. (6) Clarified in Structured Extraction that the Findings are interpretive close-reading claims, not measured results. (7) Revised the summary: corrected the implication that *Never Alone* was developed by Upper One Games alone (adds Cook Inlet Tribal Council and E-Line Media), added the community veto, the Iñupiaq-language narration of "Kunuuksaayuka," LaPensée's access rationale, the 1970/1491 "high score" detail, and the arrow/"wordarrows" pun; added a closing paragraph stating plainly that the article makes no library claims and specifying its conceptual relevance, which previously left a reader to infer scope. Overall Coding_Confidence held at medium because of the Service_Area schema gap and the inferential distance between the article and library practice. Not flagged for human review, though a schema maintainer should consider adding `not_applicable` to Service_Area.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main problems were presenting the author's own theorisation as Vizenor's definition and framing an introductory claim as the essay's conclusion when the source is truncated before any conclusion.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim in the summary traces to the source essay, much of it near-verbatim, and all attributions use argument-appropriate verbs (argues, theorises, emphasizes) rather than empirical ones.
+

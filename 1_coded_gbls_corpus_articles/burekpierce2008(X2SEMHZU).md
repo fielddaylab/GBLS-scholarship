@@ -146,15 +146,14 @@ Scope note for the human reviewer: the available source text runs from the front
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audit triggered by low/medium confidence fields. Re-decided each against the source. Confirmed Source_Type (book), Evidence_Type, Primary_Methodology, Library_Context (public_library, medium — unspecified_library_context noted as the live alternative), Audience (educators), and Service_Area (four values retained; programming_and_facilitation flagged as the thinnest). Revisions: Game_Format confidence low -> medium (the value digital_game is certain from explicit "video games" references even though the topic is peripheral); Intended_Outcome confidence medium -> high; Service_Conditions_Addressed gained inclusive_design_or_accessibility, which chapter 2's disability, LGBTQ, and poverty material clearly supports and which the first pass missed; Conceptual_Theme revised from the incoherent pair "social_equity_and_access + multiple_themes" to "social_equity_and_access + information_behavior_and_practice," with the schema's lack of a home for adolescent developmental theory recorded as a productive incongruence. Evidence_Confidence left at theoretical_or_conceptual / medium with not_applicable documented as the defensible alternative. Third contribution retargeted from the parent heading "Cross-Cutting Conditions for Effective Games-Based Library Services" to the more precise subsection "Ground Services in Purpose, Audience, and Institutional Context"; all three Target_Sections verified as verbatim manuscript headings. Summary rewritten for coverage and accuracy: added demographic and survey specifics, the "Who Is a Young Adult?" and "Reading the Research" sidebars, Earls's collective efficacy, Holt's outreach distinction, and an explicit, evidenced account of how marginal games are in the examined text. Not flagged, but two caveats for the human reviewer: (1) the supplied source text stops mid-chapter 3, so chapters 4-6 and the appendixes are unverified and may treat games more fully; (2) the file stem reads burekpierce2008 while the examined edition is copyright 2017 (2nd ed.) — Objective Metadata Year and Citation_Key were left aligned to the source document rather than the stem.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary invented a thread about adolescents lacking independence and needing guidance in decision-making, plus a non-existent discussion of changing U.S. adolescent demographics; attribution verbs were otherwise appropriate for a conceptual work.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source's front matter and introduction, and attributions ('argues', 'notes', 'implies') are appropriate for a conceptual work; no unsupported findings, numbers, or methods are asserted.
+

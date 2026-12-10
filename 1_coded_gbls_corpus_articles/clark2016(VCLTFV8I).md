@@ -45,15 +45,16 @@ Confidence: high
 
 # Summary
 
-This executive summary presents a systematic review and meta-analysis of 69 study samples involving 6,868 K-16 students, examining the efficacy of digital games for learning. Published in 2014 by Clark, Tanner-Smith, and Killingsworth, the study addresses the sparseness of systematic evidence regarding game-based learning by synthesizing research from 2000 to 2012. The authors employed random-effects meta-analysis with robust variance estimates to analyze two primary comparisons: media comparisons (digital games vs. non-game controls) and value-added comparisons (augmented game designs vs. standard game designs).
 
-The overarching finding for media comparisons was a significant positive effect size of 0.33 standard deviations, indicating that digital games enhanced student learning relative to traditional non-game instructional conditions. Crucially, the value-added analysis revealed an effect size of 0.37 for augmented designs over standard ones. The authors note that these magnitudes are similar, suggesting that the design of the intervention is as critical to learning outcomes as the medium itself. This challenges debates focused solely on whether games are "better" than traditional media, shifting the focus to *how* games are designed.
+This executive summary presents a systematic review and meta-analysis of 69 study samples involving 6,868 K-16 students, examining the efficacy of digital games for learning. Published in 2014 by Clark, Tanner-Smith, and Killingsworth, the study addresses the sparseness of systematic evidence regarding game-based learning by synthesizing research published between 2000 and 2012. The authors employed random-effects meta-analysis with robust variance estimates to analyze two primary comparisons: media comparisons (digital games vs. non-game controls) and value-added comparisons (augmented game designs vs. standard game designs).
 
-The study explored several moderating variables. Regarding general study characteristics, multiple gameplay sessions were associated with significantly better learning outcomes than single sessions, though total duration did not show a consistent linear correlation with gains. Contrary to prior meta-analyses by Sitzmann (2011) and Wouters et al. (2013), this study found that supplemental non-game instruction did not significantly increase effect sizes, possibly due to differences in how "supplemental instruction" was coded or integrated. In terms of player structure, single-player games without competition yielded higher gains than both collaborative competitive games and single-player competitive games, suggesting that competitive structures may undermine self-efficacy for some learners.
+The overarching finding for media comparisons was a significant positive effect size of 0.33 standard deviations, indicating that digital games enhanced student learning relative to non-game control conditions. The value-added analysis revealed an effect size of 0.37 for augmented designs over standard ones. The authors note that these magnitudes are similar, suggesting that the design of the intervention is associated with as large an effect as the medium itself; they observe that the role of design is often deemphasized in debates over whether games are "better" or "worse" than traditional instruction.
 
-Regarding game mechanics, the analysis found that both simple gamification and sophisticated mechanics were effective, though higher levels of scaffolding were consistently associated with better learning outcomes. Visual and narrative characteristics presented complex results; an aggregate measure of contextualization (including visual realism, anthropomorphism, and narrative depth) showed a small negative relationship with immediate learning gains. The authors interpret this not as a rejection of situated learning theory, but as a reflection of the challenges in designing rich contexts that do not obscure key relationships or overwhelm cognitive capacity during immediate posttests. They argue that current assessments may fail to capture the deeper, transferable understanding that contextualized games aim to foster.
+The study explored several moderating variables. Regarding general study characteristics, game conditions involving multiple gameplay sessions showed significantly better learning outcomes than non-game controls, while single-session conditions did not; total duration did not show a consistent correlation with gains. Contrary to prior meta-analyses by Sitzmann (2011) and Wouters et al. (2013), this study found that supplemental non-game instruction was not significantly associated with larger or smaller effects, possibly due to differences in how "additional instruction" was coded. In terms of player structure, gains from single-player games without competition and from collaborative team competition games exceeded those from single-player games with competition, suggesting that competitive single-player structures may be least effective, possibly because supporting self-efficacy for some students in such structures necessarily fails to support others; the authors caution that the number of studies in most categories was small.
 
-The authors highlight significant limitations in the existing literature, particularly regarding research quality and commensurability. Few studies met rigorous quality standards, and there is substantial heterogeneity in how game and control conditions are implemented and described. The study calls for more detailed reporting of design features, including screenshots and theoretical bases, to facilitate better synthesis. Furthermore, they advocate for a shift away from proof-of-concept studies toward value-added research that isolates specific design elements. Finally, the authors emphasize the need for improved assessment tools capable of measuring higher-order cognitive, intrapersonal, and interpersonal skills, which are central to 21st-century learning but difficult to capture with standard immediate posttests.
+Regarding game mechanics, the analysis found that both simple gamification and more sophisticated mechanics can prove effective, and higher levels of scaffolding were associated with higher relative learning outcomes. An aggregate measure of contextualization (built from visual realism, anthropomorphism, camera perspective, story relevance, and story depth) showed a small but significant negative relationship with learning gains. The authors interpret this not as a rejection of situated learning theory, noting that almost all included studies used immediate posttests, but as potentially highlighting the challenges of designing rich contexts that support learning without obscuring key relationships, and the importance of future assessments designed to measure deeper understanding.
+
+The authors highlight limitations in the existing literature, particularly regarding research quality and commensurability. Few studies met all of the design-independent quality variables, and many media comparison studies underspecified or did not specify the nature of the game and/or control conditions. The study calls for "thicker" descriptions of game and control conditions, including screenshots, URLs, and the underlying theoretical bases for designs. Finally, the authors emphasize the need for assessments capable of measuring higher-order cognitive, intrapersonal, and interpersonal outcomes, noting that normed assessments are scarce for outcomes such as inquiry and leadership.
 
 # Subjective Metadata
 
@@ -155,7 +156,7 @@ Contribution_Text: This meta-analysis provides strong evidence that digital game
 ## Service Purposes and Library Functions
 Contribution_Text: The findings suggest that digital games can be effective tools for learning, which aligns with library functions that support educational goals and information literacy. The study emphasizes the need for careful design and evaluation of game-based interventions, which is relevant to library services aiming to integrate games into their offerings.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study provides empirical evidence that digital games can enhance learning outcomes, which is directly relevant to the Service Area of learning and literacy. The findings suggest that the design of games significantly influences learning outcomes, which can inform library services that use games for educational purposes.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
@@ -169,8 +170,14 @@ This article is out of scope for the GBLS review as it focuses on the efficacy o
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 7
+Audit_Note: The player-structure finding is misreported (collaborative competitive games were among the higher-performing categories, not below single-player non-competitive games), and a recommendation about shifting from proof-of-concept to value-added research is invented.
+

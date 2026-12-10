@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article presents an empirical study evaluating "Waddle," a virtual reality (VR) application designed to promote informal learning and empathy through the virtual embodiment of an Adélie penguin. The research addresses gaps in previous VR animal embodiment studies, which often failed due to a lack of visuomotor alignment between the user and the avatar. By leveraging hand-tracking technology on Oculus Quest 2 headsets, the developers created an experience with intentional gesture congruence, allowing users to see themselves as penguins—complete with beaks and flippers—and perform species-specific actions such as nest building, mating dances, and defending eggs from predators.
 
-The primary objective was to determine if this embodied VR experience could facilitate informal learning, induce a sense of virtual embodiment, and increase empathy toward the animal. The study hypothesized that users would accept their penguin identity, that embodiment would enhance learning outcomes in informal settings, and that embodiment would correlate with increased empathy.
+This article presents an empirical study evaluating "Waddle," a virtual reality (VR) application designed to promote informal learning and empathy through the virtual embodiment of an Adélie penguin. The authors note that previous VR animal embodiment work has often failed, citing a lack of visuomotor alignment between the animal and the learner's experience. Using hand-tracking on the Quest 2 headset, the developers created an experience with intentional gesture congruence and visuomotor synchrony, in which users see themselves as penguins—with a beak, white belly and flippers—and experience major aspects of a penguin's life, including building a nest, finding a mate, and defending an egg from a Skua attack.
 
-The methodology involved a pre-test/post-test design with a sample of 43 students aged 8 to 13 (grades 3–8). Participants were recruited from informal learning organizations attending a science festival at a university campus. The VR experience lasted approximately 20 minutes. Data collection utilized three instruments: the Dispositional Empathy with Nature scale for empathy, a modified Avatar Embodiment Questionnaire for embodiment, and two open-ended questions to assess informal learning regarding penguin life cycles and challenges. Statistical analyses included paired t-tests for pre/post comparisons and Pearson correlations to examine relationships between variables.
+The study hypothesized that users would accept themselves as an Adélie penguin, that virtual embodiment would enhance learning outcomes and translate to informal learning environments, and that embodiment would produce increased empathy for the embodied creature.
 
-The findings supported all primary hypotheses. First, the study demonstrated significant gains in informal learning, with participants showing improved ability to identify major life events and challenges faced by Adélie penguins after the experience. Second, embodiment scores were positive (Mean = 0.986), indicating that participants successfully experienced a sense of ownership over the virtual penguin body. Third, and most notably, there was a statistically significant increase in empathy scores from pre-experience (M = 0.85) to post-experience (M = 1.65), with p = 0.005. Furthermore, a strong positive correlation was observed between embodiment scores and post-experience empathy ratings (r = 0.53, p < .001), suggesting that the degree to which users felt embodied as penguins directly influenced their empathetic response.
+The methodology involved a pre-test/post-test design with 43 students in grades 3–8 (ages 8–13), recruited in groups of 10–20 from informal learning organizations attending a science festival on a major university campus. The VR experience lasted approximately 20 minutes. Data collection used the Dispositional Empathy with Nature scale (nine Likert items) for empathy, a variation of the Avatar Embodiment Questionnaire (23 Likert items) for embodiment, and two open-ended questions about Adélie penguin life events and challenges for informal learning. Empathy and embodiment scores were averaged on a -4 to 4 scale. Pre/post comparisons used paired t-tests and relationships were examined with Pearson correlations.
 
-The authors conclude that direct animal embodiment in VR is not only possible but effective for educational purposes. The significant correlation between embodiment and empathy underscores the potential of VR as a tool for fostering social engagement with ecology and environmental appreciation. The study highlights the importance of visuomotor synchrony in achieving these outcomes, distinguishing it from prior failed attempts at animal embodiment. While the results are promising, the authors note that future research is needed to isolate specific design elements that contribute most to embodiment and empathy, and to further explore how these constructs interact to support informal learning. This work contributes to the broader field of games-based library services by demonstrating how immersive, embodied simulations can serve as effective vehicles for STEM education and affective learning outcomes in informal settings.
+The results reported gains in learning (Figure 2), with participants better able to identify major life events and challenges for Adélie penguins after the experience; no statistical test is reported for this measure. The mean overall embodiment score was positive (M = 0.986, SD = 0.966). Empathy ratings increased significantly from pre-experience (M = 0.85, SD = 1.20) to post-experience (M = 1.65, SD = 1.36), t(40) = -2.95, p = 0.005. A significant positive correlation was found between embodiment scores and post-experience empathy ratings, r(39) = 0.53, p < .001.
+
+The authors conclude that direct embodiment of a penguin may be possible in VR, as indicated by the overall positive embodiment score, and that the experience provided a significant change in empathy and a positive impact on informal learning. Given the significant correlation between embodiment and empathy, they suggest that virtual embodiment of non-human characters may provide a powerful tool for both education and appreciation of other creatures. Future work will aim to better understand what aspects of the experience support embodiment and empathy and how these constructs relate to and support informal learning.
 
 # Subjective Metadata
 
@@ -154,7 +155,7 @@ Contribution_Text: The study provides evidence that immersive and playful experi
 ## Service Purposes and Library Functions
 Contribution_Text: The study supports the use of games and immersive technologies to achieve library functions such as promoting learning, fostering empathy, and enhancing engagement with ecological and scientific topics.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study contributes to the understanding of how games and immersive technologies can support informal learning and literacy, particularly in the context of STEM education and environmental awareness.
 
 ## Productive Incongruences
@@ -162,8 +163,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The summary fabricates a library-services relevance claim and converts a reported correlation into a causal finding, while overstating hedged conclusions ('may be possible') and reporting unquantified learning gains as 'significant'.
+

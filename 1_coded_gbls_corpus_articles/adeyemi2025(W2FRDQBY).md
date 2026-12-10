@@ -165,15 +165,14 @@ Four schema-fit tensions are worth recording. (1) **Audience.** The Service_Audi
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications
-Audit_Notes: Audited against source text for the medium-confidence fields. Revised: Audience educators -> not_applicable (the source describes no specific service or participant group; the original rationale conflated readership with service audience, and the staff-as-subject problem is now recorded as a productive incongruence); Conceptual_Theme conditional_benefits + multiple_themes -> conditional_benefits only (multiple_themes is a standalone catch-all and no second schema tradition is substantively developed); Service_Conditions_Addressed confidence medium -> high (all four values carry direct textual support, and the schema permits coding conditions discussed as gaps); Service_Area confidence medium -> high (value professional_capacity retained, evidence strengthened with direct quotes). Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Evidence_Confidence, and Intended_Outcome (institutional_capacity retained at medium as aspirational). Overall Coding_Confidence left at medium because Audience, Intended_Outcome, and Conceptual_Theme reflect schema-fit limitations rather than source ambiguity. Expanded Structured Extraction evidence lines (added Kim 2018 counterpoint, voluntariness/majority-vote argument, no-primary-data statement). Summary revised for completeness and usefulness: added the Adeyemi et al. (2021) Nigerian-librarian finding, the Kim (2018) contrary conclusion, the Hass et al. (2021) voluntariness problem and the author's majority-vote proposal, the book-processing illustration, and a closing note on scope and evidentiary limits. Added one contribution block under the exact manuscript heading "Games, Gamification, and Play" for the article's proposed definition. Removed the self-contradictory "Out of Scope" section (article is in scope). All contribution targets verified verbatim against manuscript headings.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 5
-Forbidden_Sections: Background/Introduction (paragraphs 2–5 reproduce the source's introductory framing and literature background rather than any of the permitted Purpose, Method, Population and Data, Findings, or Implications sections)
-Audit_Note: The summary is a near-verbatim copy of the abstract and opening introduction, so no claims were invented, but it carries over the source's over-strong verbs ('showed', 'established') for a narrative review that synthesises rather than demonstrates, and most of its length is background material outsi
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the source's abstract and introduction nearly verbatim, with the author's 'showed'/'established' already softened to 'reports'/'reported', and every statement traces directly to the source text.
+

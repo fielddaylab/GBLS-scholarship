@@ -153,15 +153,14 @@ The book contains no discussion of games, play, or gamification, so several sche
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, and Evidence_Confidence at high. Revised Audience from `educators` to `not_applicable` (the field codes service participants, not a book's readership; the book describes no service). Revised Service_Area by dropping `cultural_heritage_and_research` (its schema definition is games-specific) and adding `space_and_infrastructure`; retained `collections_and_access`. Raised Library_Context (`academic_library`) from medium to high, Service_Conditions_Addressed and Conceptual_Theme from medium to high, each with direct quotation added. Retained `Intended_Outcome: institutional_capacity` at medium with the tension documented. Game_Format left at `unspecified_game_format`/low as the only available value and flagged as a schema gap. Verified the article is in scope as contextual background rather than out of scope. Added a closing paragraph to the Summary stating explicitly that the book contains no game content and defining its contextual relevance, so the summary cannot be misread as GBLS evidence. Added one contribution block ("Infrastructure, Metadata, Licensing, and Preservation Gaps") and strengthened the three existing blocks with verbatim source quotation; all four Target_Sections verified as exact manuscript headings. Qualified the "Challenges to Cataloging Games" contribution as analogical. Overall Coding_Confidence left at medium because the game-oriented fields remain forced fits. No human review required.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 6
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful to the preface and chapter 1, but padded several claims with unsupported qualifiers (sustainable, effective, evolving needs) and invented the content of the closing research agenda.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim traces to the preface or chapter 1 of the source, and attributions (argues, notes, emphasizes, discusses, proposes) are appropriate for a conceptual work; the only quibble is that the stability/instability point is drawn from the preface rather than the opening of chapter 1, which is imm
+

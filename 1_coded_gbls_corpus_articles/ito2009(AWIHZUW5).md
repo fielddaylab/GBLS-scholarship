@@ -35,13 +35,14 @@ Confidence: high
 # Summary
 
 
-This chapter explores the role of gaming in the lives of young people, emphasizing its complexity and diversity as a social and learning activity. The authors begin by describing the experiences of Earendil, a young man who grew up gaming and whose life was deeply influenced by his engagement with games. Earendil's story illustrates how gaming can be a central part of a young person's life, shaping their social interactions, technical skills, and identity. The authors note that gaming is becoming increasingly common among youth, with a significant portion of U.S. homes having game consoles and a growing diversity in the demographics of gamers.
 
-The chapter addresses the public debates surrounding gaming, particularly concerns about its potential to promote violence and sexism. While the authors acknowledge that these concerns are often based on popular perception rather than empirical evidence, they also note that sexism in gaming is a real issue, with more "hard-core" and technically sophisticated forms of gaming still dominated by boys and men. The authors also note that researchers have argued that games have important learning properties that can be mobilized for education, as in the development of "edutainment" software in the 1980s and 1990s.
+This chapter explores the role of gaming in the lives of young people, emphasizing its complexity and diversity as a social and learning activity. The authors begin by describing the experiences of Earendil, a young man who grew up gaming. Earendil's story illustrates how gaming can be a focus for hanging out with local friends, for online relationships, and for developing technical expertise. The authors note that gaming is becoming increasingly common among youth, with a significant portion of U.S. homes having game consoles and a growing diversity in the demographics of gamers.
 
-Rather than focusing on the content of games, the authors emphasize the importance of understanding gaming in the context of broader media ecologies and social practices. They propose a framework for examining gaming that takes into account the diverse ways in which young people engage with games, including the social, technical, and cultural dimensions of their play. The authors highlight the need to move beyond simplistic narratives about gaming and instead consider the complex and varied ways in which it functions in the lives of youth.
+The chapter addresses the public debates surrounding gaming, particularly concerns about its potential to promote violence and sexism. While the authors acknowledge that the concern about violence is based on popular perception rather than empirical evidence, they also note that sexism in gaming has some grounding in everyday practice, with more "hard-core" and technically sophisticated forms of gaming still dominated by boys and men. The authors also note that researchers have argued that games have important learning properties that can be mobilized for education, as in the development of "edutainment" software in the 1980s and 1990s.
 
-The chapter outlines several genres of gaming practices, including "killing time," "hanging out," "recreational gaming," "organizing and mobilizing," and "augmented gaming." Each of these genres reflects different levels of social engagement and learning. For example, "killing time" gaming is often solitary and used to fill gaps in the day, while "hanging out" gaming involves social interaction and is often played with friends or family. "Recreational gaming" is more competitive and focused on mastering games that require persistent engagement.
+Rather than focusing on the content of games, the authors emphasize the importance of understanding gaming in the context of broader media ecologies and social practices. They propose a framework for examining gaming that takes into account the diverse ways in which young people engage with games, including the social, technical, and cultural dimensions of their play. The authors argue that much of the public debate has overlooked contexts and practices of game play and instead consider the varied ways in which it functions in the lives of youth.
+
+The chapter outlines several genres of gaming practice: "killing time," "hanging out," "recreational gaming," "organizing and mobilizing," and "augmented gaming." These genres correspond loosely to the genres of participation (hanging out, messing around, and geeking out) outlined earlier in the book. For example, "killing time" gaming is largely solitary and used to fill gaps in the day, while "hanging out" gaming involves social interaction and is often played with friends or family. "Recreational gaming" is more competitive and focused on mastering games that require persistent engagement.
 
 The authors also discuss the social and cultural implications of gaming, noting that it can be a site of both social bonding and conflict. They highlight the importance of considering the broader social and cultural contexts in which gaming occurs, including issues of gender, age, and class. The authors state that the chapter concludes with an analysis of the broader structural and cultural conditions of gaming that shape how the different genres of practice relate to one another, and the ways in which individuals gain access to or are excluded from various game play experiences.
 
@@ -159,15 +160,14 @@ The chapter operates entirely outside library contexts, which creates a tension 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited because of medium-confidence fields. Re-decided each against the source. Audience revised students -> teens (high confidence) on the strength of "our focus is still on gaming in the teen years"; "students" implied formal educational settings the chapter does not center. Service_Area values confirmed but kept at medium with explicit note that the field has no not_applicable option and the mapping is inferential. Intended_Outcome confirmed as learning_and_literacy at medium, with not_applicable and belonging_and_community documented as competing options. Service_Conditions_Addressed values confirmed with stronger verbatim evidence added; inclusive_design_or_accessibility retained but flagged as a partial fit because the chapter documents barriers without describing accommodation approaches. Conceptual_Theme multiple_themes confirmed, but evidence rewritten to cite conditional_benefits and media-ecology framing rather than the library-specific service_ecology theme. Method and Findings extraction lightly expanded (framework proposal; authors' "more suggestive than conclusive" hedge). Summary revised for Factual Accuracy and Coverage: corrected a paraphrase that had been presented as a quotation ("what emerges from the real-life social ecology..."), replaced it with verbatim source language, added the transitions section and the authors' own hedge about outcome evidence, and added an explicit note on relevance to games-based library services. The same misquotation was corrected in the first contribution block. Objective metadata left unchanged. Overall Coding_Confidence remains medium because the article's library-service codes are necessarily inferential for a non-library source; not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The most significant problem was an invented concluding claim about gaming's legitimacy and value, which is not in the excerpt and misstates the authors' own description of their conclusion as a structural analysis of access and exclusion.
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful to the source; the only problems are light embellishments of the Earendil vignette and an invented 'levels of learning' characterization of the gaming genres.
+

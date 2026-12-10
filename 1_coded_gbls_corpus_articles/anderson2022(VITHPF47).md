@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-Kate Anderson’s 2022 article, "Libraries & Lizards: Playing D&D at Public Libraries Program Framework," serves as an instructional guide for librarians seeking to implement Dungeons & Dragons (D&D) programs for young adults. The primary objective is to address the accessibility barriers young players face in finding games by utilizing the library as a safe, familiar, and resource-rich environment. The framework is explicitly designed for adolescents aged 15 to 18, targeting groups of 3–5 participants facilitated by a single staff member acting as the Dungeon Master (DM).
 
-The methodology presented is prescriptive rather than empirical. Anderson outlines a detailed operational plan that includes material requirements, budget estimates, publicity strategies, and a structured timetable. The program utilizes the *Curse of Strahd* campaign guide, recommended for beginners, and can be adapted for one-off sessions or ongoing campaigns, both in-person and virtually. Session 1 is dedicated to introductions, character creation, and rule instruction, lasting approximately 4–5 hours. Subsequent sessions focus on gameplay, following a similar duration with breaks for snacks and resource exploration. The guide emphasizes staff preparation, recommending that DMs review materials thoroughly and utilize free resources from the official D&D website.
+Kate Anderson's "Libraries & Lizards: Playing D&D at Public Libraries Program Framework" is a program framework for public (or school) libraries to run Dungeons & Dragons (D&D) games for young adult users. It notes that the game is increasing in popularity but that finding a game to play can be difficult, especially for young players who don't know where to start, and that the library, as a familiar and safe space with resources, can help teach young adults about the hobby and provide a space to play. The program was developed for a group of 3–5 players ages 15 to 18, run by one library staff member acting as Dungeon Master (DM), and could be altered for up to 6 players and multiple groups.
 
-A significant component of the framework is its alignment with the Search Institute’s (1997) "40 Developmental Assets for Adolescents." Anderson claims that the program supports various developmental goals, including safety, positive peer influence, creative activities, and interpersonal competence. For instance, the game mechanics are described as fostering responsibility through consequence-based decision-making and enhancing self-esteem through success and confidence building. The library setting is positioned as crucial for providing supervised, emotionally safe interactions between youth and staff, as well as among peers.
+The framework sets out material requirements, an estimated budget, publicity methods, and a suggested timetable. It uses the Curse of Strahd campaign guide, which the author describes as highly recommended for beginners, and can be run as a one-shot or multi-session campaign, in person or virtually. Session 1 (4–5 hours) covers welcome, introductions, character creation, a break, an introduction to the rules with a practice combat encounter, and closing. Session 2 and on (4–5 hours) follow a template of gameplay with a break for snacks and exploration of library resources. Staff acting as DM are advised to review the materials well before the program's start date, and the official D&D website is noted as having free resources.
 
-The article provides a detailed budget analysis based on 2021 prices, estimating costs between $84 and $442 CAD for initial materials such as campaign guides, player handbooks, dice, and snacks. Anderson notes that while these upfront costs may seem high, they are largely one-time investments that can be reused over extended periods. The use of digital platforms like D&D Beyond is suggested as a cost-effective alternative for accessing books and tools, particularly for virtual programs.
+The framework states that the program supports a set of the Search Institute's (1997) 40 Developmental Assets for Adolescents, including Other Adult Relationships, Safety, Positive Peer Influence, Creative Activities, Youth Programs, Reading for Pleasure, Responsibility, Planning and Decision Making, Interpersonal Competence, Peaceful Conflict Resolution, Personal Power, and Self-Esteem, with a rationale given for each.
 
-Evaluation within this framework is informal, relying on staff debriefing with participants after each session to assess enjoyment and identify areas for improvement. The article does not present quantitative data or empirical results from implemented programs but rather offers a replicable model for library services. It concludes by emphasizing the flexibility of the program, allowing libraries to adapt it to their specific resources and community needs, thereby promoting literacy, social skills, and creative engagement among young adults.
+The estimated budget is based on approximated prices as of March 2021: a Min Price of $302 CAD and Max Price of $442 CAD, or $84 CAD if the D&D Starter Set is substituted for the campaign guide and rulebooks. Snacks are a weekly/monthly cost; the author notes that the remaining budget is ideally a one-time cost since the program is designed to run multiple times over months or years. A D&D Beyond subscription (optional, recommended for remote programs) is noted as potentially reducing costs, and partnering with local game shops or cafés is suggested.
+
+Evaluation is described as informal: checking in with players to ensure they are having fun and debriefing after every session on what they enjoyed, what they didn't, and how to improve the experience. The document presents a program plan rather than results from an implemented program.
 
 # Subjective Metadata
 
@@ -143,7 +144,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a detailed, replicable framework for public libraries to implement tabletop role-playing games (D&D) for young adults. It outlines session structures, materials needed, and staff roles, offering practical guidance for librarians seeking to facilitate game-based programs.
 
 ## Service_Area
@@ -169,8 +170,14 @@ No.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 7
+Audit_Note: The summary assigns an unsupported 2022 date, misstates the budget range by treating the optional $84 Starter Set option as the minimum, and invents a concluding statement about adaptability and literacy that does not appear in the source.
+

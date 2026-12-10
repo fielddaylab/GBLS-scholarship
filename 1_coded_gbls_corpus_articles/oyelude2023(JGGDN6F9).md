@@ -146,15 +146,14 @@ This article is out of scope for the Games-Based Library Services review. Its su
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited against full source text because several fields were medium confidence and Coding_Confidence was low. Corrected a schema violation: Game_Format was `not_applicable`, which is not a value in the lexicon for that field; replaced with `unspecified_game_format` at low confidence and documented the mismatch under Productive Incongruences (the only game reference in the source is "traditional games" inside the quoted UNDRIP Article 31). Library_Context reduced from a two-value list (academic_library, cultural_heritage_institution) to the single value `multiple_library_types` per template's single-value requirement. Audience changed from `educators` + `general_public` to `underserved_or_special_population` (the article's identified beneficiary population is indigenous communities; publication readership is not service audience). Intended_Outcome reduced to the single value `cultural_stewardship_and_preservation`, dropping `equitable_access`. Conceptual_Theme reduced to `social_equity_and_access`, dropping the contradictory co-assignment of `multiple_themes`. Service_Area confidence raised medium -> high (evidence is explicit). Source_Type confirmed as `professional_publication` but confidence lowered high -> medium, since *Insights* operates editorial/peer review. Service_Conditions_Addressed confirmed with a note that `inclusive_design_or_accessibility` is the weakest member. Overall Coding_Confidence raised low -> medium: the earlier low rating reflected scope uncertainty, which is now resolved (clearly out of scope) rather than label uncertainty. Summary revised for coverage and accuracy: added the Nigerian examples (Oba of Benin protocol, Yoruba proverb), the UNESCO regional percentages, IFLA's Indigenous Matters Section, the generational variation finding from the Kalenjin case, and an explicit closing paragraph stating the article's minimal GBLS relevance and the incidental UNDRIP "traditional games" reference. Extraction sections lightly expanded and the Findings section now distinguishes assertion from measurement. Out of Scope and Productive Incongruences reordered to template sequence. Not flagged for human review: the source is clear and the out-of-scope determination is unambiguous.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is an almost verbatim extraction of the source's abstract, introduction and literature review with no invented content or analytic sections; the only issue was the over-strong 'demonstrates' applied to unspecified African research that the source merely asserts exists.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the source's abstract, introduction and literature review nearly verbatim, with no invented claims and the one minor wording change ('demonstrates' -> 'supports') already softening rather than strengthening the author's attribution.
+

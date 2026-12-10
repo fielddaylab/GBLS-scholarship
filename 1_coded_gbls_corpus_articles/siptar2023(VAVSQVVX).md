@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article is a scholarly review of Sarah Pavey’s book *Playing Games in the School Library*, published in *Vjesnik bibliotekara Hrvatske* (Journal of Croatian Librarians). The reviewer, Dejan Šiptar, evaluates the book’s effectiveness as a practical guide for school librarians aiming to implement game-based learning and gamification strategies. The review is structured around a chapter-by-chapter analysis of Pavey’s work, assessing its theoretical foundations, practical examples, and contextual applicability.
 
-The review begins by outlining the book’s structure, which includes a foreword by Richard Gerver, an introduction, and ten chapters. Pavey distinguishes between "learning through play" (game-based learning) and "gamification," noting that the latter does not necessarily involve games but rather game elements like points or leaderboards. The reviewer highlights Pavey’s integration of six pedagogical theories—behaviorism, cognitive constructivism, social constructivism, modeling, multiple intelligences, and brain-based learning—to ground her practical advice in established educational science.
+This article is a book review of Sarah Pavey's *Playing Games in the School Library: Developing Game-Based Lessons and Using Gamification Concepts*, published in *Vjesnik bibliotekara Hrvatske*. The reviewer, Dejan Šiptar, assesses the book as a practical guide for school librarians implementing game-based learning and gamification. The review proceeds chapter by chapter, covering the book's theoretical material, practical examples, and applicability to the Croatian context.
 
-A significant portion of the review focuses on the frameworks Pavey uses to evaluate game quality. The SAMR model (Substitution, Augmentation, Modification, Redefinition) is used to assess the technological integration of games, while the ARCS model (Attention, Relevance, Confidence, Satisfaction) and Bloom’s Taxonomy are applied to physical and mixed-media games. The reviewer notes that Pavey provides concrete examples for various game types: simple presentation-based games, digital games (including video games, coding, and social media), physical games (quizzes, card games), mixed-media games (using QR codes or GPS), and live-action role-playing games. These examples are drawn from librarians worldwide, offering a diverse range of practical applications.
+The review outlines the book's structure: a foreword by Richard Gerver, an introduction, and ten chapters. Pavey distinguishes between learning through play and gamification, noting that the latter need not involve a game at all but only game elements such as rewards, points or leaderboards. The reviewer notes that Pavey presents six pedagogical theories—behaviorism, cognitive constructivism, social constructivism, learning by modeling, multiple intelligences, and brain-based learning—analyzing each and listing advantages and disadvantages.
 
-However, the review critically addresses the book’s limitations regarding its contextual specificity. Pavey writes from the perspective of a UK school librarian, which introduces biases that may hinder applicability in other regions, such as Croatia. Specific issues include references to English language learners (relevant in the UK but less so in homogeneous Croatian classrooms, though noted as potentially relevant for Ukrainian refugees), the use of Dewey Decimal Classification, and recommendations to purchase equipment via Amazon. Furthermore, many recommended digital tools are not available in Croatian, posing a barrier for younger students.
+The review describes the frameworks Pavey offers for evaluating game quality: the SAMR model (Substitution, Augmentation, Modification, Redefinition), introduced in the first chapter and reused in later analyses; six factors to consider when building games (goals, accessibility, rules and instructions, interaction, challenge, outcomes and feedback); and, in the physical-games chapter, the ARCS model (Attention, Relevance, Confidence, Satisfaction) supplemented by six skills drawn from Bloom's Taxonomy. The reviewer notes that Pavey provides concrete examples for various game types: simple games made with presentation tools; digital games (video games, coding games, games using the library catalogue, social media, smart-device apps, and commercial templates); physical games (everyday objects, quizzes, card games, board games); mixed-media games (including QR codes, 3D models, GPS); and active learning and live games, which can scale up to whole-school 'megagames'. These examples were collected from school librarians around the world, including Croatia.
 
-Despite these limitations, Šiptar concludes that the book is a "very useful and practical manual." The theoretical clarity and global examples provide a strong foundation for librarians to adapt concepts to their local contexts. The review emphasizes that while direct replication of UK-specific activities may not be feasible, the underlying principles and creative ideas can inspire original, localized game-based lessons. The final chapter’s focus on collaboration with teachers, administration, and parents is also highlighted as crucial for securing institutional support for these initiatives. Overall, the article positions Pavey’s work as a valuable, albeit contextually limited, resource for advancing games-based library services.
+The reviewer notes minor shortcomings concerning context. The book is centered on the perspective of a UK school librarian and often mentions concepts less relevant to Croatia, such as students for whom English is not a first language (though the reviewer notes this is applicable anywhere teachers meet students who do not speak the local language, including recent cases of students from Ukraine in Croatian schools) and the Dewey Decimal Classification. The reviewer also notes that Pavey several times recommends purchasing equipment via Amazon, which is not yet a convenient option in Croatia, and recommends online tools not available in Croatian, making them impractical for primary school pupils.
+
+Despite these limitations, Šiptar concludes that the book is a 'very useful and practical manual.' He praises the clearly written theoretical part and the real examples from librarians worldwide, noting that even examples not applicable to the Croatian context can serve as an initial idea for developing new, original activities. The final chapter's focus on collaboration with teachers, school administration and parents is highlighted, with the reviewer stressing that presenting one's work and its results can secure support for new and better activities.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 8
+Audit_Note: The summary is largely faithful but adds interpretive glosses (SAMR as 'technological integration', theories 'grounding advice in educational science', 'role-playing', 'biases', 'homogeneous classrooms', 'refugees') not present in the review.
+

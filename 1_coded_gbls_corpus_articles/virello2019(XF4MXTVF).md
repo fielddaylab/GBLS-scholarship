@@ -41,13 +41,14 @@ Confidence: high
 
 # Summary
 
-Molly Virello’s 2019 article, "Putting the 'Extra' in Extraordinary: Creating a Library Comic Con," presents a detailed narrative case study on the evolution of library programming from standard events to large-scale, immersive experiences. The primary objective is to argue for the role of libraries in closing access gaps by providing equitable opportunities for patrons to engage with pop culture phenomena, such as comic conventions, which are often financially inaccessible to many community members. Virello posits that librarians should leverage their personal passions to drive program innovation, asserting that staff enthusiasm is a critical component of successful patron engagement.
 
-The methodology is reflective and descriptive, chronicling the author’s experience over four years (2013–2016) at the Southington Library in Connecticut. The study begins with a traditional Free Comic Book Day (FCBD) event in 2013, which was characterized as a "passive program" featuring crafts and coloring sheets, attracting approximately 30 attendees. Recognizing the limitations of this format, Virello initiated changes in 2014 by introducing live-action cosplayers and interactive stations, such as "Kryptonite Disposal" and trivia contests. This shift resulted in a doubling of attendance to 70 participants. The following year, after attending commercial comic conventions to understand their appeal, the program expanded further, incorporating media partnerships for publicity and growing to over 200 attendees, necessitating a move to a larger venue within the library.
+Molly Virello's 2019 article, "Putting the 'Extra' in Extraordinary: Creating a Library Comic Con," is a first-person account of how a library program grew from a small passive event into a large-scale, immersive experience. Virello argues that libraries have a role in closing access gaps by providing equitable opportunities for patrons to engage with experiences such as comic conventions, which are expensive and not affordable for everyone. She encourages librarians to program what excites them, using their own passions to fuel their ideas.
 
-The culmination of this iterative process was the inaugural Southington Library ComiCon in 2016, themed around Pokémon due to its cultural relevance at the time. This event attracted nearly 900 participants. Virello details several key strategies that contributed to this success. First, extensive community partnerships were utilized to mitigate budget constraints. Local comic shops donated materials, media outlets provided free publicity, and other convention organizers loaned exhibits and props. Additionally, a partnership with a local Boy Scout troop facilitated a recycling drive, contributing to the library’s expansion fund. Second, safety and logistics were rigorously managed. The event required police assistance for traffic control in the parking lot, strict enforcement of dress codes regarding costumes and replica weapons, and careful monitoring of attendee numbers to comply with fire codes. Third, staff involvement was central; librarians contributed their own talents to create crafts, lead storytimes, and design activities, ensuring a diverse and engaging schedule that kept patrons occupied throughout the day.
+The account covers four years (2013–2016) at the Southington Library in Connecticut. The author inherited a Free Comic Book Day (FCBD) program that in 2013 was run as a two-hour "passive program" with a craft, coloring sheets, a cardboard standee, and a scavenger hunt, attracting about thirty attendees. In 2014 she introduced live-action cosplayers (friends in costume) and more hands-on stations such as "Kryptonite Disposal," "Professor X's Guess," and "Spidey's Web," along with a trivia contest and donated comics from a local shop; attendance rose to seventy. After attending her first commercial comic conventions and meeting reporters while volunteering at a hospital superhero day, she obtained a free print and online blurb for the 2015 event, which drew more than two hundred people and required moving from the lower level to the library's main level.
 
-The findings indicate that immersive, hands-on experiences significantly enhance patron engagement compared to passive programming. The transition from static displays to interactive elements like live characters, video game tournaments, and scavenger hunts created a more dynamic environment that appealed to both children and adults. Virello emphasizes that the success of such programs relies on flexibility, community collaboration, and the willingness of librarians to embrace their own interests. The article concludes by encouraging other librarians to identify local interests—whether related to Renaissance fairs, baking shows, or historical dramas—and adapt them into library programming. By doing so, libraries can serve as accessible hubs for cultural participation, fostering community connection and providing valuable experiences without imposing financial barriers on patrons. This case study serves as a practical guide for implementing large-scale, games-based, and pop-culture-oriented services in public library settings.
+In 2016 the library held its first full Southington Library ComiCon, themed around Pokémon because of the rise of Pokémon Go, after a year of planning. Virello describes several strategies. Community partnerships stretched the budget: local comic shops donated materials, a local con loaned a life-size Star Wars prop area and gave passes for a giveaway, display vehicles set up in the parking lot, and a face painter, princess sing-along, and balloon twister were booked. A partnership with a local Boy Scout troop ran a can and bottle drive, with a portion donated to the Library Expansion Fund. Publicity included local newspapers, a Facebook event page and paid Facebook ads, e-mail blasts, a giant exterior sign, and monthly superhero storytimes in the lead-up. Safety and logistics were addressed by contacting the police to direct traffic and monitor a blocked-off parking lot, enforcing a dress code limiting exposed skin and prohibiting sharp objects or projectile props, and keeping a strict attendee count for building and fire codes, with policies modeled on existing comic con rules. Staff contributed in-house talent—a Pokéball craft, superhero storytimes, edible Pokémon creations—and activities were scheduled on a rotating basis (scavenger hunts, coloring, video game tournaments, tabletop gaming, storytimes, Superhero Training Camp). A free water tent and a food truck provided food, the only out-of-pocket expense for patrons. Almost nine hundred people attended.
+
+Virello reports that, in her experience with FCBD programs, hands-on activities work best, because kids and adults like to get up close to the action and characters. She stresses that the program took time, patience, planning, and commitment, and that such an event grows with the librarian's experience, pop culture, and patrons' interests. The article concludes by urging other librarians to turn their own and their patrons' interests—Renaissance fairs, The Greatest Showman, The Great British Bakeoff, Downton Abbey—into programs, writing down ideas and relying on community interest and generosity and staff creativity.
 
 # Subjective Metadata
 
@@ -153,10 +154,10 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Programming and Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a detailed case study of a large-scale library program, the "Library Comic Con," which demonstrates how libraries can leverage community interests and staff creativity to create engaging, immersive experiences. The program's evolution from a passive event to an active, interactive experience highlights the importance of programming design and facilitation in library services.
 
-## Community and Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article emphasizes the role of libraries in fostering community engagement and inclusion by providing access to cultural experiences that might otherwise be financially inaccessible. The success of the "Library Comic Con" illustrates how libraries can serve as inclusive spaces that bring together diverse audiences.
 
 ## Service Purposes and Library Functions
@@ -176,8 +177,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary recasts a first-person practitioner essay as an empirical case study with a methodology and findings, and adds an unsupported 'games-based' framing.
+

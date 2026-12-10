@@ -164,15 +164,14 @@ Three schema tensions are worth recording. First, Source_Type and Primary_Method
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text because four fields were medium confidence (Primary_Methodology, Library_Context, Service_Conditions_Addressed, Conceptual_Theme) and two fields conflicted with the extraction or the template's single-value requirement. Revisions: Primary_Methodology evidence_synthesis -> none (resolves conflict with the Method extraction, which reads "None"; the article has no review question, search, or synthesis procedure). Evidence_Type [practitioner_reflection, evidence_synthesis] -> [practitioner_reflection] for the same reason. Library_Context [public_library, school_library] -> multiple_library_types (field permits only one value; the article addresses school and public settings plus one academic-library instructional example without comparing them). Game_Format [tabletop_roleplaying_game, digital_game] -> [tabletop_roleplaying_game] (virtual tabletops are platforms for TTRPG play, not digital games; hybrid delivery relocated to a contribution). Audience educators -> general_public (Service_Audience denotes the audience of the described service — teens, adults, intergenerational — while the librarian readership is documented under Productive Incongruences). Conceptual_Theme: removed conditional_benefits, which the source does not support (benefit claims are presented in universal, unqualified terms); retained educational_psychology and social_equity_and_access. Confirmed Source_Type, Service_Area, Intended_Outcome, Evidence_Confidence, and the three Service_Conditions values, strengthening evidence lines with verbatim quotation. Extraction sections expanded with specific source detail (ruleset handling, price points, named resources) and the Method section now states the absence of design explicitly. Summary revised for coverage and accuracy: corrected the Clossen (2024) gloss to "for-credit first-year information literacy class," added the analog/digital/hybrid trade-offs, the zero-cost entry point, the readers'-advisory and related-programming content, and an explicit statement that the article presents no original data and that its benefit claims rest on cited literature and practitioner judgment. Two contributions added ("Analog, Digital, and Hybrid Affordances," "Circulating and In-Library Game Collections"); all five Target_Sections verified verbatim against the manuscript headings. Overall Coding_Confidence left at medium: Library_Context, Audience, Service_Conditions_Addressed, and Conceptual_Theme remain genuinely ambiguous in the source rather than under-coded. No flag for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 0
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was broadly faithful; the only correction was that the source describes the 2014 and 2024 rules as two rulesets within fifth edition rather than separate editions, and 'highlights the benefits' was softened to 'describes' to avoid presenting the author's asserted benefits as established.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every statement in the summary traces to the source article's own framing, and the summary uses descriptive verbs (describes, provides, discusses) rather than evidentiary ones.
+

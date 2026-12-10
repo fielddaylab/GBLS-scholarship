@@ -169,15 +169,14 @@ No substantial incongruence identified; no "other" values were assigned. Two cod
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Notes: Audited against source text because Service_Conditions_Addressed and Conceptual_Theme were coded medium. Revisions: Source_Type professional_publication -> book_chapter (running heads and pagination show the piece is a chapter in the edited volume "Gaming in Academic Libraries"); Service_Conditions_Addressed dropped skilled_facilitation_required (the source states gamers "needed little assistance from the Library staff or RTAs" and treats staff as logistics labor) and added access_infrastructure_required (three dedicated sections on consoles, projectors, screens, space, and power), confidence medium -> high; Conceptual_Theme conditional_benefits + multiple_themes -> not_identified (the pairing was internally inconsistent, and the contingency discussed is about event turnout, not about benefits of play), confidence remains medium with alternatives documented; Primary_Methodology case_or_design_study confirmed but confidence lowered high -> medium ("none" is a defensible alternative); Evidence_Confidence promising_evidence confirmed but confidence lowered high -> medium (descriptive_only is arguable); Service_Area added space_and_infrastructure. Confirmed Evidence_Type, Library_Context, Game_Format, Audience, and Intended_Outcome. Method, Findings, and Population and Data extraction fields were expanded to note that the surveys are described without instruments or results, that the Spring 2008 event is partly described prospectively, and that the UNCG cross-campus tournament failed. Summary revised for coverage and accuracy (publication venue, venue/scheduling and electrical constraints, the stand-alone tournament's retention problem, the failed UNCG partnership, prospective Spring 2008 reporting, and the limits of the outcome evidence). Added two contribution blocks using exact manuscript headings ("## Outreach, Participation, and New Audiences" and "## Libraries as Playful Spaces and Service Environments"); verified all six Target_Section headings are verbatim manuscript "##" headings. No flag for human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary is a near-verbatim excerpt of the source's Background and Initial Planning sections, so every statement is traceable and no attribution verbs exceed the authors' own language; it omits the events, costs, and lessons learned but contains nothing unsupported.
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the source's Background and Initial Planning sections nearly verbatim; every statement traces directly to the source and no over-strong attribution or genre-inappropriate section is present.
+

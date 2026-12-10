@@ -136,7 +136,7 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the review by examining the integration of self-regulated learning (SRL) strategies with game-based learning (GBL) in higher education. It highlights the importance of SRL in enhancing learning outcomes and provides insights into the types of games and strategies that are most effective in promoting learning and engagement.
 
-## Learning_and_literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides a detailed analysis of how self-regulated learning strategies are interwoven with game-based learning in higher education. It identifies key trends in the use of SRL strategies and game types, offering valuable insights for the development of learning and literacy programs in educational settings.
 
 ## Game Modalities in Library Contexts
@@ -150,8 +150,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 6
+Audit_Note: The entire limitations-and-future-directions paragraph (single-database limitation, socially shared regulation, evolving genres, six enumerated research directions) cannot be traced to the source text provided, which ends mid-results; the methods and results content is otherwise accurately reported.
+

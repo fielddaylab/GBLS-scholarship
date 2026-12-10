@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This qualitative study by Nelson and Matthews (2025) examines the social dynamics of Dungeons & Dragons (D&D) games hosted in public libraries, specifically focusing on how these programs balance individual player expression with community building. The research addresses a gap in existing literature, which often consists of practical advice for librarians rather than empirical studies of patron experiences.
 
-The methodology involved participant observation and semi-structured interviews at two Midwest public libraries: Ulfgar, which hosts online games via Zoom, and Quarion, which hosts in-person sessions. The researchers observed multiple game sessions, recording fieldnotes on player interactions, spatial arrangements, and narrative progression. They conducted interviews with 14 participants, including players, Dungeon Masters (DMs), and library staff. The sample comprised five women and nine men, with no transgender participants identified. Data were analyzed using qualitative coding to identify themes related to individuality, community, and the library's role.
+This qualitative study by Nelson and Matthews (2025) examines Dungeons & Dragons (D&D) games hosted in public libraries, asking how these games foster individuality and community. The authors note that much of the existing literature consists of advice for librarians, with fewer research articles studying library-hosted D&D.
 
-The findings indicate that D&D in libraries successfully fosters both individuality and community. Individuality is expressed through character creation, exploration of fantastical scenarios, and "spotlight" moments where players take heroic actions or solve problems creatively. For younger players, particularly at Quarion, the game provided a safe outlet for silliness and experimentation with identities and behaviors that might be restricted in their daily lives. Conversely, community is built through the collaborative nature of the game. Players demonstrated strong teamwork, often risking their characters to save others or consulting less vocal members during decision-making. The DMs were viewed not as authoritarian figures but as facilitators who ensured all players had opportunities to contribute to the shared narrative.
+The researchers observed games and interviewed participants at two Midwest public libraries, given fantasy pseudonyms: Ulfgar, which hosts online games via Zoom, and Quarion, which hosts in-person sessions. They observed multiple sessions, recording fieldnotes on start and end times, the physical or virtual space, arrangement of players, interactions and side conversations, and how the story progressed; one researcher joined one all-ages session as a participant observer. They interviewed 14 participants, including players, Dungeon Masters (DMs), and library staff—five women and nine men, with no transgender participants. Fieldnotes and transcripts were analyzed using qualitative coding.
 
-A critical finding is the unique value added by the library setting. Participants highlighted three main benefits: stability, resources, and inclusivity. Libraries provided a reliable schedule for games, which helped maintain player interest over time, particularly during the COVID-19 pandemic when online continuity was crucial. Libraries also supplied essential resources, such as rulebooks, 3D printers for miniatures, and access to digital platforms like Roll20, lowering financial barriers to entry. Most significantly, libraries created an intentionally inclusive "safe space." Unlike commercial game stores, which some participants found intimidating or exclusionary, library games were described as welcoming to new players, women, and LGBTQ+ individuals. The presence of library staff helped maintain a neutral, supportive environment where experienced players mentored newcomers without condescension.
+The authors report that players pursue individual interests while also acting as considerate party members. Individuality appears in exploration of the fantasy world, acting out in ways players perhaps cannot in real life, and "spotlight" moments where players take heroic actions or solve problems creatively. For younger players at Quarion, the game offered an outlet for silliness and experimentation with behaviors not part of their daily lives. Community is built through the collaborative nature of the game: players risked their characters to help others, more experienced players helped newer ones, and one party consulted less outspoken members and voted on major decisions. Participants viewed the DM as a facilitator and fellow player rather than a figure in control of the story, and several stressed giving each player time in the spotlight.
 
-The authors connect these findings to broader theories of interest development and belonging. Library D&D programs trigger and sustain situational interest through consistent programming and resource provision. They also facilitate multiple paths to belonging, including communal relationships, achievement, and group membership. The study posits that by allowing diverse groups to experiment with the balance between individual autonomy and collective responsibility, library D&D games contribute to democratic practices. The authors acknowledge the limitation of a small sample size, which restricts generalizability, but argue that the insights offer valuable models for other libraries seeking to enhance their community programming. They recommend future research focus on how libraries can further support marginalized communities through gaming and explore the potential of role-playing games to foster empathy across different social identities.
+Participants repeatedly named two main benefits of library games: a regular time and place (physical or virtual), which provided stability including during the COVID-19 pandemic, and the provision of DMs. Ulfgar in particular also supplied resources such as D&D books, a 3D printer for character figures, and a Roll20 subscription, which the authors suggest can remove financial barriers. Both libraries sought to create a "safe space"; some participants had been too intimidated to join a game at a game store, and participants described the library games as welcoming to new players, women, and LGBTQ+ players, with experienced players explaining rules in a non-condescending way and library staff providing a neutral party if issues arose.
+
+The authors connect these observations to Hidi and Renninger's Four-Phase Model of Interest Development and to Hirsch and Clark's paths to belonging (communal relationship, achievement, group membership, and brief social factors). They suggest that the library enacts its role as a democratic institution by allowing a diverse group of people to play with a balance between individual and community, that other libraries may be inspired to create similar programs, and that play intentionally designed to increase empathy could be an area for future study.
 
 # Subjective Metadata
 
@@ -169,8 +170,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 8
+Audit_Note: The summary invents an authorial limitations statement and a future-research recommendation about marginalized communities that do not appear in the source, and restructures the library benefits in a way that drops the provision of DMs.
+

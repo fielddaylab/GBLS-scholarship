@@ -178,15 +178,14 @@ No schema mismatch required an "other" value. Two cardinality and inference note
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology (resolved the case_or_design_study vs. mixed_methods tension in favor of case_or_design_study, since the mixed methods function as assessment inside one bounded case), Library_Context, Game_Format, Audience, Evidence_Confidence, and Service_Conditions_Addressed. Revisions: (1) Conceptual_Theme — added educational_psychology on the strength of the explicit active-learning/simulation rationale and its footnoted literature; replaced weak evidence with the authors' partnership-questions passage to ground conditional_benefits; kept confidence at medium because all themes are inferred from a practitioner case report. (2) Service_Area — added space_and_infrastructure (gaming cluster, LAN lab, hardware specs, proposed dedicated facility are a sustained concern), outreach_and_partnerships (instructor collaboration, Firaxis/2K negotiation, planned campus IT partnership), and flagged programming_and_facilitation as the weakest member given that graduate assistants "did little to no instruction." (3) Intended_Outcome — reduced from three values to the single value the template specifies, learning_and_literacy, with institutional_capacity and equitable_access documented under Productive Incongruences. (4) Corrected a fabricated quotation in the Game_Format evidence line ("strategy game" does not appear in the source) and replaced it with the verbatim "2005 bestselling PC/Mac multiplayer game" phrasing. (5) Expanded Method, Population and Data, Findings, and Implications with verbatim evidence that had been missing (elective participation per footnote 17, varying n values, the 32.5% future reserve preference, the 63% discussion-section figure, the partnership checklist, and the itemized cost breakdown). (6) Summary revised for factual precision and coverage: separated the $1,470 physical-copy donation from the $3,600 license donation (previously merged as "$5,070"), added the Table 2 future-preference finding, the course's origin ("every other place the instructor had asked for support had turned him down"), the four-hour loan period and quickbib records, the Karahalios quotations, and the staff-support boundary; removed the unsupported "strategy game" descriptor. (7) Contributions rebuilt from three broad parent headings to seven specific manuscript headings (Instruction, Orientation, and Information Literacy; Circulating and In-Library Game Collections; Challenges to Cataloging Games; Libraries as Playful Spaces and Service Environments; Build Institutional Capacity and Sustainable Service Models; Infrastructure, Metadata, Licensing, and Preservation Gaps; Evidence Quality and Outcome Gaps), each verified verbatim against the manuscript. Overall Coding_Confidence remains high; no human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 6
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main problem was presenting the authors' recommendations (monitored lab environment, library partnerships) as study findings rather than as suggestions, and slightly flattening the source's 'polarizing' pedagogical result into a uniformly positive one.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source chapter; attributions (survey results, authors' reports and recommendations) are appropriately hedged and consistent with a case-study research chapter.
+

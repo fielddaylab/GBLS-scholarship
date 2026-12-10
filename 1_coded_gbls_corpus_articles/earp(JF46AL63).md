@@ -180,15 +180,14 @@ Finally, the source text contains an apparent typographical inversion: the sente
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain fields. Re-decided the three non-high-confidence items against the source. (1) Population and Data: medium -> high, and corrected a factual error — the original said "three game sessions per day"; the source describes three *concurrent* games, one per lab wall, because the bundled server hosted only seven clients, with staggered hourly starts. (2) Service_Conditions_Addressed: medium -> high, added `evaluation_or_reflection` (an initial perceptions survey plus a short participant survey on entry/exit are explicitly described), and documented the licensing and mission-alignment conditions the schema cannot express. (3) Conceptual_Theme: `multiple_themes` (medium) -> `not_identified` (high) — the chapter cites nothing and advances no framework; the lone phrase "new media" does not sustain games_as_cultural_media, and the outreach rationale is operational rather than conceptual. Also revised: Method (the original conflated two distinct surveys and implied the event survey was administered "before and during"; neither survey's results are reported anywhere); Service_Area (added `space_and_infrastructure`, given the extended Location/Implementation/Licensing sections); Game_Format and summary evidence (the source says "Quake III," not "Quake III Arena" — corrected throughout); Intended_Outcome confidence high -> medium with the wellness/engagement tension recorded. Summary rewritten and expanded to meet the rubric: it previously omitted the institutional funding ruling (no university funds or staff time, because the event was not tied to the educational mission), the bandwidth rationale for rejecting RPGs, the purchase of two additional copies, the time-limited terms of the vendor's written permission, the honor-system eligibility check, and the fact that no survey data are ever reported; it also misstated the terrain rotation (per day, not per wall). Contributions restructured from the parent heading "Cross-Cutting Conditions for Effective Games-Based Library Services" to the specific manuscript subheadings the material actually supports, and two targets added (Outreach, Participation, and New Audiences; Evidence Quality and Outcome Gaps). All values verified verbatim against the schema and all Target_Sections verified verbatim against the manuscript headings. Not flagged for human review; the source supports confident coding.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 5
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the closing generalization that the event 'demonstrated' that games are an effective engagement tool for libraries, which the source never claims; it only describes one event and explicitly cautions its answers may not transfer elsewhere.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every claim in the summary traces to the source, and outcomes are attributed as the authors' own reports rather than as demonstrated findings.
+

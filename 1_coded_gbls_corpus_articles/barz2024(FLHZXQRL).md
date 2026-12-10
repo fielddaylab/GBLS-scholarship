@@ -37,15 +37,16 @@ Confidence: medium
 
 # Summary
 
-This meta-analysis by Barz et al. (2023) investigates the efficacy of Digital Game-Based Learning (DGBL) interventions in school settings, specifically targeting pupils aged 6 to 18. The study addresses gaps in previous literature by focusing on a recent publication window (2015–2020) and categorizing learning outcomes into cognitive, metacognitive, and affective-motivational domains based on the Integrated Design Framework for Playful Learning.
 
-The methodology involved a systematic search of seven major academic databases, resulting in an initial pool of 7,013 studies. After rigorous screening based on eligibility criteria—including quasi-experimental design, digital game or simulation intervention, and quantitative reporting—36 studies were selected. One study was excluded as an outlier due to an unrealistically high effect size, leaving a final sample of 35 studies comprising 7,139 participants. The coding process utilized two independent raters with inter-rater reliability assessed via Cohen’s Kappa, achieving moderate to very good agreement across variables.
+This meta-analysis by Barz et al. (2023), published in Review of Educational Research, examines the effect of Digital Game-Based Learning (DGBL) interventions on learning outcomes in the school context compared to traditional instruction methods. The authors state that previous meta-analyses covered a huge period and heterogeneous target groups, so they focus on pupils and on studies published between 2015 and 2020, and they categorize learning outcomes as cognitive, metacognitive, and affective-motivational, deriving these from the Integrated Design Framework for Playful Learning (Plass et al., 2015) and extending it with metacognitive outcomes.
 
-The primary findings indicate that DGBL interventions yield a significant medium overall effect size (g = .54) compared to traditional instruction methods. When disaggregated by outcome type, cognitive learning outcomes demonstrated a significant medium effect (g = .67), suggesting that digital games are effective for knowledge acquisition and retention. Affective-motivational outcomes showed a significant small positive effect (g = .32), indicating improved attitudes, emotions, or motivation associated with game-based learning. However, metacognitive outcomes did not show a statistically significant effect (g = .32, p = .276), likely due to the limited number of studies measuring this variable (n=5).
+Eligible studies had to implement a complete digital game or simulation (per Erhel and Jamet's definition) on a computer or mobile device; non-digital games, gamification, and embodiment/AR/VR games were excluded, as were studies with 10 or fewer participants.
 
-Extensive moderator analyses were conducted to determine if personal factors (age, gender), environmental factors (session count, playing mode, competition, dimensionality, visual realism, narrative, avatars, digital agents), or confounding factors (publication year, country) influenced these effects. The results revealed no significant moderating effects for any of the tested variables. This suggests that within the constraints of the included studies, the effectiveness of DGBL is robust across different design features and demographic contexts. Additionally, tests for publication bias (Fail-safe N, funnel plots, Egger’s regression) indicated no evidence of bias, strengthening the validity of the reported effects.
+Results from random-effects models revealed a significant medium effect for overall learning (g = .54) and for cognitive learning outcomes (g = .67), a small effect for affective-motivational learning outcomes (g = .32), and no significant effect for metacognitive learning outcomes. The authors report no evidence of publication bias.
 
-The study concludes that DGBL is generally superior to traditional instruction for cognitive and affective-motivational learning in schools. However, the lack of significant moderator effects implies that specific design elements (such as narrative or competition) do not consistently enhance learning outcomes more than others in this dataset. The authors note that while DGBL supports learner-centered pedagogy and engagement, its impact on higher-order metacognitive skills remains inconclusive due to insufficient data. These findings provide a nuanced evidence base for educators and researchers, highlighting the general utility of digital games in education while identifying areas requiring further empirical investigation, particularly regarding metacognition and specific design optimizations.
+Moderator analyses examined personal factors (age, gender), learning environment factors (additional non-game instruction, intervention type, number of sessions, playing mode, competition, dimensionality, visual realism, learning domain, narration, avatar, digital agent), and confounding factors (year of publication, country of data collection). Meta-regression models did not reveal evidence of moderating personal, environmental, or confounding factors.
+
+The authors state that the findings partially support the positive impact of DGBL interventions in school and that the study addresses its practical implications.
 
 # Subjective Metadata
 
@@ -166,8 +167,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 15
+Audit_Note: The summary reports specific method details (seven databases, 7,013 records, 36/35 studies, 7,139 participants, Kappa agreement, p = .276, n = 5, Egger's test) that do not appear anywhere in the source, which is truncated partway through the Method section.
+

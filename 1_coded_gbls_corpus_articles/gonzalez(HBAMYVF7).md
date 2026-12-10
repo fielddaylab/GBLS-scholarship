@@ -163,15 +163,14 @@ Not out of scope. The chapter describes a game developed and deployed by an acad
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audit triggered by medium-confidence Service_Conditions_Addressed and Conceptual_Theme. Re-decided both against the source. Service_Conditions_Addressed: removed `skilled_facilitation_required` (the chapter's staffing discussion concerns development capacity and administrative release time, not facilitation of player experience; the game is for independent play) and added `access_infrastructure_required` (explicit open-source, cross-platform, browser-playable requirements so the game would reach students on their own computers); confidence medium -> high with direct quotes supplied. Conceptual_Theme: values confirmed (educational_psychology, information_behavior_and_practice) and confidence raised medium -> high, since active-learning, procedural-rhetoric, transfer, and ARG citations are explicit in the text. Service_Area: added `professional_capacity`, since large portions of the chapter document building team capability and transferable guidance for other libraries. Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Intended_Outcome, and Evidence_Confidence confirmed unchanged; Game_Format and Evidence_Confidence Reason_Against strengthened. Objective metadata: Citation_Key corrected from truncated "gonzalez200" to "gonzalez" per filename stem; Better_BibTeX_Citation_Key left blank. Contributions: `Instruction, Orientation, and Information Literacy` and `Game Design Workshops, Jams, and Participatory Creation` retained with expanded, source-verified detail; `Cross-Cutting Conditions for Effective Games-Based Library Services` replaced with the more specific exact heading `Build Institutional Capacity and Sustainable Service Models`. Summary revised for coverage (added the information-gathering case detail on American University and GW's $15,000 stalled MMORPG, the ARG rationale for the two-window design, the project website, campus promotion channels, and the Inform 7 version-control problem) and for accuracy of attribution; all claims checked against the source text. Productive Incongruences updated to record the two boundary judgments; Out of Scope placeholder replaced with plain justification.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were presenting the authors' design rationale and lessons drawn from interviews as study findings ('highlights', 'prevented', 'ensured') and a slightly inaccurate description of the beta-tester population.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to specific passages in the source, and attributions ('the authors state', 'the authors report', 'the team felt') appropriately reflect the descriptive, project-report nature of the chapter.
+

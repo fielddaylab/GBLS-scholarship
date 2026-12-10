@@ -144,10 +144,10 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the discussion on how games can be used to support learning and literacy in reference transactions, particularly in the context of online education for MLIS programs. It presents a conceptual model linking reasoning skills to reference work and suggests that investigative video games can be used as a pedagogical tool to develop clinical intuition and metacognition in students.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides insights into how games can be used to support learning and literacy in reference transactions. It discusses the use of investigative video games as a tool to develop reasoning skills and metacognition in students, which can be useful for library and information science education.
 
-## Service Conditions and Institutional Context
+## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article highlights the need for evaluation and reflection in the use of games for learning, emphasizing the importance of feedback in the development of clinical intuition and metacognition. It also discusses the challenges of teaching these skills in online learning environments and suggests that games can be used as a supplement to traditional instruction.
 
 ## Game Modalities in Library Contexts
@@ -158,8 +158,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 2
+Audit_Note: The summary is largely faithful to this conceptual article, but it slightly overstates the games as 'demonstrating' reasoning skills and adds an unsupported 'low-stakes environment' characterization.
+

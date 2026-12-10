@@ -160,15 +160,14 @@ Two reporting inconsistencies in the source also limit how firmly its numbers ca
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications
-Audit_Notes: Audited for uncertain fields. Game_Format (medium confidence) resolved: removed `gamification`, keeping only `virtual_or_augmented_reality`, because no game mechanics are documented in the implemented HoloLens application and the authors present gamification as a future recommendation; confidence raised to high with the incongruence documented. Intended_Outcome collapsed from two values to the single template-permitted value `learning_and_literacy` (engagement_and_participation recorded as the rival in Reason_Against), set to medium confidence. Added `sustainable_operations` to Service_Conditions_Addressed based on the conclusion's discussion of specialized expertise, maintenance burden, and scalable content development. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Service_Area, Audience, Evidence_Confidence, and Conceptual_Theme against the source. Expanded Method, Population and Data, Findings, and Implications extractions with details verified in the text (exclusion of 19 volunteers, ethics approval, group sizes of 5–10 for traditional tours, four MR design outcomes). Summary revised for factual accuracy: corrected the claim that all three instruments were administered before and after the tours, and added the source's two reporting inconsistencies (paired-sample t-tests used for between-group comparisons; inverted group labels in Tables 3 and 5). Contribution targets verified as exact manuscript headings. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary reproduces the source's abstract and participant description nearly verbatim; all figures (n = 96, 48/48, 115 recruited, 50 baht, HoloLens 2) and findings are traceable, with the final paragraph restating the authors' own value claims in their own wording rather than inventing new ones.
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the abstract and participants section nearly verbatim; every claim, number, and attribution traces directly to the source and the empirical findings language is warranted for a quasi-experimental study.
+

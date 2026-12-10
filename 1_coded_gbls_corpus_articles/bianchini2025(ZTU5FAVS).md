@@ -149,7 +149,7 @@ Contribution_Text: This article introduces ClaG, a classification system for org
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: The study addresses the need for effective classification systems to support the organization and equitable access to game collections in libraries. The ClaG system offers a practical tool for managing and retrieving games, enhancing access for users.
 
-## Discovery, Description, and Games Advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The article emphasizes the importance of classification systems in aiding discovery and advisory services. The ClaG system is designed to help users select, research, and identify games, which aligns with the goals of discovery and advisory services in libraries.
 
 ## Service Purposes and Library Functions

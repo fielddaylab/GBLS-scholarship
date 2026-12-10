@@ -170,15 +170,14 @@ A second partial fit: skilled_facilitation_required was coded because staff comp
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertain classification (Intended_Outcome flagged medium). Re-read source text first. Revisions: Source_Type professional_publication -> book_chapter (running headers "Gaming in Academic Libraries" with continuous pagination 66-75 and a chapter-level Notes section establish this as a chapter in an edited volume; the coder had flagged this possibility in Reason_Against). Intended_Outcome confirmed as engagement_and_participation and confidence raised medium -> high, since all observed outcome claims concern usage, attendance, and patron interaction; competing values documented under Productive Incongruences as the schema permits only one. Primary_Methodology confirmed as case_or_design_study but confidence lowered high -> medium, since the chapter has no research design and "none" is defensible. Service_Area: added outreach_and_partnerships (co-hosted LAN party with the student Multiplayer Gaming Club; "inroads with the student community"). Service_Conditions_Addressed: added community_assessment_needed (Commons built from implemented student/faculty recommendations; ongoing advisory-board and informal feedback; student-proposed future events). Conceptual_Theme (not_identified), Library_Context, Game_Format, Audience, and Evidence_Confidence confirmed. Summary revised for factual accuracy and coverage: corrected a conflation of LAN titles (StarCraft and Counter-Strike were the LAN games; Halo 3 and Madden were the most-played console games), added the negative comments from students and faculty for balance, added the bring-your-own-games acquisitions posture, the collection development policy expansion driven by game design courses, the fine and lending-agreement details, the research/career-awareness rationale, and an explicit note that outcome claims rest on informal evidence. Findings and Implications extraction sections expanded accordingly. Contribution blocks revised and two added (Libraries as Playful Spaces and Service Environments; Build Institutional Capacity and Sustainable Service Models); all Target_Sections verified verbatim against the manuscript headings. Productive Incongruences rewritten to record the Intended_Outcome compression and the partial fit of skilled_facilitation_required. No human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 3
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the invented concluding frame attributing to the report a thesis about libraries' role and recommendations to collaborate with student organizations, neither of which the source states.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source and the summary appropriately frames lessons learned as the authors' advice rather than findings; the only quibble is that the source itself inconsistently gives the monitor size as 48" and 42", and the summary follows the first.
+

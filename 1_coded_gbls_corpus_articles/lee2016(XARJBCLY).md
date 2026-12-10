@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This qualitative study by Lee, Clarke, and Rossi (2016) addresses a gap in library and information science literature regarding how users discover, access, and organize video games as information objects. While previous research has focused on player behavior within games or general information seeking, little empirical data existed on the metadata needs of diverse stakeholders outside of gameplay contexts. The authors conducted 56 semi-structured interviews with a stratified sample of participants over 18 years old, including gamers, parents, collectors, industry professionals, librarians, educators, and scholars. Recruitment utilized snowball sampling through various digital and physical venues. Data were analyzed using an iterative coding process akin to grounded theory, resulting in a codebook covering gaming experience, collection behavior, information needs, metadata types, appeal factors, and user characteristics.
 
-The study’s primary finding is that user roles are not static; individuals often embody multiple personas (e.g., a gamer who is also a parent or scholar), leading to fluid information needs depending on the context. Consequently, the authors argue against rigid user profiling in information systems. Instead, systems should accommodate different "user modes," such as seeking information for oneself versus acting as a proxy for others. Proxy users, including parents and librarians, exhibited distinct needs from direct players. They prioritized extrinsic information such as content appropriateness (violence, profanity), educational value, technical compatibility (hardware requirements, pause functionality), and cost. Direct players, conversely, sought detailed content information regarding mechanics, narrative, and visual style.
+This qualitative study by Lee, Clarke, and Rossi (2016) addresses a gap in library and information science literature regarding how users discover, access, and organize video games as information objects. While previous research has focused on player behavior within games or general information seeking, little empirical data existed on the information needs of diverse stakeholders outside of gameplay contexts. The authors conducted 56 semi-structured interviews with participants over 18 years old, including gamers, parents, collectors, industry professionals, librarians, educators, and scholars; the second phase used a stratified sample. Recruitment utilized snowball sampling through various digital and physical venues. Data were analyzed using an iterative coding process akin to grounded theory, resulting in a codebook covering gaming experience, collection behavior, information needs, 43 metadata types, 17 appeal factors, and user characteristics.
 
-Regarding metadata, genre was identified as the most frequently discussed element but also a source of confusion, often conflated with theme or subject. Participants expressed difficulty with broad genre labels and desired more nuanced subject metadata, such as themes (e.g., cyberpunk, female protagonists) and tropes. Visual metadata, including screenshots and gameplay videos, was deemed critical for decision-making, often providing more accurate insights than textual descriptions. Furthermore, relationship-based metadata—such as series connections, influences, and modifications—was highly valued by collectors, scholars, and industry professionals for tracing the history and impact of games.
+A key finding is that user roles are not static; individuals often embody multiple personas (e.g., a gamer who is also a parent or scholar), leading to fluid information needs depending on the context. Consequently, the authors argue that systems tailored to individual personal characteristics, such as a personalized login or user profile, are insufficient. Instead, systems should accommodate different "user modes," such as seeking information for oneself versus acting as a proxy for others. Proxy users, including parents, librarians and educators, exhibited distinct needs from direct players. They were interested in extrinsic information such as cost and ESRB rating, content appropriateness (violence, gore, profanity), educational value, and technical information such as system requirements, platform availability and number of players. Direct players, conversely, desired a variety of information about game content.
 
-The authors also explored the "four Rs": reviews, ratings, rankings, and recommendations. Participants triangulated these sources to make purchase decisions, with proxy users preferring professional reviews (e.g., Common Sense Media) and direct players valuing user-generated content. However, concerns regarding bias and reliability in both professional and user reviews were noted. Additionally, the study identified specific "appeal factors" that drive game selection, such as fellowship, narrative, challenge, visual stimulation, and fantasy. The authors suggest that recommendation systems should leverage these appeal factors rather than relying solely on genre matching.
+Regarding metadata, genre was by far the most discussed element but also a source of confusion, often conflated with theme or subject. Participants expressed difficulty with genre labels, and theme information such as cyberpunk, female protagonists, gender, race and sexual orientation was of interest. Basic descriptive information such as title, platform, developer and genre was mentioned across user groups, and company/brand recognition served as a stand-in for more detailed information. Relationship-based metadata—such as series, franchise, sequel, influences, and modifications—was of interest, particularly to gamers, designers, collectors, and scholars for tracing influence among games and related media.
 
-Finally, the study highlights challenges in organizing digital game collections, which often become cluttered due to impulse buys and sales. Participants expressed a need for flexible organization tools that allow sorting by status (e.g., played, to-play) or other custom criteria. The authors conclude that effective video game information systems must be robust enough to handle complex metadata relationships, support diverse user roles and modes, and integrate visual and appeal-based discovery features to meet the varied needs of all stakeholders.
+The authors also discuss the "four Rs": reviews, ratings, rankings, and recommendations. Reviews were important across all user types, but especially for proxies, who could look for key aspects of interest in review text. Issues of authority, reliability and bias in current information sources were also raised, and some participants reported feeling alienated by mainstream game sites. The authors propose enabling recommendations based on appeals.
+
+The authors derive design implications for video game information systems: designing for target user populations, enabling recommendations based on appeals, offering multiple automatic organization options, and providing relationship-based, user-generated, subject and visual metadata.
 
 # Subjective Metadata
 
@@ -164,8 +165,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 10
+Audit_Note: The summary attaches multiple specific findings (pause functionality, named appeal factors, screenshot/video superiority, collection clutter from impulse buys, status-based sorting) that do not appear anywhere in the source text and appear to be invented or imported from elsewhere.
+

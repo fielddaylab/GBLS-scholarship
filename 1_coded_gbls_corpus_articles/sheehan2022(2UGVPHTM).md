@@ -138,15 +138,14 @@ No substantial incongruence with the schema was identified. The practical limita
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Notes: Re-decided all medium-confidence fields against the source text. Game_Format: dropped tabletop_game (source says only "physical games" / "live games"), kept gamification, escape_room_or_breakout_box, digital_game at medium. Service_Area (medium -> high) and Intended_Outcome (medium -> high) confirmed with tightened reasoning; removed unsupported collections_and_access speculation. Service_Conditions_Addressed and Conceptual_Theme confirmed at medium, with reasons documenting why they cannot be high given the review's length. Corrected a factual error carried in Purpose, Source_Type evidence, and the summary: the page is footed "Books: Professional" and the "Editor's Pick" header applies to the first entry (Barton, *Reading Recharged*), not to the Pavey review. Summary revised for accuracy, trimmed of padding and of interpretive claims not in the source, and refocused on GBLS relevance; all quotations re-verified against the source. Contribution targets verified as exact manuscript headings. Article confirmed in scope. Overall Coding_Confidence held at medium because the ~200-word source caps what can be determined, not because of coder disagreement.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary covers only one of six book reviews in the source and padded the Pavey review's conclusion with an endorsement about innovating and engaging students that the reviewer never wrote.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every statement traces to Kevin Sheehan's review of Pavey's book and attributions are correctly framed as the reviewer's opinions; the summary does omit the other five reviews on the page, but this is a scope limitation, not a fabrication.
+

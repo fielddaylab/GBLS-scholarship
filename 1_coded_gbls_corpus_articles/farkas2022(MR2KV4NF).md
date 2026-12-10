@@ -147,7 +147,7 @@ Value: high
 ## Game Modalities in Library Contexts
 Contribution_Text: This article contributes to the understanding of game modalities in educational contexts, particularly the use of both tabletop and digital games to teach complex concepts such as business processes and information systems. The study demonstrates how game-based learning can be effectively integrated into curricula to enhance student engagement and comprehension.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides evidence of how game-based learning can be used to support learning and literacy goals in an educational setting. It highlights the effectiveness of using a multi-level game-based learning approach to teach complex concepts, which can inform library services that aim to enhance information literacy and learning outcomes through similar methods.
 
 ## Service Purposes and Library Functions
@@ -164,8 +164,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 1
+Audit_Note: The summary is largely faithful to this teaching-tip article; its main slip is recasting correlations among survey perception items as evidence that engagement with the games drove learning benefits, and treating perceived effectiveness as measured comprehension gains.
+

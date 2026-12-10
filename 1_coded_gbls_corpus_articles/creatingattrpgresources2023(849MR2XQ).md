@@ -145,7 +145,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Game Creation and Making
+## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: This resource provides a curated list of tools, terminology, and reflective notes for creating Tabletop Role-Playing Games (TTRPGs). It highlights the importance of open resources, safety mechanisms, and the value of creating without preconceived notions, which can inform library services focused on game creation and participatory media-making.
 
 ## Service Purposes and Library Functions
@@ -168,8 +168,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 15
+Audit_Note: The summary invents a 2023 date from nonexistent metadata and layers library-service and ethical-design interpretations onto what is a bare link list with a few discussion bullets.
+

@@ -143,7 +143,7 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Game Creation and Facilitation
+## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: This article contributes to the discussion on game creation and facilitation by providing a detailed description of "Magikarp Makover," a game created by a librarian, along with resources for game hacking and safety tools for TTRPGs. It highlights the role of librarians in creating and facilitating games that align with library values such as inclusivity and education.
 
 ## Service Purposes and Library Functions
@@ -166,8 +166,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 9
+Audit_Note: The factual content (game description, resource lists, Twitch policy) is accurately traced, but the final paragraphs layer an invented library-services/pedagogical interpretation onto a document that is simply a session resource list.
+

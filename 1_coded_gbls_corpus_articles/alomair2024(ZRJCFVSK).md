@@ -161,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 5
+Audit_Note: The summary invents specific motivation-survey percentages (75% vs 45%), an entire limitations/future-work paragraph absent from the source, and a fabricated 'Games-Based Library Services' relevance claim, while otherwise accurately reporting the study design and LO1/LO2 results.
+

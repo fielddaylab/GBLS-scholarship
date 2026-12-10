@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This study investigates the prevalence of burnout among health sciences librarians at the Spencer S. Eccles Health Sciences Library and evaluates the efficacy of a serious game intervention designed to enhance workplace well-being and collegiality. The authors define burnout as a psychological syndrome characterized by emotional exhaustion, depersonalization, and reduced personal accomplishment, noting that while burnout is well-documented in healthcare, it has been less frequently studied specifically within health sciences librarianship.
 
-The methodology involved a longitudinal survey design using a modified American Medical Association (AMA) Mini-Z burnout instrument. Surveys were administered to library faculty in 2016 and to both faculty and staff in 2017 and 2018. Between the 2017 and 2018 surveys, the researchers implemented a three-month "Wellness Game." The game was designed using design box methodology to target personal resilience and social connection, focusing on four dimensions: physical, mental, social, and appreciation. Participants were organized into teams and earned points for wellness activities, with bonus points for collaborative efforts. The intervention aimed to give employees control over their participation while fostering a sense of community.
+This study investigates burnout among health sciences librarians at the Spencer S. Eccles Health Sciences Library and evaluates whether a serious game intervention could improve personal and workplace well-being. The authors define burnout as a psychological syndrome characterized by emotional exhaustion, depersonalization, and reduced personal accomplishment, noting that burnout in the profession of health sciences librarians has not previously been investigated, although burnout among systematic review librarians was recently assessed.
 
-The population consisted of library faculty and staff. Response rates varied across the three survey periods, ranging from 33% to 93%. Demographic analysis revealed no significant differences in sex, age, or race between faculty and staff groups, although reporting on Latino/Hispanic origin differed significantly. The sample size was small, necessitating the use of exact tests for statistical comparisons and Cohen’s h for effect size estimation.
+The methodology used a modified American Medical Association (AMA) Mini-Z burnout instrument. Surveys were administered to library faculty in 2016 and to both faculty and staff in 2017 and 2018. A three-month team-based "Wellness Game" was implemented and assessed as an intervention, with the burnout survey re-administered after the game in 2018. The game was designed using design box methodology to target personal resilience and develop a culture of well-being, focusing on four categories: physical, mental, social, and appreciation. Employees were assigned to six teams and earned points for wellness activities, with bonus points for activities done with a colleague. The game design gave employees control over their participation and placed a significant focus on the social category.
 
-Key findings indicate that burnout levels were initially high, particularly among faculty, with 38%–73% reporting emotional exhaustion and 54%–91% reporting job-related stress. Staff also reported significant burnout (62% in 2017). Post-intervention analysis showed that while there were non-significant trends toward reduced burnout symptoms and increased perceived control over workload, the game intervention did not produce statistically significant improvements in overall burnout or job satisfaction. However, qualitative data from post-game surveys highlighted positive impacts on social dynamics. Seventy percent of respondents indicated the game encouraged socialization with colleagues. Thematic analysis identified sociability, motivation, gameplay, and fun as the most enjoyable aspects of the intervention. Conversely, participants cited tedious record-keeping, low team engagement, and excessive duration as drawbacks.
+The population consisted of library faculty and staff. Response rates varied across the three survey periods, ranging from 33% to 93%. Demographic analysis showed no significant differences in sex, age, or race between faculty and staff, although reporting on Latino/Hispanic origin differed significantly. The sample size was small, so exact tests were used for statistical comparisons and Cohen's h was reported as a measure of effect size.
 
-The authors conclude that while the serious game successfully improved collegiality and recognition among employees, it failed to significantly mitigate burnout or enhance job satisfaction. They argue that games alone cannot address the root organizational causes of burnout, such as workload demands and leadership alignment. The study suggests that effective well-being strategies require a multifactorial approach, combining individual-focused interventions like games with broader organizational changes. This research contributes to the literature on Games-Based Library Services by demonstrating the potential of gamification for team building while highlighting its limitations in addressing deep-seated professional stressors.
+Results indicate that library faculty scored poorly on burnout indicators, with 38%–73% reporting emotional exhaustion and 54%–91% reporting job-related stress over the years. In 2017, 62% of library staff reported experiencing burnout. Between survey years there were non-significant decreases in reported burnout symptoms and increases in reported control over workload, but the game intervention did not significantly reduce burnout or increase job satisfaction. Qualitative data from the post-game survey highlighted social impacts: 70% of respondents indicated the game encouraged them to socialize with colleagues. Thematic coding identified social, motivation, gameplay, and fun as the most enjoyable aspects of the game. Participants cited the point-tracking system, low team engagement, and the game's duration as the least enjoyable aspects.
+
+The authors conclude that although the game intervention did not significantly reduce burnout or increase job satisfaction, it improved collegiality and recognition among employees. They conclude that a workplace well-being game can encourage team building but may not sufficiently address the root causes of health sciences librarian burnout, and that the pattern of results suggests a multifactorial approach was needed. To the authors' knowledge, this was the first LIS study in which the same population of librarians was surveyed multiple times with validated burnout items and in which an intervention was created and assessed between surveys.
 
 # Subjective Metadata
 
@@ -160,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary is largely faithful but overstates the conclusion ('cannot address root causes'), invents a 'Games-Based Library Services' literature framing, and adds specific root-cause examples and timeline details not stated in the source.
+

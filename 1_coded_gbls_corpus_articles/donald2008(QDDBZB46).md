@@ -185,15 +185,14 @@ No "other" value was assigned to any field. Conceptual_Theme values are inferred
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Corrected a factual error carried in both Findings and Summary: the original coding claimed students "rated BOTS most effective for introducing them to library staff," whereas the source states a majority found it effective across all four areas but that "a large percentage of students also found the orientation to library staff lacking," with the harshest ratings for laptops/study rooms; the staff-orientation high rating (78.6%) belongs to Resident Mentors, not first-year students. Findings and Summary rewritten accordingly and expanded with RM promotion figures, bonus-question completion rates, and the author's explicit no-control-group caveat. Game_Format confirmed (digital_game, pervasive_game) and confidence raised medium -> high, since the chapter's own ARG definition (game/real-world overlap, real people and places, e-mail and phone) maps directly to pervasive_game; the hybrid-format mismatch is documented rather than treated as uncertainty. Service_Conditions_Addressed revised: removed sustainable_operations (supported only by the existence of a second iteration, with no discussion of staffing, funding, or maintenance) and added evaluation_or_reflection (the chapter both evaluates and critiques its own evaluation); confidence medium -> high. Intended_Outcome reduced from three values to the single value the template requires (learning_and_literacy, which the schema defines to include orientation skills), with engagement_and_participation and belonging_and_community documented under Productive Incongruences. Conceptual_Theme confirmed at medium with stronger quotations ("A library orientation based on an ARG is what organizers make of it"). Contributions expanded: added "Instruction, Orientation, and Information Literacy" and "Outreach, Participation, and New Audiences"; retargeted the gaps contribution from "Gaps in the Literature and Future Research Agenda" to the more precise manuscript heading "Evidence Quality and Outcome Gaps"; removed stray non-English characters from the Programming Formats contribution text. All target sections verified as exact manuscript headings. Overall Coding_Confidence raised medium -> high. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were slight overstatement of the game as a full ARG and 'highlights' framing that lent evidentiary weight to what the source merely asserts or recommends.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to the source chapter, including the survey percentages, participant groups, feedback themes, and the authors' hedged conclusions; attributions already use 'asserts', 'suggests', and 'believe' rather than over-strong findings language.
+

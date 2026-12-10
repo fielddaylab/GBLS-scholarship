@@ -178,14 +178,14 @@ Two further mismatches are worth noting. First, the item is coded at the volume 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Not
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The most significant problem was attributing the book editors' Introduction claim about gamification as 'a flexible tool to meet institutions' missions' to the Oxford College case study, alongside heavy verbatim repetition and a mislabeling of program-wide versus Game Night attendance.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every statement in the summary traces to the chapter 1 text (Baron, 'The Gaming Program at Oxford College Library'); attribution ('reports', 'describes', 'highlights') is appropriately hedged for a descriptive case study, though the summary omits the preceding introduction material entirely.
+

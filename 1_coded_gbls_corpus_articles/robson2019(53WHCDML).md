@@ -145,10 +145,10 @@ Value: medium
 ## Collections, Circulation, and Equitable Access
 Contribution_Text: This article provides a detailed case study on how to improve the discoverability of tabletop games in academic libraries through the application of relevant cataloging standards and controlled vocabularies. The authors describe the implementation of custom Blacklight facets to allow filtering based on game-specific metadata, which can be a valuable resource for other libraries looking to enhance access to their non-traditional collections.
 
-## Discovery_and_advisory
+## Description, Discovery, and Games Advisory
 Contribution_Text: The article outlines strategies for enhancing the discovery of tabletop games through the use of genre terms and faceted search capabilities. This can inform the development of discovery interfaces in libraries that aim to improve user access to non-traditional materials.
 
-## Service_ecology
+## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The study emphasizes the importance of collaboration between catalogers, technologists, and systems librarians to improve access to collections. This highlights the need for a service ecology that supports the integration of metadata and discovery systems to enhance user experience.
 
 ## Productive Incongruences
@@ -156,8 +156,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful to this operational case study, but it fabricates a closing caution about institutional resources and overstates the article as having 'demonstrated' success when the source only describes a prerelease implementation.
+

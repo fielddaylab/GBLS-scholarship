@@ -40,17 +40,18 @@ Confidence: high
 
 # Summary
 
-This study by Leenaraj et al. (2023) investigates the efficacy of a gamified mobile application, "CMU Journey," for orienting first-year students to library services at Chiang Mai University in Thailand. The research addresses the limitations of traditional orientation methods, which are often passive and fail to sustain student engagement or long-term knowledge retention. The primary objective was to compare the gamified app against traditional e-learning modules regarding knowledge acquisition, knowledge retention, and intrinsic motivation.
 
-The methodology utilized an explanatory sequential mixed-methods design. A total of 60 first-year students were randomly assigned to either an experimental group (using the CMU Journey app) or a control group (using e-learning). The CMU Journey app employed mechanics inspired by *Pokémon Go*, requiring students to physically navigate the library campus, locate virtual monsters via GPS, and answer questions about library services to earn points and rewards. Data collection involved pre-tests, immediate post-tests, and delayed post-tests (one month later) to assess knowledge of library rules and resources. Intrinsic motivation was measured using the Intrinsic Motivation Inventory (IMI), focusing on perceived competence, interest, and effort. Qualitative data were gathered through open-ended surveys analyzing user feedback.
+This study by Leenaraj et al. (2023) investigates a gamified mobile application, "CMU Journey," for orienting first-year students to library services at Chiang Mai University in Thailand. The authors note that traditional orientations held in a conference room or assembly hall can be uninteresting and fail to motivate first-year students. The primary objective was to compare the gamified app against traditional e-learning regarding knowledge acquisition, knowledge retention, and intrinsic motivation.
 
-The quantitative results revealed distinct differences between the two interventions. Regarding immediate knowledge acquisition, there was no statistically significant difference between the gamified group and the e-learning group (p=0.036), indicating that both methods were equally effective for short-term learning. However, in terms of knowledge retention, the gamified group significantly outperformed the control group after one month (p<0.001). This suggests that the active, location-based engagement facilitated by the game helped solidify memory of library services over time.
+The methodology utilized an explanatory sequential mixed-methods design. A total of 60 first-year students (34 male, 26 female) were randomly divided into an experimental group (using the CMU Journey app) and a control group (using e-learning), 30 per group; both activities lasted 3 hours. The CMU Journey app was based on Pokémon Go core game mechanics, requiring students to explore the main library, locate and capture virtual monsters via GPS, and answer questions about library services to earn points, with an inventory and leaderboard. Data collection involved pre-tests, immediate post-tests, and delayed post-tests (one month later) covering basic knowledge for using the main library, such as OPAC use and class numbers. Intrinsic motivation was measured using the short-form Intrinsic Motivation Inventory (IMI), covering perceived competence, interest, and effort. Qualitative data were gathered through an open-ended survey question.
 
-Concerning intrinsic motivation, the e-learning group showed no significant changes in any IMI subscales. In contrast, the gamified group demonstrated a significant increase in "Interest" (p<0.001), though no significant changes were observed in "Perceived Competence" or "Effort." This indicates that while the game made the orientation more enjoyable and engaging, it did not necessarily alter students' perceptions of their ability to use the library or their perceived effort required.
+Regarding immediate knowledge acquisition, the authors report no statistically significant difference between the gamified group and the e-learning group (p=0.036, judged against a 0.01 significance level), concluding that mobile gamification orientation cannot support knowledge acquisition better than e-learning. In terms of knowledge retention, the gamified group showed a significant difference from the control group after one month (p<0.001).
 
-Qualitative feedback from the experimental group was predominantly positive, with students describing the experience as "fun," "addictive," and "innovative." Many noted that the game motivated them to explore the library even if they initially lacked interest. However, some participants reported physical fatigue from walking and technical issues related to GPS accuracy and battery consumption on Android devices. Suggestions for improvement included adding multiplayer features, diverse question types, and deeper content challenges. The control group found e-learning helpful but often "boring" or too lengthy, with some experiencing login difficulties.
+Concerning intrinsic motivation, the e-learning group showed no significant changes in any IMI subscale. The gamified group showed a significant increase in "Interest" (p<0.001), with no significant changes in "Perceived Competence" or "Effort." The authors conclude that mobile gamification orientation can improve intrinsic motivation from the perspective of interest but not perceived competence or effort.
 
-The authors conclude that gamified mobile applications are a valuable tool for library orientation, particularly for enhancing long-term knowledge retention and fostering intrinsic interest. They acknowledge limitations, including the small sample size (n=60) and single-site context, which restricts generalizability. Future research should involve larger, multi-institutional samples and incorporate additional game elements to sustain engagement beyond initial orientation events. This study contributes to the literature on Games-Based Library Services by providing empirical evidence that gamification can effectively bridge the gap between immediate instruction and long-term user adoption of library resources.
+Qualitative feedback from the experimental group (25 of 30 responding) was mostly positive, with students describing the experience as "fun," "addictive," and "innovative"; one student said the game made them want to explore the library despite initially seeing no reason to visit it. Negative comments cited boring library content and fatigue from the physical activity; technical issues included Android crashes, GPS accuracy, and battery consumption. Suggestions for improvement included multiplayer features, additional question types, and deeper, graded content. The control group (20 of 30 responding) found e-learning helpful but some called the video too long or boring, and several reported login and registration problems.
+
+The authors conclude that it is worth implementing gamification to promote library services, as it can enhance knowledge retention and intrinsic motivation in the category of interest. They acknowledge limitations, including the small sample size (n=60), a single university, and the gender imbalance of the sample, which restrict generalizability. They plan to add new game elements (levels, social participation, new monsters), collect more in-depth learner feedback, and conduct further studies with larger samples extended to university libraries in other countries.
 
 # Subjective Metadata
 
@@ -172,8 +173,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 7
+Audit_Note: The summary largely tracks the source but adds interpretive mechanisms (location-based engagement solidifying memory), inflates a single student quote to 'many', and closes with an unsupported contribution claim about long-term user adoption.
+

@@ -166,15 +166,14 @@ Not out of scope. Although primarily a curriculum resource, the document explici
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Re-decided all medium-confidence fields against the source. Library_Context unspecified_library_context -> school_library (CfE Second to Fourth Level framing, librarians addressed with classroom teachers, Stromness Academy Library exemplar); residual ambiguity from "your local library" noted. Service_Area: added outreach_and_partnerships (stay-and-play, inter-school games, library displays, Live Literature), confidence medium -> high. Service_Conditions_Addressed: added access_infrastructure_required ("What do I need to play?" equipment/space list); kept skilled_facilitation_required and community_assessment_needed with inference flagged. Conceptual_Theme: educational_psychology + conditional_benefits -> not_identified, since no learning-science framework is invoked and benefit claims are largely unqualified. Evidence_Type: dropped theoretical_or_conceptual (no model, framework, or critique advanced). Audience: children + educators -> students, and Intended_Outcome: three values -> learning_and_literacy, to comply with the template's single-value specification for those fields; alternatives recorded in Reason_Against. Summary revised for two factual errors (twelve example games -> eleven, verified by count; invented "ages 7-14" gloss removed) and expanded to cover equipment, GM preparation, the glossary, and signposted resources; game count also corrected in the contribution text. Added an "Outreach, Participation, and New Audiences" contribution and sharpened the "Games for Learning, Health and Well Being" contribution to mark the claims as asserted rather than evidenced. All contribution targets verified verbatim against the manuscript headings. Overall confidence raised to high; no human review needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main issues were the over-strong 'shows' for a document that merely states its aims, and presenting the guide's asserted skill benefits as established fact rather than as the guide's own claims.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary closely tracks the source guide's own language and structure, with no invented claims, numbers, names or findings; the only deviation is a harmless omission of one listed game (Amazing Tales).
+

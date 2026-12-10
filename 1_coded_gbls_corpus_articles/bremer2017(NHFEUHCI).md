@@ -37,17 +37,14 @@ Confidence: high
 
 # Summary
 
-This article by Peter Bremer serves as a narrative case study of a collaborative tabletop gaming event, termed "Game Day," organized jointly by the Rodney A. Briggs Library at the University of Minnesota Morris and the Morris Public Library. The primary objective was to extend library services beyond the university campus to engage the broader community, specifically aiming to bridge the perceived "town/gown" divide and attract diverse patrons through gaming programs. The author posits that such collaborations expand potential audiences and foster future institutional partnerships.
 
-The methodology involves a descriptive account of the event’s planning and execution. The academic librarian initiated contact with the public library director, leveraging her interest in community outreach and innovation. Key logistical decisions included hosting the event at the public library to maximize accessibility for local residents who might be reluctant to visit the university campus. The event was scheduled for a Saturday afternoon in January to accommodate community schedules. Publicity efforts were extensive, utilizing posters, social media, local newspapers, radio, and library websites. Financial constraints were managed by securing funding from the Friends of the Morris Public Library and Briggs Library Associates for refreshments, as neither institution had a dedicated gaming budget.
+This short practitioner article by Peter Bremer describes a collaborative tabletop gaming event, "Game Day," organized jointly by the Rodney A. Briggs Library at the University of Minnesota Morris and the Morris Public Library. The author's aim was to reach beyond the university campus to the wider community, noting a pronounced "town/gown" divide; he cites Werner (2013) that gaming programs help keep libraries current and asserts that partnerships tend to expand a potential audience and can foster future collaboration.
 
-The population consisted of attendees drawn from both the university and the surrounding community. The author reports that the event reached capacity, initially accommodating 40 people in the public library’s meeting room before additional tables were added. Demographically, the attendees included college students, adults, families, and young children. However, the author notes a significant gap in representation among teenagers, despite targeted publicity on social media platforms.
+The author recounts planning and execution. He initiated contact with the new public library director, who was interested in community outreach and known for being innovative. The event was held at the public library to maximize community participation, since Morris residents are often reluctant to visit campus. It was scheduled for the final Saturday in January, 11:00 a.m. to 5:00 p.m. Publicity included posters, the local newspaper, social media, both library websites, and radio. The Friends of the Morris Public Library and Briggs Library Associates paid for pizza, snacks, and soda, as neither library has a gaming budget. Games came from Briggs Library's collection and librarians' personal collections, including Risk, Monopoly, Forbidden Island, and Exploding Kittens; adult-oriented games were excluded and simple, quickly completed games were preferred.
 
-The findings indicate that the event was highly successful in terms of attendance and participant engagement. Observational data suggests that free food (pizza, snacks, soda) was a strong incentive for attendance. The variety of tabletop games provided—including titles such as *Risk*, *Monopoly*, *Forbidden Island*, and *Exploding Kittens*—facilitated interaction among diverse groups. The author highlights the positive social atmosphere, noting that participants enjoyed themselves and that staff were able to assist newcomers in selecting appropriate games.
+The author reports that attendees filled the public library's community room to capacity and more tables were set up. Attendees included college students, adults from the community and university, and several younger kids; teenagers were the only group without much representation despite extensive publicity, including on social media. The author describes the event as a resounding success, with tables full all afternoon and participants enjoying themselves; he and the director helped newcomers find games.
 
-Critical limitations and areas for improvement are explicitly discussed. First, the game collection was insufficient for younger elementary school children, as the academic library’s holdings skewed toward adult and teen-oriented titles. The author recommends acquiring simpler games like *Candyland* or *Trouble* for future events. Second, the failure to attract teenagers suggests that current publicity methods may not be effective for this demographic, prompting a recommendation to brainstorm targeted communication strategies or host separate teen-focused gaming events. Finally, the reliance on external funding for food highlights budgetary constraints inherent in such programming.
-
-The implications of this study suggest that inter-library collaborations can effectively mitigate institutional barriers and enhance community engagement. The success of the event supports the broader argument that gaming programs are valuable tools for keeping libraries relevant and accessible. Future iterations of the program will focus on diversifying game collections to better serve younger children and refining outreach strategies to include underrepresented groups like teenagers. This case study provides practical insights into the logistical, financial, and social dynamics of implementing games-based library services in a collaborative context.
+The author identifies things to do differently next time: the game collection was insufficient for younger elementary school children because many games came from the academic library and skewed adult or teen, so games such as Trouble, Battleship, Life, and Candyland are suggested; and more teenagers need to be attracted, perhaps through more pointed advertising or a separate teen gaming event. Another Game Day is planned for the spring, possibly with only snacks and soda so as not to wear out the Friends organizations. The author asserts that a joint gaming event between the two libraries is beneficial to overcoming town/gown barriers.
 
 # Subjective Metadata
 
@@ -146,13 +143,13 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a practical case study of a collaborative tabletop gaming event organized by an academic and public library. It highlights the logistical, social, and community-building aspects of such events, offering insights into how libraries can use games to engage diverse audiences and foster inter-institutional partnerships.
 
-## Community_and_Inclusion
+## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The article demonstrates how games-based library services can promote community inclusion and bridge institutional divides, such as the "town/gown" divide. It emphasizes the importance of creating inclusive environments that welcome families, young adults, children, and adults from various backgrounds.
 
-## Outreach_and_Partnerships
+## Outreach, Participation, and New Audiences
 Contribution_Text: The source illustrates the value of inter-library collaborations in expanding outreach and attracting new audiences. It provides practical recommendations for future events, including the need for diverse game collections and targeted outreach strategies for underrepresented groups like teenagers.
 
 ## Service_Purposes_and_Library_Functions
@@ -163,8 +160,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 8
+Audit_Note: The summary recasts a short first-person practitioner narrative as a research study with methodology, population, findings, and 'observational data', and converts the author's assertions and cited opinions into evidence-based conclusions.
+

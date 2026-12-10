@@ -180,14 +180,14 @@ Finally, social_equity_and_access is strongly present but articulated through in
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited against the source text because Coding_Confidence was medium with four medium-confidence fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed). Confirmed Source_Type, Primary_Methodology (retained case_or_design_study; noted qualitative_study/ethnography as the alternative), Library_Context, Game_Format, and Conceptual_Theme. Revisions: Evidence_Type practitioner_reflection -> empirical_study (the paper collects and analyzes original participatory-observation and artifact data under named method and formal research ethics, rather than reporting informal practitioner lessons); Service_Area added learning_and_literacy and raised medium -> high (explicit Sámi Pedagogy / cultural-learning / game-education framing); Audience confirmed as underserved_or_special_population and raised medium -> high (the jam was deliberately curated for and with Sámi participants, with a Sámi expert required on every team); Intended_Outcome reduced from two values to the template-required single value creativity_and_production, with belonging_and_community and learning_and_literacy documented in Reason_Against and Productive Incongruences; Service_Conditions_Addressed added access_infrastructure_required (covered travel, lodging, meals, hardware in a remote arctic site) and "other" for facilitator emotional safety, raised medium -> high; Evidence_Confidence value promising_evidence confirmed but field confidence lowered high -> medium given the organizer-researcher role and the practitioner_knowledge alternative. Overall Coding_Confidence raised medium -> high. Expanded the Method, Population and Data, Findings, and Implications extractions with research-ethics, Discord, and limitation details. Revised the summary for coverage (prior Laiti & Frangou course that motivated the study, research ethics, named games, Itch.io publication and unrealized exhibition, sponsor reluctance, explicit limitations, and the absent library context) while keeping the article's voice. Added a fourth contribution block targeting "## Games as Cultural Media and Heritage" (Sáhkku suppression, Finnish Museum of Games gap, intangible heritage captured in the jam games) and expanded the existing three; verified all four Target_Section headings are verbatim manuscript "##" headings. Rewrote Productive Incongruences to document the "other" value and the single-value Intended_
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary reproduces the source's abstract, introduction and opening of the Sámi Pedagogy section nearly verbatim; every statement, number and hedge is traceable to the source, no attribution verbs overstate the authors' claims, and there are no analytic section headings.
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the abstract, introduction and opening of the Sámi Pedagogy section nearly verbatim; every statement traces directly to the source and no over-strong attributions or unsupported sections are present.
+

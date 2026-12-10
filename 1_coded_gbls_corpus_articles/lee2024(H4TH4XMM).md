@@ -37,17 +37,18 @@ Confidence: high
 
 # Summary
 
-This qualitative study investigates the experiences of librarians participating in a multi-site initiative to co-design virtual reality (VR) experiences aimed at supporting teen mental health. Conducted across three public libraries—Seattle Public Library, DC Public Library, and Fayette Public Library in Texas—the project involved eight librarians who were interviewed before and after the program. The research addresses two primary questions: what opportunities and challenges librarians perceive in offering such programs, and what tensions emerge during implementation that inform future practices.
 
-The study context is framed by the exacerbation of youth mental health issues during the COVID-19 pandemic and the growing role of libraries as community hubs for well-being. The program utilized a co-design approach where teens aged 14–18 collaborated with librarians and undergraduate interns to create VR environments focused on stress reduction and mindfulness.
+This qualitative study investigates the experiences of librarians participating in a multi-site initiative to co-design virtual reality (VR) experiences aimed at supporting teen mental health. Conducted across three public libraries—Seattle Public Library, DC Public Library, and Fayette Public Library, Museum and Archives in La Grange, Texas—the project involved eight librarians/library staff who were interviewed before and after the program. The research addresses two primary questions: what opportunities and challenges librarians perceive in offering such programs, and what tensions emerge during implementation that inform future practices.
 
-Findings indicate a significant shift in librarian attitudes regarding mental health support. Initially, many participants expressed anxiety about "saying something wrong" or causing harm due to a lack of formal training in mental health. However, through the program, librarians reframed mental health from a binary crisis state to a spectrum of everyday well-being. This perspective change increased their confidence in facilitating discussions and creating safe spaces for youth expression. The co-design process itself was identified as a critical enabler of engagement, fostering rapport and allowing teens to feel valued. Librarians noted that the collaborative nature of design helped normalize mental health conversations.
+The study context is framed by the exacerbation of youth mental health issues during the COVID-19 pandemic and the potential role of libraries as community hubs for mental health support. The program utilized a co-design approach where teens aged 14–18 collaborated with librarians and undergraduate interns to create VR environments focused on supporting their mental health and well-being.
 
-However, the implementation revealed tensions regarding structure versus flexibility. Librarians with little prior co-design experience initially desired highly detailed lesson plans to mitigate uncertainty. As the program progressed, some found rigid structures restrictive when adapting to local contexts or technical issues. To address this, the authors propose a "recipe-based co-design model." This framework analogizes co-design to cooking: it identifies "main ingredients" (core principles like partnership and inquiry) that must be preserved, "substitutes" (tools or activities that can be swapped), and "local ingredients" (community-specific strengths). This model aims to provide enough structure for novice facilitators while allowing necessary improvisation.
+Findings indicate a notable shift in librarian attitudes regarding mental health support. Initially, many participants expressed concern about "saying something wrong" or causing harm, commonly attributed to a lack of prior training in mental health. Through the program, librarians reframed mental health from a binary crisis state to a spectrum of everyday well-being, and their concerns eased once sessions began. The co-design process was perceived as the key enabler of engagement, more so than VR, with librarians building rapport and connections through design activities. The co-design process provided a context for teens and adults to engage in conversations around mental health openly and comfortably.
 
-The role of VR technology elicited mixed reactions. While some librarians found VR immersive and effective for social engagement, others highlighted significant barriers. These included technical setup times, the potential for motion sickness, and privacy concerns related to platform requirements (e.g., Facebook accounts for Oculus Quest). Crucially, some librarians observed that VR might exclude teens who do not identify as "techies" or those from marginalized groups less familiar with gaming culture. One site reported that VR was not the primary draw for their community, suggesting that the technology itself may not be universally suitable for all library contexts.
+However, the implementation revealed tensions regarding structure versus flexibility. Librarians with little prior co-design experience initially desired highly detailed, structured plans. As the program progressed, some found this structure restrictive when techniques or tools did not fit local circumstances. To address this, the authors propose a "recipe-based co-design model." This framework analogizes co-design to cooking: it identifies "main ingredients" (things that cannot be substituted, such as the core spirit of co-design—involving all parties as active participants with librarians modeling a facilitation role—or specific participants), "substitutes" (alternative approaches, strategies, and activities), "local ingredients" (strengths of the specific library or librarian), and required versus optional tools. This model aims to help librarians balance structure and flexibility.
 
-The study concludes that while co-design is a robust method for engaging youth and supporting mental health, the integration of VR requires careful consideration of accessibility and inclusivity. The proposed recipe-based model offers a practical tool for libraries to adapt co-design programs to their specific resources and community needs without compromising the core benefits of participatory design. Future work will involve testing this model across additional library sites to assess its effectiveness in building librarian confidence and program quality.
+The role of VR technology elicited mixed reactions. While some librarians found VR immersive and engaging, others highlighted barriers. These included longer-than-expected preparation time, VR-induced motion sickness at one site, and privacy concerns because the Oculus Quest headset required a Facebook account. One librarian felt VR was excluding some teens and was not the drawing point for participation, and a community member working with ethnically diverse youth suggested a VR program would not meet the interests of his community's teens. The authors note the possibility of excluding teens uncomfortable with or uninterested in VR.
+
+The authors conclude that the librarians were unanimous in supporting continued programs focused on mental health, that co-design was valued for engaging youth and supporting mental health, and that the integration of VR requires consideration of inclusivity. The proposed recipe-based model is offered to help librarians with varied levels of co-design experience adapt programs to their contexts while preserving core elements of the co-design process.
 
 # Subjective Metadata
 
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary invents a future-work plan to test the model at additional sites and embellishes a few details (program focus, model ingredients, exclusion rationale) beyond what the source states.
+

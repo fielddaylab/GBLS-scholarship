@@ -163,15 +163,14 @@ No substantial incongruence identified, and no "other" schema values were assign
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Game_Format confirmed (gamification, digital_game, pervasive_game) and raised medium -> high, with each format now tied to a named implementation (LibraryQuest/Bibliobouts; Project Velius/NCSU scavenger hunt) and the speculative tabletop and costumed-play designs explicitly excluded. Conceptual_Theme revised: removed the redundant "multiple_themes" value, which the schema reserves for sources whose traditions cannot be itemized, and retained educational_psychology and conditional_benefits at medium confidence with sharper evidence. Audience revised educators -> students, because the schema's Service_Audience describes the audience of the service rather than the readership; the professional-development dimension is captured by Service_Area professional_capacity and Intended_Outcome institutional_capacity, and the counterargument is recorded in Reason_Against. Library_Context confirmed as academic_library but downgraded high -> medium to reflect the explicit public library summer-reading application area. Evidence_Type confirmed but downgraded high -> medium, since evidence_synthesis is informal and sits in mild tension with Primary_Methodology "none"; rationale documented. Source_Type, Primary_Methodology, Service_Area, Intended_Outcome, Evidence_Confidence, and Service_Conditions_Addressed confirmed with strengthened verbatim evidence. Summary revised for coverage and accuracy: added the column/editor context, Fullerton's playcentric emphasis on vision and playtesting, the Monopoly/chess illustration, the public library framing of the reading-programs example, and the content of the five closing recommendations; all claims re-verified against the source. Contribution targets checked against the manuscript headings and all five are exact matches. Deleted the "Out of Scope" section per template instruction since the article is in scope. Overall Coding_Confidence raised medium -> high; not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 4
-Downgraded_Attributions: 5
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the unsupported claim that ground-up game design leads to more meaningful and effective learning outcomes, alongside several assertions presented as established fact rather than as the author's or cited designers' arguments.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source column, and attributions ('argues', 'proposes') correctly reflect the conceptual, non-empirical nature of the piece.
+

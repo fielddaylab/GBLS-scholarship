@@ -145,7 +145,7 @@ Value: high
 
 # Potential Contributions to Review
 
-## Programming and Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a detailed case study of implementing a Dungeons & Dragons club in a public library, demonstrating how such programs can engage young adults who are typically difficult to reach through traditional library services. It highlights the role of skilled facilitators and the importance of addressing community concerns to ensure successful implementation.
 
 ## Service Purposes and Library Functions
@@ -154,7 +154,7 @@ Contribution_Text: The article illustrates how games-based programming can serve
 ## Community, Belonging, Wellness, and the Public Commons
 Contribution_Text: The study shows how the D&D club fostered a sense of community and belonging among young adults, with older players mentoring younger ones and creating a collaborative environment that supported social interaction and skill development.
 
-## Service Conditions and Institutional Capacity
+## Build Institutional Capacity and Sustainable Service Models
 Contribution_Text: The article emphasizes the importance of skilled facilitation and the need for librarians to be prepared to address parental concerns, suggesting that libraries should build institutional capacity to support such programs effectively.
 
 ## Game Modalities in Library Contexts
@@ -171,8 +171,14 @@ Not applicable.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary is largely faithful but dresses an anecdotal practitioner essay in research language ('case study', 'finding', 'demonstrated'), adds an unsupported publication year, and overgeneralizes single quotes into patterns.
+

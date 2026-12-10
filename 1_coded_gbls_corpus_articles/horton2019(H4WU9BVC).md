@@ -164,15 +164,14 @@ The thesis operates entirely outside library and cultural heritage institutions,
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence fields (Service_Area, Audience, Intended_Outcome, Service_Conditions_Addressed). Re-decided each against the source. Revised Audience from educators -> underserved_or_special_population, because the prior code conflated the thesis's intended readership with the service audience; the projects analyzed target named Indigenous communities. Added instrument_or_framework_development to Evidence_Type, since the thesis's central deliverable is two proposed analytical models ("two theoretical models were developed and proposed," Abstract). Raised Service_Conditions_Addressed from medium -> high: intercultural sensitivity training, community-specific permission and approach, and representational/ownership barriers are all explicitly discussed in Sections 3.2.3 and 3.3. Confirmed Source_Type, Primary_Methodology, Library_Context, Game_Format, Evidence_Confidence, Conceptual_Theme, and retained Service_Area and Intended_Outcome at medium with the analogical mapping documented. Overall Coding_Confidence held at medium because the residual uncertainty stems from applying a library-oriented schema to a non-library source. Summary revised for factual precision (the ~40 collaborators were Alaska Native across Iñupiaq, Tlingit, Yup'ik, and Tagish communities, not Iñupiat alone; the Intercultural Sensitivity Model is informed by, not derived from, Chen and Starosta), expanded with the SEE-not-administered caveat, Upper One Games/Cook Inlet Tribal Council ownership, concrete Mulaka mechanics and permission process, and the author's own stated limitations, and closed with an explicit note on indirect GBLS relevance. Added one contribution block targeting the exact manuscript heading "Games as Cultural Media and Heritage"; verified all five Target_Section headings are verbatim manuscript headings. Expanded Productive Incongruences to record the schema-fit issues. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the summary asserting that the case studies 'provide insights' into design and co-development outcomes, which the source excerpt (ending in Chapter 3.1) does not support; otherwise the summary tracked the source closely.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the abstract, introduction, table of contents, or chapter text; attributions ('explores', 'proposes', 'argues', 'hopes') are appropriate for a theoretical thesis.
+

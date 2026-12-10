@@ -158,15 +158,14 @@ The schema's Audience field has no clean value for "cataloging or metadata profe
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the source text because four fields carried medium confidence. Confirmed Source_Type, Evidence_Type, Game_Format, Service_Area, Intended_Outcome, and Evidence_Confidence. Library_Context confirmed as unspecified_library_context and raised medium -> high (the text addresses "libraries" generically throughout; academic_library and multiple_library_types both lack textual support). Primary_Methodology confirmed as theoretical_or_conceptual at medium, with "none" documented as the live alternative and content_analysis explicitly rejected. Audience confirmed as educators at medium, with the incongruence retained and expanded. Service_Conditions_Addressed revised: added access_infrastructure_required (the document instructs catalogers to record platform, peripheral, broadband, and paid-account requirements in 538, and notes libraries lacking equipment to examine games), and tightened the evidence for skilled_facilitation_required and sustainable_operations. Conceptual_Theme confirmed at medium with FRBR/ICP grounding cited. Extraction sections corrected and enriched: the IMLS grant supported two named task force members, not the document as a whole; added provisional-policy, source-of-title, 508/511 credits, and genre-gap findings; added appendix examples to Population and Data. Summary revised for factual precision on the grant and for coverage of audience/ratings, credits, relationship designators, and the preservation example. All four contribution targets verified as exact manuscript headings; Infrastructure and Challenges contributions expanded with verbatim-supported detail. Overall Coding_Confidence remains medium.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 5
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the fabricated closing paragraph attributing a conclusion and a call for inter-library collaboration that the source does not contain, plus misattributing the IMLS grant to the document rather than to two task force members.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: Every statement in the summary traces to the source document's introduction, acknowledgements, RDA overview, core element lists, or descriptive guidelines, and attribution verbs (outlines, notes, discusses, advises) are appropriate for a best-practices guide.
+

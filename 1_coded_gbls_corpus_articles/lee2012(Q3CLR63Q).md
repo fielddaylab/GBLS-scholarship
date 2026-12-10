@@ -43,15 +43,16 @@ Confidence: high
 
 # Summary
 
-This article by Lee, Tennis, and Clarke (2012) reports on the challenges encountered during a domain analysis aimed at developing a formal metadata schema for video games. The authors argue that as video games become entrenched in economic, cultural, and academic systems, traditional library organization standards and commercial web-based descriptions are insufficient for providing intelligent access to these artifacts. Existing knowledge organization models, such as FRBR and LCSH, fail to adequately describe non-book materials like video games, often focusing on form rather than content or lacking specific genre terms. Commercial websites, while abundant in data, suffer from unstructured, unverified, and inconsistent information.
 
-To address these gaps, the authors collaborated with the Seattle Interactive Media Museum (SIMM) and students in a "Video Game Metadata" course at the University of Washington Information School. The methodology involved both document-based and user-based domain analysis. The team first developed five user personas—Player, Parent, Collector, Academic, and Game Developer/Designer—to identify essential metadata needs. From this analysis, they distilled 16 core metadata elements: Title, Edition, Platform, Format, Developer, Retail Release Date, Number of Players, Online, Special Hardware, Genre, Series/Franchise, Region, Rating, Language, and UPC. The students then spent several weeks cataloging real-world video game examples to test the usability of this schema and identify practical descriptive challenges.
+This article by Lee, Tennis, and Clarke reports on the challenges encountered during a domain analysis aimed at developing a formal metadata schema for video games. The authors argue that as video games become entrenched in economic, cultural, and academic systems, traditional library organization standards and commercial web-based descriptions are insufficient for providing intelligent access to these artifacts. Existing knowledge organization models, such as FRBR and LCSH, fail to adequately describe non-book materials like video games, often focusing on form rather than content or lacking specific genre terms. Commercial websites, while abundant in data, provide information that is often unstructured, cumbersome to navigate, and unverified.
 
-The empirical findings revealed significant difficulties in applying these core elements. First, genre labels were found to be inconsistent and vague across sources; for instance, *Super Mario Bros.* and *Grand Theft Auto* were both classified as "action" on Mobygames despite their differences. Establishing a controlled vocabulary proved difficult due to label ambiguity and the complexity of ordering multiple genres. Second, obtaining reliable retail release dates was problematic. Copyright dates were often inaccurate for series entries, and commercial websites provided conflicting information (e.g., *Shenmue*’s release date varied by days across different sites). Company websites were more reliable but often incomplete due to corporate mergers or dissolution.
+To address these gaps, the authors collaborated with the Seattle Interactive Media Museum (SIMM) and students in a "Video Game Metadata" course at the University of Washington Information School. The work involved both document-based and user-based domain analysis. The team first developed five user personas—Player, Parent, Collector, Academic, and Game Developer/Designer—to identify essential metadata needs. From this analysis, the class distilled a set of 16 core metadata elements: Title, Edition, Platform, Format, Developer, Retail Release Date, Number of Players, Online, Special Hardware, Genre, Series/Franchise, Region, Rating, Language, and UPC. The class then spent several weeks cataloging video games to test the schema's usability and identify descriptive challenges.
 
-Third, the "features" element was excluded from the core schema because descriptions were inconsistent and heavily marketing-oriented rather than objective. Fourth, defining region and language boundaries was complex, particularly for games released in multiple regions without full localization or with mixed language options. Fifth, distinguishing between developers and publishers was difficult due to overlapping corporate roles, varying naming conventions, and lack of historical records for older titles. Additional issues included mismatching titles across regions and difficulty determining series information without prior familiarity.
+The authors report that cataloging surfaced significant difficulties in applying these core elements. First, the authors found genre labels inconsistent and vague across sources; for instance, *Super Mario Bros.* and *Grand Theft Auto* were both classified as "action" on Mobygames despite their differences. Establishing a controlled vocabulary proved difficult due to label ambiguity and the problem of ordering multiple genre labels. Second, obtaining reliable retail release dates was problematic. Copyright dates typically reflect when a series was first published rather than individual later entries, and websites provided conflicting information (e.g., *Shenmue*'s North American release date varied by days across different sites). Game companies' websites were the most reliable source but many did not carry information about every game; when contacted, some companies said no single person managed that information, which the authors suspect may be common because many game companies are short-lived or merge.
 
-The authors conclude that these challenges confirm the necessity for a standardized description model for video games, including clear metadata definitions and controlled vocabularies. Future work includes extending the core schema with recommended elements, developing controlled vocabularies for genres and publishers, and conducting systematic user studies to validate element utility. The proposed schema aims to improve access and preservation for libraries, archives, museums, and commercial entities, thereby enhancing both cultural preservation and user experience in gaming contexts.
+Third, the "features" element was highly debated and eventually excluded from the core elements because obtaining consistent information made cataloging difficult; during cataloging, many sources' feature text proved marketing-oriented rather than objective. Fourth, defining region and language boundaries was complex, particularly for games released in multiple regions without full localization or with multiple language options. Fifth, distinguishing between developers and publishers was difficult because some companies are both, company names are expressed in multiple ways, and older companies have dissolved. Additional issues included mismatching titles and numbering across regions, multiple titles for the same game, denoting differences among editions, and difficulty determining series information without prior familiarity.
+
+The authors conclude that these challenges confirm the need for a standardized description for games, including metadata element definitions, instructions for description, and controlled vocabularies. Planned future work includes extending the core set with a larger "recommended" set of elements, developing controlled vocabularies for elements such as genre and publisher, conducting systematic user studies to discover which elements end-users perceive as useful and necessary, and possibly quantitative analysis of metadata element frequencies. The authors believe the results will be useful for libraries, archives, museums, and commercial enterprises such as game developers, manufacturers, and distributors, and that improving organization and access will enhance people's gaming experiences and have commercial and cultural consequences.
 
 # Subjective Metadata
 
@@ -148,7 +149,7 @@ Value: medium
 ## Game Modalities in Library Contexts
 Contribution_Text: This article highlights the challenges of describing video games using existing metadata standards, which is relevant to library contexts where games are increasingly being collected and preserved as cultural artifacts.
 
-## Cultural Heritage and Research
+## Games as Cultural Media and Heritage
 Contribution_Text: The article emphasizes the need for standardized metadata to support the preservation and research of video games, which aligns with the service area of cultural heritage and research in library settings.
 
 ## Collections, Circulation, and Equitable Access
@@ -168,8 +169,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary is largely faithful but supplies an unstated publication year and slightly over-infers a causal explanation for incomplete company release-date information.
+

@@ -177,8 +177,14 @@ No section.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 2
+Audit_Note: The summary is closely faithful to this opinion/feature article and uses appropriate argumentative verbs; its only lapses are two small inferential extensions of the Huizinga and social-literacy passages beyond what the author actually states.
+

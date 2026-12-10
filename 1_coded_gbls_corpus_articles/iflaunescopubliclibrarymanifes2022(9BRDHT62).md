@@ -165,15 +165,14 @@ Two incongruences are worth recording. First, the document does not mention game
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Audience, and Evidence_Confidence as coded (all high, all directly supported). Revised Conceptual_Theme from "social_equity_and_access + multiple_themes" to "social_equity_and_access + service_ecology" to remove the redundant generic label while keeping the document's actual conceptual emphases. Raised Service_Area (medium -> high) and Service_Conditions_Addressed (medium -> high) after confirming quotation-level support for every listed value; deliberately excluded programming_and_facilitation and discovery_and_advisory. Retained Intended_Outcome's four values at medium, since list boundaries remain a judgment call. Retained Game_Format as unspecified_game_format at low confidence and documented it as a schema gap rather than a coding error — the source mentions no games at all. Confirmed the article is in scope as framing/policy context, not as game evidence, so no Out of Scope section. Revised the Summary to remove an unsupported claim that the Manifesto "replaces the earlier 1994 edition" (nothing in the source text states this), and strengthened coverage of the funding, legislation, copyright, network, management, and evaluation provisions that the original summary treated thinly. Expanded the Findings extraction to reflect the full eleven-mission list (count verified against source). Verified all four Target_Section headings against the manuscript and added "Historical Continuities and the Evolving Library Mission." Overall Coding_Confidence held at medium because the Game_Format placeholder and the breadth of the multi-value fields remain unresolved by the schema.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: All claims trace to the Manifesto text, attribution verbs (argues, calls for, stresses, urges) suit a declaratory conceptual document, and no analytic section headers are present.
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the Manifesto text and attributions (emphasizes, argues, calls for, urges) are appropriate for a normative declaration; the only minor stitch is linking the implementation call to the 'equitable, humane, and sustainable societies' phrase, which appears in the missions section
+

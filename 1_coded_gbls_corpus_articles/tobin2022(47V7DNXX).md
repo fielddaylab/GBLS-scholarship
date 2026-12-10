@@ -149,15 +149,14 @@ Confirmed out of scope for the GBLS literature review. The article is a two-page
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited for uncertainty (Source_Type, Evidence_Type, Conceptual_Theme at medium; overall Coding_Confidence medium). Verified all values against the source text. Revised Source_Type from professional_publication to peer_reviewed_journal_article: *Information & Culture* is a scholarly journal published by University of Texas Press and the item is publisher-labeled "(Article)," so the trade/practitioner framing of professional_publication misdescribes the venue; the residual mismatch (book reviews are editorially, not peer, reviewed) is documented under Productive Incongruences. Revised Evidence_Type from practitioner_reflection to theoretical_or_conceptual: Tobin writes as a scholar offering interpretive critique and historical interpretation, which the schema places under theoretical_or_conceptual, not as a practitioner reporting lessons from practice; evidence_synthesis rejected for lack of systematic method. Confirmed Primary_Methodology (none), Library_Context (non_library_context), Game_Format (digital_game), and all six not_applicable service fields, strengthening Reason_Against lines where plausible alternatives existed (cultural_heritage_institution, cultural_heritage_and_research, educators). Confirmed Conceptual_Theme (games_as_cultural_media) at medium and documented the missing historiographic theme. Confirmed the Out of Scope determination against the full source: no library content is present, and the single mention of "library" denotes a personal bookshelf. Expanded Findings and Implications in Structured Extraction with additional verbatim evidence; revised the Summary for factual precision (corrected loose attributions, added the "heterodox collection" caveat, added direct quotations from Swalwell, Nooney, and Kirkpatrick) and added a closing paragraph stating the review's peripheral relevance to GBLS, per the rubric's coverage dimension. No fabricated claims; every summary statement is traceable to the source text. Coding_Confidence remains medium, reflecting schema fit rather than uncertainty about the source. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 2
-Downgraded_Attributions: 1
-Forbidden_Sections: none
-Audit_Note: The summary is largely faithful to the review; the only issues were minor evaluative embellishments ("innovative", "compelling") not present in the source.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to the review text; the source is a book review and the summary does not introduce findings, methods, numbers, or implications beyond what the reviewer states.
+

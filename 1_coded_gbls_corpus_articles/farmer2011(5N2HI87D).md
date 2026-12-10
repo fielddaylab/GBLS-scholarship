@@ -41,15 +41,16 @@ Confidence: high
 
 # Summary
 
-Lesley S. J. Farmer’s 2011 article, "How School Libraries Can Provide Gender Equity in E-Gaming," published in *Knowledge Quest*, addresses the growing integration of electronic gaming into school library services and the persistent gender disparities within this domain. The author argues that while e-gaming offers significant educational benefits, including the development of information literacy, problem-solving, and collaboration skills, current practices often disadvantage female students. The article synthesizes existing literature and industry data to outline the nature of these disparities and proposes strategies for librarians to create inclusive gaming environments.
 
-The text begins by contextualizing the prevalence of e-gaming in the United States, noting that the industry generated $40.7 billion in revenue in 2010, with two-thirds of U.S. homes owning gaming consoles or PCs. Despite high overall participation rates among teens (97% played video games by 2008), significant gender differences exist. Although females constitute 40% of the total e-gaming population, largely due to casual mobile and Wii gaming, teenage girls represent only 4% of the console audience. Farmer highlights that male youth tend to play more frequently and for longer durations than their female counterparts.
+Lesley S. J. Farmer's 2011 article, "How School Libraries Can Provide Gender Equity in E-Gaming," published in *Knowledge Quest*, addresses the growing integration of electronic gaming into school library services and the gender disparities within this domain. The author argues that while e-gaming offers educational benefits, including the development of information literacy, problem-solving, and collaboration skills, girls may find themselves disadvantaged in such learning environments. The article draws on existing literature and industry data to outline the nature of these disparities and proposes approaches for librarians to create inclusive gaming environments.
 
-A central focus of the article is the decline in girls’ engagement with e-games during puberty. Citing Agosto (2004) and others, Farmer explains that this drop-off is driven by gendered perceptions and stereotypes. Girls often distance themselves from games perceived as mechanical or violent. Furthermore, they struggle to identify with protagonists who are predominantly male or non-human, and they are deterred by stereotypical, sexualized representations of female characters. The article notes that girls are more likely than boys to abandon complex games after negative initial experiences, which can have long-term consequences. These early failures may lead girls to generalize their discomfort with gaming to technology as a whole, potentially causing them to avoid technology-related courses in higher education and limiting their professional options in a workforce where 85% of jobs involve technology.
+The text begins by contextualizing the prevalence of e-gaming in the United States, noting that the industry generated $40.7 billion in revenue in 2010, with two-thirds of U.S. homes owning gaming consoles or PCs. Despite high overall participation rates among teens (97% played video games by 2008), gender differences exist. Although females constitute 40% of the total e-gaming population, largely due to casual cell-phone and Wii gaming, older girls account for only 4% of the total videogame audience. Farmer notes that male youth tend to play more frequently and for longer durations than girls.
 
-To counter these trends, Farmer advocates for the application of activity theory in library gaming programs. This theoretical framework emphasizes the importance of fixed, equitable structures, clear goals within rich contexts, opportunities for identity exploration, cognitive and affective engagement, specific feedback, and a sense of control. The author asserts that these elements resonate particularly well with girls. However, she cautions that e-games alone do not guarantee effective learning; they must be integrated through intentional instructional design. Simply assigning games without context or rationale can alienate students, especially girls.
+A central focus of the article is the decline in girls' engagement with e-games during puberty. Citing Agosto (2004) and others, Farmer attributes this drop-off to gendered perceptions and stereotypes. Girls tend to distance themselves from games perceived as mechanical or violent. Furthermore, they have difficulty identifying with characters who are predominantly male or non-human, and default female characters represent stereotypical, sexualized images. The article notes that girls are more likely than boys to give up on a complicated game, and that if girls have negative first experiences they are less likely to become long-term gamers. These early failures may lead girls to generalize their negative experiences to technology as a whole, potentially causing them to avoid technology courses in college or professional development and limiting their professional options in a workforce where 85% of jobs involve technology.
 
-The article concludes with recommendations for school librarians. It suggests that librarians should proactively reach out to students by incorporating gaming books, providing access to educationally appropriate e-games, and integrating gaming into instruction. Crucially, librarians must consider the interests of girls when selecting games to ensure both sexes can enjoy positive experiences. When implemented thoughtfully, e-gaming can introduce technology through motivating activities, improve problem-solving and collaboration skills, enhance spatial abilities, and increase self-efficacy. Farmer emphasizes that gender-inclusive implementation is key to ensuring that all students, regardless of gender, can succeed academically and psychologically in an increasingly digital world.
+Farmer notes that e-gaming is usually associated with activity theory, whose characteristics (according to Myers) include fixed, equitable structures and rules, clear goals within rich contexts, opportunities for identity exploration, cognitive and affective engagement, specific and timely feedback, and a sense of control and personal investment. The author asserts that these elements resonate with girls. However, she cautions that e-games alone do not guarantee effective learning; they must be integrated through intentional instructional design. Simply assigning games without context or rationale can turn off girls in particular.
+
+The article concludes with recommendations for school librarians. It suggests that librarians reach out to students proactively by incorporating gaming books, providing access to educationally appropriate e-games, and integrating gaming into instruction. Librarians should consider the interests of girls when selecting games so that both sexes can enjoy e-gaming experiences. When incorporated thoughtfully, e-games can introduce technology through motivating activities, improve problem-solving and collaboration skills, enhance spatial skills, and increase self-efficacy. Farmer states that when e-games are introduced in gender-inclusive ways, all students can succeed academically and psychologically.
 
 # Subjective Metadata
 
@@ -148,7 +149,7 @@ Value: high
 ## Service Purposes and Library Functions
 Contribution_Text: This article contributes to the discussion on how school libraries can use e-gaming to promote equitable access and support learning and literacy for all students, particularly addressing gender disparities in engagement with digital games.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article highlights the educational benefits of e-gaming, including the development of information literacy, problem-solving, and collaboration skills, and emphasizes the need for gender-sensitive instructional design to ensure all students benefit.
 
 ## Community, Belonging, Wellness, and the Public Commons
@@ -165,8 +166,14 @@ Contribution_Text: The article discusses the role of school librarians in addres
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary largely tracks the source but misstates the 4-percent statistic (older girls, total videogame audience, not teenage girls' share of the console audience) and overstates Farmer's stance on activity theory as advocacy.
+

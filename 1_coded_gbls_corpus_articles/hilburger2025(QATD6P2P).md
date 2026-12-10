@@ -176,15 +176,14 @@ No substantial incongruence identified; no "other" schema values were assigned. 
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited because Service_Conditions_Addressed and Conceptual_Theme were coded medium confidence. Re-decided both against the source: Service_Conditions_Addressed values confirmed (medium -> high confidence), with community_assessment_needed upheld on stronger evidence (local resource audit, institutional learning goals, assessment of post-pandemic cohort characteristics) and access_infrastructure_required / inclusive_design_or_accessibility explicitly rejected. Conceptual_Theme revised: conditional_benefits removed (the authors are cautious about causality but do not theorize conditional vs. universal benefits), retaining educational_psychology + multiple_themes at high confidence. Service_Area: added community_and_inclusion for consistency with the explicit "promote belonging" purpose and the Intended_Outcome coding. Spot-checked Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, Audience, Intended_Outcome, and Evidence_Confidence against the source and confirmed all. Extraction refined: Method, Population and Data, and Findings now record the source's internal population inconsistency (815 vs. 802), the 44% comparison figure for the academic welcome meeting, the 8% patron-count increase, and the authors' causal caveat. Summary revised for factual precision (80% figure attributed to NSO survey respondents rather than all students; population discrepancy flagged; peer-facilitation observation, quest-sheet randomization, and modular design added) and polished to meet rubric 4+ on all dimensions. Productive Incongruences expanded to document the population discrepancy and the RPG/gamification dual coding. No flag for human review; the article is well within GBLS scope.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
+Audit_Mode: repair
 Audit_Verdict: clean
-Removed_Claims: 0
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary is a near-verbatim reproduction of the source's abstract, introduction, and opening literature review, with every claim (including the 815/150 enrollment figures, the constructivist framing, and the qualitative case-study method) traceable to the source text; the only caveat is that the 
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: The summary reproduces the source's abstract, introduction, and opening literature review nearly verbatim (with citations stripped) and introduces no unsupported claims, though it omits the case study's planning details and outcome data.
+

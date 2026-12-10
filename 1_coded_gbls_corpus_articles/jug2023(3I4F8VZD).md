@@ -183,15 +183,14 @@ Three single-value schema fields could not capture this article's dual focus. (1
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audited against the full source text because several fields were medium confidence. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Service_Area, Evidence_Confidence, and all five contribution targets (each is a verbatim manuscript heading). Revisions: Library_Context academic_library + library_school -> multiple_library_types (single-value field; both contexts documented in Evidence and Productive Incongruences); Audience students + educators -> students; Intended_Outcome learning_and_literacy + engagement_and_participation + institutional_capacity -> learning_and_literacy; Conceptual_Theme dropped redundant multiple_themes, retaining educational_psychology + conditional_benefits and raising confidence medium -> high; Service_Conditions_Addressed values confirmed with sharper quoted evidence and confidence raised medium -> high (inclusive_design_or_accessibility considered and rejected as only a passing mention); Game_Format set confirmed at medium with digital_game justified by the online UDC exercises and reviewed digital/AR/online game literature. Coding_Confidence raised medium -> high. Extraction: Method and Population corrected — the article does not describe the interviews as "semi-structured," only three of ten were Zoom interviews while seven self-completed a Word questionnaire, and the student survey dataset was added. Findings and Implications expanded with participant counts and the author's stated limits. Summary revised for accuracy (removed "semi-structured," added response modes, five themes, Moodle quiz ratings, the sceptical participant's objection, and the correct course placement of the UDC tutorials) to reach 5/5 on factual accuracy and coverage. No flagging needed.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 2
-Forbidden_Sections: none
-Audit_Note: The most significant problem was the claim that the UDC test showed gamification elements were effective in enhancing engagement and learning outcomes, which the source explicitly disclaims; it reports only student ratings and notes the game needed revision.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims in the summary trace to the source's abstract, methodology, results, discussion (including the game design model and UDC test survey), and conclusion/limitations; attributions match the interview-based nature of the study.
+

@@ -180,15 +180,14 @@ The schema's single-value Intended_Outcome field does not fit this source cleanl
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications; revised summary
-Audit_Notes: Audit triggered by medium-confidence fields. Re-decided all three against the source. Evidence_Confidence revised promising_evidence -> practitioner_knowledge (confidence medium -> high): outcome claims rest on staff observation, anecdote, and routine circulation counts with no instrument, sample, or comparison, and the chapter is structured around recommended best practices. Conceptual_Theme revised by dropping conditional_benefits (local contextual factors are described but universal vs. conditional claims are never distinguished as the schema requires); service_ecology and educational_psychology retained at medium confidence. Intended_Outcome reduced from four values to the template's single value: engagement_and_participation, with equitable_access dropped as unsupported and the multi-outcome character documented under Productive Incongruences. Service_Conditions_Addressed confidence lowered high -> medium and its evidence corrected: the author polled students at Game Night and *recommends* surveying faculty rather than having surveyed them; evaluation_or_reflection retained but flagged as the weakest member. Added "Existing Library Information Systems" as a contribution target (suppressed Alma records, Primo exclusion, LibGuides as substitute discovery, Slobuski et al. on cataloging gaps) and strengthened existing contribution texts. Expanded Findings and Implications extraction to include escape-room uptake figures, event-cadence constraints, and the stated limits of instructional games; expanded the summary to cover those constraints, the funding rationale, fines/loan policy, the faculty "Lunch and Learn," and the gamification-vs-game-based-learning distinction. Removed the "[Author]" placeholder from the title line; the source excerpt does not name the author, so only the surname implied by the citation key is retained. All classification values verified verbatim against the schema and all Target_Section headings verified verbatim against the manuscript. Not flagged for human review.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 4
-Downgraded_Attributions: 4
-Forbidden_Sections: none
-Audit_Note: The most significant problems were the factual error that the collection is managed through a manual checkout system (it was later cataloged) and the closing 'demonstrating' claim, which raised a practitioner's self-report to the status of evidence.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source chapter and the summary consistently frames the author's assertions as descriptions and reports rather than findings.
+

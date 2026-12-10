@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-Jon Goddard’s 2020 editorial, "Public Libraries Respond to the COVID-19 Pandemic, Creating a New Service Model," examines the rapid transformation of public library services during the early stages of the pandemic. The article posits that librarians successfully rewrote service protocols to maintain community engagement and educational support through virtual means, thereby demonstrating the enduring value of libraries as technology-driven hubs. The piece serves as both a report on these adaptations and an advocacy tool for preserving the hybrid service model post-pandemic.
 
-The methodology relies on aggregated data from library vendors, specific case studies of library systems, and industry reports rather than original empirical research. Goddard highlights significant surges in electronic resource usage. Data from Overdrive, utilized by nearly 90% of U.S. public libraries, indicates that daily ebook checkouts remained consistently 52% higher than pre-COVID averages, with new user registrations doubling or tripling previous highs. In Suffolk County, New York, new patron registrations to Overdrive increased by 72%. The shift was particularly pronounced among younger demographics; youth and juvenile ebook readership saw an 87% increase. Educational support services also expanded, with Brainfuse online tutoring usage in Suffolk County rising nearly 50%, and Gale’s virtual preschool program, Miss Humblebee's Academy, experiencing a 100% increase in user sessions. Adult learners similarly engaged with digital resources, evidenced by a 50% increase in enrollments for Gale Courses between March and July compared to the previous year.
+Jon Goddard's 2020 editorial, "Public Libraries Respond to the COVID-19 Pandemic, Creating a New Service Model," describes the rapid transformation of public library services during the early stages of the pandemic. The article posits that librarians re-wrote the rules of service to maintain community engagement and educational support through virtual means, demonstrating the value of libraries as technology-driven services. The piece serves as both a report on these adaptations and an advocacy piece for preserving the new service model post-pandemic.
 
-Community engagement transitioned entirely to virtual platforms. Libraries utilized tools such as Zoom, Discord, Facebook Live, and YouTube to deliver programming. The San José Public Library (SJPL), which had no prior virtual programming, launched over 2,000 virtual events by October 2020, including storytimes and reading initiatives. Similarly, the Oceanside Library in New York scaled its offerings from zero to eight daily programs within a week of closure, eventually opening participation to out-of-state residents due to high demand. Reference services also shifted online; at SJPL, chat reference conversations increased by nearly 400%, rising from approximately 40 to 160 sessions per day, with support provided in multiple languages including Spanish, Vietnamese, and Chinese.
+Drawing on phone conversations with vendor and library staff, a Library Journal article, and a Pew fact sheet, Goddard highlights significant surges in electronic resource usage. Citing Overdrive, used by nearly 90% of U.S. public libraries, he reports that daily ebook checkouts remained consistently 52% above pre-COVID periods, with new users double and triple 2019 highs. In Suffolk County, New York, new patron registrations to Overdrive were up 72% from the previous year as of August 2020. YA and Juvenile ebook readership saw an 87% increase. Brainfuse online tutoring usage in Suffolk County was up nearly 50%, and Gale's virtual preschool program, Miss Humblebee's Academy, saw a 100% increase in user sessions. Gale Courses saw a 50% increase in enrollments from March–July over the previous year.
 
-The article addresses the digital divide, noting that approximately 25% of households lack broadband internet. Libraries responded by maintaining outdoor Wi-Fi signals, lending hotspots, and partnering with educational institutions. SJPL collaborated with city departments to distribute approximately 16,000 high-speed hotspots to students and the public. Additionally, libraries implemented contactless curbside pickup services, utilizing tools like LibCal for appointment scheduling and LibAnswers for SMS notifications upon arrival.
+Community engagement became completely virtual. Libraries used platforms such as Zoom, Discord, Facebook Live, and YouTube to deliver programming. The San José Public Library (SJPL), which had no virtual programming before the shutdown, had hosted over 2,000 virtual events to date, including story times and a Spring Into Reading program. The Oceanside Library in New York, which already offered virtual programs, was offering four programs a day two days after closing and eight a day by the end of the week; it later opened programs to out-of-state participants in partnership with other libraries, and attendance increased. At SJPL, chat reference conversations increased by nearly 400%, from approximately 40 to 160 sessions per day, with chat offered in Spanish, Vietnamese, and Chinese.
 
-Goddard concludes that these adaptations should not be temporary measures but rather a permanent "new normal." He argues that libraries must continue to offer hybrid services, combining physical spaces with robust virtual platforms for reference, programming, and material distribution. The editorial underscores the importance of federal advocacy, noting the success in securing $50 million through the CARES Act and calling for further support via the Library Stabilization Fund Act. Ultimately, the article asserts that the pandemic revealed libraries' critical role in providing equitable access to information and technology, a function that must be sustained through continued investment and strategic planning.
+The article addresses the digital divide, citing Pew that approximately 25% of households lack broadband at home. Libraries responded by leaving Wi-Fi on and strengthening signals for access outside buildings, lending hotspots, and partnering with schools. SJPL worked with city departments and the Santa Clara County Office of Education to purchase approximately 16,000 high-speed hotspots for students and the public. For its Express Pickup service, SJPL used LibCal for appointment scheduling and LibAnswers SMS so patrons could text staff upon arrival.
+
+Goddard concludes that this new service model should be preserved as the "new normal": programs both physical and virtual, materials at the circulation desk and via contactless service, and reference at the desk and via chat. The editorial notes ALA advocacy, including $50 million for IMLS secured through the CARES Act and the push for the Library Stabilization Fund Act, and urges librarians and administrators to review what has been put in place and plan for the long term, arguing that the new service model has expanded access to new patrons and shown value for education and engagement.
 
 # Subjective Metadata
 
@@ -159,7 +160,7 @@ Contribution_Text: The article discusses the importance of access infrastructure
 ## Ground Services in Purpose, Audience, and Institutional Context
 Contribution_Text: The article advocates for a hybrid service model that combines physical and virtual offerings, highlighting the evolving purpose and institutional context of public libraries in response to the pandemic.
 
-## Institutional Capacity and Sustainable Service Models
+## Build Institutional Capacity and Sustainable Service Models
 Contribution_Text: The article discusses the need for libraries to maintain and expand their technological infrastructure and services, suggesting the importance of institutional capacity and sustainable service models in the post-pandemic era.
 
 ## Productive Incongruences
@@ -167,8 +168,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 6
+Audit_Note: The summary imposes a 'methodology' on an opinion editorial and introduces a factual error about Oceanside Library having had no virtual programs ('from zero'), contradicting the source.
+

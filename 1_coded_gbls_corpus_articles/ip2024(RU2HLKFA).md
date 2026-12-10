@@ -156,7 +156,7 @@ Contribution_Text: Ip (2024) provides one of the few published accounts of an ac
 ## Description, Discovery, and Games Advisory
 Contribution_Text: Ip (2024) illustrates that catalogue presence is not the same as discoverability: UofA's games were "catalogued and discoverable on the Library's online catalogue," yet low visibility and absent promotion are offered as the likeliest explanation for subdued circulation. The article also proposes an advisory and selection aid specific to games—The Game Awards, whose 31 categories (Best Game Direction, Best Art Direction, Innovation in Accessibility, Best Narrative, Best RPG, Games for Impact) are mapped onto different institutional foci and named courses—arguing that libraries lack the vendor-curated, education-targeted title lists available for books and journals and must build their own selection heuristics.
 
-## Select, Describe, and Provide Access to Appropriate Games
+## Select, Describe, and Provide Access to CuratedAppropriate Games
 Contribution_Text: Ip (2024) offers concrete selection guidance from practice: build initial lists with teaching faculty and keep them aligned to course syllabi; treat automated pre-publication standing orders with caution because publisher, developer, and series release cycles are uneven and unpredictable; concentrate acquisitions on a single, current console generation rather than spreading a small budget across generations; and use industry award nominees as an approval-plan analogue for identifying quality titles relevant to local programs. The article's own retrospective judgment—that a more stringent policy on multi-platform duplicates would have produced a broader and more useful collection than the flexible multi-platform approach recommended in earlier literature (Laskowski and Ward, 2009)—is a useful, budget-grounded qualification of that earlier advice.
 
 ## Programming Formats and Service Models
@@ -173,14 +173,14 @@ The article's format as an editorially solicited professional column creates mil
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications, revised summary
-Audit_Notes: Audited for low/medium-confidence fields against the source text. Confirmed Source_Type, Evidence_Type, Primary_Methodology, Library_Context, Game_Format, and Audience with strengthened evidence. Revised Evidence_Confidence (promising_evidence -> descriptive_only): the article reports administrative circulation counts within an implementation account but makes no outcome claim and hedges its one explanatory inference. Expanded Service_Area (added discovery_and_advisory and learning_and_literacy; the article substantively addresses catalogue visibility/promotion, awards-based selection advice, and the curricular rationale for the collection) and Service_Conditions_Addressed (added evaluation_or_reflection for the six-year usage review that drives the strategy refresh). Confirmed Intended_Outcome = equitable_access but documented the equitable_access vs. learning_and_literacy forced choice under Productive Incongruences. Confirmed Conceptual_Theme (conditional_benefits, service_ecology) at medium confidence, noting not_identified as a defensible alternative since the column states no theoretical grounding. Replaced the "Challenges to Cataloging Games" contribution with "Description, Discovery, and Games Advisory" (the article addresses visibility and selection, not cataloging practice) and added "Select, Describe, and Provide Access to Appropriate Games"; verified all Target_Sections against manuscript headings. Summary revised for coverage and accuracy: added the course-reserve loan-period and missing-console explanation for general-collection placement, Xbox and 7th-generation averages, the Laskowski and Ward (2009) duplicate-purchase qualification, The Game Awards category detail, playtime/loan-term discussion, and the conclusion's framing. Overall Coding_Confidence remains medium because of inherent single-value ambiguity in Intended_Outcome and the absence of expl
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 3
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary was largely faithful; the main problem was misattributing the Just Dance figure to the budget rather than to the collection size, plus minor overgeneralizations of the source's framing.
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All claims trace to the source column; the summary correctly presents the award-based selection and gaming-space ideas as suggestions rather than findings, and no fabricated numbers, names, or dates were detected.
+

@@ -141,7 +141,7 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Programming_and_Facilitation
+## Programming Formats and Service Models
 Contribution_Text: This article provides a practical example of how micro-RPGs like *Summer Break!* can be used in library programming, including the integration of safety tools to ensure a respectful and inclusive environment. It highlights the potential for such games to facilitate intergenerational dialogue and community engagement.
 
 ## Service_Conditions_Addressed
@@ -161,8 +161,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: serious
+Audit_Removed_Claims: 9
+Audit_Note: The summary misidentifies @gnomedic (the game's author) as the stream host and repeatedly converts bare agenda headings into substantive claims about session aims, micro-RPG characteristics, and library programming value that the source never states.
+

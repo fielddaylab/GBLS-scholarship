@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This article by Bishoff, Farrell, and Neeser (2015) examines the evolution of video game services at the University of Minnesota – Twin Cities Libraries. The authors describe an initial attempt to implement standard academic library gaming models—specifically a small collection and recreational undergraduate events—which ultimately failed to generate significant engagement. Through this failure, the libraries pivoted toward a strategy centered on collaboration, partnership, and supporting research and creation rather than mere consumption.
 
-The study begins by contextualizing video games in higher education, noting their integration into research and curriculum across various disciplines. The University of Minnesota is characterized as a large, urban, commuter campus with over 52,000 students, many of whom live off-campus. Recognizing that traditional library gaming models often target residential campuses or public libraries, the authors initiated a low-cost pilot program to test student interest. They hosted two gaming events during finals week, providing Nintendo Wii consoles and multiplayer games. The first event, held in a media viewing room, attracted only three participants. The second event, held in a high-traffic computer lab with free food, drew 33 attendees, but only 15 engaged in gaming. The authors noted that the staff time required (approximately 22 hours per event) was disproportionate to the reach and impact of these activities.
+This article by Bishoff, Farrell, and Neeser (2015) describes the evolution of video game services at the University of Minnesota – Twin Cities Libraries. The authors describe exploring two common academic library gaming services—a game collection and recreational undergraduate events—deciding against a collection because of acquisition and preservation challenges, and piloting two game nights, which were poorly attended. Following an analysis of the unsuccessful events, the libraries pivoted toward a strategy centered on collaboration, partnership, and supporting research and game creation.
 
-To better understand student preferences, the authors surveyed 579 first-year students during orientation. Contrary to expectations based on national statistics regarding teen gaming habits, only 54% of respondents indicated they would attend a library gaming event, and 56% expressed interest in checking out video games. However, informal feedback revealed that students were interested in accessing newer, expensive technologies (such as the Oculus Rift or Wii U) and engaging in game development or LAN parties, rather than playing familiar party games.
+The article begins by contextualizing video games in higher education, noting their integration into research and curriculum across various disciplines. The University of Minnesota is characterized as a large, urban, commuter campus with over 52,000 students, many of whom live off-campus. The authors initiated a low-cost pilot program to test student interest, hosting two gaming events during finals week with a Nintendo Wii and multiplayer party games. The first event, held in a media viewing room, attracted only three participants. The second event, held in a high-traffic computer lab with free food, drew 33 attendees, but only 15 came to play video games. The authors noted that the staff time required (approximately 22 hours per event) was disproportionate to the number of students reached.
 
-Based on these findings, the libraries shifted their strategy to leverage existing community resources and student organizations. They partnered with "Glitch," a student gaming group, to co-host discussion series and events, and collaborated with the Society for Physics Students to provide access to an Oculus Rift for educational demonstrations. These partnerships resulted in higher engagement and fostered interdisciplinary connections among students, faculty, and staff. The authors also engaged in community outreach, such as using Xbox Kinect technology for a public art festival, demonstrating non-traditional uses of gaming hardware.
+To better understand student preferences, the authors surveyed first-year students during orientation and received 579 responses. Contrary to expectations based on national statistics regarding teen gaming habits, only 54% of respondents indicated they would attend a library gaming event, and 56% said they would check out video games. Informal feedback at the second event indicated that students wanted more than the Nintendo Wii, expressing interest in newer systems they could not afford (such as the Wii U, Xbox One, PlayStation 4, or Oculus Rift), LAN parties, or downloading graphically-intensive PC games. In retrospect, the authors observe that the gaming events they had modeled were drawn from public libraries, residential campuses, and universities with small commuter populations, a different environment from UMN.
 
-The article concludes that successful library video game services depend heavily on the institutional context. For commuter campuses, open recreational events may not align with student priorities. Instead, libraries should focus on facilitating networking, supporting game creation, and partnering with existing groups to provide access to emerging technologies. The authors argue that libraries need not maintain large collections or host standalone events to be effective; rather, they can serve as collaborative hubs that support the educational and research needs of their specific communities.
+Based on this feedback and an examination of their campus environment, the libraries shifted toward programs that are student-driven, draw upon community resources, and foster small-scale collaborations. They partnered with 'Glitch,' a student gaming group, on a monthly discussion group (Co-Op Talk) and a campus-wide panel event, and lent an Oculus Rift to the Society for Physics Students for a club event. The libraries also hosted a panel of researchers working with video games, and engaged in community outreach by using an Xbox Kinect for a 3D scanning exhibit at a city-wide art festival, showing how gaming consoles can be used in nontraditional ways. The authors report that these collaborative initiatives attracted diverse audiences and established new partnerships.
+
+The article concludes that the institutional environment has a major impact on which gaming services should be developed; on a commuter campus, students may not be as receptive to open recreational events in the library. The authors conclude that library video game services should be developed with student involvement and feedback, and that game services are most effective when they support networking, game creation, education, and community outreach. They argue that libraries should not feel that video game collections and recreational events must precede or define a service, and should instead respond to the interests of their students and researchers.
 
 # Subjective Metadata
 
@@ -173,8 +174,14 @@ No section.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 5
+Audit_Note: The summary misstates the pilot as including an attempted collection and reorders the authors' retrospective insight about commuter campuses as a motivation for the pilot, but the core numbers and conclusions are accurately traced to the source.
+

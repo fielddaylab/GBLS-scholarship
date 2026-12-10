@@ -136,15 +136,14 @@ The article does not concern games, play, or gamification in any capacity; its t
 
 # Audit Provenance
 
+
 Audited: yes
 Audited_By: class:code.paid.advanced
-Audit_Action: revised classifications and summary
-Audit_Notes: Audited because several fields were coded low/medium confidence. Confirmed Source_Type (government_or_foundation_report, held at medium — ERIC commissioning and university Occasional Paper issuance are the strongest provenance facts, but professional_publication remains arguable), Evidence_Type, Primary_Methodology, Library_Context, and Evidence_Confidence. Revised Audience (educators -> not_applicable) and Intended_Outcome (institutional_capacity -> not_applicable): the prior codes conflated the essay's readership and rhetorical aim with a service audience and a service outcome, and the schema explicitly reserves not_applicable for sources describing no specific service or intervention. Expanded Service_Area (added collections_and_access for the fiction/censorship/circulation material) and Service_Conditions_Addressed (added community_assessment_needed, which the source supports strongly: trustees and librarians "totally unfamiliar with the needs, capabilities, and aspirations of the common man"). Raised Conceptual_Theme confidence to high (social_equity_and_access matches the revisionist thesis that the library reinforced class privilege, including footnote 34 on the exclusion of Black patrons). Game_Format retained as unspecified_game_format at low confidence and documented as a forced fit. Summary corrected one factual error ("Pitkin Butler" -> Pierce Butler) and was expanded to cover the purpose-versus-function argument, the 1875 Boston trustees' statement on amusement, the Winsor/Fletcher material, and an explicit note on the article's indirect GBLS relevance. Findings extraction expanded to include the purpose/function claim with supporting quotations. Added a second contribution target ("Libraries, Public Knowledge, and the Contemporary Information Environment") and strengthened the historical contribution with the recreation/uplift parallel; both targets verified verbatim against the manuscript headings. Article confirmed in scope as historical context, not as a GBLS source; no human flag needed. Overall Coding_Confidence held at medium because Source_Type and the several not_applicable/forced-fit fields reflect genuine schema-source mismatch rather than unresolved reading of the text.
-Sampled_For_Quality: no
-Audited_Round: round3
+Audited_Round: full-corpus
 Audited_On: 2026-12-09
-Audit_Verdict: repaired
-Removed_Claims: 1
-Downgraded_Attributions: 0
-Forbidden_Sections: none
-Audit_Note: The summary invented a causal link between bureaucratization and recognition of mission failure, and described the library's later role as 'neutral', whereas the source attributes the bureaucratic turn to expanding administrative duties and says the authoritarian program persisted, merely becoming l
+Audit_Mode: repair
+Audit_Verdict: clean
+Audit_Severity: none
+Audit_Removed_Claims: 0
+Audit_Note: All statements trace to the source's introduction, acknowledgments, and argumentative sections, and attributions ('argues', 'contends', 'suggests') are appropriate for a speculative interpretive essay.
+

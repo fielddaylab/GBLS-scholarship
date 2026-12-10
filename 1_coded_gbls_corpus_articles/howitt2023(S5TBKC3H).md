@@ -37,17 +37,16 @@ Confidence: medium
 
 # Summary
 
-The provided source text is a promotional and informational document regarding "Honey Heist," a one-page role-playing game (RPG) designed by Grant Howitt. The text does not constitute an academic study, empirical report, or systematic literature review; rather, it functions as a metadata-rich description of the game, its associated media content, and community guidelines for the GameRT Twitch channel. Consequently, there are no research methodologies, sample populations, or empirical data findings to extract in the traditional scientific sense.
 
-The primary purpose of the text is to introduce "Honey Heist" to potential players and viewers. It characterizes the game as "surprisingly successful," "easy to run," and "easy to play." The core narrative premise is succinctly defined: players enact a complex plan requiring precise timing while assuming the role of a bear. The text highlights specific mechanical features, such as a D8 table used for generating hat descriptions for the bear characters, appealing to players interested in character customization and whimsical elements.
+The source is an informational resource sheet for a GameRT Twitch stream of "Honey Heist," a one-page role-playing game by Grant Howitt. It is not a study or report and contains no methods, participants, or findings.
 
-The document provides extensive links to multimedia resources, including Video on Demand (VOD) recordings of actual-play sessions hosted on Twitch. These resources include a "Gamemaster Guide," a holiday special playthrough, and a Critical Role one-shot featuring Marisha Ray. By linking to these specific instances of gameplay, the text offers qualitative examples of how the game functions in practice, though it does not analyze viewer engagement or player satisfaction metrics.
+The sheet quotes a description of the game as "a surprisingly successful one-page RPG" whose plot is: 1) you have a complex plan that requires precise timing, 2) you are a bear. It describes the game as "easy to run and easy to play" and notes "a D8 table for hats."
 
-Furthermore, the text situates "Honey Heist" within a broader cultural and gaming context by listing "Play Alikes" and "Read Alikes." Games such as "Blades in the Dark," "Fiasco," and "City of Mist" are cited as comparable titles, suggesting thematic or mechanical similarities. Literary works like "River of Teeth" and "The Feather Thief," along with film/TV series like "Now You See Me" and "Lupin III," are referenced to establish a tonal connection to heist narratives and clever protagonists. This contextualization helps potential players understand the genre and style of the game without requiring prior familiarity with Grant Howitt’s other works.
+It provides links to a Twitch VOD of the session, Grant Howitt's Twitter, a "Learn How to Play Honey Heist in 7 mins | Gamemaster Guide," and two actual plays (a holiday special playthrough and "Marisha's Honey Heist | Critical Role RPG One-Shot"). It lists Play Alikes (Blades in the Dark, Fiasco, City of Mist), Read Alikes (River of Teeth, The Ruin of Angels, Six of Crows, The Feather Thief, The Gardner Heist), and Watch Alikes (the Oceans movies, Now You See Me, Leverage, Lupin III, Baccano, Great Pretender), without stating the basis for the comparisons.
 
-A significant portion of the text is dedicated to community standards and safety resources. It lists several established Tabletop RPG (TTRPG) safety tools, including "Script Change" by Beau Jágr Sheldon and "The Door is Open" by Eirik Fatland, as well as the "TTRPG Safety Toolkit." The inclusion of these resources indicates an awareness of the need for safe and inclusive gaming environments, a relevant consideration in games-based library services where diverse patrons may participate. Additionally, the text outlines specific Twitch policies for the GameRT channel, emphasizing kindness, respect, and zero tolerance for hate speech or harassment. It provides clear instructions for users to report issues to moderators or send direct messages, reinforcing a structured approach to community management.
+It lists safety tools: Script Change by Beau Jágr Sheldon, The Door is Open by Eirik Fatland (with two blog links), and the TTRPG Safety Toolkit collected by Kienna Shaw and Lauren Bryant-Monk. It states the GameRT Twitch policy: be kind and respectful; hate speech of any type will not be tolerated; the channel reserves the right to remove anyone from chat for any reason; those feeling harassed should notify a GameRT twitch mod; and private concerns can be sent by direct message. It gives GameRT blog, Facebook, resources, and website links and a contact email (gamert@ala.org), and outlines the stream structure: tech check, then Part 1 Intro and Rules, Part 2 Actual Play, Part 3 Discussion.
 
-In the context of a Games-Based Library Services (GBLS) literature review, this source is limited in its utility for empirical analysis due to the absence of data. However, it serves as a primary source document describing a specific low-barrier-to-entry game that could be utilized in library programming. The emphasis on ease of play and the provision of safety tools are notable features for librarians considering this title for patron engagement. The text does not offer insights into educational outcomes, skill acquisition, or long-term impacts of playing the game, as it is strictly promotional and descriptive in nature. Any assessment of the game's effectiveness or reception would require external data not present in this source text.
+The source does not report on reception, outcomes, or effectiveness of the game.
 
 # Subjective Metadata
 
@@ -141,7 +140,7 @@ Value: medium
 
 # Potential Contributions to Review
 
-## Game Creation and Facilitation
+## Game Design Workshops, Jams, and Participatory Creation
 Contribution_Text: This source provides an example of a low-barrier-to-entry tabletop roleplaying game that could be used in library programming. It highlights the importance of safety tools and community guidelines for inclusive participation, which are relevant to games-based library services.
 
 ## Service Purposes and Library Functions
@@ -164,8 +163,14 @@ This article is not directly relevant to the Games-Based Library Services litera
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 10
+Audit_Note: The summary layers interpretive rationale (tonal connections, inclusivity awareness, library-programming utility) and an unsourced surname onto what is a bare link-list and stream guide.
+

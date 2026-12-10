@@ -37,15 +37,16 @@ Confidence: high
 
 # Summary
 
-This case report by Capdarest-Arest, Opuda, and Stark (2019) details the design, implementation, and evaluation of an interactive workshop aimed at teaching health sciences librarians how to incorporate low-tech gamification into library instruction. The authors argue that while high-tech games are prevalent in literature, they often require resources (time, money, coding skills) that many librarians lack. In contrast, low-tech games offer accessibility and foster face-to-face collaboration. The study’s primary objective was to determine if a short, hands-on session using design-thinking principles could increase librarians' confidence and intent to use gamification in their instructional settings.
 
-The methodology centered on a 90-minute special content session at the 2018 Medical Library Association (MLA) annual meeting, titled “Design, Play, Learn.” The pedagogical framework integrated multimodal instruction, including pre-session readings (flipped classroom), a brief didactic lecture, and active learning through game prototyping. The session utilized the design-thinking process—empathize, define, ideate, prototype, and test—to guide participants in creating tangible, low-tech games using accessible office supplies. A sample card game focused on database searching was provided as a reference model. Data were collected via anonymous five-item Likert scale surveys administered before and after the session to measure changes in confidence, experience, and future usage intent.
+This case report by Capdarest-Arest, Opuda, and Stark (2019) describes the development and delivery of an interactive special content session aimed at teaching health sciences librarians how to incorporate low-tech gamification into library instruction. The authors argue that while high-tech games are prevalent in the literature, they often require resources (time, money, coding skills) that many librarians lack. In contrast, low-tech games offer accessibility and foster face-to-face collaboration. Pre- and post-session surveys were used to gauge participants' confidence with and likelihood of incorporating gamification concepts, and as a formative feedback indicator for the instructors.
 
-The population consisted of health sciences librarians attending MLA ’18. The session format was informal, with no mandatory registration, allowing participants to join or leave at will. This flexibility introduced a limitation in tracking exact attendance numbers; however, 43 participants completed the pre-session survey, and 35 completed the post-session survey. The authors acknowledge that the "ebb and flow" of attendees made it difficult to calculate an accurate return rate for the surveys.
+The session was a 90-minute special content session at the 2018 Medical Library Association (MLA) annual meeting in Atlanta, titled “Design, Play, Learn.” It used multimodal instruction, including suggested pre-session readings (flipped classroom), a brief didactic lecture, an icebreaker, and active learning through game prototyping. The session incorporated design-thinking principles to guide participants in creating low-tech games using accessible office supplies placed on the tables. A sample card game focused on database searching, developed by the presenters, was provided as a reference model to build on or adapt. Anonymous five-item Likert scale surveys were administered before and after the session covering experience, confidence, and future usage intent. Session materials were shared in a public Google Drive folder.
 
-The findings demonstrated substantial positive shifts in participant attitudes. Confidence in using gamification increased from 28% (12 out of 43 respondents) pre-session to 83% (29 out of 35 respondents) post-session. Similarly, the intent to incorporate session learnings into future instruction rose from 77% to 94%, and the likelihood of using the specific game created during the workshop increased from 46% to 86%. Qualitative feedback reinforced these quantitative results, with participants describing the session as highly helpful and noting that it facilitated professional networking and immediate application of skills in their own institutions.
+Attendees were health sciences librarians at MLA ’18. The session format was informal, with no mandatory registration, allowing participants to join or leave at will. 43 participants completed the pre-session survey, and 35 completed the post-session survey. The authors acknowledge that the "ebb and flow" of attendees made it impossible to count participants or calculate an accurate survey return rate.
 
-The authors conclude that brief, hands-on workshops are effective for building librarian confidence in game design. They identify several implications for future practice, including the need for extended time for debriefing and sharing, the value of allowing participants to play sample games before designing their own, and the potential benefit of splitting sessions into design-focused and assessment-focused components. The study underscores the viability of low-tech gamification as a resource-efficient strategy for enhancing library instruction engagement.
+Changes in aggregate proportions of answers were noted between the pre- and post-session surveys. Before the session, 28% (12 of 43) of respondents reported feeling confident using gamification in a library instruction setting; after the session, 83% (29 of 35) did. Similarly, respondents stating they planned to use what they learned in future instruction rose from 77% to 94%, and those likely or highly likely to use the sample game or one they built during the session rose from 46% to 86%. Unsolicited verbal and written feedback was largely positive, with participants describing the session as among the most helpful they attended, noting that it facilitated connections with colleagues, and in one case reporting application at their institution; one participant wished they had been able to play the sample game during the session.
+
+The authors conclude that for librarians interested in gamification, attending a relatively short hands-on workshop can facilitate learning and confidence around prototyping and creating games for library instruction. They identify future directions, including building in more time for debriefing and sharing, allowing participants to play the sample game before designing their own, and splitting the session into design-focused and assessment-focused parts. They intend to improve and offer the workshop again in additional contexts.
 
 # Subjective Metadata
 
@@ -146,10 +147,10 @@ Value: high
 ## Game Modalities in Library Contexts
 Contribution_Text: This article contributes to the discussion on game modalities in library contexts by demonstrating how low-tech games can be effectively used in library instruction. The study highlights the accessibility and practicality of low-tech games for librarians who may lack resources for high-tech solutions.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The article provides evidence that low-tech gamification can enhance learning and literacy in library instruction. The study shows that librarians who participated in the workshop reported increased confidence and intent to use gamification in their instructional practices.
 
-## Programming and Facilitation
+## Programming Formats and Service Models
 Contribution_Text: The article contributes to the understanding of programming and facilitation in library settings by describing a successful interactive workshop that used design-thinking principles to engage librarians in game design. The study emphasizes the importance of hands-on, collaborative learning in facilitating effective library programs.
 
 ## Service Purposes and Library Functions
@@ -166,8 +167,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: repair
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 3
+Audit_Note: The summary recasts a descriptive case report with formative-feedback surveys as a hypothesis-driven study whose findings 'demonstrated' effects, and appends a concluding implication about low-tech gamification's viability that the source does not state.
+

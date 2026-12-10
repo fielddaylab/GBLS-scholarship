@@ -151,13 +151,13 @@ Contribution_Text: This study demonstrates that digital escape rooms (dEERs) can
 ## Service Purposes and Library Functions
 Contribution_Text: The study highlights the potential of digital escape rooms as a tool for enhancing learning and literacy in an academic setting. This aligns with the library's function of supporting educational goals and providing innovative learning experiences that engage students and promote active participation.
 
-## Learning and Literacy
+## Instruction, Orientation, and Information Literacy
 Contribution_Text: The study provides empirical evidence that digital escape rooms can be used to reinforce knowledge and develop soft skills such as critical thinking and teamwork. This contributes to the understanding of how game-based learning can be integrated into library services to support learning and literacy goals.
 
 ## Cross-Cutting Conditions for Effective Games-Based Library Services
 Contribution_Text: The study addresses the importance of access infrastructure, skilled facilitation, and inclusive design in the implementation of digital escape rooms. These findings are relevant to the broader discussion of conditions that support effective games-based library services.
 
-## Educational Digital Escape Rooms
+## Escape Rooms and Breakout Games
 Contribution_Text: This study provides a detailed case study of the implementation of digital escape rooms in an academic setting, offering insights into their design, implementation, and impact on student learning and motivation. This contributes to the literature on the use of digital games in library services for educational purposes.
 
 ## Productive Incongruences
@@ -165,8 +165,14 @@ No substantial incongruence identified.
 
 # Audit Provenance
 
-Audited: [yes | no]
-Audited_By: [paid model name, or "not audited"]
-Audit_Action: [confirmed | revised classifications | revised summary | flagged | not audited]
-Audit_Notes: [what the auditor checked or changed, or "n/a"]
-Sampled_For_Quality: [yes | no]
+
+Audited: yes
+Audited_By: class:code.paid.advanced
+Audited_Round: full-corpus
+Audited_On: 2026-12-09
+Audit_Mode: report
+Audit_Verdict: repaired
+Audit_Severity: minor
+Audit_Removed_Claims: 4
+Audit_Note: The summary is faithful to this empirical article in all substantive figures and conclusions; the only issues are small methodological descriptors ('semi-structured', 'mixed-methods', 'validity confirmed' via Cronbach/KMO) not stated in the source.
+
