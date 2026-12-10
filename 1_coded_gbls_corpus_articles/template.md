@@ -169,7 +169,7 @@ Value: [high | medium | low — overall confidence in the classification]
 
 <!--
   Target_Section must be an EXACT copy of a "## " heading from
-  0_human_sources/current_manuscript.md. Add one block per fitting section.
+  3_outputs/manuscript.md (v0.1 snapshot; live targets come from 0_human_sources/live_section_targets.md). Add one block per fitting section.
   If the article does not fit, use the Productive Incongruences or Out of Scope
   note instead.
 -->

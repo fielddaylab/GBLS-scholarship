@@ -57,7 +57,7 @@ output. Prefer less.
 
 ## Authority and Structure
 
-`0_human_sources/current_manuscript.md` is the sole authority for
+`3_outputs/manuscript.md (v0.1 snapshot; live targets come from 0_human_sources/live_section_targets.md)` is the sole authority for
 manuscript headings, order, annotations, starting prose, and word targets.
 
 For a section job, reread only:

@@ -88,7 +88,7 @@ define the authors' structure, values, terminology, and evaluation criteria.
 ```text
 .
 ├── 0-human-sources/
-│   ├── current_manuscript.md
+│   ├── (current_manuscript.md moved to 3_outputs/manuscript.md)
 │   ├── explicit_values.md
 │   ├── metadata-schema-and-lexicon.md
 │   ├── reference_abstracts/
