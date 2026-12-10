@@ -39,7 +39,7 @@ OUTPUTS:       1_coded_gbls_corpus_articles/         # {STEM}.md
 TEMPLATE:      1_coded_gbls_corpus_articles/template.md
 SCHEMA:        0_human_sources/metadata-schema-and-lexicon.md
 RUBRIC:        0_human_sources/summary_review_rubric.md
-MANUSCRIPT:    0_human_sources/current_manuscript.md
+MANUSCRIPT:    0_human_sources/live_section_targets.md
 AUDITS:        audits/                               # run reports: {YYYY-MM-DD-HHMM}-report.md
 ```
 
@@ -179,3 +179,7 @@ The report contains:
   scales with uncertainty, not corpus size.
 - Begin with the defaults if the user does not specify, but confirm scope before
   launching a large run.
+
+
+## Final step: integration
+After Stage 2, run `prompt_library/integrate_into_living_review.md` (coverage check -> approved list -> in-place doc edits). A run is not finished until `tools/coverage.py` shows no uncited, non-excluded summaries or David has accepted the skip list.

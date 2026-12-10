@@ -83,7 +83,7 @@ which never asks a model anything.
 4. `RUBRIC` — summary quality standard:
    `0_human_sources/summary_review_rubric.md`
 5. `MANUSCRIPT` — valid contribution targets (its `##` headings):
-   `0_human_sources/current_manuscript.md`
+   `0_human_sources/live_section_targets.md` (regenerate with `tools/live_targets.py` first)
 6. `TEMPLATE` — the required structure:
    `1_coded_gbls_corpus_articles/template.md`
 

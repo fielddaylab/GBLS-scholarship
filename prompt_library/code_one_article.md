@@ -25,7 +25,7 @@ rewrite the objective summary or extraction; Stage 1 extraction does that.
 4. `TEMPLATE` — the required output structure. Path:
    `1_coded_gbls_corpus_articles/template.md`
 5. `MANUSCRIPT` — the review whose `##` headings are the only valid contribution
-   targets. Path: `0_human_sources/current_manuscript.md` (extract its `##`
+   targets. Path: `0_human_sources/live_section_targets.md` (generated from the live Google Doc by `tools/live_targets.py`; extract its `##`
    heading list; you do not need the full prose).
 
 `{STEM}` is `{author}{year}({ZOTERO_KEY})`. The source text and output Markdown
