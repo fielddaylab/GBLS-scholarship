@@ -1,0 +1,1538 @@
+Journal of Educational Psychology 
+Manuscript version of 
+Leveraging Student Planning in Game-Based Learning Environments for Self-
+Regulated Learning Analytics
+Alex Goslen, Michelle Taub, Dan Carpenter, Roger Azevedo, Jonathan Rowe, James Lester
+Funded by: 
+• National Science Foundation
+© 2024, American Psychological Association. This manuscript is not the copy of record and may not exactly 
+replicate the final, authoritative version of the article. Please do not copy or cite without authors’ permission. 
+The final version of record is available via its DOI: https://dx.doi.org/10.1037/edu0000901
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  1 
+ 
+ 
+ 
+ 
+Leveraging Student Planning in Game-Based Learning Environments for Self -Regulated 
+Learning Analytics 
+ 
+Alex Goslen1, Michelle Taub2, Dan Carpenter1, Roger Azevedo3, Jonathan Rowe1, James Lester1 
+1 Center for Educational Informatics, North Carolina State University, Raleigh, NC, US 
+2 Department of Learning Sciences and Educational Research, University of Central Florida, 
+Orlando, FL, US 
+3 School of Modeling, Simulation, and Training, University of Central Florida, Orlando, FL, US 
+ 
+ 
+ 
+ 
+ 
+Author Note 
+This research was supported by funding from the National Science Foundation (NSF) 
+under Grant DUE-1761178.We have no known conflicts of interest to disclose.  
+Correspondence concerning this article should be addressed to Alex Goslen, Center for 
+Educational Informatics, North Carolina State University, Department of Computer Science, 
+Raleigh, NC 27695, United States. Email: amgoslen@ncsu.edu. 
+Data and materials created for this research are available upon request. Code created for 
+this research is available upon request. Please direct all inquiries to the corresponding author. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  2 
+ 
+Abstract 
+The process of setting goals and creating plans is crucial for self-regulated learning (SRL), yet 
+students often struggle to construct efficient plans and establish goals. Adaptive learning 
+environments hold promise for assisting students with such processes through adaptive 
+scaffolding. Through the examination of data collected from 144 middle school students, we 
+present a data-driven analysis of students' explicit planning activities in  CRYSTAL ISLAND, a 
+narrative game-based learning environment. In this game, students are provided with a planning 
+support tool which aids them in externalizing their science-related goals and plans before putting 
+them into action. We extracted features from their planning tool use and connected them to 
+several SRL processes and problem-solving outcomes. We found that students who engaged with 
+the planning support tool were more likely to successfully complete the learning scenario. To 
+investigate the potential for adaptive support with this tool, we also constructed a student plan 
+recognition framework aimed at predicting students‘ goals and planned action sequences. This 
+framework uses student gameplay sequences as input and student interactions with the planning 
+tool as labels for both prediction tasks. We evaluated these tasks using six machine learning 
+models and found that all approaches improve on the majority baseline classification 
+performance. We then investigated additional machine-learning architectures and a technique for 
+detecting when students enact all steps in their plans as methods for improving the framework. 
+We demonstrated performance improvement with these enhancements. Overall, results 
+demonstrated that the planning support tool can help students engage in SRL activities and drive 
+adaptive support in real-time. 
+ 
+ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  3 
+ 
+Educational Impact and Implications Statement 
+This study introduces exploratory analysis of identifying SRL behaviors from trace data derived 
+from gameplay of middle school students interacting with a science game-based learning 
+environment. A novel planning support tool was embedded into the game, allowing students to 
+set goals and construct plans using a block-based interface. From the trace data of these planning 
+interactions, we were able to extract and potentially identify key SRL features, such as setting 
+new goals, enacting plans and monitoring/adapting those plans. Using these features, we 
+constructed several statistical analyses, demonstrating a significant positive relationship between 
+planning tool interactions and solving the mystery. This indicates that students who engaged with 
+the planning support tool were more likely to successfully complete the learning scenario, 
+implying that the planning support tool was successful in allowing students to self-regulate their 
+learning and has the potential to improve the experience of navigating the learning environment. 
+In this work, we also investigated the use of trace data to enable adaptive support through the 
+task of student plan recognition. We utilized students‘ gameplay sequences as input into several 
+classical machine learning models to predict students‘ goals and plans derived from their 
+planning tool interactions. We found all models to improve on the majority baseline. We also 
+improved the student plan recognition framework by incorporating automatic plan completion 
+detection and a multi-task learning architecture. The construction of the student plan recognition 
+framework demonstrates the potential for leveraging machine learning techniques to identify 
+students‘ goals and plans in real-time. This framework has the potential to enable adaptive 
+support to students by automatically recognizing their goals and plans, even in environments that 
+do not include a planning support tool.  
+ 
+Keywords: Goal setting and planning, plan recognition, game-based learning. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  4 
+ 
+Observing students‘ cognitive and metacognitive processes poses a challenge in educational 
+settings, with inferences on learning mainly being based on changes in output, temporal duration 
+of events, and observable behaviors (Winne, 2018). Game-based learning environments 
+inherently provide means for measuring these factors through automatic trace data logging (Taub 
+& Azevedo, 2019). Data from game-based learning environments also allow for the prediction of 
+various cognitive and metacognitive states of students, enabling adaptation to individual students 
+in real-time. With tools, hints and difficulty adjustments, game-based learning environments are 
+able to customize support for students‘ individual problem-solving (McLaren & Nguyen, 2022). 
+Recognizing student strategies and planning is a key component that drives adaptive scaffolding 
+in game-based learning environments (Azevedo & Wiedbusch, 2023).  However, prior work in 
+recognizing such strategies often relies on multimodal data such as eye gaze and facial 
+expression (D‘Mello & Graesser, 2024). Little work has been done to explore the potential use of 
+trace data alone to identify metacognitive behaviors during students‘ problem solving in game-
+based learning environments (Dever et al., 2023).  
+Game-based learning is worthy of investigation based on several meta-analyses (see 
+Mayer, 2014; Qian & Clark, 2016; Wouters & Van Oostendorp, 2013) and empirical research 
+studies (e.g., see Dever et al., 2023; Taub et al., 2020 a, b) that have demonstrated its overall 
+effectiveness in fostering learning and performance outcomes, as well as motivation and positive 
+emotions during learning. Several game-based learning environments have been developed to 
+foster learning across STEM topics, such as Science, as used in this study (Rowe et al., 2011; 
+Taub et al., 2020b), Physics (Shute et al., 2019; Shute & Rahimi, 2021), and Mathematics (Hunt 
+et al., 2023), which continue to demonstrate the promise of game-based learning in the 
+classroom. Although findings from both the meta-analyses and empirical studies show the 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  5 
+ 
+promise of game-based learning, work is still needed to address how we can enhance these 
+games to be adaptive to individual learning processes, such as engaging in self-regulated 
+learning. 
+This paper presents an analysis of approaches for using trace data logs of student 
+planning and problem-solving during interactions with a game-based learning environment 
+named CRYSTAL ISLAND to identify key metacognitive processes that enable the creation of 
+adaptive scaffolding. This learning environment provides a drag-and-drop planning support tool 
+to help students construct explicit plans and aid them in navigating through the learning scenario. 
+We examine the plans students built throughout their gameplay and use them to construct a plan 
+recognition framework designed to predict students‘ goals and planned actions. We present 
+statistics of key features extracted from students‘ planning activities, as well as results of a 
+logistic regression connecting planning behaviors to students‘ ability to effectively problem-
+solve to successfully complete the educational game. We also present comparative results of 
+student goal and plan recognition evaluated with six machine learning models.  
+Self-Regulated Learning 
+Self-regulated learning (SRL) involves students actively engaging in their learning by 
+deploying strategies for monitoring and controlling their emerging understanding of complex 
+topics (Greene et al., 2024; Winne, 2018; Winne & Azevedo, 2022). According to the 
+Conditions, Operations, Products, Evaluations, and Standards (COPES) model of SRL (Winne & 
+Hadwin, 1998, 2008), students select strategies based on how conditions, operations, products, 
+evaluation, and standards affect their task performance. In addition, SRL is a cyclical, recursive 
+process that occurs throughout four phases during learning: task understanding, planning and 
+goal setting, using learning strategies, and reflecting and making adaptations. Students engage in 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  6 
+ 
+several phases while completing a task. For example, a student formulates a plan for 
+accomplishing a task and sets goals for executing those plans. While using the planned strategies, 
+they monitor their understanding of the content by making a judgment-of-learning 
+(metacognitive monitoring strategy) and deem that they do not understand the content. This leads 
+them to revisit their original plan and make adaptations to it. Thus, students are engaging in SRL 
+by constantly monitoring their emerging understanding and performance and controlling their 
+subsequent actions. This can occur several times during learning, making it important to be able 
+to identify and keep track of such instances when examining SRL (Azevedo et al., 2022). 
+Scientific inquiry, in particular, requires students to have motivation for gaining 
+knowledge and thus, requires effective planning strategies to enact scientific investigations 
+(Graesser & McNamara, 2010).  Supporting goal setting and planning in such learning has 
+demonstrated student success and aided in positive emotions during learning (Boekaerts & 
+Pekrun, 2015). However, there remain key questions about how students engage in such 
+processes, assuming they already know how to effectively set goals, monitor their progress, and 
+adapt their strategies to new information. Although student planning and goal setting are key 
+components of SRL, there has been little research done on explicit goal setting and planning, 
+particularly in online learning environments (Winne, 2018). Work has been done in biology 
+classrooms to predict students who are likely to perform poorly through trace data and improve 
+their SRL through training materials (Cogliano et al., 2022). Additional work has been done in 
+an intelligent logic tutor to trace students' learning and provide strategies to students in real-time 
+(Shabrina, 2023). In our work, we aim to analyze students‘ explicit planning behaviors through 
+trace logs, from which we can extract key features of student planning and make conclusions 
+about how planning impacts their gameplay and learning. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  7 
+ 
+SRL and Game-Based Learning Environments 
+Game-based learning environments provide capabilities for tracking SRL processes, 
+particularly in science-based narrative game environments that challenge students to use 
+scientific reasoning skills. Planning and goal setting are key to SRL in game-based learning 
+environments (Plass et al., 2020) because they require the learner to understand the given task 
+and map out how to accomplish it. Despite their importance, little work has examined key 
+aspects of planning and goal setting in environments where students can explore game features, 
+express agency, and receive little scaffolding, which may impact learning (Taub et al., 2020). 
+Trace data from game-based learning environments are apt to provide insights into students‘ 
+SRL behaviors due to its temporal nature, potential for automatic validation, and capabilities for 
+adaptivity, which are key features for analyzing SRL (Bernacki, 2017; Dever et al., 2023; Taub 
+et al., 2020). This paper addresses vital theoretical, conceptual, and analytical questions about 
+planning and goal-setting that must be systematically examined in game-based learning 
+environments. More specifically, we address issues related to the quantity, quality, and temporal 
+enactment of these processes during gameplay from trace data, their sequencing (with other self-
+regulatory processes), and their influence on learning within game-based learning environments.   
+This work focuses on analyses of middle school students‘ use of a novel planning support 
+tool embedded into CRYSTAL ISLAND, a game-based learning environment designed to teach 
+middle-school microbiology. As students navigate through the learning environment, they are 
+periodically prompted to externalize their problem-solving goals and plans through a drag-and-
+drop planning tool.  This tool is grounded in Winne and Hadwin‘s COPES model of SRL (1998, 
+2008), which defines four phases of SRL: problem understanding and task definition, goal 
+setting and plan generation, enactment of learning strategies, and reflection and adaptation. In 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  8 
+ 
+addition, COPES impact how a learner self-regulates while engaging in a task. The trace data 
+collected by the learning environment allow us to capture three of these phases of students‘ SRL 
+processes (Dever et al., 2022, 2023): the externalized goals and plans represent the goal setting 
+and plan-generation phase; the enactment of learning strategies is represented through students‘ 
+problem-solving actions in the learning environment; and through students‘ planning instances 
+with and without modification, we can also potentially identify the reflection and adaptation 
+phase. 
+It can be challenging for researchers to measure learners‘ SRL during gameplay because 
+games do not typically allow for overt measures of SRL processes and require inference making 
+(see Azevedo & Taub, 2020). There are several advantages to collecting multimodal 
+multichannel data (e.g., trace data, eye tracking, face videos, physiological sensors) during 
+learning and gameplay, such as having unobtrusive, fine-grained measures of learning and self-
+regulated learning processes (Azevedo & Gasevic, 2019).  Digital games typically collect 
+behavioral logs of gameplay actions, which provide detailed traces of how students navigate 
+through the game. While this generates a lot of data for analysis, it does require researchers to 
+make inferences regarding their self-regulatory behaviors. Although other data channels allow 
+for explicit externalization of metacognition, such as using think-aloud data (i.e., players are 
+stating what they are doing), it is not feasible to use this kind of data in the classroom.   
+Therefore, by developing a set of measures or gameplay tools that describe students‘ 
+learning and SRL processes during gameplay, we are fostering SRL (e.g., tools for planning and 
+reflection) and science learning while also making fewer inferences about their actions. We have 
+already developed a tool to foster students‘ reflections during gameplay (Carpenter et al., 2020, 
+2021; Cloude et al., 2021; Geden et al., 2021; Gupta et al., 2023) with CRYSTAL ISLAND. The 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  9 
+ 
+planning tool we used for this study serves a similar role for planning—as a teaching tool to 
+promote planning during gameplay, as well as a research tool for examining students‘ planning 
+and goal-setting behaviors during gameplay. 
+Understanding and Predicting Plans in Online Environments 
+In the field of SRL, there has been limited effort in creating computational models to 
+recognize and adapt to student plans in online learning environments. An exception to this trend 
+is an intelligent physics tutoring system called Andes. This system employed Bayesian networks 
+to construct models of student plans, enabling predictions of their actions during problem-
+solving (Conati et al, 2002). The work with Andes showcases successfully using plan recognition 
+to facilitate tailored hints to individual students. 
+More substantial progress has occurred in the domain of player modeling, where data-
+driven methods have demonstrated potential in adapting digital games to players‘ intentions 
+(Hooshyar et al., 2018). Recognizing players‘ strategies in digital games gives valuable insights 
+into real-time adjustments to individual players‘ behaviors, performance, and interests (Duarte et 
+al., 2020; Sukthankar et al., 2014). Theory of Mind, the ability to understand and predict 
+intentions and cognitive attributes, has been used in player modeling applications (Shergadwala 
+et al., 2021). Many graph or hierarchy-based methodologies have been utilized for such plan 
+recognition models (Bisson et al., 2015; Rabkina et al., 2022; Rabkina et al., 2021). Theory of 
+Mind is a crucial metacognitive process and has also been addressed in recent work in digital 
+games to enhance plan recognition tasks (Boeda, 2021; Ware & Siler, 2021; Weerawardhana et 
+al., 2021). While these approaches have demonstrated efficacy in digital games featuring 
+predefined states, the use of plan recognition to adapt open-world game-based learning 
+environments for individual students has been largely unexplored. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  10 
+ 
+Open-world learning environments often require the application of SRL skills because 
+they allow students to explore the environment at their own pace, by choosing their own goals 
+and identifying paths to achieve them (Squire, 2008). These types of environments present a 
+unique challenge in that student actions in the game are individualistic and highly exploratory. 
+Prior work explored student goal recognition, a sub-area of plan recognition, in open-world 
+game-based learning environments and found Long Short-Term Memory networks (LSTMs) to 
+perform best when compared to several baseline models (Min et al., 2016; Min et al., 2017). 
+LSTMs, a type of recurrent neural network, can identify dependencies within a sequence of 
+events (Hochreiter & Schmidhuber, 1997). LSTMs are adept at handling uncertain, probabilistic 
+data. Additionally, the authors found that using one-hot encoding vectors were effective for 
+representing game trace data as input to LSTMs for the task of predicting student goals (Min et 
+al., 2017). 
+Extending these findings, we construct a data-driven student plan recognition framework 
+using students‘ in-game events as input and their use of the planning support tool as labels to 
+predict: (1) the students‘ goals and (2) their plan for achieving the given goals. We compare the 
+performance of six-machine learning models for each task and explore further enhancements to 
+the framework, including detecting when students have achieved a goal and investigating a 
+multi-task architecture for the best performing model. Our objective is to showcase a data-driven 
+methodology for effectively modeling students‘ goals and planned actions during scientific 
+problem-solving that can be applied to adaptive learning environments. 
+Overview of Current Study and Hypotheses 
+This work investigates student usage of a planning support tool that was integrated into a 
+game-based learning environment for middle school science. We analyze trace logs capturing 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  11 
+ 
+students‘ gameplay behaviors as well as their interactions with the planning support tool to gain 
+insights into students‘ planning behaviors. This section presents the game-based learning 
+environment, the planning support tool, and the study that was conducted using this environment. 
+Planning Support Tool in CRYSTAL ISLAND 
+The setting for this work is CRYSTAL ISLAND, a game-based learning environment that 
+teaches microbiology concepts to middle school students (Dever et al., 2022; Rowe et al., 2011; 
+Taub et al., 2020). CRYSTAL ISLAND is a first-person game where students tak e on the role of an 
+infectious disease investigator who must solve the mystery of a disease outbreak on a remote 
+island research station (Figure 1). Students can walk between different locations, speak to several 
+non-playable characters (NPCs), read books and view posters containing information about 
+microbiology, and conduct tests on potentially contaminated food items using a virtual scanner. 
+To complete the learning scenario, students must correctly identify the disease that is spreading, 
+the object through which the disease is spreading (one of the food items) and prescribe a 
+treatment or prevention plan to stop the spread of the disease. 
+Figure 1  
+(Left) CRYSTAL ISLAND game-based learning environment, (right) Conversation with an NPC in CRYSTAL ISLAND. 
+   
+ 
+To succeed in CRYSTAL ISLAND, students must engage in effective self-regulation. 
+Students typically have two or three class periods (around 100 minutes of gameplay) to complete 
+
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  12 
+ 
+the learning scenario, and the size of the problem space makes it so that trial and error 
+approaches will often not be sufficient for solving the mystery. Rather, students must set relevant 
+goals and make deliberate plans in order to succeed in this environment. In this work, we present 
+a new planning support tool that leverages design concepts from visual programming languages 
+(Weintrop & Wilensky, 2019) and AI planning (Ghallab et al., 2016) to support students‘ goal 
+setting and planning in CRYSTAL ISLAND. 
+Figure 2  
+Example planning support tool interaction in CRYSTAL ISLAND. 
+ 
+This tool functions much like a block-based programming environment, where students 
+have access to palettes of predefined blocks that they can snap together using a drag-and-drop 
+interface to create hierarchical (i.e., two-layer) plan structures (Figure 2). This interface allows 
+students to configure their own plans from a set of high-level goals and low-level in-game 
+actions rather than having to use natural language to generate goals and plans entirely from 
+scratch, which would be significantly more challenging. Goal blocks represent subgoals that 
+students think will help them achieve the overarching goal of solving the mystery, such as ―learn 
+
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  13 
+ 
+about outbreak‖, ―identify transmission source‖, or ―report evidence-based diagnosis.‖ There 
+were 20 possible goals for students to select. To achieve those goals, students can construct 
+sequences of action blocks, each representing concrete steps that can be enacted in the CRYSTAL 
+ISLAND game environment. For example, students may plan to ―read about how diseases spread‖, 
+―speak with patients‖, or ―use scanner to test objects.‖ An example plan structure is shown in 
+Figure 2, where a student has set the goal of ―explore island‖ and has indicated that the action 
+―go to infirmary‖ is a step that they intend to take to complete that goal. There were 55 possible 
+planned actions to choose from in this tool. We note that, while all goal and action blocks that 
+are provided in the planning support tool are related to the learning scenario presented in 
+CRYSTAL ISLAND, deliberate thought is still required to configure meaningful plans. That is, 
+some combinations of goals and actions may not make much sense, and not all goals and actions 
+are particularly relevant for solving the overarching goal of the learning scenario. Research 
+demonstrates that students struggle with effective self-regulatory goal-setting strategies during 
+problem-solving; however, when students are provided with a pedagogical agent for support, 
+they exhibit greater learning outcomes than students without the support (Azevedo et al., 2016, 
+2022). Therefore, the development of the planning tool provides students with opportunities to 
+self-regulate their problem-solving by allowing them to select specific goal blocks they want to 
+set as their subgoals for completing the game while also providing support for planning through 
+the overarching goals included in the planning tool.  
+Before students begin playing CRYSTAL ISLAND, they view a short video that introduces 
+how to use the planning support tool to construct plans using the block-based interface. During 
+gameplay, students are prompted to access the planning support tool whenever they complete 
+milestones in the learning scenario, like speaking with half of the characters or getting a positive 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  14 
+ 
+test result using the virtual scanner. To address instances where students are not completing 
+many milestones, prompts are also sent every thirty minutes. However, the game does not force 
+students to stop what they are doing and open the planning support tool, so students may choose 
+to ignore the prompt for planning and thus not generate plans. Students are also able to access the 
+planning support tool voluntarily whenever they like. When a student‘s use of the planning 
+support tool is in response to a prompt from the system, they are required to modify their plans in 
+some way, such as by adding new goal or action blocks or deleting blocks from their previous 
+plans. When a goal block is deleted, a prompt is triggered that asks the student to indicate 
+whether they have completed that goal. Voluntary use of the planning support tool does not 
+require students to modify their plans, but plans must always be left in a valid configuration - 
+there must be at least one goal block and each goal block must have at least one action block 
+inside of it. Upon closing the planning support tool, students resume solving the mystery and 
+may choose to enact the plans they set or do something entirely different. 
+Current Study 
+This work uses data collected from 144 eighth grade students (Mean Age = 13.2; 60% 
+female, 40% male) during asynchronous remote learning in the 2020 school year. Due to the 
+asynchronous nature of the study, students did not have a time limit for completing the game and 
+gameplay time across all students averaged 94.7 minutes (SD = 47.7). Table 1 shows the key 
+demographic variables of our dataset. 
+The trace data consist of fine-grained records of students' interactions with every major 
+feature in the learning environment. For example, the details of every conversation with a virtual 
+character, view of a virtual book or poster, interaction with the laboratory testing equipment, 
+interaction with a reading concept matrix, interaction with the diagnosis worksheet, and  
+ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  15 
+ 
+Table 1 
+Demographic Characteristics of Participants collected with an in -game pre-survey. Note, N = 144, with 4 students 
+opting not to answer the Video Gameplay Frequency question of the pre -survey. 
+Baseline characteristic  Solved Mystery  Full Sample 
+  n % n % 
+Gender 
+    Female 33 64.7 87 60.4 
+Male 18 35.3 57 39.6 
+Age 
+    13 39 76.5 111 77.1 
+14 12 23.5 32 22.2 
+15 0 0.0 1 0.0 
+Video Gameplay Frequency 
+(Hours/Week)  
+    0-2 hours  19 37.3 56 38.9 
+2-5 hours  8 15.7 21 14.6 
+5-10 hours  10 19.6 29 20.1 
+10-20 hours  7 13.7 19 13.2 
+Over 20 hours  6 11.8 15 10.4 
+ 
+interaction with the backpack are recorded by the system. For each of these features, the system 
+records the timestamps of when the interactions occurred, when they concluded, and what menu 
+options were selected. Students' problem-solving progress is also recorded by logging the 
+narrative plot points that they complete, their progress in the tutorial, and their performance in 
+the challenge modes.  
+The benefit of this logging is that it can be analyzed sequentially and in aggregate, both 
+of which are included in this analysis. Some example features generated from the trace data are 
+how many books students read in total, which books they read, how much time they spent 
+viewing each book (on a per book basis), how often they moved back-and-forth between the 
+book and concept matrix, how often they opened and closed the planning tool, and how many 
+plans they created.  
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  16 
+ 
+Operationalization of Planning and Sample Scenario  
+Planning Operationalization 
+In our work, we conceptualize planning from a self-regulated learning perspective. Based 
+on theories of self-regulated learning (Pintrich, 2000; Winne, 2018; Winne & Hadwin, 1998, 
+2008; Zimmerman, 2000), planning is a key component of self-regulation and involves several 
+components, such as goal setting and prior knowledge activation. However, as with self-
+regulated learning in general, there is no ―correct‖ way to plan. Thus, students can choose to 
+enact planning strategies in many ways. Although this provides students with agency (Taub et 
+al., 2020) to plan, research demonstrates students achieve higher learning gains when setting 
+appropriate subgoals with the support of a pedagogical agent during learning with a computer-
+based learning environment (Azevedo et al., 2022; Dever et al., 2024). Thus, we adopt this 
+conceptualization of planning in our current work by giving students some guidance towards 
+planning with the planning tool in the game (e.g., a tool for fostering setting goals and subgoals 
+as opposed to a pedagogical agent), however we do not require students to use the tool as a way 
+to promote more agency than previous work. To demonstrate this with our study, we provide 
+three planning scenarios that demonstrate different types of planning with the planning tool in 
+CRYSTAL ISLAND. These illustrative scenarios are based on tracedata of the planning tool and the 
+names of students have been anonymized. 
+Student Planning Scenarios 
+First, we consider a student named Adam who accessed the planning tool five times 
+throughout gameplay, demonstrating the cyclical nature of revisiting SRL phases. In each of 
+these planning tool interactions, Adam either created one plan or made adaptations to their 
+existing plan. After completing the tutorial, they created a plan with the goal of ―learn about 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  17 
+ 
+disease‖ with two planned actions: ―speak with patients‖ and ―speak with lead scientist,‖ which 
+could demonstrate a negatively valenced prior knowledge activation (i.e., judged they are not 
+familiar with the material and need to study it). Then, Adam enacted the goals that were set and 
+immediately went to the infirmary and spoke with Kim and the patients. After a few minutes, 
+Adam left the infirmary and wandered outside, possibly to reflect on the information they just 
+gathered to judge whether it helped them accomplish their goal. They were then externally 
+regulated and prompted to use the planning tool again because speaking with the camp nurse is a 
+major plot point, prompting them to reflect on and revisit their original plan. During this 
+planning instance Adam likely reflected on his actions and adapted his plan by removing the 
+action ―speak with patients‖ from the plan because perhaps they felt they had gathered enough 
+information and closed the tool instead of adding more sub-goals to their plan. Immediately after 
+this, they went to the lead scientist's house, read some informational text, and spoke with the lead 
+scientist, likely to acquire new knowledge about the illness. Then, Adam likely coordinated the 
+informal sources from the text, lead scientist, and camp nurse to form a hypothesis about the 
+transmission source of the illness, formulated a new plan to test items, and enacted this plan by 
+beginning to collect items to test for viruses or bacteria. It is important to note that this 
+hypothesis and plan was not externalized in the planning support tool, highlighting the necessity 
+to recognize the plans automatically. Once going to the laboratory, Adam got a positive scan 
+result on an egg for pathogenic bacteria. Since this is a major plot point of the game, Adam was 
+prompted to plan, which is meant to prompt reflecting on the scan result and how that should 
+impact making further adaptations to their plan. In this planning tool instance, they reflected on 
+their actions and updated their plan to remove ―speak with lead scientist‖ and added ―use scanner 
+to test objects,‖ while keeping the same goal. Upon reflecting on their behaviors, they might 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  18 
+ 
+have retroactively adapted their plan to reflect the behaviors they had previously enacted, which 
+yielded a positive test result. After this planning tool interaction, Adam continued to enact this 
+adapted goal and kept scanning other objects for viruses or bacteria. Once leaving the laboratory, 
+Adam was prompted again to open the planning tool because they scanned a contaminated 
+object. This time, Adam reflected on his actions and adapted his plan to include ―read about how 
+diseases spread‖ in their plan and removed all other planned actions. Instead of following this 
+plan, Adam then went to Kim and submitted an incorrect hypothesis for the cause of the illness 
+and a treatment prevention plan. Soon after, at a 30-minute milestone of gameplay, Adam was 
+prompted to plan, where they did not adapt their plan and kept the same goal with the planned 
+action of ―use scanner to test objects.‖ Adam continued to test objects and interact with the game 
+environment for another hour but did not demonstrate reflecting or making adaptations because 
+they did not interact with the planning tool during that time. They successfully solved the 
+mystery after 96 minutes of gameplay.  
+Next, we consider another student named Barbara. Barbara also interacted with the 
+planning tool 5 times throughout gameplay and did not successfully solve the mystery. They first 
+planned after the tutorial, where they created one plan with the goal of ―explore camp‖ and three 
+planned actions: ―go to infirmary,‖ ―speak with camp nurse,‖ and ―speak with patients,‖ which 
+could demonstrate planning to gather evidence. Immediately after creating this plan, Barbara 
+went to the infirmary and enacted all actions in the plan. During the next planning tool 
+interaction, Barbara kept this plan in the tool despite having completed it, demonstrating they did 
+not monitor their goals or reflect on which they accomplished. They also adapted their plan by 
+adding another plan for the goal ―learn about outbreak‖ with 9 planned actions attached to this 
+goal. In every subsequent planning tool interaction, these plans persisted, suggesting they were 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  19 
+ 
+not monitoring their progress toward achieving their goals and plans. Barabara played the game 
+for 71 minutes and never solved the mystery.  
+For our last scenario, we consider a student named Carl. Like the other students, Carl 
+planned five times during gameplay. Carl‘s first planning tool instance occurred after completing 
+the tutorial and they created a plan with the goal of ―explore camp‖ and five planned ―go to‖ 
+actions. After planning, Carl went to the infirmary and then the dormitory, enacting two out of 
+the five actions in their plan. They were then prompted again, where they reflected on keeping 
+their ―explore camp‖ plan the same but making the adaptation to add another plan with the goal 
+―learn about outbreak‖ and two planned actions: ―use scanner to test objects‖ and ―speak with 
+lab technician.‖ Shortly after, Carl opened the planning tool again voluntarily, indicating 
+metacognitive monitoring, and adapted their plan to remove the ―explore camp‖ goal. After 30 
+minutes of gameplay, Carl was prompted to plan again. In this interaction, they adapted by 
+adding two plans with the goals ―test food/objects patients have consumed‖ and ―test 
+food/objects that can spread disease. The first plan contained two ―pick up‖ actions and the 
+second plan contained one ―pick up‖ action. Carl then enacted his adapted plan and proceeded to 
+pick up several items from the dorm. Carl then opened the planning tool voluntarily, indicating 
+metacognitive monitoring or reflection, and made an adaptation to their plan and removed the 
+―test food/objects patients have consumed‖ plan. Carl did not plan for the remainder of 
+gameplay. They successfully solved the mystery and played in total for 73 minutes. 
+These scenarios were derived from gameplay alone, using the low-level actions shown in 
+the trace data, with our additional interpretations to connect the actions to SRL processes. These 
+scenarios represent just a few examples of how students utilized planning while navigating 
+CRYSTAL ISLAND, demonstrating how planning and using self-regulatory processes ―looks‖ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  20 
+ 
+different across individuals. In future sections, we will describe features we have extracted from 
+these sequences to help identify students‘ SRL processes throughout gameplay. Since these 
+processes are largely metacognitive, we cannot know explicitly which SRL processes students 
+employ. However, our work represents a first step at trying to analyze and support students 
+through these processes using only trace data. 
+Research Questions and Hypotheses 
+We investigated three research questions in this work: 
+RQ1:  How do students utilize the planning support tool during game-based learning? 
+We hypothesized that students would build small plans and complete most plans in their 
+gameplay. We also hypothesized that students would demonstrate consistent usage of the 
+planning support tool throughout their gameplay. In other words, students would open the 
+planning support tool and either alter a plan or make a new one throughout gameplay, indicating 
+that plans in the planning tool are being enacted in gameplay.  
+RQ2: How do students’ planning behaviors relate to problem -solving outcomes? 
+We hypothesized that students who used the planning tool would indicate a higher 
+deployment of SRL behaviors, as indicated through analysis of gameplay trace data, and would 
+be more likely to successfully solve the mystery.  
+RQ3: Can we utilize students’ p lanning activities to develop data -driven student plan 
+recognition models? 
+We hypothesized that leveraging information related to students‘ usage of the planning 
+tool would allow us to develop robust machine learning models for student plan recognition. 
+ 
+ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  21 
+ 
+Methods 
+In this section, we present various phases of trace data processing for the purposes of identifying 
+and predicting student SRL processes. First, we describe key SRL features extracted directly 
+from game trace logs and their potential in aiding with understanding students‘ SRL. Next, we 
+present the construction of the student plan recognition framework that leverages both gameplay 
+and students‘ interactions with the planning support tool to predict students‘ goals and plans. 
+Within this description, we first present the methods for processing student gameplay data into 
+machine learning model input features. We then present the data transformation process 
+leveraging student planning activities for creating labels of our predictions. Next, we describe the 
+evaluation methods used to assess the validity of our student plan recognition framework. 
+Finally, we describe improvements made to the framework and how they are evaluated. 
+SRL Feature Extraction from Trace Data 
+As shown in the student planning scenarios, the trace data provided from the planning 
+support tool created a potential for identifying and understanding how students are engaging in 
+SRL processes without additional data like think-alouds or multimodal systems. For this 
+analysis, we extracted several planning activity features from the trace data and related them to 
+SRL processes.  
+First, we identified how many times students accessed the planning support tool and 
+compared gameplay features of students that planned to those that never opened the planning 
+tool. We also extracted features like the number of voluntarily planning tool opens per student, 
+the number of plans students created, and the duration of planning tool use. All of these features 
+were logged automatically by the system. We also constructed two features from the trace logs: 
+planning instances without modification and completed plans. We defined planning instances 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  22 
+ 
+without modification to be a planning tool interaction where the student opens the tool but does 
+not change any of the plans in the tool. This feature was constructed by checking the previous 
+planning instances for each planning tool interaction of a given student. Such interactions could 
+be indicative of students monitoring their goals or reflecting on their plans. Thus, we believed it 
+was important to identify. The number of completed plans per student was constructed by 
+identifying if a student enacted every planned action in their game activity after making the plan. 
+If the student completed each planned action from a given plan, then that goal was considered 
+completed. Although students could mark a plan as being completed in the planning tool, we 
+found most students ignored this feature or would leave their plans in the planning tool even if 
+they were completed in gameplay. Thus, we required a data -driven approach to identify if 
+students were enacting their plans.  
+Once these features were extracted from trace logs, we aggregated across all gameplay to 
+analyze student planning behaviors. We performed several statistical tests to analyze the 
+relationship between these features and students‘ problem-solving outcomes. For this work, we 
+defined students‘ problem-solving outcomes as solving the mystery in the game. We excluded 
+learning gain from this analysis because we did not have enough students‘ post-test scores to 
+draw significant conclusions. We implemented a regression analysis which incorporates pre-test 
+scores to account for students‘ prior knowledge. We discuss the results of these tests and their 
+implications for SRL interventions in future sections.  
+Student Plan Recognition Framework 
+Our student plan recognition framework uses sequences of students' gameplay 
+interactions as input to predict (1) the student‘s goal and (2) their plan for completing that goal. 
+We evaluate the predictions against plans students created while using the planning support tool. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  23 
+ 
+CRYSTAL ISLAND‘s system automatically logs students‘ gameplay data as event 
+sequences, or the sequence of in-game events representing the actions each student took while 
+playing the game. For our framework, we extracted three components from each in-game event: 
+event type, event argument, and location. There were nine event types, including reading a book 
+or article, speaking with a NPC, or scanning an item for a virus or bacteria. The event argument 
+component provides additional detail about the event type, like the title of the book or article, the 
+name of the character the player spoke to, or the reasoning selected for the scanned item. Lastly, 
+the location component indicates where on the island the event took place. There were 24 fine-
+grained locations in this version of CRYSTAL ISLAND, such as the infirmary and the cafeteria. An 
+example event derived from the feature extraction is (Scan, Bread, Laboratory). 
+Once the three components from each in-game event were extracted, we constructed the 
+sequence of events for each student. Each event sequence captures key actions the student 
+performed in the game. To allow for recognition of students' plans at multiple points during 
+gameplay, we created several subsequences of students‘ in-game events by splitting the complete 
+event sequence for each student at every interaction they had with the planning support tool. 
+Based on our theory-based operationalization of planning in CRYSTAL ISLAND, our framework 
+assumes that all in-game events after a planning tool interaction until the next planning tool 
+interaction are aimed at enacting the externalized goals and plans. Therefore, for our analysis, the 
+first event in our event sequence is the in-game event occurring immediately following a 
+student‘s planning tool interaction, and the last event in the sequence is the in-game event 
+directly before the next planning tool interaction, providing 385 event sequences across students. 
+Through this partitioning process, we identified that there was a variance in lengths of event 
+sequences (min=1 event, max=454 events, med=30 events). This indicates that there was a wide 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  24 
+ 
+variety in how often students used the planning support tool. Since the machine learning models 
+that we used to perform goal and plan recognition require fixed-length sequences as input, we 
+preprocessed these event sequences to make them all the same length. Prior work from a similar 
+domain identified highest LSTM performance with a maximum event sequence length of 50 
+when compared to longer event sequences (Min et al., 2017). This is likely due to the 
+idiosyncratic nature of game-based learning environment trace data. Thus, to reduce noise in the 
+input data, we used the median length of 30 as the number of events included in each sequence. 
+Any sequences with less than 30 events had blank event entries added to the end to pad them to 
+the correct length, and sequences with more than 30 events were cut short at 30. Next, we 
+constructed a cumulative representation of the event sequences to allow for action-level 
+prediction, providing 11,550 total sequences used as input to our framework. Lastly, we 
+converted the event sequences to a numerical representation using one-hot encoding vectors, as 
+done in prior work (Min et al., 2017). 
+Prediction Tasks 
+To recognize students‘ plans from their gameplay, we constructed two prediction tasks: 
+(1) the selected goal(s) from the planning support tool and (2) the sequence of planned actions 
+students indicated would help them achieve those goals. This formalization allows for predicting 
+multiple goals and planned action sequences at once, making each prediction task a multi-label 
+classification task.  
+Goal recognition 
+Students were able to select from 20 possible goals in the planning support tool. The 
+design of the planning support tool incorporated a mapping of each of these goals to five high-
+level goal categories: gather information, learn science content, collect data, form diagnosis, and 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  25 
+ 
+communicate findings. For the goal recognition task, we used these categories as labels, mapping 
+each goal in the plan to the category. To allow for the set of students who selected more than one 
+goal at a time, we constructed a vector of length five with binary values to serve as the label for 
+classification, where each column corresponds to one of the five goal categories. For example, in 
+Figure 2, there are two goals ―explore camp‖ and ―learn about disease‖, which map to goal 
+categories ―gather information‖ and ―learn science content.‖ In our representation, this would 
+translate to [0 1 0 0 1], where the first 1 entry indicates goal category ―gather information‖ and 
+the second represents goal category ―learn science content.‖ 
+Planned Action Sequence Recognition  
+To create plans for their goals, students could select from 55 possible actions. These 
+actions were mapped to six planned action categories based on the design of the planning support 
+tool: ―explore‖, ―speak with characters‖, ―read science content‖, ―examine poster‖, ―gather and 
+scan items‖, and ―evaluate hypothesis.‖ We wanted to construct a similar label representation as 
+done in the goal recognition task; however, most plans contained more than one planned action 
+and most planning tool interactions contained more than one plan. To create a succinct planned 
+action sequence representation, we utilized NLP techniques. First, we mapped all planned 
+actions to their corresponding action category. Then, for each plan, we concatenated all action 
+categories together. Next, for each set of action categories, we applied SpaCy word embeddings 
+and averaged the embeddings across all words (Levy & Goldberg, 2014; Srinivasa-Desikan, 
+2018). Lastly, we applied k-means clustering, using the Elbow method to determine the 
+appropriate number of clusters to be 4. The four resulting clusters aligned with the predominant 
+action category in each plan. The first cluster primarily contained plans with ―read science 
+content‖ actions, the second cluster contained mostly plans with ―explore‖ actions, ―gather and 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  26 
+ 
+scan items‖ actions were found in the third cluster, and the fourth cluster contained 
+predominantly ―speak with characters‖ actions. In future sections, we utilize these action 
+categories as our naming convention for each cluster. Once these clusters were determined, we 
+constructed a binary vector of length four in a similar manner to the goal recognition task to be 
+used as labeling for the plan recognition task. In other words, each cluster represents a value in 
+the vector. If we mark the value as 1 in our label, we would interpret that to mean a plan from the 
+corresponding cluster was present in that planning tool interaction. 
+Model Selection and Evaluation  
+To assess the ability to recognize students‘ goals and planned action sequences, we 
+constructed six supervised machine learning models: support vector machines (SVM), random 
+forests (RF), naive Bayes (NB), logistic regression (LR), multi-layer perceptron (MLP), and long 
+short-term memory (LSTM) networks. We tuned hyperparameters for each of the models 
+through a nested 5-fold cross validation (Yang & Shami, 2020). For each fold, we used a 
+stratified student-level split to ensure there was no data leakage between train and test splits. The 
+LSTM allowed for a sequential input, meaning we could provide a sequence of gameplay events 
+as input to the model (a 2D vector) rather than an aggregation of event features. SVM, RF, NB, 
+LR and MLP required a 1D vector representation of the data, so to aggregate game events, we 
+summed the sequential vectors across in-game events. The aggregated representation can be 
+interpreted as how many times each event type, argument, and location occurs in a sequence.  
+To evaluate these models, we used macro-average F-measure, which calculates the F-
+measure for each class, sums them, and then divides by the number of classes. The F -measure 
+calculation is based on false positives and false negatives. These types of predictions typically 
+predictions cause student frustration in adaptive learning environments. Therefore, it is able to 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  27 
+ 
+highlight incorrectly classified labels and is a useful metric for multi-label classification tasks 
+(Liu & Chen, 2015; Madjarov et al., 2012). Additionally, macro-average is adept at handling 
+label imbalances, which are present in our dataset (Pereira et al., 2018). For these reasons, we 
+used this metric to evaluate all our models. To assess the performance of these models, we 
+compare the F-measures from all six models to a majority class baseline that predicts only the 
+majority class for each prediction task. The majority class baseline is meant to be a naive 
+baseline that if outperformed indicates our models are better than a naive-rule based system. 
+Improving the Student Plan Recognition Framework 
+After analyzing the results from six machine learning models, we identified two potential 
+improvements to the data-driven student plan recognition framework: (1) the automatic detection 
+of plan completion and (2) a multi-task architecture for the prediction tasks.  
+Automatic Plan Completion Detection  
+A strength of the student plan recognition framework is that it allows for predicting 
+concurrent plans. However, this leads to a key assumption that students mark their plans as being 
+completed or remove them from the planning support tool as they monitor and adapt their plans. 
+Our framework uses students' constructed plans as ground truth, and any plan left in the planning 
+support tool is used as a label. This creates issues when training models, as students‘ event 
+sequences might not align with the stale goals and planned actions. Thus, we incorporated a 
+preprocessing step to remove a goal and planned action sequence from the label set if it has 
+already been completed. Similar to our plan activity feature engineering, we identified when 
+students completed plans by checking if they had enacted all in-game events included in their 
+plan for a given goal. Our aim was to reduce noise in the input for our plan recognition models.  
+Multi-task Architecture 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  28 
+ 
+In our original construction of the student plan recognition framework, each prediction 
+task was trained separately (Figure 3). Multi-task model architecture allows each task in the 
+model to be informed by the other.  In a multi-task architecture, the model is trained on a shared 
+representation of both tasks, increasing the potential for generalization across tasks (Ruder, 
+2017). This could potentially benefit model performance for both prediction tasks in the SRL 
+context, as goals and plans are inherently related to each.  To potentially improve the framework, 
+we constructed a multi-task LSTM (Figure 4) and compared results to the original LSTM results. 
+ 
+Figure 3  
+Single -task model architecture.  
+ 
+ 
+Figure 4  
+Multi -task model architecture.  
+ 
+Transparency and Openness 
+We report how we determined our sample size, all data exclusions (if any), all 
+manipulations, and all measures in the study, and we follow JARS (Kazak, 2018). De-identified 
+versions of data from this study will be available upon request. Data were analyzed using R, 
+version 4.1.2 (R Core Team, 2021), JMP, version 17.0 and Python, version 3.8.10 (Van Rossum 
+& Drake, 2009). This study‘s design and its analysis were not pre-registered. 
+
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  29 
+ 
+Results 
+RQ1: How do students utilize the planning support tool during game-based learning? 
+To understand how students were using the planning support tool, we first examined how 
+often they opened the planning tool. Out of the 144 students, 37 (26%) students never opened the 
+planning tool. This group of students could demonstrate cases where students did not complete 
+the tutorial (never triggered the first planning prompt), left the game running with no action, or 
+ignored the prompt. Only one student out of this group activated major game plot points and 
+solved the mystery, implying the rest abandoned the game.  
+Table 2 
+Statistics  between students that used the planning tool and those that did not.  
+  Planned 
+  No Yes 
+  (n=37) (n=106) 
+Female 51% 63% 
+Play video games > 10 hours per week  49% 51% 
+Mystery solved  0.03% 47.17% 
+Average game play duration***  24.03 min 94.52 min 
+SD (54.21 min) (82.63 min) 
+***p < .001, ** p < .01, *p < .05   
+ 
+ 
+Table 2 shows a comparison of gameplay features between those that opened the 
+planning tool at least once and those that did not. Students that did not plan averaged 24.03 
+minutes of gameplay (SD = 54.21 min) with a range of a few seconds of gameplay (equivalent to 
+opening and immediately exiting the game) to 4.27 hours of gameplay. Alternatively, students 
+that activated the planning tool averaged 94.52 minutes of gameplay (SD=82.63 min), with a 
+range of 7 minutes to 11.08 hours of gameplay. Results from a Wilcoxon rank sum test show a 
+significant difference in the average gameplay duration between students that planned and 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  30 
+ 
+students that did not (p < 0.001). One student was excluded from this analysis because they 
+demonstrated outlying planning behavior that will be discussed in future sections. 
+The remaining 106 (74%) students planned on average 3.37 times (SD = 2.15) throughout 
+their gameplay, with 50 students solving the mystery. There was no significant relationship 
+between students‘ who planned and their pre-test score. Through trace data we can better 
+understand not only students‘ planning activities, but also other aspects of their SRL behaviors. 
+For students that utilized the planning support tool, we explored additional factors relating to 
+their planning activities as shown in Table 3. 
+Table 3 
+Planning tool features demonstrative of SRL behaviors that were extracted from trace logs aggregated at the student 
+level. 
+  Average  SD 
+Planning Tool Opens  3.37 2.15 
+Voluntary Planning Tool Opens  2.12 1.81 
+Planning Instances without Modification  0.75 1.23 
+Number of Plans  4.61 3.36 
+Number of Completed Plans  0.66 0.92 
+Duration of Planning Tool use  3.16 min 2.28 min 
+ 
+ 
+Of the 357 recorded interactions, 225 were voluntary, meaning that students accessed the 
+planning tool on their own rather than in response to a prompt by the system. Voluntary use 
+comprised 63.03% of the interactions with the planning tool, with students averaging 2.12 
+voluntary interactions (SD = 1.81). The number of voluntary interactions with the planning tool 
+per student ranged from 0 to 10 interactions and the average percentage of voluntary planning 
+interactions out of all planning tool interactions was 69.13% (SD = 0.35) per student. These 
+results demonstrate that students who used the planning support tool largely voluntarily accessed 
+the scaffold and were not solely reliant on the system prompting them to plan.  
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  31 
+ 
+Another feature we constructed from the trace data was planning instances without 
+modification. A planning instance without modification is an interaction with the planning tool 
+where no changes to the students‘ plans occur. This type of action could be representative of 
+students monitoring or reflecting on their existing goals and plans. Students‘ planning instances 
+without modification ranged from 0 to 6 times across gameplay, with planning instances without 
+modification comprising 19.09% of planning tool instances on average per student (SD = 0.27). 
+These results indicate that students were potentially monitoring/reflecting on their goals for 
+about one fifth of their planning time.  
+A total of 489 plans were created across all students. Students that used the planning 
+support tool on average created 4.61 plans (SD = 3.36), with a range of 1 to 16 total plans created 
+across gameplay. These plans consisted of the following goal category distribution:  Gather 
+information (40%), Collect data (22%), Learn science content (22%), Form diagnosis (13%), and 
+Communicate findings (4%).  The most used goal category, ―gather information‖, contains goals 
+centered around getting oriented in the game like ―explore camp.‖    
+Lastly, we identified if students completed plans in their gameplay. If a student enacted 
+all actions in their plan, then that plan was deemed completed. On average, students completed 
+0.66 plans, with the maximum number of plans a student completed being 4 plans. This is much 
+lower than the number of plans students created, indicating that students may be changing their 
+plans without externalizing them in the planning support tool. This could also be due to game 
+abandonment.   
+Overall, these findings did not align with our original hypothesis that they would consistently 
+use the planning support tool across gameplay and complete their plans consistently. Results 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  32 
+ 
+indicate more work should be done to understand how to prompt students to continue planning as 
+they get closer to completing the learning scenario. 
+RQ2: How do students’ planning behaviors relate to problem-solving outcomes?  
+We performed several statistical analyses to examine the relationship between students‘ 
+planning activities and their problem-solving outcomes in the game. The results of a Fisher exact 
+test demonstrate a significant relationship between students that planned and solved the mystery 
+(p < 0.0001), meaning students that did not plan were less likely to solve the mystery (i.e., 
+provide a correct diagnosis). Because gameplay duration widely varied across students, we also 
+ran a logistic regression with just gameplay duration to assess whether duration alone is 
+predictive of solving the mystery. We did not find any significant relationship, indicating further 
+that engaging with the planning support tool helped students solve the mystery (see Table 4, 
+Model 1).  
+Table 4 
+Multiple logistic regression for predicting if students solved the mystery.  
+Predictor Estimate SE Odds Ratio p 
+Model 1 
+    Duration of gameplay 0.000 0.000 14.125 0.08 
+Model 2 
+    Pre-test score -0.118 0.088 0.889 0.183 
+Duration of gameplay 0.000 0.000 0.999 0.516 
+Duration of planning tool use -0.005 0.002 0.995 0.024 
+Total planning tool interactions 0.424 0.137 1.528 0.002 
+ 
+ 
+Results of the multiple logistic regression as shown in Table 4, Model 2 indicate that the 
+model as a whole was statistically significant (R2 = 0.098, p = .006). Individual predictors were 
+examined further, and duration of planning tool use (p =.024) and total interactions with the 
+planning tool (p = .002) were found to be significant predictors in the model. Furthermore, the 
+odds ratio for total planning tool interactions was 1.528 indicating that as the number of planning 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  33 
+ 
+tool interactions increases so does the likelihood of the mystery being solved. Interestingly, 
+planning tool duration has a slight negative effect on the likelihood of the mystery being solved, 
+indicating that there may be a time limit to how much students should spend planning for it to be 
+productive for their learning and problem solving. These results align with our hypothesis, 
+demonstrating that using the planning support tool allows for engagement in self-regulated 
+learning and can improve student problem-solving through navigating th e learning environment. 
+It is important to note the distinction we are making in our work between content learning 
+(i.e., microbiology pre- and post-tests) and gameplay performance (i.e., duration of gameplay, 
+duration and frequency of use of the planning tool). We make this distinction because we argue 
+content learning tests measure students‘ product data, while gameplay performance measures 
+students‘ process data. In other words, product data and process data are different learning-
+related measures (Azevedo & Taub, 2020). Content tests are taken before and after gameplay to 
+get an overall measure of students‘ understanding of microbiology content and performance 
+measures outline how students are performing during gameplay and are demonstrating problem-
+solving and self-regulatory behaviors, such as planning. As such, although we hypothesize 
+student gameplay will be associated with pre- and post-test score, these tests are not measures of 
+student self-regulated learning or planning, and so use of the planning tool is not examined in the 
+pre- or post-test. This demonstrates a common disconnect often seen in research with advanced 
+learning technologies (Azevedo & Taub, 2020): students are told their overall goal of the game is 
+to solve the mystery, not master microbiology content. As such, we cannot assume they planned 
+to learn the content because they might have only planned to solve the mystery, which would 
+demonstrate effective goal setting had they solved the mystery regardless of their normalized 
+learning gain score. Our results demonstrate this disconnect based on the lack of significant 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  34 
+ 
+association between pre- and post-test scores with gameplay duration. However, we did find that 
+use of the planning tool was associated with gameplay performance, which are both learning 
+process measures.  
+RQ3: Can we utilize students’ planning activities to develop data -driven student plan 
+recognition models? 
+In this section, we present the results of the student plan recognition framework, as well 
+as the prediction results after the framework improvements. 
+Single-Task Goal Recognition Results 
+The goal recognition results for each machine learning model are shown in Table 5, along 
+with majority baseline results for comparison. Overall, five out of the six models improved on 
+the macro-averaged majority baseline. Additionally, the same models improved on the majority 
+baseline for four goal categories. Interestingly, RF seemed to overfit to the majority goal 
+category, ―gather information.‖ Some models tend to ignore less-represented classes, causing a 
+model with an imbalanced dataset to overfit to more-represented classes. This may be the case 
+for RF since its decisions are based on information gain. If adaptive scaffolding used this type of 
+prediction, students would likely get frustrated because the system would only provide 
+scaffolding for goals within ―gather information.‖ The LSTM performed best for the two goal 
+categories in which students did not utilize frequently (i.e., ―Form diagnosis‖ and ―Communicate 
+findings‖) and the second highest-performing model for two other goal categories. Additionally, 
+considering macro-average, the LSTM was the most improved model on the majority baseline. 
+This indicates that LSTMs are best suited for recognizing students' goals in this setting. 
+Particularly, for goals within the categories ―Form diagnosis‖ and ―Communicate findings‖, 
+LSTMs have the potential to enable real-time support. 
+ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  35 
+ 
+Table 5 
+F-measure results for the goal recognition task. Each row represents results for a predictive model and each column 
+is a goal category. Results are averaged across the nested 5 -fold cross validation, with distribution representing the 
+test set.  
+  
+Collect 
+data 
+Comm. 
+findings 
+Form 
+diagnosis  
+Learn science 
+content  
+Gather 
+info. 
+Overall 
+ 21% 3% 3% 24% 49% Macro-avg  
+Maj. 0.00 0.00 0.00 0.00 0.74 0.15 
+SVM 0.20 0.07 0.22 0.20 0.71 0.28 
+RF 0.00 0.00 0.00 0.00 0.74 0.15 
+NB 0.42 0.12 0.23 0.43 0.58 0.35 
+LR 0.24 0.16 0.40 0.27 0.67 0.35 
+MLP 0.29 0.19 0.31 0.16 0.64 0.32 
+LSTM 0.32 0.35 0.47 0.35 0.62 0.42 
+ 
+ 
+Single-task Action Sequence Recognition Results 
+Planned action sequence results are shown in Table 6. For this task, all models improved 
+on the macro-averaged majority baseline, with NB performing best. Additionally, all models 
+performed better than the majority baseline for three of the planned action sequence clusters. NB 
+outperformed the other models for two of the planned action sequence classes. We noticed that 
+this model often predicted all four classes at a time, which might have caused the results to be 
+inflated. MLP improved on the majority baseline for the ―speak with characters‖ cluster. Based 
+on our results, we can conclude that NB is best suited for recognizing students‘ plans in this 
+setting, with LSTMs still performing relatively well for this task. 
+Multi-task Goal Recognition Results  
+Results shown in Table 7 demonstrate that there was no overall macro-average F -measure 
+improvement between single-task and multi-task goal recognition. Additionally, the performance  
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  36 
+ 
+Table 6 
+F-measure results for each predictive model and planned action se quence cluster in the planned action sequence 
+recognition task. Results are averaged across the nested 5 -fold cross validation, with distribution representing the 
+test set. 
+ Read science  
+content  
+Explore Gather and  
+scan items 
+Speak with 
+characters  
+Overall 
+ 8% 27% 28% 36% Macro-avg  
+Maj. 0.00 0.00 0.00 0.55 0.14 
+SVM 0.36 0.35 0.20 0.29 0.30 
+RF 0.31 0.41 0.00 0.18 0.22 
+NB 0.53 0.54 0.17 0.48 0.43 
+LR 0.46 0.50 0.21 0.43 0.40 
+MLP 0.29 0.19 0.31 0.64 0.32 
+LSTM 0.48 0.47 0.31 0.38 0.40 
+ 
+ 
+across individual goal categories remained very similar as well. When incorporating automatic 
+plan completion detection into the multi-task model, we saw a 3% increase in performance, 
+indicating that this preprocessing step helped reduce noise in the dataset. We also saw a 
+performance increase for ―collect data‖ and ―communicate Findings‖, further demonstrating that 
+plan completion logic helped boost performance. A total of 77 goals were removed from the 
+label set using the plan completion logic. Our interpretation of the reduction of goals from the 
+label set is that students collectively left 77 fully enacted goals in their planning support tool, 
+further showing the usefulness of trace data for detecting students‘ enactment of externalized 
+plans. 
+ 
+ 
+ 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  37 
+ 
+Table 7 
+Goal recognition  F-measure results comparing the single -task LSTM with the multi -task LSTM and the enhanced 
+framework incorporating automatic plan completion detection. Results are averaged across the nested 5 -fold cross 
+validation, with distribution representing the test  set.  
+  
+ 
+Collect 
+data 
+Comm. 
+findings 
+Form 
+diagnosis  
+Learn science  
+content  
+Gather 
+information 
+Overall 
+N dist. 21% 3% 3% 24% 49%   
+Single-task 0.32 0.35 0.47 0.35 0.62 0.42 
+Multi-task 0.31 0.37 0.47 0.36 0.61 0.42 
+N dist. 22% 5% 6% 22% 46%   
+Enhanced Multi-task 0.36 0.48 0.47 0.34 0.60 0.45 
+ 
+ 
+Multi-task Action Sequence Recognition Results  
+Unlike the goal recognition tasks, we saw an increase in overall performance for the 
+multi-task planned action sequence model, implying that a students‘ selected goal aids in 
+recognizing students planned actions (Table 8). Additionally, we saw an increase in macro-
+average F-measure when incorporating automatic plan completion detection. The plan 
+completion logic removed a total of 58 sets of planned action sequences. Similarly to the goal 
+recognition performance, we believe the removal of 58 sets of planned action sequences 
+highlights students not monitoring their plans. The automatic plan completion multi-task model 
+performed best for ―gather and scan items‖ and ―speak with characters‖ clusters as well. 
+Interestingly, we saw a performance decrease for the ―read science content‖ cluster. This 
+performance drop could be due to the associated goal categories in these plans based on the 
+multi-task architecture. In -game actions related to ―read science content‖ can be used in a variety 
+of ways across gameplay, with reading materials being available in every location in the game.  
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  38 
+ 
+Table 8 
+Planned action sequence recognition F -measure results comparing the single -task LSTM with the multi -task LSTM 
+and the enhanced framework incorporating automatic plan completion det ection. Results are averaged across the 
+nested 5-fold cross validation, with distribution representing the test set.   
+  Read science  
+content  
+Explore Gather and  
+scan items 
+Speak with 
+characters  
+Overall 
+N dist. 8% 27% 28% 36%   
+Single-task 0.48 0.47 0.31 0.38 0.40 
+Multi-task 0.34 0.44 0.49 0.39 0.42 
+N dist. 10% 28% 34% 28%   
+Enhanced Multi -task 0.31 0.46 0.53 0.40 0.43 
+ 
+ 
+More analysis is needed to understand how and when students utilized these types of 
+planned actions to understand the resulting performance drop. These results align with our 
+hypothesis and demonstrate the potential for utilizing student planning activities for adaptive 
+scaffolding in game-based learning environments.  
+Discussion and Limitations 
+In this work, we aimed to answer three research questions: (1) How do students utilize 
+the planning support tool during game-based learning? (2) How do students‘ planning behaviors 
+relate to problem-solving outcomes? (3) Can we utilize students‘ planning activities to develop 
+data-driven student plan recognition models? For RQ1, we found that students demonstrated a 
+wide variety of planning tool interactions. We also found a significant difference in the average 
+gameplay duration between students that planned and students that did not. For RQ2, our results 
+indicated that students who used the planning tool more frequently were more likely to correctly 
+solve the mystery. Finally for RQ3, all of our machine learning models outperformed the 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  39 
+ 
+majority baseline, demonstrating promise for data-driven student plan recognition models. 
+However, the variance in planning support tool usage created some limitations with our work. 
+We saw a wide variety of planning support tool usage across students in terms of how 
+often students used the tool, how many plans they made and the content of their plans. As shown 
+in the student planning scenarios, each student accessed the planning tool 5 times, which could 
+be considered similar planning behavior. However, each student had very distinct behaviors apart 
+from how often they opened the planning tool, with one student having the same goal throughout 
+gameplay yet enacting all planned actions, another student having the same plan persist 
+throughout gameplay, and the third student voluntarily accessing the planning tool to view and 
+update plans. This variance raises questions about how to best validate students' plans.  
+Additionally, the distribution of goal categories was imbalanced, with ―gather 
+information‖ being used in almost half of the plans created by students. The gather information 
+category contains goals centered around getting oriented in the game, which would likely occur 
+at the beginning of gameplay. Whereas goals in ―form diagnosis‖ likely occur after spending 
+considerable time in the game. This reasoning aligns with the distribution of goal distributions, 
+explaining why certain goal categories might not have been used as much. Further work needs to 
+be done to understand the trajectories of goals chosen by students to identify if additional 
+interventions need to be added to encourage students to plan.  
+This wide variety of planning tool use and imbalance in labels also impacted our goal and 
+planned action sequence recognition tasks. Our data-driven framework utilizes students' plans as 
+ground truth for prediction and uses them when they open the planning tool to identify input 
+sequences for the framework. If a student opens the tool and does not update their plans, a model 
+will be trained on two separate sequences of gameplay for the same label set, potentially 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  40 
+ 
+reducing overall performance. Additionally, this means that in-game event sequences might not 
+be representative of the associated goals and plans. We saw an improvement in plan recognition 
+tasks when incorporating the detection of when students completed a plan, but this only partially 
+alleviates the issue. Because our framework uses students‘ plans as labels, our models‘ 
+performance is only as good as the students‘ plans are. Assessing students‘ plans in this 
+environment is very complex as each goal category and planned action sequence clusters vary in 
+granularity. For example, the goal ―explore camp‖ could be completed by visiting many different 
+locations in the game environment, but how many locations is the optimal amount for it to be 
+deemed a good plan? Alternatively, goals in the ―Communicate findings‖ category can often be 
+completed in two events and are clearly instructed to the student on how to complete. Having a 
+theory-driven approach to assessing student planning has the potential to help improve student 
+plan recognition models and in turn students‘ planning through adaptive learning environments.  
+It is also important to note that our student plan recognition framework currently predicts 
+goal and action categories, rather than subgoals and subactions. Predicting goal and action 
+categories is useful as it provides the capability to automatically generate more general hints for 
+students. For example, if a student has not opened the planning tool for several minutes and is 
+visiting several locations in the game, the plan recognition framework could predict the student 
+has a goal within the category ―gather information.‖ The system could then provide hints for 
+other types of game actions to achieve this goal like ―read science content.‖ This type of 
+intervention would allow the student to engage in SRL behaviors by prompting them to reflect 
+and adapt their gameplay. Future work could investigate recognizing more fine-grained goals 
+and actions, as a way to provide more specific hints and feedback to students. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  41 
+ 
+One student, excluded from this analysis, demonstrated the maximum planning seen in 
+this environment. They played CRYSTAL ISLAND for almost 3.5 hours and opened the planning 
+tool 43 times, with all planning tool usages being voluntary. They had a total of 111 plans and 
+completed 2 of them, with 64% of these plans occurring before they tested any items in the 
+game. Although they were an outlier, this further demonstrates the wide range of planning 
+behaviors across students and extends the question of what is an appropriate amount of planning? 
+Although they opened the planning tool a lot, they only spent about 30 minutes planning and did 
+not complete many of their goals. This student was able to solve the mystery and seemingly was 
+engaged in other SRL processes, with 31 planning tool instances without modification.  
+Additional work could be done to identify how productive these planning behaviors were to help 
+prompt students toward optimal planning in real-time. 
+Theoretical Implications 
+Implications for Learning Analytics 
+In our work, we highlight how using learning analytics (i.e., process-level data; 
+Giannakos et al., 2022) provides much more detailed student learning data beyond examining 
+aggregated, product-level data (e.g., test scores only). For our study, we combined process and 
+product data; we examined student planning during gameplay, overall gameplay time, and 
+whether they solved the mystery. This allowed us to examine student learning processes that 
+occur during a task or series of tasks, which can guide the development of scaffolded support 
+while students are working in real-time instead of providing feedback after the fact. Without the 
+analytics data, we would not be able to examine these behaviors.  
+Despite the contributions of adaptive scaffolding, we are still faced with a significant 
+challenge related to the granularity between process and product data and the types of possible 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  42 
+ 
+inferences possible between them (Azevedo, 2020). The data collected in our study illustrate an 
+imbalance in the amounts of data because process data are more voluminous than product data, 
+and this dimension makes the automatic generation of adaptive scaffolds challenging for game-
+based learning environments. In addition, the learning analytics community needs to explore how 
+the collection of real-time data regarding planning tools be used to provide individualized 
+adaptive scaffolds when planning and other self-regulated learning behaviors are so dynamic, 
+unpredictable, and may follow various trajectories (Dever et al., 2023). 
+Our results revealed that students who did not plan spent significantly less time playing 
+the game and were less likely to solve the mystery. This is contrary to a possible misconception 
+that planning time might take away from gameplay time and thus, solving the mystery correctly. 
+In fact, results revealed interacting with the planning tool is positively predictive of solving the 
+mystery. However, our results also suggest there seems to be a limit to the amount of time spent 
+using the planning tool, as results also revealed spending too much time on the planning tool is 
+negatively related to solving the mystery. These findings indicate the quantity vs. quality 
+dichotomy related to planning and SRL, students‘ perceptions of the value of planning as a 
+learning activity, and how internal (cognitive) representations of planning are represented and 
+mapped onto external representations of planning (tools) such as those illustrated Figure 2. More 
+specifically, students need to balance the amount and quality of time planning with the amount 
+and quality of SRL processes needed to learn complex instructional material. This balance 
+requires a certain level of sophistication that not all young students possess (Hoyle & Dent, 
+2018). 
+From an SRL perspective, this suggests that although planning is an important 
+component of self-regulation (Greene et al., 2024; Winne, 2018), planning is likely most 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  43 
+ 
+effective when engaging in other SRL processes (i.e., metacognitive monitoring, effective 
+strategy use, and self-reflection) as well. For instance, by examining if students used the 
+planning tool, we are also examining if they are monitoring their plans by opening the planning 
+tool during gameplay (i.e., after making their original plan). If they make changes to their plan, 
+this indicates they are reflecting and making adaptations to their original plan. These inferences 
+can be accurately made by collecting multimodal data to understand when, what, how, and why 
+students are monitoring and regulating (Azevedo & Gasevic, 2019). This highlights the 
+interdependent nature of the learning phases, as outlined in the COPES model of SRL (Winne & 
+Hadwin, 1998, 2008). In this study, we examined the use of the planning tool, but results suggest 
+students are engaging in all SRL phases, and it would be difficult to single out planning from the 
+other SRL processes. 
+Thus, although the tool allows students to plan their gameplay behavior, examining how 
+students used the planning tool provides us with a rich source of information about all aspects of 
+SRL, not just planning. 
+Implications for SRL Skill Intervention 
+Our results suggest that implementing the planning tool in CRYSTAL ISLAND allows 
+students to generate and externalize their plans, which appears beneficial for their learning and 
+gameplay. However, future studies are needed to understand the mechanisms of how this occurs. 
+Perhaps the use of the planning tool fosters students‘ metacognitive awareness of their planning, 
+based on discrepancies between prior knowledge, task demands, and learning outcomes. In this 
+case, we would assume students have the procedural and conditional knowledge of what, when, 
+why, and how to plan. While theories of SRL focus on the importance of planning (Pintrich, 
+2000; Winne & Azevedo, 2022; Zimmerman, 2013), there is an implicit assumption that students 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  44 
+ 
+know how to do so effectively and how to demonstrate this. Our study suggests that students 
+might be capable of planning, but sometimes struggle externalizing this. In addition, whereas 
+students can externalize their plans using the static planning tool, they may soon become 
+overwhelmed as they monitor what they externalize in a static tool while enacting the plans in 
+real-time during gameplay leading to extraneous cognitive load (Wang & Lajoie, 2023). As SRL 
+theory does not focus on what planning ―looks like‖, we are unable to distinguish between being 
+able to plan versus being able to externalize a plan. We interpret our results using a gameplay 
+outcome (i.e., solving or not solving the mystery) as a proxy for planning. For example, we 
+presume students who spent time using the planning tool were more likely to solve the mystery. 
+However, we cannot confirm if we are differentiating between students who can plan or not plan, 
+or if we are distinguishing between students who can or cannot externalize their plans (i.e., know 
+how to plan, but cannot use the planning tool effectively). Future studies should focus on making 
+that distinction because it will advance theoretical assumptions of SRL, and impact how we 
+design adaptive scaffolds to improve students‘ planning, and overall SRL abilities. 
+Furthermore, SRL theory focuses on the adaptive nature of SRL (Winne, 2018). Yet, it is 
+unclear if students are aware of this. For example, our study shows some students returned to 
+their plan during gameplay, but among those students, not everyone made changes to their plan. 
+As we did not ask students why they returned to the planning tool, we cannot confirm if students 
+who returned to the planning tool without making changes were reflecting on their plan and 
+remained satisfied with it or if they wanted a reminder of their plan that they could not change 
+after they first made it. Incorporating a prompt asking students why they chose to reopen the 
+planning tool or implementing a think-aloud protocol during gameplay could address this 
+uncertainty, which is important because designing support would look different for these 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  45 
+ 
+different actions. In the near future, we envision students explaining why they went back, 
+whether they are considering changes, what types of changes, when the changes need to be 
+implemented, etc. by engaging with NPCs using generative AI techniques (Johnson, 2023).  
+When designing adaptive support, it is crucial to make sure students understand the value 
+of planning. If students do not see the value of planning, there is a small likelihood they will use 
+any kind of tool. All theories of SRL stress the impact of motivation on SRL (Bong et al., 2023; 
+Pintrich, 2000; Schunk & Zimmerman, 2012), yet it can be difficult to induce student motivation 
+in the classroom because students have different knowledge, skills, and interests (Azevedo & 
+Taub, 2020). Game-based learning has been shown to increase motivation (Nietfled et al., 2023; 
+Plass et al., 2015, 2020), however more is needed to ensure students understand the value of 
+using in-game tools, such as the planning tool, that focus on SRL. In our analysis, we found that 
+about half of the students showed limited use of the planning tool, possibly due to a lack of 
+perceived value of it. Specifically, 63 students used the planning tool two times or less and 37 
+students did not use the tool at all. Thus, if we include system elements that inform students 
+about how to plan, as well as the value of planning, this might increase the use of the planning 
+tool. For example, we can implement an intelligent agent to formulate the plan with the student 
+based on their prior knowledge (of microbiology and SRL). The system can help the student 
+monitor their performance and foster reflection to reassess the plan and if they might want to 
+make changes to it. This demonstrates the potential use of intelligent agents in games (Lester et 
+al., 2020) to foster planning, SRL, and motivation for students.   
+Finally, our results demonstrate the use of the planning tool as a teaching and research 
+tool (Azevedo et al., 2019). As researchers, implementing this tool and examining how students 
+use it provides evidence of how we can identify planning through learning analytics. Although 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  46 
+ 
+beyond the scope of this study, it is likely students demonstrate different ‗types‘ of planning in 
+the data, some of which lead to successful gameplay and some that do not. It will be difficult to 
+identify and visualize these different types of planning because it is a multi-dimensional 
+construct (i.e., include goals or sub-goals, hierarchy of goals, explicitness of goals, hypothetical 
+goals, complexity of goals, sequence of goals, quality of goals, timing of forming plan and when 
+they adjust plans, etc.). Therefore, future research will focus on determining the different types 
+of plans found in the data and what are the optimal visualizations of those data to induce, foster, 
+and support students‘ planning. As a teaching tool, the planning tool itself can be used to teach 
+the importance of planning in the classroom across subjects, with and beyond CRYSTAL ISLAND. 
+In addition, teachers can access the data visualizations in a teacher dashboard (Bodily et al., 
+2018; Wiedbusch et al., 2021) to monitor students‘ planning and other SRL processes, which can 
+impact their instructional decision making (see Taub & Azevedo, 2023). 
+Taking these results and interpretations into consideration, we believe including a 
+planning tool within CRYSTAL ISLAND, or any game-based learning environment, has the 
+potential to enhance students‘ self-regulatory skills by allowing them to externalize their plans 
+during game-based learning. This also provides advancements for adaptive scaffolding in real-
+time based on learning analytics data captured by the system and visualized for teachers to 
+implement this into the classroom. 
+Conclusions and Future Directions 
+Planning is one of the most challenging aspects of self-regulated learning with game-
+based learning environments. In our investigation of 144 students' gameplay in CRYSTAL ISLAND, 
+we found that the incorporation of the planning support tool aided in students' explicit planning 
+and thus, them winning the game. We noted a variance in how students used the planning tool, as 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  47 
+ 
+well as their plan composition. This explicit planning analysis contributes to the field‘s overall 
+understanding of how students engage in planning and demonstrates the potential of 
+incorporating similar tools in other online environments to help develop students‘ SRL abilities. 
+The success in constructing and improving our student plan recognition framework with 
+students‘ planning activities demonstrates the potential for real-time adaptive scaffolding for 
+students.  
+Theoretically, our game-based learning environment provides both learning and research 
+tools capable of triggering planning as well as collecting real-time evidence of when, how, and 
+under what conditions students planned and set goals. These data are key to augmenting current 
+theories of SRL that have yet to describe the temporal nature of planning. In addition, existing 
+models do not enforce the individual nature of all self-regulatory processes, such that planning 
+might look different for students with different abilities using different strategies. Our analyses 
+emphasize that one size does not fit all, which has implications for how we define planning in 
+our theoretical models.  Methodologically, game-based learning environments provide a 
+measurement tool to collect fine-grained log-file trace data regarding the timing, duration, 
+quality, quantity, and sequences of planning activities that can be measured in real -time instead 
+of using self-report measures. Analytically, our approaches were used to answer key questions 
+related to planning and we highlight the strengths and challenges of using both traditional 
+statistics and contemporary machine learning techniques. 
+Future work could investigate incorporating planning support tools in other game-based 
+learning environments to better understand how these results generalize. Additionally, 
+determining a theory-driven approach to evaluating students‘ plans and goal setting is necessary 
+to further assess and improve students' SRL skills. Recent advancements in generative artificial 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  48 
+ 
+intelligence also have potential for providing more personalized scaffolding to students through 
+providing explanations of predictions. Lastly, implementing real-time adaptive scaffolds based 
+on student planning activities while collecting multimodal data would further contribute to our 
+understanding of how we can validate the identification of SRL processes, target the individual 
+nature of student planning, and aid in student learning. 
+Acknowledgements 
+This research was supported by funding from the National Science Foundation under grant DUE-
+1761178. Any opinions, findings, and conclusions expressed in this material are those of the 
+authors and do not necessarily reflect the views of the NSF. 
+References  
+Azevedo, R. (2020). Reflections on the field of metacognition: Issues, challenges, and opportunities. 
+Metacognition and Learnin g, 15, 91-98. 
+Azevedo, R., Bouchet, F., Duffy, M., Harley, J., Taub, M., Trevors, G., ... & Cerezo, R. (2022). Lessons 
+learned and future directions of MetaTutor: Leveraging multichannel data to scaffold self -
+regulated learning with an intelligent tutoring system. Frontiers in Psychology , 13, 813632. 
+Azevedo, R., Mudrick, N. V., Taub, M., & Bradbury, A. E. (2019). Self -regulation in computer-assisted 
+learning systems. In J. Dunlosky & K. A. Rawson (Eds.), The Cambridge handbook of cognition 
+and education (pp. 587 –618). Cambridge University Press . 
+https://doi.org/10.1017/9781108235631.024 
+Azevedo, R., & Gašević, D. (2019). Analyzing multimodal multichannel data about self -regulated 
+learning with advanced learning technologies: Issues and challenges. Computers in Human 
+Behavior , 96, 207–210. https://doi.org/10.1016/j.chb.2019.03.025 
+Azevedo, R., & Taub, M. (2020). The challenge of measuring processes and outcomes while learning 
+from multiple representations with advanced learning technologies. In P. Van Meter, A. List, D. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  49 
+ 
+Lombardi, & P. Kendeou (Eds.), Handbook of learning from multiple representations and 
+perspectives  (pp. 532-553). Routledge. https://doi.org/10.4324/9780429443961. 
+Azevedo, R., & Wiedbusch , M. (2023). Theories of metacognition and pedagogy applied in AIED 
+systems. Handbook of Artificial Intelligence in Education , 45-67. 
+Bisson, F., Larochelle, H., & Kabanza, F. (2015, June). Using a recursive neural network to learn an 
+agent's decision model for plan recognition. In Twenty-Fourth International Joint Conference on 
+Artificial Intelligence  (IJCAI), 918–924. 
+Bodily, R., Kay, J., Aleven, V., Jivet, I., Davis, D., Xhakaj, F., & Verbert, K. (2018). Open learner 
+models and learning analytics dashboards: a systematic review. In S. B. Shum, R. Ferguson, A. 
+Merceron, & X. Ochoa (Eds.), Proceedings of the 8th international conference on learning 
+analytics and knowledge  (pp. 41-50). ACM. https://doi.org/10.1145/3170358.3170409. 
+Bernacki, M. L. (2017). Exa mining the cyclical, loosely sequenced, and contingent features of self -
+regulated learning: Trace data and their analysis. In Handbook of self-regulation of learning and 
+performance  (pp. 370-387). Routledge. 
+Boeda, G. (2021). Multi-Agent Cooperation in Games with Goal Oriented Action Planner: Use Case in 
+WONDER Prototype Project. Proceedings of the AAAI Conference on Artificial Intelligence and 
+Interactive Digital Entertainment , 17(1), 204–207.  
+Boekaerts, M., & Pekrun, R. (2015). Emotions and emotion regulation in academic settings. Handbook of 
+educational psychology , 3, 76-90. 
+Bong, M., Reeve, J., & Kim, S. I. (Eds.). (2023). Motivation science: Controversies and insights . Oxford 
+University Press. 
+Carpenter, D., Cloude, E., Rowe, J., Azevedo, R., & Lester,  J. (2021, April). Investigating student 
+reflection during game-based learning in middle grades science. In LAK21: 11th International 
+Learning Analytics and Knowledge Conference  (pp. 280-291). 
+Cloude, E., Carpenter, D., Dever, D., Azevedo, R., & Lester, J. (2021). Game-based learning analytics for 
+supporting adolescents‘ reflection. Journal of learning analytics , 8(2). 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  50 
+ 
+Cogliano, M., Bernacki, M. L., Hilpert, J. C., & Strong, C. L. (2022). A self regulated learning analytics 
+prediction-and-intervention design: Detecting and supporting struggling biology students. Journal 
+of Educational Psychology , 114(8), 1801–1816. https://doi.org/10.1037/edu0000745 
+Conati, C., Gertner, A., & Vanlehn, K. (2002). Using Bayesian networks to manage uncertainty in student 
+modeling. User Modeling and User -Adapted Interaction , 12(4), 371-417. 
+Dever, D. A., Amon, M. J., Vrzakova, H., Wiedbusch, M. D., Cloude, E. B., &  Azevedo, R. (2022). 
+Capturing sequences of learners' self -regulatory interactions with instructional material during 
+game-based learning using auto-recurrence quantification analysis. Frontiers in Psychology , 13, 
+813677. 
+Dever, D. A., Sonnenfeld, N. A., W iedbusch, M. D., Schmorrow, S. G., Amon, M. J., & Azevedo, R. 
+(2023). A complex systems approach to analyzing pedagogical agents‘ scaffolding of self -
+regulated learning within an intelligent tutoring system. Metacognition and Learning , 1-33. 
+Dever, D. A., Wiedbusch, M. D., Romero, S. M., & Azevedo, R. (2024). Investigating pedagogical 
+agents' scaffolding of self‐regulated learning in relation to learners' subgoals. British Journal of 
+Educational Technology . 
+Dever, D. A., Wiedbusch, M. D., Romero, S. M., Smith, K., Patel, M., Sonnenfeld, N., ... & Azevedo, R. 
+(2023). Identifying the effects of scaffolding on learners‘ temporal deployment of self -regulated 
+learning operations during game-based learning using multimodal data. Frontiers in Psychology , 
+14. 
+D'Mello, S. K., & Graesser, A. (2023). Intelligent tutoring systems: How computers achieve learning 
+gains that rival human tutors. In Handbook of educational psychology  (pp. 603-629). Routledge. 
+Duarte, F. F., Lau, N., Pereira, A., & Reis, L. P. (2020). A survey  of planning and learning in games. 
+Applied Sciences , 10(13), 4529. 
+Geden, M., Emerson, A., Carpenter, D., Rowe, J., Azevedo, R., & Lester, J. (2021). Predictive student 
+modeling in game -based learning environments with word embedding representations of 
+reflection. International Journal of Artificial Intelligence in Education , 31, 1-23. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  51 
+ 
+Ghallab, M., Nau, D., & Traverso, P. (2016). Automated planning and acting . Cambridge University 
+Press. 
+Giannakos, M., Spikol, D., Di Mitri, D., Sharma, K., Ochoa, X., & Ham mad, R. (2022). Introduction to 
+multimodal learning analytics. In The multimodal learning analytics handbook (pp. 3-28). Cham: 
+Springer International Publishing. 
+Graesser, A., & McNamara, D. (2010). Self -regulated learning in learning environments with pedagogical 
+agents that interact in natural language. Educational Psychologist , 45(4), 234-244. 
+Greene, J. A., Bernacki, M. L., & Hadwin, A. F. (2024). Self -regulation. Handbook of educational 
+psychology , 314-334. 
+Gupta, A., Carpenter, D., Min, W., Rowe, J., Azevedo, R., & Lester, J. (2022, October). Enhancing 
+multimodal goal recognition in open -world games with natural language player reflections. In 
+Proceedings of the aaai conference on artificial intelligence and interactive digital entertainment 
+(Vol. 18, No. 1, pp. 37-44). 
+Hochreiter, S., & Schmidhuber, J. (1997). Long short -term memory. Neural computation, 9(8), 1735 -
+1780. 
+Hooshyar, D., Yousefi, M., &  Lim, H. (2019). A systematic review of data -driven approaches in player 
+modeling of educational games. Artificial Intelligence Review , 52(3), 1997 –2017. 
+https://doi.org/10.1007/s10462-017-9609-8 
+Hoyle, R. H., & Dent, A. L. (2018). Developmental trajectori es of skills and abilities relevant for self-
+regulation of learning and performance. In D. H. Schunk & J. A. Greene (Eds.), Handbook of 
+self-regulation of learning and performance  (pp. 49–63). Routledge/Taylor & Francis Group. 
+https://doi.org/10.4324/9781315697048-4 
+Hunt, J. H., Taub, M., Marino, M., Duarte, A., Bentley, B., Holman, K., & Kuhlman, A. (2023). Effects 
+of game-enhanced supplemental fraction curriculum on student engagement, fraction knowledge, 
+and STEM interest. Education Sciences , 13(7), 646. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  52 
+ 
+Johnson, W. L. (2023). How to Harness Generative AI to Accelerate Human Learning. International 
+Journal of Artificial Intelligence in Education , 1-5. 
+Kazak, A. E. (2018). Journal article reporting standards. 
+Lester, J. C., Spain, R. D., Rowe, J. P., & Mot t, B. W. (2020). Instructional support, feedback, and 
+coaching in game-based learning. In J. L. Plass, R. E. Mayer, & B. D. Homer (Eds.), Handbook of 
+game-based learning  (pp. 209-237). MIT Press.  
+Levy, O., & Goldberg, Y. (2014, June). Dependency-based word embeddings. In Proceedings of the 52nd 
+Annual Meeting of the Association for Computational Linguistics , 2, 302-308. 
+Liu, S. M., & Chen, J. H. (2015). A multi -label classification based approach for sentiment classification. 
+Expert Systems with Applicatio ns, 42(3), 1083-1093. 
+Madjarov, G., Kocev, D., Gjorgjevikj, D., & Džeroski, S. (2012). An extensive experimental comparison 
+of methods for multi-label learning. Pattern recognition , 45(9), 3084-3104. 
+Mayer, I., Bekebrede, G., Warmelink, H., & Zhou, Q. (201 4). A brief methodology for researching and 
+evaluating serious games and game-based learning. In Psychology, pedagogy, and assessment in 
+serious games  (pp. 357-393). IGI Global. 
+McLaren, B. M., & Nguyen, H. A. (2023). 20. Digital learning games in artifici al intelligence in 
+education (AIED): a review. Handbook of Artificial Intelligence in Education , 440. 
+Min, W., Mott, B., Rowe, J., Liu, B., & Lester, J (2016). Player Goal Recognition in Open-World Digital 
+Games with Long Short-Term Memory Networks. Proceedings of the Twenty-Fifth International 
+Joint Conference on Artificial Intelligence , 2590-2596, New York, New York. 
+Min, W., Mott, B., Rowe, J., Taylor, R., Wiebe, E., Boyer, K. E., & Lester, J. (2017, September). 
+Multimodal goal recognition in open-world digital games. In Thirteenth Artificial Intelligence 
+and Interactive Digital Entertainment Conference , 80–86. 
+Nietfeld, J. L., Sperling, R. A., & Young, T. M. (2023). More than just fun and games: The role of games 
+in postsecondary education to support self‐regulated learning. New Directions for Teaching and 
+Learning , 2023 (174), 41-47. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  53 
+ 
+Pereira, R. B., Plastino, A., Zadrozny, B., & Merschmann, L. H. (2018). Correlation analysis of 
+performance measures for multi -label classification. Information Process ing & Management , 
+54(3), 359-369. 
+Pintrich, P. R. (2000). The role of goal orientation in self -regulated learning. In M. Boekaerts, P. R. 
+Pintrich, & M. Zeidner (Eds.), Handbook of self -regulation  (pp. 451–502). Academic Press. 
+https://doi.org/10.1016/B978-012109890-2/50043-3. 
+Plass, J. L., Homer, B. D., & Kinzer, C. K. (2015). Foundations of game -based learning. Educational 
+Psychologist , 50(4), 258–283. https://doi.org/10.1080/00461520.2015.1122533 
+Plass, J. L., Mayer, R. E., & Homer, B. D. (Eds.). (2020). Handbook of game-based learning. MIT Press.  
+Qian, M., & Clark, K. R. (2016). Game -based Learning and 21st century skills: A review of recent 
+research. Computers in human behavior , 63, 50-58. 
+R Core Team (2021). R: A language and environment for statistica l computing. R Foundation for 
+Statistical Computing, Vienna, Austria. https://www.R-project.org/ 
+Rabkina, I., Kantharaju, P., Wilson, J. R., Roberts, M., & Hiatt, L. M. (2022). Evaluation of Goal 
+Recognition Systems on Unreliable Data and Uninspectable Age nts. Frontiers in Artificial 
+Intelligence , 4, 734521. https://doi.org/10.3389/frai.2021.734521 
+Rabkina, I., Kantharaju, P., Wilson, J. R., Roberts, M., & Hiatt, L. M. (2021). Comparing Hierarchical 
+Goal Recognition via HTN, CCG, and Analogy. Proceedings of  the AAAI 2021 Workshop on 
+Plan, Activity, and Intent Recognition . 
+Rowe, J. P., Shores, L. R., Mott, B. W., & Lester, J. C. (2011). Integrating learning, problem 
+solving, and engagement in narrative-centered learning environments. International Journal of 
+Artificial Intelligence in Education , 21(1-2), 115-133. 
+Ruder, S. (2017). An overview of multi -task learning in deep neural networks. arXiv preprint 
+arXiv:1706.05098. 
+Schunk, D. H., & Zimmerman, B. J. (Eds.). (2012). Motivation and self -regulated learning:  Theory, 
+research, and applications . Routledge. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  54 
+ 
+Shabrina, P., Mostafavi, B., Chi, M., & Barnes, T. (2023, June). Impact of Learning a Subgoal -Directed 
+Problem-Solving Strategy Within an Intelligent Logic Tutor. In International Conference on 
+Artificial Intelligence in Education  (pp. 389-400). Cham: Springer Nature Switzerland. 
+Shergadwala, M. N., Teng, Z., & El-Nasr, M. S. (2021). Can We Infer Player Behavior Tendencies from a 
+Player‘s Decision-Making Data? Integrating Theory of Mind to Player Modeling. Proceedings of 
+the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, 17(1), 195–
+202. 
+Shute, V., Rahimi, S., & Smith, G. (2019). Game -based learning analytics in physics playground. Data 
+analytics approaches in educational ga mes and gamification systems , 69-93. 
+Shute, V. J., & Rahimi, S. (2021). Stealth assessment of creativity in a physics video game. Computers in 
+Human Behavior , 116, 106647. 
+Squire, K. (2008). Open-Ended Video Games: A Model for Developing Learning for the Interactive Age. 
+The Ecology of Games: Connecting Youth, Games, and Learning , 167–198. 
+Srinivasa-Desikan, B. (2018). Natural Language Processing and Computational Linguistics: A practical 
+guide to text analysis with Python, Gensim, spaCy, and Keras . Packt P ublishing Ltd. 
+Sukthankar, G., Geib, C., Bui, H., Pynadath, D., & Goldman, R. P. (Eds.). (2014). Plan, activity, and 
+intent recognition: Theory and practice . Newnes. 
+Taub, M., & Azevedo, R. (2023). Teachers as self -regulated learners: The role of multimoda l data 
+analytics for instructional decision making. New Directions for Teaching and Learning , 
+2023 (174). 25–32. https://doi.org/10.1002/tl.20545 
+Taub, M., & Azevedo, R. (2019). How does prior knowledge influence eye fixations and sequences of 
+cognitive and metacognitive SRL processes during learning with an intelligent tutoring system?. 
+International Journal of Artificial Intelligence in Education , 29, 1-28. 
+Taub, M., Sawyer, R., Lester, J., & Azevedo, R. (2020a). The impact of contextualized emotions on self-
+regulated learning and scientific reasoning during learning with a game -based learning 
+environment. International Journal of Artificial Intelligence in Education , 30, 97-120. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  55 
+ 
+Taub, M., Sawyer, R., Smith, A., Rowe, J., Azevedo, R., & Lester, J. (2020b). The agency effect: The 
+impact of student agency on learning, emotions, and problem-solving behaviors in a game-based 
+learning environment. Computers & Education , 147, 103781. 
+Van Rossum, G., & Drake, F. L. (2009). Python 3 Reference Manual. Scotts Valley, CA: CreateSpace. 
+Ware, S. G., & Siler, C. (2021). Sabre: A Narrative Planner Supporting Intention and Deep Theory of 
+Mind. Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital 
+Entertainment, 17(1), 99–106. 
+Wang, T., &  Lajoie, S. P. (2023). How Does Cognitive Load Interact with Self -Regulated Learning? A 
+Dynamic and Integrative Model. Educational Psychology Review , 35(3), 69. 
+Weintrop, D., & Wilensky, U. (2019). Transitioning from introductory block -based and text -based 
+environments to professional programming languages in high school computer science 
+classrooms. Computers & Education , 142, 103646. 
+Wiedbusch, M., Kite, V., Yang, X., Park, S., Chi, M., Taub, M., & Azevedo, R. (2021). A theoretical and 
+evidence-based conce ptual design of MetaDash: An intelligent teacher dashboard to support 
+teachers decision making and students self -regulated learning. Frontiers in Education . 
+https://doi.org/10.3389/feduc.2021.570229 
+Winne, P. (2018). Cognition and metacognition within self-regulated learning. In D. Schunk & J. Greene 
+(Eds.), Handbook of self-regulation of learning and performance (2nd ed., pp. 36–48). Routledge. 
+Winne, P., & Azevedo, R. (2022). Metacognition and self -regulated learning. In R. Sawyer (Ed.), The 
+Cambridge handbook of the learning sciences (3rd ed., pp. 93-113). Cambridge University Press. 
+https://doi.org/10.1017/9781108888295.007 
+Winne, P., & Hadwin, A. (1998). Studying as self-regulated learning. In D. J. Hacker, J. Dunlosky, & A. 
+C. Graesser (Eds.), Metacogn ition in educational theory and practice  (pp. 227–304). Erlbaum. 
+Winne, P., & Hadwin, A. (2008). The weave of motivation and self-regulated learning. In D. Schunk & B. 
+Zimmerman (Eds.), Motivation and self-regulated learning: Theory, research, and applicat ions 
+(pp. 297–314). Taylor & Francis. 
+
+STUDENT PLANNING IN GAME-BASED LEARNING ENVIRONMENTS  56 
+ 
+Weerawardhana, S., Whitley, D., & Roberts, M. (2021). Domain -independent Plan Intervention. 
+Proceedings of the AAAI 2021 Workshop on Plan, Activity, and Intent Recognition . 
+Wouters, P., & Van Oostendorp, H. (2013). A m eta-analytic review of the role of instructional support in 
+game-based learning. Computers & Education , 60(1), 412-425. 
+Yang, L., & Shami, A. (2020). On hyperparameter optimization of machine learning algorithms: Theory 
+and practice. Neurocomputing , 415, 295-316. 
+Zimmerman, B. J. (2013). From cognitive modeling to self -regulation: A social cognitive career path. 
+Educational psychologist , 48(3), 135-147. 

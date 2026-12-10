@@ -1,0 +1,662 @@
+Game as Book: Selecting Video Games for Academic Libraries based on Discipline
+Speciﬁc Knowledge
+Christopher M. Thomas a,⁎, Jerremie Clyde b
+a Learning Commons, University of Calgary-Qatar, PO Box 23133, Doha, Qatar
+b Libraries and Cultural Resources, University of Calgary, 2500 University Drive NW, Calgary, Alberta T2N 1N4, Canada
+abstractarticle info
+Article history:
+Received 25 February 2013
+Accepted 25 July 2013
+Available online 8 September 2013
+Keywords:
+Video games
+Collections
+History
+Academic libraries
+In response to the increased use and study of video games in academic work, academic libraries have started
+building or have expanded their video game collections. Collection development practices, however, have
+focused on collecting video games based on their format and not on their subject and disciplinary content. The
+authors of this article suggest that video games, while “read” differently than monographs, can communicate
+knowledge in unambiguous and discipline speci ﬁc ways. Using the discipline of history as an example, the
+authors examined four World War II commercial video games to see how well these games communicated
+discipline-speciﬁc knowledge. Although none of the four video games evaluated would be identiﬁed as scholarly,
+two of the video games could be considered as sources of historical knowledge. As scholars begin to explore the
+creation and use of video games as secondary or tertiary sources in addition to primary sources or objects of
+study, academic libraries should include video games in their collections based on the video games' disciplinary
+content and the scholarly arguments that they present. The authors recommend a process for evaluating video
+games that could be used for most academic disciplines.
+© 2013 Published by Elsevier Inc.
+INTRODUCTION
+Digital video games, like monographs, have the potential to commu-
+nicate discipline speci ﬁc knowledge and as such could be used by
+scholars (students and researchers) as secondary or tertiary sources,
+rather than as primary sources or objects of study only. The video
+game's content and the player's experience would both be recognizable
+as disciplinary knowledge. While “read” differently than a monograph,
+and not well-recognized by current academic library collection practices,
+their ability to communicate discipline speciﬁc knowledge means that
+video games could be included in academic library collections based on
+their content rather than their format.
+Video games have already expanded beyond a medium solely for
+entertainment. Games are grouped into such categories as serious
+games, games designed for education and social change, like Darfur is
+Dying (Ruiz, York, Stein, Keating, & Santiago, 2008 ), Global Con ﬂict:
+Palestine (Serious Games Interactive, 2007 )a n d Caduceus (The
+Education Arcade, 2009 ), as well as indie (independent) and art
+games: games that explore and push the limits of visual and game play
+experience, like A Slow Year: Game Poems (Bogost, 2010), Dear Esther
+(thechineseroom, 2012)a n d Journey (thatgamecompany, 2012). The
+academic study and scholarly examination of video games are still
+relatively new and further exploration of this medium's potential will
+continue to expand. As academic libraries begin to develop video
+game and related media collections, libraries and librarians need to be
+cognizant of this evolving medium and anticipate and respond to
+these changes. These collections could become marginalized if access
+and format continue to be the sole collection focus.
+Using the discipline of history as an example, we will explore how
+video games can convey discipline speci ﬁc knowledge as found in
+monographs and establish a possible framework for how games can be
+selected for an academic library collection based on content and not
+format. To do this, we will provide an overview of the essential elements
+of scholarly history and its characteristics of scholarly communication;
+ambiguity, rhetoric, and transparency of sources. Through this under-
+standing of what makes a monograph scholarly in the ﬁeld of history,
+we will analyze four World War Two (WWII) video games to determine
+if they are history, and if they are history, are they scholarly and how
+effectively do they communicate discipline speciﬁc knowledge.
+If video games contain discipline speci ﬁc content then academic
+libraries should consider including video games in their collections as
+secondary or tertiary sources. This approach, however; is dependent
+upon an understanding of how a discipline creates and communicates
+knowledge and upon the existence of video games that contain scholarly
+arguments.
+CURRENT VIDEO GAME COLLECTION PRACTICES IN
+ACADEMIC LIBRARIES
+Video games have been a popular media format for over thirty years
+but it is only within the last decade that academic libraries, such as the
+The Journal of Academic Librarianship 39 (2013) 522–527
+⁎ Corresponding author. Tel.: +974 4406 5230.
+E-mail addresses:cthomas@ucalgary.ca(C.M. Thomas),jvclyde@ucalgary.ca(J. Clyde).
+0099-1333/$ – see front matter © 2013 Published by Elsevier Inc.
+http://dx.doi.org/10.1016/j.acalib.2013.07.002
+Contents lists available at ScienceDirect
+The Journal of Academic Librarianship
+
+library at Simon Fraser University Surrey Campus in 2001 (Gick, 2008),
+have begun to add video games to their collections for study and
+research. There is very little research focusing on collecting video
+games for academic libraries and most of this literature has appeared
+in the last few years. The literature ( Baker et al., 2008; Kane, Soehner,
+& Wei, 2007; Laskowski & Ward, 2009; Smith, 2008; Tappeiner &
+Lyons, 2008) has focused on the practical aspects of video game collec-
+tion development in academic libraries such as acquisitions, circulation,
+access, preservation and the maintenance of video game collections.
+Selection has also been a focus of discussion in the literature but concen-
+trates on the challenges and processes of selecting games based on their
+format rather than the disciplinary content of the games.
+The most recent and comprehensive review of video game collection
+for academic libraries is Robson and Durkee's (2012) article, “New
+Directions for Academic Video Game Collections: Strategies for Acquiring,
+Supporting, and Managing Online Materials.” The authors identiﬁed ﬁve
+themes on academic video game collections that have emerged in the
+LIS literature and suggest that the key elements of academic video
+game collection have already been established. The next stage of
+video game collection development in academic libraries, according to
+the authors, is expanding the game genres that are collected beyond
+commercial games and look to collecting serious, independent, and
+artistic games as well as collecting or providing access to games on
+other mediums and platforms. The authors focus on the acquisition
+and management of these resources but do not suggest selecting these
+resources for their scholarly content.
+Overall, the literature considers video games as primary sources or
+objects of study within speciﬁc disciplines, such as game studies (Smith,
+2008), computer design ( Kane et al., 2007 ), or speech communication
+(Laskowski & Ward, 2009 ), and not as scholarly works in their own
+right, capable of communicating new knowledge.
+METHODS
+To evaluate video games as disciplinary or scholarly works, we
+followed a process model to guide this evaluation. This process model
+consists of three steps; 1) play the game; 2) determine if the game
+creates new knowledge based on the ways of knowing within a disci-
+pline, and if so; 3) determine if the game communicates that discipline
+speciﬁc knowledge effectively. The second and third steps require an
+understanding of the discipline within which the video games reside.
+STEP 1: GAME PLAY
+For the ﬁrst step, an evaluator would not need to play an entire game
+if there is sufﬁcient evidence to precede to steps two and three. Often, a
+demo will provide ample game play experience to analyze the content.
+For this analysis, with the discipline of history being the focus, we
+selected four WWII-based commercial video games; Call of Duty 2
+(Inﬁnity Ward, 2005 ), Brothers in Arms: Road to Hill 30 (Gearbox
+Software, 2005), Company of Heroes (Relic Entertainment, 2006), and
+Making History: The Calm and the Storm (Rejack, 2007). These games
+provide a sampling of different game genres; including ﬁrst-person
+shooters, real-time strategy, and grand strategy. The choice of game
+was limited to games that were accessible either through ownership
+or through a demo download. Although we did not focus on one partic-
+ular WWII event, three of the games concentrated on the conﬂict during
+or after the Allied invasion of Normandy. Many of the games contained a
+multi-player version but we focused solely on the single-player game
+experience. Multi-player versions of video games are not scripted and
+do not necessarily provide a narrative as a single player version of a
+game does. The actions of the multiple players will in ﬂuence the play
+experience. Conceivably, if there are strong unambiguous themes and
+or historical arguments presented a signiﬁcant amount of play is likely
+necessary to make that clear. History also relies on narrative therefore
+multi-player versions are not applicable to this form of analysis. Multi-
+player games and game play are more complex and are worthy of a
+separate inquiry. For example, further exploration of peer learning in
+multiplayer contexts.
+INTRODUCTION TO THE DISCIPLINE OF HISTORY RELATING TO STEPS 2 AND 3
+While the ﬁrst step requires little explanation, it is important to
+understand the context of history as popular entertainment and as a
+scholarly discipline. There is already a signi ﬁcant body of literature
+looking at the use of history themed games, their use in the classroom,
+the development of best practice in historical simulations, and the crea-
+tion of scholarly games ( Clyde & Wilkinson, 2011, 2012; Fisher, 2011;
+Kee et al., 2009 ). We have focused on history as our example as the
+past is a popular setting for all types of storytelling mediums: period
+plays, television, ﬁlms, novels, reenactments, and computer games.
+These varied expressions of the past or historicisms all make claims to
+some degree of historical accuracy or veracity. What separates scholarly
+history from most popular expressions of the past is not only a truth
+claim, meaning the reader is at least in part limited to deciding if the
+claims are true or false, but also how that truth claim is established.
+The majority of scholarly history, regardless of the subject being studied,
+constructs the past as history in a particular way that allows it to be part
+of the larger scholarly debate and contribute to our ever expanding
+knowledge of our past. Fundamental to how scholarly history works is
+the notion that the historian constructs or creates the past as history,
+as opposed to reconstructing or recreating the real past; to illustrate
+this we will contrast scholarly history with other popular forms of
+expressing the past.
+Most popular forms of historicism either reconstruct the past by
+suggesting, either directly or indirectly, that what the forms are offering
+is the past itself, or they deconstruct the notion of history and suggest
+that the past is fully reliant on either our notions of the present, or our
+notions of self and as such no independent understanding of the past
+is possible (and one might suggest, if that notion is taken far enough,
+no shared understanding either). The reconstructionist approach to
+the past is seen in the claims of games like Making History: The Calm &
+The Storm (Rejack, 2007)a n dt h eBrother's in Arms (Gearbox Software,
+2005) series. Popular media surrounding these games suggests that
+they have virtually recreated the past by getting all the facts right, and
+by as far as possible getting all the facts (Rejack, 2007). The game crea-
+tors assume that through the amassment of historical fact they can tell
+the “real” story (Clyde, Hopkins, & Wilkinson, 2012, p 5). It is a similar
+claim made with ﬁlms, documentaries and print histories. What this
+approach obscures for the student player/reader is that no matter how
+many facts one has, one is still simply describing the past as opposed
+to constructing a reasoned argument about the past. This form of histor-
+icism is seen at historic sites where staff recreate the past as well as in
+older scholarly histories. It is incongruent to see a new media adopting
+an old message, a form of writing history that is no longer practiced by
+the majority of historians. The description is of course not the thing, one
+can have a wonderful description of a potato, but it is still just a descrip-
+tion, you cannot make french fries from the description. It is more
+important for the student to understand, and is more obvious in a schol-
+arly history, that a history is an argument constructed through observa-
+tion (which is fact applied in a particular context).
+If a work, like a print book or a digital video game, is attempting to
+express the past as history, or possibly operate in an older style and
+recreate the past through an amassment of facts, one still needs to eval-
+uate the content. For an academic library a basic question is whether or
+not the work is scholarly history and to what degree is its information
+useful to students. The two key parts of any history to be studied are
+how the arguments are constructed, as this establishes whether or not
+it is a history, and then how those arguments are communicated.
+Some attributes that need to be considered in determining if a work is
+history include; narrative, explanation, and determinism. The attributes
+of how an argument is communicated, regardless of media format,
+523C.M. Thomas, J. Clyde / The Journal of Academic Librarianship 39 (2013) 522–527
+
+impact the sources utility to the learner, and include the degree of
+ambiguity, rhetoric in place of empiricism, and the transparency of
+sources.
+STEP 2: CONSTRUCTING THE PAST AS HISTORY
+To determine if a given game or book is a suitable addition to a
+history collection it is necessary to consider how it constructs the past
+as an argument. To be history the argument relies upon observation
+(which requires the interpretation of facts to generate evidence) and
+is expressed in a narrative form. Narrative is the main tool used to
+understand past action and is used to construct the past, explain that
+construction, and to judge its truth value. Regardless of whether a text
+presents a clear or concise narrative, if the building blocks of an
+argument are present (fact, evidence, and the relationships between
+them), the reader will still create a narrative for themselves as they
+work to understand and judge the veracity of the argument or
+construction.
+A history generally seeks to answer a question, through argument,
+about why X happened, with X generally relating to human agents
+(agents being singular or plural, a particular individual or an identiﬁable
+group, i.e. the lower classes). Not only is a history an explanation of
+causes from the context of its time but it is also objective and is neither
+focused on moral judgment nor is it a condemnation or praise and
+justiﬁcation of past action based on current knowledge or values. The
+game Colonization (MicroProse Software, 1994 )a b a n d o n so b j e c t i v i t y
+by ensuring the only way to complete the game, regardless of the nation
+the player controls, is to violently rebel against the colonies country
+of origin and war with the indigenous populations. This does not neces-
+sarily represent all colonial experiences and instead of representing
+observed facts about the past it both praises and justi ﬁes the historical
+development of the United States.
+Determinism suggests that because an event occurred in a particular
+way that is how it had to occur and determinism then acts as a form of
+explanation. This is considered a crucial fallacy in historical thinking and
+for a history to be a valid scholarly construction of the past it must be
+avoided. Avoiding determinism becomes a challenge in digital games
+as game designers have the players, either human or computer, making
+the same decisions as historical agents and arriving at the same out-
+comes. The game Colonization is a good example where by making
+particular decisions it is not only possible to recreate the history of the
+United States of America, it is also impossible, regardless of the player's
+actions to avoid certain events of America's past, such as going to war
+with a colony's parent nation. The game argues that because America
+fought a war of independence, a war of independence was necessary;
+that the event took place is the explanation for its taking place. Addi-
+tionally, game designers, to create engaging game play, will often use
+‘what if’ scenarios to explore historical events. By changing the inputs
+(i.e. decisions) of the process, the player's engagement with this ‘past’
+can convince the player of the validity of these new outcomes. The player
+changes historical circumstances to see what happens. History looks at
+what and why an event occurred, not what might have occurred. This
+ﬁrmly moves a scholar out of the history discipline into either specula-
+tive ﬁction or at best, operations research, an area of applied math and
+probabilities.
+STEP 3: COMMUNICATING HISTORY
+The attributes of how an argument are communicated is of key
+importance since the attributes affect what a reader can do with the
+history. If an argument is weak in one or all of these attributes the
+more poorly the history will function as a secondary source. If a history
+fails as a secondary source it can only be used; as either a source for non-
+historical inquiry or; as a tertiary source to inform the reader of general
+ideas and principles by providing information that has been synthesized
+from the body of secondary literature. Since scholarly history has a truth
+attribute, it means that the reader's response will also have limits placed
+upon it as a document invites the reader to make a decision regarding
+that attribute. Ambiguity becomes problematic if the truth to be judged
+is unclear, or the argument fails to equip the reader to perform that
+judgment. Construction of argument, narrative ﬂow and prose would
+also show that the truth attribute is being established. Multiple readers
+should be able to come to a shared understanding of the argument
+being presented and the justiﬁcations of the proposed truth.
+There are many ways rhetoric can function to persuade or convince
+the reader of the historical argument. In history problematic rhetorical
+devices include the author's attempts to persuade the reader of the
+argument's truth attribute by appealing to the reader's emotion, or
+using persuasive phrase or clever prose, and not through reasoned argu-
+ment based on observation and evidence. As visual media, digital video
+games make use of visual rhetoric in a more signi ﬁcant way then most
+print monographs. It is important to consider how, or even if, historically
+accurate representations of people, objects and locations are evidence
+towards an argument, or a way to build veracity by suggesting that
+since the game models are accurate then its conclusions must also be
+true. Digital video games also use procedural rhetoric (Bogost, 2008), a
+new type of argument for history that relates to a game's composition
+of a set of computer mediated rules or processes. How the reader inter-
+acts with those rules and processes will impact their acceptance of the
+argument's veracity. This is important to consider if the factual informa-
+tion is integral to the game play or exists outside the game play or rule
+set. If the historical arguments and evidence do not directly inform the
+rule set or game play, and primarily provide a visual and auditory setting
+for the game, the game is not making a historical argument.
+The transparency of sources is related to the reader's task of judging
+the truth attribute and to ensuring that the argument is built upon
+observation or empiricism, and no other rhetorical devices. A historical
+argument is based upon observed events in the past and draws meaning
+through interpretation from those observations. The sources for those
+observations should be clear so the reader can more effectively judge
+the author's interpretations of those observations and judge the
+author's historical argument. There are games, such as the Call of Duty
+series that use quotations from historical ﬁgures and use primary ﬁlm
+footage to set the scene, to provide context for the action, and to tell a
+story. These sources could probably be cited in a similar way to which
+monographs cite their sources. Much more complex is making transpar-
+ent how historical facts and interpretations are translated into: game
+rules, random chance, computer artiﬁcial intelligence and player com-
+puter interactions, all of which could be part of how the games make
+their argument. Citations are valuable beyond supporting a particular
+argument, by making it clear what evidence is being used they also
+enable future research and student work. Citation mining or citation
+linking is a key tool for historical research as researchers access to
+author's citations is important for judging the source's quality and will
+enable their own research.
+RESULTS
+Call of Duty 2 is a ﬁrst person shooter that follows the story of four
+allied soldiers (one Russian, two British, and one American) through
+three major allied campaigns; the North African Campaign, the Battle
+of Normandy, and Crossing the Rhine. Company of Heroes is a real-time
+strategy game where the player commands a U.S. military unit, either
+Able Company of the 29th Infantry Division or Fox Company of the
+101st Airborne, during the Allied invasion and capture of France.
+Brothers in Arms: Road to Hill 30 is a ﬁrst person shooter that includes
+strategic and tactical use of small teams. The player campaign focuses
+on the 502nd Parachute Infantry Regiment of the 101st Airborne
+Division of the U.S. Army during the D-Day invasion. Making History:
+T h eC a l ma n dt h eS t o r mis a turn-based grand strategy game that allows
+players to control one of eight nations: United Kingdom, United States,
+France, Germany, Italy, Japan, the USSR, or China. Players must consider
+524 C.M. Thomas, J. Clyde / The Journal of Academic Librarianship 39 (2013) 522–527
+
+military, economic, and diplomatic factors to lead their nation through
+WWII.
+For each game, we examine if the game is a history by examining
+how the arguments are constructed. If the game is determined to be
+history, we will look at how effective the game is in communicating
+those arguments or how the game might function as a source. Each of
+these considerations is a worked example of the types of questions a
+subject specialist librarian would need to answer to include history
+games as one would history monographs in an academic library
+collection.
+CALL OF DUTY 2
+Using ﬁlm and narrative, a player is introduced to a soldiers experi-
+ence but it fails to highlight actual soldier experiences. It is more likely
+referring to ﬁlmic representations of the past as “evidence” for its
+realism than it does diaries, letters, etc. as evidence. Call of Duty 2 does
+not use evidence to make arguments about the soldier's experiences
+or explain the actions of singular or plural historical agents. Instead of
+creating truth through an argument,Call of Duty 2uses other techniques
+to create a sense of realism or authenticity. The game recreates a ﬁlmic
+version of the past; it does not simulate or present an argument about
+the past. It uses sources but it does not cite them or use them for any-
+thing more than providing a veneer of authenticity. Novelized versions
+of WWII could be used as primary sources as evidence of popular
+memorialization of the war based on its format and genre, but would
+not be suitable as a history for its historical content/argument. So
+while Call of Duty 2 has a narrative it is not an explanatory narrative, it
+does not support a truth attribute that it is making an argument for. In
+order for Call of Duty 2 to function as history as opposed to another
+type of historicism every action the player is able to make and the
+corresponding game response would have to be based on historical
+sources. Ultimately, Call of Duty 2 is a type of reenactment as opposed
+to an empirical construction about the past.
+COMPANY OF HEROES
+The real-time strategy game,Company of Heroes,follows the soldiers
+of Able Company, using a loose chronological story line that tells a story
+which carries over several missions from Omaha Beach to the Falaise
+pocket. Company of Heroes uses traditional design conventions of
+using alterable or destructible environments (settings) as a key feature
+of game play. This game play convention rewards the tactical use of
+collateral damage which could suggest an argument that collateral
+damage was necessary for the US success in WWII. This narrative
+could be constructed by a player but is unlikely to be the intended inter-
+pretation of the game designers. The use of alterable and destructible
+environments is simply a game play feature intended for the player's
+entertainment and enjoyment. Therefore this game is ambiguous as
+the player's response is not limited to the constructed truth that the
+game has built.
+The emphasis ofCompany of Heroesis on technology trees (a deﬁned
+path of technology development) and micromanagement of resources;
+WWII simply provides a theme and setting for generalized game
+mechanics. Game play is the important element, not historical authen-
+ticity. Organizational and unit strength is not‘true’: a player can acquire
+and replace lost units as needed and units are treated as in ﬁnitely
+replaceable. For example, when a unit, such as a tank or a group of
+military personnel is destroyed, the player can start ‘building’ another
+immediately. Players are only limited by their ability to acquire more
+resources to ‘build’,o r ‘train’ new units. Although Company of Heroes
+fails to be consistent with reality it does maintain a high level of internal
+consistency, which while making it a good game, makes it of limited use
+as a historical source.
+Company of Heroesis not a history because it lacks clear causal expla-
+nation of how it constructs the past and is unclear on the role of
+evidence or observation in how the designers created the past in the
+game. There is no clear question being answered: Company of Heroes
+as a game could function equally well if the graphics were replaced
+with science ﬁction aliens and space ships, historical facts do not func-
+tion to provide an explanation.
+BROTHERS IN ARMS: ROAD TO HILL 30
+Brothers in Arms simulates American WWII infantry tactics, such as
+covering and en- ﬁelding ﬁre, and a slow methodical advance. This
+game suggests through its game play that these tactics were a contrib-
+uting factor behind American success in WWII. If one takes the game
+play and the game support material together, there are sources, and
+Brothers in Arms does not simply rely on rhetoric. It uses the sources to
+indicate it has all the details correct, therefore the game, and by exten-
+sion its historical argument is also correct. This way of using sources is
+not seen very often in current works of scholarly history but is not
+unlike the Reconstructionist approach to history that was fashionable
+for most of the twentieth century. Brothers in Arms , in some ways,
+reconstructs the past similar to how Donald Morris' Washing of Spears
+(Morris, 1965), which is considered a history classic, reconstructs the
+Zulu wars.
+Through repeated game play,Brothers in Armsconstructs arguments
+around American infantry success. That argument, however, is not
+strongly supported by its sources. While the infantry tactics are factually
+accurate, matching for instance the theory of American infantry tactics,
+the sources are not provided to demonstrate the effectiveness of those
+tactics or to what degree they were applied in combat situations. It is
+the rhetoric of play, the internal consistency, the expected outcomes,
+and the authentic aesthetic that is making the argument. So while
+Brothers in Arms is a history in that it explores the causes of American
+infantry success, it does not communicate its argument or its relation-
+ship to empirical evidence well and therefore it is not a scholarly history.
+MAKING HISTORY: THE CALM AND THE STORM
+Most histories and scholarly histories in particular, focus on the
+causes of human action, exploring the historical agent's beliefs, purposes,
+and principles to provide reasonable explanations for their actions.
+Making History starts with an analysis of wh y historical agents, mostly
+statesmen, made particular decisions, and then extends that reasoning
+to design computer player arti ﬁcial intelligences (AI) that express a
+series of assumptions about what those agents would do if placed in dif-
+ferent circumstances. The act of recreating or re-imagining the thoughts
+of historical agents is a necessary piece of vicarious practical reasoning
+(Collingwood, 1993) common to all history, and it is at the core of
+Making History. It uses historical sources to reconstruct the WWII at a
+global level. Through game play, the player explores the game
+developer's construction of the relationships of economic, military and
+political factors and how the developers feel these relationships shaped
+the war. They clearly champion political and economic causes behind
+the war and behind the decisions made throughout the conﬂict. Making
+History does have explanatory texts an d accompanying materials to
+make the sources clear, even providing a bibliography ( Muzzy Lane
+(n.d.)). The rules themselves, or the systematized version of their argu-
+ment, are not cited and for Making History to be a scholarly work, it
+would have to do so, as it is the interaction of the game's various rules
+that actually form its argument. Making History was intended to have
+educational application, and to be both fun and informative. It functions
+as a simulation, a model in which one can run what-if scenarios, which is
+an activity and form of knowing th at is beyond the epistemology of
+scholarly history. Making History is a history as it has: factual content
+based on cited sources, a particular argument for how nations functioned
+during the WWII, and an explanatory narrative that the game play expe-
+rience itself creates. Making History, however, falls short of scholarly
+525C.M. Thomas, J. Clyde / The Journal of Academic Librarianship 39 (2013) 522–527
+
+history, as it moves into the area of ‘what if’ for which there can be no
+empirical observation.
+DISCUSSION
+From the analysis, none of the selected World War II commercial
+video games function as a scholarly history (see Table 1). Two of the
+games though,Brothers in Arms and Making Historycould be considered
+as sources of historical knowledge as the building blocks of an historical
+argument are present (fact, evidence, and the relationships between
+them). They both fail, however; in communicating their arguments.
+More speciﬁcally, neither of the two video games was able to convey
+how the sources linked directly to the game narrative and relied on
+rhetoric rather than empiricism.
+What this does suggest though is that video games can function as
+sources for historical knowledge, or at least as sources for history related
+studies. Their use as sources of historical knowledge, or any disciplinary
+form of knowledge for that matter, does require video games to create
+truth in a similar way in order to be recognizable by people working
+in those disciplines. Video games need to be recognized in terms of
+their epistemologies for creating truth, not necessarily in terms of
+their format, in which they bear few similarities to the historical mono-
+graph. The discipline of history already makes extensive use of the
+monograph and journal article in study and research, and the selection
+of monographs is a major part of a history librarian's collection develop-
+ment work. The shift in format would require researchers and librarians
+to reconsider how they deﬁned historical sources; to a deﬁnition relying
+primarily on how historical information is created and communicated
+and not on its format. History is not mode dependent and if a video
+game operated epistemologically in a similar manner to history then it
+would still be ‘history’ (Clyde et al., 2012; Clyde & Wilkinson, 2011 )
+even though the interaction of the researcher with this medium is
+quite different. If one examines how history is constructed or communi-
+cated by the historical narrative, and not by format alone, it is possible to
+select video games for an academic library collection based on their
+information content rather than their format. Our review of the WWII
+games suggests that while video games are a different media format
+than an historical monograph, at least some of the games perform
+similar functions.
+While none of the games reviewed provided a scholarly historical
+narrative that could function as a secondary source, recent work at
+Brock University (n.d.) , looking at history and simulation, and the
+work of Clyde and Wilkinson (2011) suggests that this is possible and
+may soon be a reality. It is important to note that the analysis of these
+games focused on several commercial games, and in terms of their
+intended use and audience, they have more in common with historical
+ﬁction than factual history. It is this that likely informs the game
+designers authoring of the game experience, the use of sources, and
+epistemologies than any characteristic of the medium. Muzzy Lane's
+Making History(2007) and other historical simulations likePanzer Com-
+mand: Kharkov(Koios Works, 2008)i sw r i t t e nf o rh i s t o r ye n t h u s i a s t so r
+to be used in the history classroom, and as such have much more in
+common in terms of factual accuracy and presentation of history than
+with popular history and the history textbook. For the University of
+Calgary's collection, a game such as Making History would be added to
+the collection with the expectation that a student would use it in a
+similar way as other textbooks and related tertiary sources in the collec-
+tion: to gain a broad overview of the events and to develop a context
+within which to start framing their own historical arguments. Games
+such as Call of Duty 2 , despite being similar to historical ﬁction, would
+also be included in a collection, but as a primary source, as a way to
+look at the popular memorialization of WWII (Goldie, 2009).
+As there is no current mechanism or structure to support academic
+libraries with the task of selecting games for their scholarly content,
+this is a new approach for considering video games for an academic
+collection. The sample size used in this study, however, is very small
+and is limited to commercial video games. Although none of the
+games reviewed met all the requirements to be a scholarly source this
+does not prove that such a game does not or could not exist. It is reason-
+able to suggest that this process for evaluating the scholarly content of
+video games introduced here would also extend to other academic
+disciplines and would not just be restricted to scholarly history. If one
+has an understanding of the ways of knowing, the creation of new
+knowledge, and the communication of that knowledge within a scholarly
+discipline, the application of this process to other disciplines would be
+straightforward.
+CONCLUSION
+Video games can potentially communicate discipline speciﬁck n o w l -
+edge and as such function within an academic library collection as
+secondary and tertiary sources. This suggests that should that potential
+be ful ﬁlled it would be appropriate to shift from primarily collecting
+video games as a unique format to treating them in similar ways to
+other parts of the collection, such as monographs. The selection of
+both monographs and video games for an academic library is an intellec-
+tual process requiring an understanding of how an academic discipline
+constructs and communicates knowledge. Using the discipline of history
+as our focus, and an understanding of how history constructs the past
+(narrative, explanation, determinism) and how historical arguments
+are communicated (ambiguity, rhetoric, transparency of sources); we
+applied the same intellectual process to four WWII commercial video
+games to determine their suitability for an academic library collection.
+Our review of these video games suggests that two of these games
+could function as sources for historical knowledge, or at least as sources
+for history related studies. Although none of the video games evaluated
+function as scholarly history, should a scholarly video game be pub-
+lished, the model developed in this paper will provide a framework for
+identiﬁcation and evaluation. It is quite likely that this process would
+function similarly in other disciplines as long as one understands how
+that discipline communicates discipline speciﬁck n o w l e d g e .
+Collection librarians, subject-specialist librarians and game collection
+librarians should consider how video games communicate scholarly
+arguments. Integrating video games from speciﬁc disciplines into aca-
+demic collections will require more than assigning subject headings in
+a catalogue record or copying an abstract from the video game material.
+Academic libraries could begin thinking of and viewing video games as
+secondary and tertiary sources and not just as primary sources and
+specialized formats. As video games continue to evolve as a medium
+beyond entertainment, as game designers push the boundaries of design
+and game play with new innovations, and as new scholars enter into
+traditional ﬁelds of academics with new ideas, academic libraries are
+poised to enhance the depth of not just gaming collections but their
+overall collections with the addition of video games. Embracing these
+developments, future research could include the development of similar
+models for other disciplines, such as English or Political Science. In fur-
+thering the idea of expressing scholarly arguments in games the authors
+are leading an international multi-disciplinary team, comprised of
+scholars in history, education, and game design, to create and test a
+scholarly game. The authors believe that the inclusion of video games
+in the larger body of scholarly communication enriches, contextualizes,
+Table 1
+Four WWII games: scholarly history and communicating historical arguments
+Making
+History
+Brothers
+in Arms
+Call of Duty 2 Company
+of Heroes
+Is it history? Yes Yes No No
+Minimal ambiguity Yes No n/a n/a
+Transparency of sources No No n/a n/a
+Empirical not rhetorical No No n/a n/a
+526 C.M. Thomas, J. Clyde / The Journal of Academic Librarianship 39 (2013) 522–527
+
+and legitimizes this explanatory nar rative form for the reader/player/
+scholar.
+REFERENCES
+Baker, D., Barth, D., Nesselroad, L., Nigro, R., Robare, L., & Zeidman-Karpinski, A. (2008).Les-
+sons learned from starting a circulating videogame collection at an academic library. In
+A. Harris, & S. E. Rice (Eds.),Gaming in academic libraries: Collections, marketing, and infor-
+mation literacy(pp. 26–38). Chicago: Association of College and Research Libraries.
+Bogost, I. (2008). The rhetoric of video games. In K. Salen (Ed.), The ecology of games:
+Connecting youth, games, and learning (pp. 117–139). Cambridge: MIT Press.
+Bogost, I. (2010). A slow year: Game poems. Decateur, Georgia: Ian Bogost.
+Brock University (n.d). Simulating history. http://simulatinghistory.com/
+Clyde, J., Hopkins, H., & Wilkinson, G. (2012). Beyond the “historical” simulation: Using
+theories of history to inform scholarly game design. Loading…, 6(9), 3–16.
+Clyde, J. V., & Wilkinson, G. (2011). Siren song of digital simulation: Games, procedural rhe-
+toric, and the process of historical education.The International Journal of Virtual and Per-
+sonal Learning Environments, 2(2), 46–58, http://dx.doi.org/10.4018/jvple.2011040105.
+Clyde, J. V., & Wilkinson, G. (2012). More than a game …Teaching in the gamic mode:
+Disciplinary knowledge, digital literacy, and collaboration. The History Teacher ,
+46(1), 45–66.
+Collingwood, R. G. (1993). In J. V. D. Dussen (Ed.), The idea of history: With lectures
+1926–1928 (revised ed.). Oxford: Clarendon Press.
+Fisher, S. (2011). Playing with World War II: A small-scale study of learning in video
+games. Loading…, 5(8), 71–89.
+Gearbox Software (2005). Brothers in arms. Paris, France: Ubisoft.
+Gick, N. (2008). Making book: Gaming in the library: A case study. In A. Harris, & S. E. Rice
+(Eds.), Gaming in academic libraries: Collections, marketing, and information literacy
+(pp. 1–25). Chicago: Association of College and Research Libraries.
+Goldie, J. (2009).The operation victory video game. In M. Keren, & H. H. Herwig (Eds.),War
+memory and popular culture: Essays on modes of remembrance and commemoration
+(pp. 166–184). Jefferson, North Carolina: McFarland & Company.
+Inﬁnity Ward (2005). Call of duty 2. Santa Monica, CA: Activision.
+Kane, D., Soehner, C., & Wei, W. (2007).Building a collection of video games in support of
+a newly created degree program at the University of California, Santa Cruz. Science
+and Technology Libraries, 27(4), 77.
+Kee, K., Graham, S., Dunae, P., Lutz, J., Large, A., Blondeau, M., et al. (2009). Towards a
+theory of good history through gaming. The Canadian Historical Review , 90(2),
+303–326, http://dx.doi.org/10.3138/chr.90.2.303.
+Koios Works (2008). Panzer command: Kharkov. New York: Matrix Games.
+Laskowski, M., & Ward, D. (2009). Building next generation video game collections in
+academic libraries. The Journal of Academic Librarianship, 35(3), 267–273.
+MicroProse Software (1994). Sid meier's colonization. Alameda, CA: MicroProse Software.
+Morris, D. R. (1965). The washing of the spears: A history of the rise of the Zulu nation under
+Shaka and its fall in the Zulu war of 1879. New York: Simon and Schuster.
+Muzzy Lane (n.d). Making history edu: Support materials.http://muzzylane.com/project/
+making_history/edu/support_materials
+Muzzy Lane (2007). Making history: The calm & the storm. Montreal, Canada: Strategy
+First.
+Rejack, B. (2007). Toward a virtual reenactment of history: Video games and the
+recreation of the past. Rethinking History, 11(3), 411–425, http://dx.doi.org/10.1080/
+13642520701353652.
+Relic Entertainment (2006). Company of heroes. Agoura Hills, CA: THQ.
+Robson, D., & Durkee, P. (2012). New directions for academic video game collections:
+Strategies for acquiring, supporting, and managing online materials. The Journal of
+Academic Librarianship, 38(2), 79–84, http://dx.doi.org/10.1016/j.acalib.2012.01.003.
+Ruiz, S., York, A., Stein, M., Keating, N., & Santiago, K. (2008). Darfur is dying. New York:
+MTV Networks.
+Serious Games Interactive (2007). Global con ﬂicts: Palestine. Stockholm, Sweden:
+GamersGate.
+Smith, B. (2008). Twenty-ﬁrst century game studies in the academy: Libraries and an
+emerging discipline. Reference Services Review, 36(2), 205–220.
+Tappeiner, E., & Lyons, C. (2008). Selection criteria for academic video game collections.
+Collection Building, 27(3), 121–125.
+thatgamecompany (2012).Journey. Tokyo, Japan: Sony Computer Entertainment.
+The Education Arcade (2009). Caduceus. Cambridge, Mass.: The Education Arcade.
+thechineseroom (2012).Dear Esther. (Brighton, United Kingdom).
+527C.M. Thomas, J. Clyde / The Journal of Academic Librarianship 39 (2013) 522–527

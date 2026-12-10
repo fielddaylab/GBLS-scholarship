@@ -1,0 +1,415 @@
+The Journal of Academic Librarianship 47 (2021) 102294
+Available online 2 December 2020
+0099-1333/© 2020 Elsevier Inc. All rights reserved.
+Help first-year college students to learn their library through an augmented 
+reality game 
+Yingqi Tang 
+Houston Cole Library, Jacksonville State University, Jacksonville, AL 36256-1602, United States   
+ARTICLE INFO  
+Keywords: 
+Library orientation 
+Library tour 
+Augmented reality 
+Game 
+First-year student 
+ABSTRACT  
+This paper presents a reflection on a pilot Augmented Reality (AR) Treasure Hunt created using a free AR 
+application that served as a library orientation activity for first year college students. This game sought to aid 
+student wayfinding in the library by directing them to locate puzzles in the library building that helped them 
+reach the goal of solving a digital treasure box. Students reported that this game was informative and creative, 
+and was received positively. Students commented that the AR game helped familiarize them with library spaces, 
+services, and subject librarians. Inquiry into the students’ experiences with the activity concluded that the 
+gameplay of the AR gave allowed them to become more comfortable with library spaces. Due to the accessibility 
+of the platform, replicating an AR game similar to the pilot game is possible for anyone interested in providing an 
+immersive AR experience for a library orientation or an entry level library instruction class.   
+Introduction 
+Augmented Reality (AR) is a virtual technology that superimposes 
+virtual digital elements with the physical environment on the same 
+space in real-time. Today, with an AR-enabled smartphone, users can 
+play AR games without expensive hardware or equipment. The 
+increasingly easy access to electronic devices has popularized AR tech-
+nology in industries like marketing and entertainment. In education, the 
+technology solution can provide students a new artificial environment 
+by overlaying additional digital content to a subject matter so that stu-
+dents can explore information based on their own interests. AR games 
+are entertaining to play because they use the surrounding environment 
+which offers unique experiences to individual players. 
+Jacksonville State University (JSU) is a four-year public university in 
+northeast Alabama. According to the Fall 2019 enrollment statistics, the 
+total number of students is approximately 9000. There were 1493 first- 
+year students, and 30.4% of them were first-generation students. For this 
+demographic, transition from high school to university is both critical 
+and challenging. Like many academic libraries, the JSU library seeks 
+multiple ways to welcome and engage students. The Library has an open 
+house during the University-sponsored events “Orientation Day”, “Pre-
+view Day”, and “Tailgate Day” where the library can showcase their 
+services and resource offerings. To welcome new students and reach 
+students who are not familiar with academic library settings, the author 
+experimented with a pilot self-paced AR Library Treasure Hunt game. 
+Literature review 
+The concept of gamification has been notably used in corporate and 
+academic settings for many years. Gamification is a marketing technique 
+that uses game elements, logic, and experience design to engage and 
+motivate users for accomplishing their objectives. Johnson et al. (2013) 
+in the New Media Consortium Horizon Project (2013 Higher Education 
+Edition) stated that games can be used in a learning environment to 
+strengthen learners’ skills and knowledge. Gamification introduces a 
+new pedagogical technique that motivates students to accomplish cur-
+riculum objectives. Studies show that game-based learning enhances 
+students’ critical thinking and problem-solving skills (Cozine, 2015; 
+Hwang & Chen, 2017; McDonald, 2017). A well-designed educational 
+game can capture students’ attention, maximize their enjoyment, and 
+inspire them to learn more. Studies show that gamification increases 
+learners’ attention, motivation, engagement, performance, satisfaction, 
+and knowledge retention (Alsawaier, 2018; Groening & Binnewies, 
+2019; Kaneko, Saito, Nohara, Kudo, & Yamada, 2018; Subhash & Cud-
+ney, 2018; Woolwine, Romp, & Jackson, 2019). 
+The role of academic libraries is to support academic curriculum and 
+research. In order to accomplish this mission, librarians partner with 
+faculty to teach information literacy concepts like finding, using, citing, 
+and evaluating information. With a growing trend of integrating prin-
+ciples of gamification in teaching, many libraries implement elements of 
+game in library orientation and instruction for promoting library 
+E-mail address: tang@jsu.edu.  
+Contents lists available at ScienceDirect 
+The Journal of Academic Librarianship 
+journal homepage: www.elsevier.com/locate/jacalib 
+https://doi.org/10.1016/j.acalib.2020.102294 
+Received 25 September 2020; Received in revised form 30 October 2020; Accepted 16 November 2020   
+
+The Journal of Academic Librarianship 47 (2021) 102294
+2
+services, resources, and providing a meaningful and entertaining 
+learning experience for students. 
+Academic libraries have taken various approaches to gamification. 
+James Madison University Library created an Apples to Apples and 
+Cards Against Humanity-inspired card game as an in-class activity for 
+transfer students, first-year students, student athletes, and faculty. 
+Players sit in a group and select answer cards in response to a question 
+card. A judge picks the best answer as the winner of the round and reads 
+the correct answer. The questions used in the game included library 
+spaces, resources, and policies (K. Giles, Shuyler, Evans, & Reed, 2017). 
+While other games demand players to find clues in several designated 
+areas, UC San Diego Library’s online library scavenger hunt game 
+directed students to physical spaces, looked up a course reserve item and 
+located a LibGuide. Students were requested to submit an assignment 
+about library features or services either in the form of a video, poster, or 
+poem (Goldman, Turnbow, Roth, Friedman, & Heskett, 2016). The game 
+launched by Rose Library required first-year Engineering students to 
+visit library spaces, check out books, find items on reserve, search the 
+library catalog, understand call numbers, and use RefWorks (K. Giles, 
+2015). North Carolina State University libraries’ scavenger hunt mobile 
+game was accessible by iPad, Snapchat, and Google Spreadsheet. Stu-
+dents were given 25 min to explore the libraries and answer 12 questions 
+(Lai & Rogers, 2012). Long Island University’s game was based upon a 
+reality TV game called Amazing Race. Students were grouped by teams 
+to complete four challenges. The game required students to search a 
+book and a movie on the library’s catalog and find the physical copies at 
+the circulation department and the media center. Meanwhile, students 
+were asked to draw a cover for a book, recreate a character’s costume for 
+a movie, and write a haiku about the library’s printing station (Angell & 
+Boss, 2016). 
+In recent years, academic libraries have advanced mobile games with 
+the adoption of AR technology that brings more immersive game 
+experience to students. Texas A&M University Libraries’ AR game, built 
+on the Gamar application, offered first-year English composition stu-
+dents an interactive and engaging library tour (LeMire, Graves, Haw-
+kins, & Kailani, 2018). The game accommodated hundreds of students 
+and helped them explore the library without a need for library 
+personnel. As a part of the student Welcome Week Common Project, the 
+Fashion Institute of Technology Library used the Aurasma application 
+(now HP Reveal) along with SpringShare’s LibAnswers SMS, to create an 
+espionage themed AR game to find a man known as “The Director”. The 
+game received positive feedback from students who played. The game 
+also drew attention from upper-level administrators and is considered as 
+a model for interacting with students during campus wide orientations 
+(Lane, 2017). Taking a slightly different approach, Lichtenberger Engi-
+neering Library at The University of Iowa developed an AR scavenger 
+hunt game using the HP Reveal, SpringShare’s LibChat, and GoAnimate 
+applications for student orientation. The game covered learning ele-
+ments like locating the librarian resources, finding books and articles, 
+and utilizing the library’s text messaging service (Kozak, 2019). 
+Unity and Vuforia are popular AR development tools that require 
+users to have coding or programming skills. Many teachers may lack 
+such skills. Metaverse Studio, founded in 2016, launched an AR appli-
+cation with the goal of bringing teachers and students an enriching and 
+engaging experience. MacCallum and Parsons (2019) examined 33 in- 
+service and pre-service teachers’ perceptions toward using the applica-
+tion within their teaching practice and found that most teachers enjoy 
+the application and intend to use it in their classroom. To the best of the 
+author’s knowledge, there is no literature that shows academic libraries 
+utilizing the Metaverse AR tool for enhancing students’ learning expe-
+rience. Therefore, the author designed the AR Library Treasure Hunt 
+game as a pilot and hopes to pave the way for utilizing AR tools for 
+engaging student learning in the future. 
+Metaverse 
+Librarians often encounter difficulties when designing high-tech 
+games due to lack of resources (i.e. budget, time, and coding skills). 
+To address this, the Metaverse application provides a solution for users 
+who do not have coding skills. The application presets 13 scenes and 
+more than 150 command blocks that allows users to create interactive 
+experiences such as scavenger hunts, quizzes, and challenges. Each 
+scene provides a visual component that interacts with an experience. For 
+instance, a Character scene can allow content creators to write de-
+scriptions and upload pictures, a Camera scene allows for taking selfies, 
+a Text input scene allows for entering text, etc. Meanwhile, command 
+blocks are logic elements that control movements from one scene to 
+another. For instance, the Check Text Response block validates inputted 
+words and directs the player to move to the next appropriate scene. The 
+application provides tons of built-in 2D and 3D components and sound 
+effects for users to leverage. It also allows users to upload photos, audio, 
+and videos of their own. It is a free, easy-to-use solution for developing a 
+simple AR game for educators who are interested in building interactive 
+learning experiences for their students. The application is web-based, so 
+it runs on all browsers without the need to install any additional soft-
+ware. The app developers also have embedded tutorial videos on the 
+game building page to help guide creators in building their virtual 
+experience. 
+Once game players download the application from the App store, 
+they can begin their AR experience by scanning a QR code that is 
+generated by the game creator. They do not require to create an account 
+and their identifying information is not be collected by the game 
+creators. 
+New path in library orientation 
+An academic library setting is quite different compared to the school 
+library. Academic libraries are larger spaces, have a wider range of 
+collections, service departments, and staff. Moreover, because of the 
+large collection, many academic libraries use “Library of Congress” 
+subject categories to manage their collection rather than “Dewey Deci-
+mal Classification” in K-12 school libraries. For first-year college stu-
+dents, an academic library is unfamiliar and confusing. Library 
+orientation is a great opportunity for students to acclimate to facilities 
+and resources, understand the duties and responsibilities of each 
+department, and establish rapport with the librarians and staff. Studies 
+showed that orientation for students helps decrease their anxiety asso-
+ciated with the library and increases their confidence in using the library 
+(Muszkiewicz, 2017; Parks, 2019). 
+JSU’s Library is a 13-story building divided into 7 micro-libraries 
+that are managed by subject librarians. As the tallest academic build-
+ing in Alabama, the observation deck on the 12th floor is an experience 
+full of incredible views of the campus and surrounding areas, attracting 
+many visitors during orientation, preview, and tailgate days. On the 
+events day, students have an opportunity to visit the building on their 
+own or take a library tour led by senior students. The tours are struc-
+tured as a sightseeing tour rather than an instruction on how to navigate 
+the Library. In order to allow students to gain more information about 
+the library while exploring, the author leveraged the Metaverse appli-
+cation tool to create the AR Treasure Hunt game. Students follow the 
+instructions on their smartphones to tour the library. The game provides 
+students with an immersive AR library tour experience that encourages 
+students to visit library service points and connect with subject librar-
+ians. The AR self-guided tour brings an authentic learning experience 
+that gives students the ability to choose who they want to interact with 
+and where they would like to spend time. Moreover, it is also a great way 
+to reduce the workload of library staff who involved in such events. 
+The narrative for the game started after a tornado that directly hit 
+JSU on March 18, 2018, affecting Jacksonville and its neighboring cities 
+in Alabama. A group of construction workers was repairing the roof of 
+Y. Tang                                                                                                                                                                                                                                            
+
+The Journal of Academic Librarianship 47 (2021) 102294
+3
+the library building damaged by the tornado and found a locked chest in 
+the attic. A secret code was needed to unlock the virtual chest. In a 
+similar fashion, in the AR game, students are asked to use their smart-
+phones to gather keys to break a code (see Fig. 1). The AR game asks 
+students to complete two tasks: (1) Pick a subject of interest and find the 
+name of the reference librarian who is specialized in the subject and (2) 
+Visit five service points in the Library (see Fig. 2). During the game, 
+students have to solve six puzzles (one puzzle from task 1 and five 
+puzzles from task 2) to find six “letter” keys, and then put keys in the 
+correct order to unlock the chest. Once the correct code is entered, a 
+“Congratulations” image will pop up on the phone for students to claim 
+prizes. At the end of the game, students were asked to rate their expe-
+rience (see Fig. 3). The ratings would be displayed on a poll wall that 
+players can view on their phones. The poll results are also stored in a 
+section titled “My polls” in the application, so that game creator can 
+review and share as need. 
+Since it was uncertain how the AR game would turn out, the Library 
+administrators decided to test it before it was fully implemented. At this 
+point the activity was not officially announced campus wise. In prepa-
+ration for the game, puzzles were posted on the designated locations that 
+matched with scenes images built in the game, and the subject librar-
+ians’ LibGuide profile pages were used for identifying their names, and 
+duties/responsibilities. The other five puzzles needed to finish the game 
+were simple word games such as finding an optical illusion letter, a 
+hidden letter, or a letter pattern puzzle. The combination of these 
+scrambled letters made a meaningful short phrase that can be used to 
+unlock the chest and finish the game. 
+On JSU’s orientation day in 2019, an introductory flyer (see Fig. 4) 
+showing students how to play the game was placed in the lobby of the 
+Library. The students who took a tour of the library were asked to play 
+the game. A librarian assisted students with downloading the Metaverse 
+application and explained how to play the game to them. During the first 
+activity, subject librarians welcomed and interacted with students. This 
+gave students the opportunity to ask questions and establish working 
+relationships with the librarians. When students entered the name of 
+subject librarians into the game, they would receive the first of their 
+letter keys as a cartoon character on their phones. The second task 
+directed students to five service stations (Reference Desk, Circulation 
+Desk, Computer Lab, Multimedia Lab, and Study Rooms) in the building. 
+Students were tasked to solve unique puzzle at each station, and with 
+every puzzle solved they would receive another letter key. When they 
+have collected all six keys, arranged the keys (which are letters) to crack 
+the code of the chest. After completing the game, the students returned 
+to the lobby to claim their prizes. 
+Accomplishments and lesson learned 
+A total of 25 students completed the game during the orientation 
+day. A three-point scale (good, fair, and bad) poll was built in the game 
+to rate students’ experience of the AR tour, 85.7% of students who 
+played the game voted good, while 14.3% voted fair. No students re-
+ported having a bad experience. Students’ reflection of the game was 
+that the content of the AR Treasure Hunt game was informative and the 
+idea of using AR technology to deliver the information was creative. 
+Fig. 1. Cover page of the augmented reality (AR) treasure hunt game.  
+Fig. 2. Augmented reality (AR) treasure hunt game start page.  
+Y. Tang                                                                                                                                                                                                                                            
+
+The Journal of Academic Librarianship 47 (2021) 102294
+4
+They reported that the game helped them connect with subject librar-
+ians, learn about the library’s resources, and become more comfortable 
+asking for help. The AR tour is more effective than a traditional tour 
+because of its unique capability to engage with the user and disseminate 
+information. Since this was an exploratory study and given the limited 
+number of students who have completed the experience, the rating re-
+sults and students’ feedback should be considered descriptive and 
+directional. The author expects to collect more samples when the game 
+is fully launched. Meanwhile, a comprehensive assessment and evalua-
+tion of students’ learning outcomes as a result of using AR technology is 
+worth examining. 
+Being that it was the first time utilizing the AR game in the Library, 
+the author was a bit nervous about students’ acceptance of this form of 
+the game and was also wary of possible technical glitches not detected 
+during internal testing. The author observed that a few students declined 
+to download the application because they noted that they did not have 
+enough memory on their phone. Students completed the game in around 
+30 min, which is comparable to a typical orientation tour or activity. The 
+overall game was created to be easy to solve–with one or two chal-
+lenging puzzles to keep the students interested. Overall, students were 
+very impressed with the design of the game and appreciated the efforts 
+that the library made to welcome and interact with them. One technical 
+issue that affected the experience was the poll wall–which at times was 
+not able to be displayed. When this happened, students were confused 
+and did not know what to do. The feature is very valuable if it works 
+well. A common mistake students made was holding phones flat. As a 
+result, they were not able to see the pop up of superimposing virtual 
+digital elements. To solve the problem, the author added a note to the 
+instruction flyer and in the game to remind them to hold the device 
+straight for a better experience. Another key factor that contributed to 
+the enjoyable experience is the Internet speed, which was noted because 
+the students who use phone data took several minutes to download the 
+application. As a result, some lost patience and left. Other than that, the 
+Fig. 3. Augmented reality (AR) treasure hunt game flow.  
+Fig. 4. Augmented reality (AR) treasure hunt game flyer.  
+Y. Tang                                                                                                                                                                                                                                            
+
+The Journal of Academic Librarianship 47 (2021) 102294
+5
+AR Treasure Hunt game entertained students, and served its instruc-
+tional goal. 
+Future plans 
+The initial test run helped the author identify areas for future 
+improvement. The author plans to improve and develop the AR game in 
+two directions. Based on the current narrative and structure of the game, 
+the author will add audio clips that give students the option to listen 
+during the tour, because a one-minute audio recording can deliver more 
+information than text. Creating a customized superimposed virtual 
+digital element such as a school mascot can also make the game more 
+appealing to students. Metaverse already has tons of characters built in 
+the application; however, creating a very own character that is mean-
+ingful and representable could deliver an even more engaging experi-
+ence (Battles, Glenn, & Shedd, 2011; Szulborski, 2005). Moreover, the 
+author intends to create several sets of puzzles so the game could be used 
+on various occasions. Another thought was to create disciplinary focused 
+AR games that help students increase their knowledge of finding phys-
+ical and digital resources in the library, searching databases, and iden-
+tifying research topics. These can be achieved by a combination of 
+tutorial videos and quiz questions. Moreover, command blocks such as 
+leaderboard, probability, user properties, experience properties, and 
+environment properties are worth exploring. For instance, a leaderboard 
+can be used to rank players in a game, probability block can create 
+games of chance for gameplay like determining a game path, assigning 
+an action, and selecting prize winners. Finally, future game designs 
+should aim to be more ADA compliant, so that students with disabilities 
+will be able to benefit the new experience just like other students. 
+Conclusion 
+Today, academic libraries view their facilities as intellectual hubs 
+where students can find information, explore thoughts and ideas, and 
+share interests. Library orientation events are ideal to showcase library 
+facilities, services, resources, and personnel. Adding a self-paced AR 
+experience in a library tour is an entertaining and unique way to interact 
+with students. In addition, the game can be easily blended in History, 
+English and Literacy-related course plans as a classroom activity or a 
+class assignment for first-year students. Overall, it is an immersive and 
+effective way of establishing a connection between students and the 
+library. 
+CRediT authorship contribution statement 
+Yingqi Tang: Conception or design of the work; Data collection; Data 
+analysis and interpretation; Drafting the article; Critical revision of the 
+article; Final approval of the version to be published. 
+References 
+Alsawaier, R. S. (2018). The effect of gamification on motivation and engagement. The 
+International Journal of Information and Learning Technology, 35(1), 56–79. 
+Angell, K., & Boss, K. (2016). Adapting the amazing library race: Using problem-based 
+learning in library orientations. College & Undergraduate Libraries, 23(1), 44–55. 
+Battles, J., Glenn, V., & Shedd, L. (2011). Rethinking the library game: Creating an 
+alternate reality with social media. Journal of Web Librarianship, 5(2), 114–131. 
+Cozine, K. (2015). Thinking interestingly: The use of game play to enhance learning and 
+facilitate critical thinking within a homeland security curriculum. British Journal of 
+Educational Studies, 63(3), 367–385. 
+Giles, K. (2015). No budget, no experience, no problem: Creating a library orientation 
+game for freshman engineering majors. The Journal of Academic Librarianship, 41(2), 
+170–177. 
+Giles, K., Shuyler, K., Evans, A., & Reed, J. (2017). Apple slices: A card-matching party 
+game about the library. In R. Pun & M. Houlihan (Eds.), The first-year experience 
+cookbook (pp. 44–45). Chicago: American Library Association. 
+Goldman, C., Turnbow, D., Roth, A., Friedman, L., & Heskett, K. (2016). Creating an 
+engaging library orientation: First year experience courses at UC san Diego. 
+Communications in Information Literacy, 10(1), 81–98. 
+Groening, C., & Binnewies, C. (2019). Achievement unlocked!-the impact of digital 
+achievements as a gamification element on motivation and performance.  Computers 
+in Human Behavior, 97, 151–166. 
+Hwang, G., & Chen, C. (2017). Influences of an inquiry-based ubiquitous gaming design 
+on students’ learning achievements, motivation, behavioral patterns, and tendency 
+towards critical thinking and problem solving. British Journal of Educational 
+Technology, 48(4), 950–971. 
+Johnson, L., Adams Becker, S., Cummins, M., Estrada, V., Freeman, A., & Ludgate, H. 
+(2013). NMC horizon report: 2013 higher education edition. Austin, Texas: The New 
+Media Consortium.  
+Kaneko, K., Saito, Y., Nohara, Y., Kudo, E., & Yamada, M. (2018). Does physical activity 
+enhance learning performance?: Learning effectiveness of game-based experiential 
+learning for university library instruction. Journal of Academic Librarianship, 44, 
+569–581. 
+Kozak, K. (2019). The great coffee hunt: An augmented reality scavenger hunt. In ASEE 
+Annual Conference & Exposition. American Society for Engineering Education.  
+Lai, A., & Rogers, A. (2012). Mobile learning, game dynamics: Engaging library 
+orientation. In Webcast session, handheld librarian online conference VI, online 
+conference, February 1–2, 2012. 
+Lane, H. (2017). Augmented reality in the library-gaming welcome week. 
+InformationToday Europe. Retrieved from https://www.infotoday.eu/Articles/Edit 
+orial/Featured-Articles/Augmented-Reality-in-the-library-gaming-Welcome-Week 
+-121498.aspx?PageNum=2. 
+LeMire, S., Graves, S. J., Hawkins, M., & Kailani, S. (2018). Libr-AR-y tours: Increasing 
+engagement and scalability of library tours using augmented reality. College & 
+Undergraduate Libraries, 25(3), 261. 
+MacCallum, K. & Parsons D. (2019). Teacher perspectives on mobile augmented reality: 
+The potential of Metaverse for learning. In Proceedings of world conference on 
+mobile and contextual learning 2019 (pp. 21–28). Retrieved August 25, 2020 from 
+https://www.learntechlib.org/p/210597/. 
+McDonald, S. D. (2017). Enhanced critical thinking skills through problem-solving games 
+in secondary schools. Interdisciplinary Journal of E-Skills and Lifelong Learning, 13, 
+79–96. 
+Muszkiewicz, R. (2017). Get to know your librarian: How a simple orientation program 
+helped alleviate library anxiety. Public Services Quarterly, 13(4), 223–240. 
+Parks, C. (2019). Testing a warmth-based instruction intervention for reducing library 
+anxiety in first-year undergraduate students. Evidence Based Library and Information 
+Practice, 14(2), 70–84. 
+Subhash, S., & Cudney, E. A. (2018). Gamified learning in higher education: A systematic 
+review of the literature. Computers in Human Behavior, 87, 192–206. 
+Szulborski, D. (2005). This is not a game: A guide to alternate reality gaming. (2nd 
+Digital Edition). Lulu.com. 
+Woolwine, S., Romp, C. R., & Jackson, B. (2019). Game on: Evaluating the impact of 
+gamification in nursing orientation on motivation and knowledge retention. Journal 
+for Nurses in Professional Development, 35(5), 255–260. 
+Y. Tang                                                                                                                                                                                                                                            

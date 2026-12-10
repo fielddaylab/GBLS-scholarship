@@ -1,0 +1,585 @@
+A Literature Review of How Videogames Are Assessed in Library and
+Information Science and Beyond
+Ron T. Brown ⁎
+School of Library and Information Science, University of South Carolina, USA
+abstractarticle info
+Article history:
+Received 30 April 2014
+Accepted 19 June 2014
+Available online 11 July 2014
+Keywords:
+Gaming
+Videogames
+Gamiﬁcation
+Game collections
+Assessment practices
+In this paper the author explores how videogames and gaming are assessed in Library and Information Science
+(LIS) and in other ﬁelds. The author concludes with a discussion of some potential future directions for
+assessment practices of videogames and gaming in LIS.
+© 2014 Elsevier Inc. All rights reserved.
+INTRODUCTION
+Since approximately 2008 gaming services in all types of libraries
+have seen increases. Jenny Levine suggested that 2008 was the tipping
+point in history when offering games became“just like any other library
+service” (Levine, 2008). While the introduction of gaming services has
+proliferated, much of the Library and Information Science (LIS) literature
+related to games has focused on developing and providing the best gam-
+ing experience ( Mayer & Harris, 2010; Nicholson, 2010 ). This focus is
+appropriate and essential in this new era of games for libraries. If gaming
+is going to continue to grow, however, implementation must be accom-
+panied with equal attention devoted to assessment and measurement in
+order to understand the impact games are having in library spaces. This
+literature review analyzes and critiques current assessment practices in
+LIS as related to videogames and gaming. Additionally this paper
+explores how videogames and gaming are assessed in other ﬁelds. The
+author concludes with a summary of some assessment practices and
+suggestions of how to incorporate them more broadly into LIS contexts.
+WHAT IS GAMING?
+Gaming is generally used to describe the act of playing videogames.
+However, in the context of the library, gaming can mean so much more.
+Maroney (2001) deﬁned games as “a form of play with goals and
+structure.” This broad de ﬁnition includes card games, board games,
+role playing, puzzles, sports, traditional console based videogames,
+computer games, games for mobile devices, and even some simulations.
+Visit any public library and you will likely ﬁnd many of the aforemen-
+tioned games with the exception of outdoor sports games. For the
+purpose of this paper, “games” refer to these broader contexts of play
+being used to build community and foster interaction of people with
+the library. In addition to people, this inﬂux of games into various library
+spaces also brings with it the need for assessment in order to expand
+and improve gaming services.
+ASSESS WHAT?
+The online Merriam Webster Dictionary de ﬁnes assessment as the
+act of making a judgment about something or the act of assessing some-
+thing (assessment, 2014). Assessment is generally greatly emphasized
+in education and is associated with testing and other measures taken
+to help determine where students are in their learning. In education,
+assessment is generally categorized as “formative,” those assessments
+taken while the learning is ongoing in an effort to make improvements
+to teaching, and “summative,” those assessments taken toward the end
+of units in an effort to see what information students retained. The
+general purpose of educational assessment is understood to be of the
+learning that takes place in educational settings. But what should be
+assessed for videogames and gaming used in libraries?
+Gee (2003)has argued persuasively that videogames require literacy
+to play and require intense concentration as well as thinking for
+mastery. This notion of literacy shared by Gee and others has arguably
+given rise to a proli ﬁc use of games in education and other settings.
+More recently Gee and Shaffer (2010) have argued for games to be
+The Journal of Academic Librarianship 40 (2014) 447–451
+⁎ Davis College, Room 205, 1501 Greene St., University of South Carolina, Columbia, SC
+29208, USA. Tel.: +1 803 777 0446.
+E-mail address: rontbrown@gmail.com.
+http://dx.doi.org/10.1016/j.acalib.2014.06.009
+0099-1333/© 2014 Elsevier Inc. All rights reserved.
+Contents lists available at ScienceDirect
+The Journal of Academic Librarianship
+
+tied to speciﬁc communities of practice, with each experience designed
+both to teach the players real world skills, and to provide multifaceted
+contexts of working inside a community. These games are referred to
+as epistemic games because each community has a speciﬁc epistemology,
+or similar knowledge, concepts and values to work from. Additionally
+Shaffer and Gee (2012) have suggested that games should be used as
+assessment tools to replace currentstandardized assessment tools used
+in education. Since this literature and other works like it de ﬁne the
+context for adopting videogames and gaming in LIS environments, it is
+these new contexts for exploring how we learn from games that
+need to be assessed. The next section explores this question of how
+videogames and gaming are assessed in LIS.
+WHAT HAS BEEN DONE TO ASSESS GAMING IN LIBRARIES?
+A variety of literature in LIS has been published since 2007, with a
+primary emphasis on videogames and gaming in the library. These
+resources provide an overview of why videogames are appropriate
+for libraries and also the criteria recommended for assessment. After a
+review of the literature, four broad perspectives of assessing videogames
+and gaming emerged: program-centric, event-centric, game-centric and
+player-centric.
+In her book, Game on! Gaming at the library , Gallaway (2009)
+provides example surveys to evaluate if game programs are successful
+and to collect feedback on how to improve future services. In one
+example assessment librarians are given a guide to perform a self-
+assessment of a game program after it has taken place ( Gallaway,
+2009, p. 143 ). Some examples of the program centered information
+collected by Gallaway's instrument are the lessons learned from hosting
+the event, budget information, and the information on any partners for
+the creation of the event. Review of Gallaway's survey instrument high-
+lights the fact that game programs can be considered one-time“events”
+or they can be considered more broadly as the collection of gaming
+events, i.e. a sustained program designed to bring in patrons to play
+games over longer periods. This distinction between program and
+event could give rise to two distinct assessment perspectives:
+program-centric and event-centric. Data such as the data collected by
+some of the questions in Gallaway's survey instrument create an oppor-
+tunity to assess whether game program objectives are being met. Addi-
+tionally they allow administrators of the program to compare and
+contrast results over time. Program-centric assessment can be done to
+evaluate game programs against the criteria set forth by individual
+libraries, governing boards and other library stakeholders. In general
+programmatic assessments will judge programs to determine if the
+program is meeting the goals it set out to meet and also determine if
+the mission of the library is being ful ﬁlled. While Gallaway's survey
+instrument has some questions addressing program-centric assess-
+ment, the majority of it emphasizes recording what took place at a spe-
+ciﬁc event. In addition to addressing recording budgetary expenditures
+and collecting lessons learned data, Gallaway could emphasize higher
+level assessments and program-centric information such as: what
+does the program do to meet the library's literacy mission; and how is
+the program using the money from grants or donations to achieve
+those related objectives Nicholson (2010), on the other hand, provides
+key insights on developing instruments to assess gaming at the program
+level, Nicholson offers several types of program level data libraries may
+be interested in collecting: information on the underserved population
+(p. 193), information on what patrons do between programming,
+what the library can do to better meet patron needs (p. 194) and how
+well the library is functioning as a community hub (p. 194).
+As mentioned earlier, Gallaway's (2009) survey instrument also
+highlights “event-centric” perspectives of assessment. This type of
+assessment collects data on the number of people attending, the
+games people played, and any other speci ﬁch a p p e n i n g st h a tm a y
+need to be highlighted. Event-centric data can be collected in a variety
+of ways. Whereas Gallaway uses surveys, Neiburger (2007) suggests
+that focus groups can be used as advisory boards in an effort to tailor
+gaming services to one of the more underserved audiences of the
+library, teens (p. 161). Nicholson also takes an event-centric viewpoint
+when he provides example questions, but he suggests to measure
+participant satisfaction (p. 197). Both works offer several useful chap-
+ters on the logistics of setting up gaming events and largely place
+emphasis on learning what happens at an event, what games should
+be included, and the formats of game play for the event. Generally this
+“event-centric” view of assessment emphasizes evaluation to improve
+event logistics and pinpoint problems for a speciﬁc event.
+In this type of assessment a librarian might assess a one day gaming
+tournament to collect data on the number of people attending, how the
+event might be improved, or ask participants for feedback on the
+videogames they played. Assessment focused on events can emphasize
+improving future events, satisfaction of attendants, and the likelihood
+attendants may attend future offerings. Event assessment can collect
+data to support future administrative decisions related to game programs
+and support improved logistics.
+A third way to assess gaming services is by emphasizing the game
+itself. These types of assessment are “game-centric ” because they
+highlight the skills, goals and objectives the games are meant to
+impart. “Game-centric ” assessments are important from an adminis-
+trative standpoint because these types of assessments can be used to
+determine the games to include in the library collection and can be
+informed by the program-centric assessments of the library mission.
+Gallaway (2009) provides two instruments to evaluate games, a
+collection survey and a videogame evaluation checklist (p. 144 –145).
+While these instruments are important for data collection they relate
+primarily to the entertainment goals of public libraries. Alternatively,
+Mayer and Harris (2010) take a game-centric approach to assessment
+when they align learning from board games according to two different
+standards: the 21st century learner standards and the state and national
+curriculum standards for the United States. For Mayer and Harris the
+question of assessment comes down to: “is it [a game] adding value to
+the students' understanding of certain aspects of the topic that cannot
+be addressed otherwise ” (p. 77 –78)? Here Mayer and Harris discuss
+the criteria that must be met before a game is included in a school
+library collection, so that once a game is included it can help the library
+achieve its mission. There are also numerous examples of this approach
+from the academic library setting.
+Beck, Callison, Fudrow, and Hood (2008) report on how they
+incorporated the Association of College and Research Libraries (ACRL)
+literacy standards into their literacy instruction platform, Library
+Arcade. In the Library Arcade players can work on matching students
+with the right resources in one mini-game or organize books accord-
+ing to the Library of Congress Classi ﬁcation System in another mini-
+game.
+In another example of game-centric assessment Markey, Leeder,
+and St. Jean (2011) used ACRL standards as the basis for their game
+BiblioBouts. According to the authors, “BiblioBouts is an online tour-
+nament made up of a series of mini-games or bouts, each of which
+introduces students to a speci ﬁc subset of information literacy skills
+within the overall research process ” (p. 49). In each mini-game
+students use the citation tool Zotero to organize citations and sources
+for research. In some cases students rate other students' resources, this
+is known as the tagging and rating bout. In other cases students work on
+speciﬁc research questions and choose the best resources, this is known
+as the best bibliography bout. In the donor bout, students look in library
+and Web databases, save resources, and contribute them to the game.
+These tasks stress information literacy tasks and essentially turn the
+research process into a game. There are many other examples of
+academic libraries usingvideogames and gaming for information literacy
+instruction. For a more comprehensive review of this topic refer toSmale
+(2011). The cases presented here demonstrate that aligning games with
+information literacy standards is one way of conducting game-centric
+assessment.
+448 R.T. Brown / The Journal of Academic Librarianship 40 (2014) 447–451
+
+A fourth method of assessing videogames and games is to evaluate
+how game players are impacted by game play. For example, one of
+Gallaway's pre–post questionnaires collects data on gamers' attitudes
+toward the library and its services (Gallaway, 2009, p. 148). Speciﬁcally,
+Gallaway uses Likert scale questions to understand how gamers' views
+of using the library as a community space and for research change
+over time. From a player point of view Nicholson (2010) asserts that a
+library might be interested in tracking player attitudes toward the
+library and its services (p. 194) or becoming a community hub (p. 195).
+While Nicholson classiﬁes this type of information as important to the
+program assessment, it has implications for tailoring services both at
+the program and at the player level. Here it is classi ﬁed as a “player-
+centric” view of assessment because these are views held by the individ-
+ual players. Assessments focused on this view could collect information
+such as, what does the player learn or how does the player grow from
+interaction with the game? In these types of assessment libraries might
+collect information on the behavior and attitudes of the participants.
+Have their attitudes or behaviors toward the library changed? Do partic-
+ipants visit the library more, use more services, or check out more books?
+Libraries may additionally be interested in whether information literacy
+has improved or what impact if any has the service had on anxiety.
+Table 1 summarizes the four broad types of assessment for videogames
+and gaming used in the LIS literature reviewed here.
+While the assessment types presented above are well-deﬁned, these
+assessment types can overlap. For example, an assessment of an event
+might collect event-centric data such as participant satisfaction with
+an event alongside information designed to gauge player attitudes
+toward the library. In the case of game-centric assessment the process
+of alignment may contain components of player, game, and program-
+centric assessments because the analysis is concerned with what the
+player learns, what skills the game teaches, and the appropriateness of
+ﬁt to the mission of the library. Table 2 summarizes this overlap for
+each author and recaps the method each author suggests using to collect
+the assessment data.
+For each perspective presented previously, assessment is focused on
+learning speciﬁc information such as, what information can we collect
+to improve the game program, what information can we collect to
+show the program made an impact, or what evidence can we show
+that indicates a gamer's literacy improved? In LIS, surveys, interviews,
+and focus groups were the most widely used assessment methods for
+videogames. Table 1 suggests that there is even coverage of each type
+of assessment; however, the emphasis on assessment in public libraries
+was on event information and satisfaction and in academic libraries the
+focus generally trended to information literacy instruction and how to
+improve patrons' search skills. While many of the authors use literacy
+and learning arguments to justify the inclusion and use of videogames,
+very few recommend assessment criteria to evaluate whether learning
+does occur or provide reviews on how to measure literacy gains from
+game play activities. The larger trend in LIS was to connect games to
+learning by assessing how games were related to speci ﬁc information
+literacy standards. These are excellent advances for our assessment
+knowledge; however, no instructions were given on how to use these
+speciﬁc videogames as assessment tools in other settings. This shortfall
+could lead to increased efforts in replicating studies and duplication
+of systems designed to create the same effect. Videogames and game
+programs used in public settings may have learning bene ﬁts, but cur-
+rent assessment tools are not capturing the learning associated with
+gaming in ways that could tell more compelling stories to stakeholders,
+trustees and other members of the public. This could be for several
+reasons such as: not enough resources to devote to collecting extensive
+qualitative data, difﬁculty in determining what learning is, or the need
+for personnel to be trained in variety of assessment techniques. Perhaps
+the most important reason why learning centered assessment may not
+be the focus of many of these efforts is probably because the ﬁeld of
+assessing videogames for learning has largely gained interest only in
+the past decade and no consensus has been determined about the best
+ways to use and assess learning from videogames. Given this, the
+larger question remains: what ca n LIS learn from how assessment
+of videogames is done by other ﬁelds? This is the topic of discussion
+for the next section.
+WHAT HAS BEEN DONE TO ASSESS GAMING IN OTHER FIELDS?
+Several studies have been conducted to explore if students learn
+better when using videogames, simulations and other game-based
+learning education tools. Hung, Hwang, Lee, and Su (2012) developed
+a spatial sense test and tool to gauge student learning on visualization,
+reference, geometry knowledge, information and ﬁgure relationship
+tasks. The authors conclude the spatial learning tool increased both
+math learning achievement and spatial reasoning (p. 772).
+M e l u s o ,Z h e n g ,S p i r e s ,a n dL e s t e r( 2 0 1 2 )evaluated science learning
+outcomes for elementary school students using the game Crystal Island
+to learn about ecosystems and landforms. The authors used adapted
+questions from the Sources of Science Self-Ef ﬁcacy scale for self-
+efﬁcacy measures and Full Option Science System (FOSS) informative as-
+sessments and 5th grade End of Grade (EOG) questions for science con-
+tent knowledge. The authors found that all students who used the game
+had increases in science self-efﬁcacy and content knowledge, however,
+the conditions of collaboration vs. solo play showed no difference for
+the variables in question.
+Yang (2012) compared traditional classroom instruction to instruc-
+tion using a digital game for students in Civics and Society classes.
+Yang used the New Test For Problem Solving to assess student problem
+solving, the Motivated Strategies For Learning Questionnaire: Motivation
+Scales to assess learning motivation, and a Civics and Society test to
+assess content knowledge. The author found that student problem
+solving and learning motivation increased signiﬁcantly for the students
+using digital games from pre-test to post-test. However in terms of
+content knowledge there was no signiﬁcant difference between the stu-
+dents who received traditional instruction and those who played games.
+In a similar study, Hwang, Wu, and Chen (2012) investigated how
+use of an online competitive board game might in ﬂuence students'
+web-based problem solving. The authors used learning achievement
+tests to measure content knowledge and questionnaires to measure
+learning attitude, ﬂow experience, learning interest, and technology
+acceptance. The authors found that the game had signi ﬁcant improve-
+ments on students' learning achievements, learning attitudes, and
+ﬂow experience. Additionally the authors reported high interest in
+and acceptance of the online game tool. Overall the authors conclude
+that online games can be used in learning activities to increase students'
+web-based problem solving skills and to keep them engaged in course
+content.
+Berns, Gonzalez-Pardo, and Camacho (2013) developed The Super-
+market game on the Open Simulator virtual world framework to
+test language skill acquisition. German students were asked to use
+the game to learn Spanish vocabulary related to the supermarket
+Table 1
+Four broad types of assessment for videogames and gaming.
+Program-centric Generally evaluates the game program compared to the mission and goals of the library or the grant/donation that made the program pos sible.
+Event-centric Generally evaluates speci ﬁc events to improve future offerings
+Game-centric Generally evaluates the games used in the program to determine alignment with the event and program
+Player-centric Generally evaluates how the player changed from interaction with the program, event or game
+449R.T. Brown / The Journal of Academic Librarianship 40 (2014) 447–451
+
+experience. To assess the game, researchers collected in game data
+on user behavior, and used language tests to gauge student learning.
+T h ea u t h o r sc o n c l u d et h eg a m eh a ds i g n iﬁcant impacts on learning
+new vocabulary and listening skills.
+Foster (2011)used the pre-test post-test format to study what inﬂu-
+ence playing the commercial videogame RollerCoaster Tycoon 3 had on
+students' learning economic concepts. Foster collected data from a test
+designed to measure knowledge in economics and social studies. Foster
+also used the Intrinsic Motivational Inventory test to assess student
+motivation and an assessment for incremental knowledge gain. Qualita-
+tive data were collected with semi-structured interviews and log sheets
+students ﬁlled out to monitor their own progress. Through qualitative
+data analysis of player behavior Foster categorized students as explorers
+or goal seekers. Explorers were players who focused on learning, discov-
+ering, honing, and focusing tasks (p. 15) while goal seekers strategized,
+exploited game characteristics and planned ahead (p. 17 –18). Overall
+Foster found that both groups increased skills, but that neither group
+was able to make signiﬁcant knowledge transfers. Only students in the
+explorer group tended to place higher value on the experience of learn-
+ing from the game.
+Ke (2013) explored the impact computer games can have on math-
+ematics tutoring in secondary schools. Using interviews, observations,
+and standardized state tests, Ke assessed the learning achievement of
+students using ten mathematics games selected to be used in conjunc-
+tion with a math tutor. Overall, the author found the game helped the
+learning achievement of students from rural schools more than their
+urban counterparts.
+Domínguez et al. (2013) investigated the use of gami ﬁcation to
+teach students about the use of common information and communica-
+tions technology (ICT) tools. Using tests, graded assignments, and
+attitudinal surveys, the authors examined the impact gamiﬁcation had
+on control and experimental groups in the areas of cognition, emotion,
+and socialization. The authors concluded that students in the experimen-
+tal group had signiﬁcantly higher performance on practical exercises and
+the initial activity but had lower participation and lower scores onﬁnal
+examinations (p. 386).
+Sung and Hwang (2013) explored what impact a grid-based
+Mindtool had on students using an educational game to learn about
+plants in an elementary natural science course. “Jonassen (2000) has
+indicated that Mindtools are computer applications that engage
+students in critical thinking about the content they are studying when
+used for representing knowledge ” (p. 43). The researchers used tests
+and surveys to gauge learning achievement, learning attitudes, learning
+motivation, and self-efﬁcacy of group learning between three groups:
+the experimental group, students who used the collaborative game
+and had the Mindtool to organize their knowledge; the control group
+A, students who used the collaborative game only; and the control
+group B, students who used the Mindtool only. The researchers
+concluded the students in the experimental group had signi ﬁcant
+increases in learning achievement, learning attitudes, learning moti-
+vation, and self-ef ﬁcacy of group learning. Table 3 summarizes the
+learning and assessment studies reviewed here with respect to
+their broad assessment approaches, assessment methods, and vari-
+ables studied.
+ANALYSIS AND CONCLUSION
+Assessing videogames and gaming activities presents several chal-
+lenges. First, assessment invariably tracks very speciﬁc videogame and
+gaming contexts leading to one-off and highly speci ﬁc assessment
+tools. Second, assessment of videogames and gaming can ascribe to a
+variety of theoretical frameworks. Third, review of the literature
+suggests that unsuccessful attempts to adopt videogames and gaming
+may not receive as much attention as successful implementations.
+Fourth, assessments developed for speci ﬁc videogames and settings
+may be “stacking the deck ” in favor of videogames over traditional
+educational settings. Reviewing literature which has emphasized
+videogames and gaming reveals that many different tools have
+Table 2
+Some assessment practices related to videogames and gaming in LIS.
+Neiburger
+(2007)
+Gallaway
+(2009)
+Mayer and Harris
+(2010)
+Nicholson
+(2010)
+Beck et al.
+(2008)
+Markey, Leeder,
+and St. Jean (2011)
+Totals
+Broad assessment
+types
+Program-centric 1 1 2
+Event-centric 1 1 1 3
+Game-centric 1 1 1 1 4
+Player-centric 1 1 2
+Assessment methods Focus groups 1 1 2
+Surveys 1 1 2
+Collection development 1 1
+Game development 11 2
+Table 3
+Learning and assessment of videogames, simulations and other game-based learning education tools.
+Hung et al.
+(2012)
+Meluso et al.
+(2012)
+Yang
+(2012)
+Hwang et al.
+(2012)
+Berns et al.
+(2013)
+Foster
+(2011)
+Ke
+(2013)
+Domínguez et al.
+(2013)
+Sung and Hwang
+(2013)
+Totals
+Broad assessment types Program-centric
+Event-centric
+Game-centric 1 1 1 1 1 1 1 1 1 9
+P l a y e r - c e n t r i c 1 1 11 1 111 1 9
+Assessment methods Test 1 1 1 1 1 1 1 1 1 9
+Surveys 1 1 1 1 1 5
+Interviews 11
+Variables Learning achievement 1 1 1 1 1 1 6
+Spatial reasoning 1 1
+Self-efﬁcacy 1 1 1 1 4
+Learning motivation 1 1 1 3
+Problem solving 1 1 2
+Learning attitudes 11 2
+450 R.T. Brown / The Journal of Academic Librarianship 40 (2014) 447–451
+
+been developed and many different variables have been assessed to
+determine if people learn from playing the games. The theoretical
+frameworks offered by Shaffer and Gee suggest that game and
+assessment are one and the same. Additionally, for deep learning to
+occur games need to be situated near communities of practice.
+Research studies suggest that there may be some variables commonly
+used to evaluate learning from game play. Some of the more common
+variables studied are learning achievement, self-efﬁcacy and motivation.
+To assess learning achievement subject tests were developed, and to
+measure self-efﬁcacy and motivation a mixture of surveys and inter-
+views were used. The variables measured in the broader literature
+presents a stark contrast to the way videogames and gaming are assessed
+in LIS. In LIS there is a tendency to use the same methods of assessment,
+such as interviews, surveys, and focus groups; however, the variables of
+study are different. In LIS assessment emphasizes satisfaction, the collec-
+tion of data to improve future events, the evaluation of games to make
+sure they contain valuable information literacy components or the
+collection of data to ensure game programs are connected to the larger
+library mission. In other ﬁelds assessment is largely focused on a
+player-centric aspect of how game play improves a person in comparison
+to traditional techniques.
+RECOMMENDATIONS AND FUTURE DIRECTIONS
+There is much that can be learned from the above analysis of how
+games are assessed in LIS and in otherﬁelds. In both cases there appears
+to be fragmentation of assessment efforts and the development of
+multiple tools for gaming and assessment. This environment makes
+replication and validation an issue. LIS could learn from its past efforts
+by attempting to establish standard tools for assessment and engage-
+ment in gaming. The strongest area for LIS appears to be in the academic
+setting. However, the numerous applications and environments to
+evaluate information literacy suggest that some broader policies and
+tools would be useful in making these tools available to libraries in
+other settings.
+Studies outside of LIS used measures of learning achievement, self-
+efﬁcacy, and motivation to make the case that videogames and gaming
+do improve learning. Researchers and practitioners in LIS might explore
+how to use these variables and others to build compelling evidence that
+games do to promote learning in libraries and other information
+settings. Each variable could potentially be explored in multiple ways,
+for example, self-efﬁcacy could be measured in relation to use of library
+resources and also in relation to research tasks. Assessment tools could
+be developed to measure the motivation patrons have to visit the
+library, use library resources, and interact with library staff.
+Another practice suggested from the literature is to have the game
+itself become the assessment vehicle. Again academic libraries lead
+the way in this type of assessment but libraries that rely on purchased
+games will need to conduct analysis to understand the types of assess-
+ments commercial games use that ﬁt into library goals.
+To fully incorporate this practice of assessment of videogames and
+gaming into LIS, a larger question needs to be answered: what types
+of assessment are more appropriate to focus on and emphasize in LIS?
+Must assessors use the traditional views of formative and summative
+assessment or should the emphasis be placed on the games and the
+communities of practice we would like to establish?
+The above preamble sets the stage for the larger question. Why is
+assessment important? One of the primary reasons why libraries need
+to concern themselves with assessment is because learning from
+videogames is an underlying assumption. With many of the current
+assessment tools we have no way of knowing how much, how long or
+how wide the learning is from the videogames and gaming programs
+we institute. Perhaps the second reason assessment is important grows
+from the ﬁrst: libraries need to argue persuasively and convincingly
+that participants learn from gaming services. The best arguments will
+be supported by data and practices speci ﬁc to libraries not generaliza-
+tions borrowed from otherﬁelds. Finally assessingvideogames in librar-
+ies helps us to communicate and participate in the educational, gaming
+and local communities. These conversations further legitimize the
+library as places for collaboration, socialization and self-education.
+REFERENCES
+Assessment (2014). In Merriam-Webster.com. Retrieved April 29, 2014, from. http://
+www.merriam-webster.com/dictionary/assessment
+Beck, D., Callison, R., Fudrow, J., & Hood, D. (2008). Your library instruction is in another
+castle: Developing information literacy based videogames at Carnegie Mellon
+University. In A. Harris, & S. E. Rice (Eds.), Gaming in academic libraries: Collections,
+marketing, and information literacy (pp. 135–148). Chicago, IL: Association of College
+and Research Libraries.
+Berns, A., Gonzalez-Pardo, A., & Camacho, D. (2013). Game-like language learning in 3-D
+virtual environments. Computers & Education, 60(1), 210–220. http://dx.doi.org/10.
+1016/j.compedu.2012.07.001.
+Domínguez, A., Saenz-de-Navarrete, J., de-Marcos, L., Fernández-Sanz, L., Pagés, C., &
+Martínez-Herráiz, J. -J. (2013). Gamifying learning experiences: Practical implications
+and outcomes. Computers & Education , 63,3 8 0–392. http://dx.doi.org/10.1016/j.
+compedu.2012.12.020.
+Foster, A. N. (2011). The process of learning in a simulation strategy game: Disciplinary
+knowledge construction. Journal of Educational Computing Research , 45(1), 1 –27.
+http://dx.doi.org/10.2190/EC.45.1.a.
+Gallaway, B. (2009). Game on!: Gaming at the library. New York: Neal-Schuman
+Publishers.
+Gee, J. P. (2003). What video games have to teach us about learning and literacy.New York:
+Palgrave Macmillan.
+Gee, J. P., & Shaffer, D. W. (2010).Looking where the light is bad: Video games and the future
+of assessment. Epistemic Group WP, (2010–02).
+Hung, P. -H., Hwang, G. -J., Lee, Y. -H., & Su, I. H. (2012). A cognitive component analysis
+approach for developing game-based spatial learning tools. Computers & Education,
+59(2), 762–773. http://dx.doi.org/10.1016/j.compedu.2012.03.018.
+Hwang, G. -J., Wu, P. -H., & Chen, C. -C. (2012). An online game approach for improving
+students' learning performance in web-based problem-solving activities. Computers
+& Education, 59(4), 1246–1256. http://dx.doi.org/10.1016/j.compedu.2012.05.009.
+Jonassen, D. H. (2000). Computers as Mindtools for schools: Engaging critical thinking (2nd
+ed.). Boston: Allyn and Bacon.
+Ke, F. (2013). Computer-game-based tutoring of mathematics. Computers & Education ,
+60(1), 448–457. http://dx.doi.org/10.1016/j.compedu.2012.08.012.
+Levine, J. (2008). Gaming and libraries update: Broadening the intersections. Library
+Technology Reports, 44 (3).
+Markey, K., Leeder, C., & St. Jean, B. (2011). Students' behaviour playing an online infor-
+mation literacy game. Journal of Information Literacy, 5(2), 46–65.
+Maroney, K. (2001). My entire waking life. http://www.thegamesjournal.com/articles/
+MyEntireWakingLife.shtml(Last retrieved 11-02-2013)
+Mayer, B., & Harris, C. (2010). Libraries got game. Chicago: American Library Association.
+Meluso, A., Zheng, M., Spires, H. A., & Lester, J. (2012). Enhancing 5th graders' science
+content knowledge and self-ef ﬁcacy through game-based learning. Computers &
+Education, 59(2), 497–504. http://dx.doi.org/10.1016/j.compedu.2011.12.019.
+Neiburger, E. (2007). Gamers— In the library?!: The why, what, and how of videogame
+tournaments for all ages. Chicago: American Library Association.
+Nicholson, S. (2010).Everyone plays at the library: Creating great gaming experiences for all
+ages. Medford, NJ: Information Today.
+Shaffer, D. W., & Gee, J. P. (2012).The right kind of gate. Technology-based assessments for
+21st century skills: Theoretical and practical implications from modern research.
+Smale, M.A. (2011). Learning through quests and contests: Games in information literacy
+instruction. Journal of Library Innovation, 2(2), 36–55.
+Sung, H. -Y., & Hwang, G. -J. (2013). A collaborative game-based learning approach to
+improving students' learning performance in science courses.Computers & Education,
+63,4 3–51. http://dx.doi.org/10.1016/j.compedu.2012.11.019.
+Yang, Y. -T. C. (2012). Building virtual cities, inspiring intelligent citizens: Digital games
+for developing students' problem solving and learning motivation. Computers &
+Education, 59(2), 365–377. http://dx.doi.org/10.1016/j.compedu.2012.01.012.
+451R.T. Brown / The Journal of Academic Librarianship 40 (2014) 447–451

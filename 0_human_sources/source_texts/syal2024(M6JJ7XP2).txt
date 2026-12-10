@@ -1,0 +1,1457 @@
+Journal of Educational Psychology 
+Manuscript version of 
+Examining the Effects of a Game-Based Learning Environment on Fifth Graders’ 
+Reading Comprehension and Reading Motivation
+Samira Syal, John L. Nietfeld
+Funded by: 
+• National Science Foundation
+© 2024, American Psychological Association. This manuscript is not the copy of record and may not exactly 
+replicate the final, authoritative version of the article. Please do not copy or cite without authors’ permission. 
+The final version of record is available via its DOI: https://dx.doi.org/10.1037/edu0000874
+This article is intended solely for the personal use of the individual user and is not to be disseminated broadly.
+
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  1 
+ 
+ 
+ 
+ 
+ 
+Examining the Effects of a Game-Based Learning Environment on Fifth Graders‟ Reading 
+Comprehension and Reading Motivation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Submission Date: December 1st, 2023 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  2 
+Abstract 
+A growing body of research suggests that comprehension of expository texts presented digitally 
+is a challenging endeavor, particularly for children. Many reading interventions, both from 
+traditional classroom settings and computer-based contexts have focused on much needed 
+strategy instruction but have simultaneously neglected a focus on motivation. Alternatively, 
+game-based learning environments (GBLEs), have the potential to simultaneously address both 
+motivation and strategy use. Currently, there are few available GBLEs that target expository text 
+comprehension. For this reason, this study employed a quasi-experimental between-subjects 
+media comparison design to examine the effects of Missions with Monty, a GBLE supporting 
+metacomprehension for expository science texts, on reading comprehension and motivation. 
+Fifth-grade students (N = 234) engaged with either Missions with Monty or a comparison, 
+computer-based version of the program lacking gamified elements for a period of six weeks and 
+were assessed on reading comprehension skills and five dimensions of reading motivation. 
+Results indicated that students in the GBLE condition showed significantly greater 
+improvements in reading comprehension (g = 0.56), intrinsic motivation for reading (g = 0.52), 
+and curiosity (g = 1.11) than their comparison-condition peers. Moreover, effects of the 
+intervention on reading motivation were independent of prior reading comprehension for each of 
+the reading motivation dimensions except reading efficacy. These findings support the notion 
+that GBLEs can be an effective tool to foster digital expository text comprehension, particularly 
+for struggling and uninterested readers.  
+Keywords. Game-based learning environments; Reading motivation; Text comprehension  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  3 
+Educational Impact and Implications Statement 
+Digital expository texts are challenging to comprehend particularly for children. Thus far, 
+interventions have focused mainly on cognitive aspects of text comprehension; engaging readers 
+has not been a focus. The current study adopted a dual-pronged approach presenting an engaging 
+learning environment combined with strategy instruction and showed that game-based learning 
+environments (GBLEs) can be suitable tools to foster reading comprehension and reading 
+motivation.  
+ 
+ 
+ 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  4 
+Examining the Effects of a Game-Based Learning Environment on Fifth Graders’ Reading 
+Comprehension and Reading Motivation 
+Comprehending digital expository texts is a particularly challenging endeavor for 
+children, and interventions to support such comprehension have focused primarily on cognitive 
+strategies while neglecting motivational aspects of reading (Fox & Alexander, 2017). For 
+instance, computer-based learning environments (CBLEs) have emphasized explicit strategy 
+instruction to foster learning outcomes related to text comprehension (e.g., Lee et al., 2021; 
+McNamara et al., 2006; O‟Reilly et al., 2004; Wijekumar, et al., 2013 & 2017; Xu et al., 2022), 
+however they typically lack an explicit focus on engagement (McCarthy et al., 2020). In contrast, 
+studies of some successful offline, classroom-based reading comprehension programs have 
+combined strategy instruction with an emphasis on increasing learner motivation resulting in 
+significant effects for reading comprehension, motivation, and strategy use when compared to 
+strategy instruction only or business-as-usual classroom instruction (Guthrie et al., 2000; Guthrie 
+et al., 2004; Guthrie et al., 2007; Guthrie et al., 2013; Guthrie, & Klauda, 2014). This dual-
+pronged approach is important for improving both reading proficiency and motivation to read 
+(e.g., Guthrie, et al., 2004; Snow, 2017), and may be especially crucial in digital environments 
+where students face unique challenges related to attentional demands (Daniel & Woody, 2013). 
+However, the role that motivation plays in teaching comprehension skills in online programs has 
+yet to be thoroughly tested.  
+Game-based learning environments (GBLEs), if structured appropriately, can offer 
+strategy instruction and practice as well as encourage motivation. Although there is no 
+consistently agreed upon definition, digital GBLEs are games with specific learning goals (Plass 
+et al., 2020) and are generally considered to be rule-based, responsive, challenging, cumulative, 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  5 
+and include elements to promote engagement (Mayer, 2014). Although prior research has 
+reported mixed findings regarding their motivational appeal compared to traditional forms of 
+instruction (Wouters et al., 2013), this may be due to operationalizing motivation too narrowly, 
+measuring only a singular dimension, which may reflect a limited account of student motivation. 
+Indeed, initial research is promising in that GBLEs focused on promoting self-explanation 
+(Jackson & McNamara, 2013) and morphological awareness (Qiao, et al., 2022) have shown 
+positive indicators of student motivation. However, currently lacking from the GBLE literature is 
+a focus on reading comprehension as an outcome measure.  
+The purpose of the current study was to examine the efficacy of a GBLE when compared 
+to a CBLE, matched for content, to isolate the impact that motivational gaming elements have 
+upon reading comprehension and reading motivation. Given the need to test the extent to which 
+successful practices from offline, classroom-based reading comprehension instruction apply in a 
+digital GBLE we initiated a media comparison (Mayer, 2019)  to isolate the impact of game-
+based elements designed to increase motivation as students learn. Media comparison studies are 
+essentially studies where the comparison group is exposed to the same learning material as the 
+treatment group but with varying methods of presentation (e.g., tutorials, slideshow presentation, 
+etc.; see Adams et al., 2012). These designs can be especially advantageous because they offer 
+an opportunity to parse out motivating effects, if any, related to the mode of presentation as 
+opposed to the pedagogical content. Furthermore, as noted by Mayer (2019), a media comparison 
+study may be suitable because “the available evidence provides no reason to conclude that games 
+are generally inferior to traditional instruction and some reason to suspect that games can be as 
+effective or more effective than traditional instruction for certain instructional domains and 
+objectives'' (p. 544). Therefore, the present study examined the efficacy of a science GBLE, 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  6 
+MISSIONS WITH MONTY,  tto impact fifth graders‟ metacomprehension skills on expository texts 
+over distributed practice sessions relative to a CBLE carefully matched on content, training, and 
+feedback. This comparison allowed for the isolation of the motivational effects of MISSIONS WITH 
+MONTY and subsequent impact on students‟ reading comprehension skill and various constructs 
+of reading motivation.  
+The Role of Reading Motivation in Expository Text Comprehension 
+The ability to comprehend texts, a prerequisite for academic success, is a complex 
+endeavor. It involves the process of constructing meaning from the text and integrating it with 
+information in the reader‟s knowledge base (Kintsch & Rawson, 2008; Thiede & DeBruin, 
+2018). Text comprehension is further complicated by the type of text being read (i.e., narrative 
+versus expository texts) and the interface on which the text is presented (i.e., digital versus print). 
+Expository texts aim to deliver a large amount of information in a succinct manner (Alexander, 
+2019). Because expository texts, like science texts, are typically organized in non-temporal, 
+spatial, and a logical-argumentative structure (Ragnarsdóttir et al., 2002) and often contain 
+difficult technical vocabulary requiring readers to expend substantial effort to decode (Ray & 
+Meyer, 2011), they can be considerably more challenging to comprehend than narrative texts 
+(Duke & Roberts, 2010; Graesser et al., 2003). 
+In traditional classroom contexts a primary approach for facilitating reading 
+comprehension in the upper elementary grades has been to employ explicit strategy instruction. 
+This includes a focus on active cognitive strategies, encouragement for students to personalize 
+strategies, metacognitive components designed to teach students when and where to apply 
+strategies, distributed practice over numerous weeks, and a focus on transfer (Pressley & Harris, 
+1990; Schraw & Gutierrez, 2015). For instance, following this approach with 5th grade (10 years 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  7 
+old) students, Andreassen and Bråten (2011) found a large increase in strategy use (η p2 = .11) 
+and moderate improvement in reading comprehension (ηp2 = .05) but no effects for reading 
+motivation.  
+The current study is situated within the theoretical perspective of the Concept Oriented 
+Reading Instruction (CORI) model that is unique in that it places a high degree of emphasis on 
+increasing learner engagement in addition to a focus on strategy instruction as a means to 
+improve literacy outcomes (Guthrie et al. 1996; Guthrie et al., 2007). The framework views 
+students as having multiple goals for reading and emphasizes real-world science observation, 
+collaborative learning, self-expression, self-direction, strategy instruction, and coherence of 
+literacy experiences. Motivational-engagement supports incorporated in CORI are informed by 
+multiple theoretical perspectives and include autonomy support for intrinsic motivation, 
+emphasis on the importance for valuing reading, success and goal setting for self-efficacy, and 
+collaborative activities for social motivation (Guthrie & Klauda, 2014). The program has shown 
+impressive results, particularly when compared to isolated strategy instruction and traditional 
+classroom instruction. Comparison of 3rd graders in CORI to a strategy instruction group and a 
+traditional instruction group found the CORI students to be higher in reading comprehension, 
+motivation, and reading strategies (Guthrie et al. 2004). Similar findings have been extended to 
+middle school as Guthrie et al. (2013) found significant effects for 7 th graders in the CORI 
+program on motivation, engagement, and achievement relative to traditional reading/language 
+arts instruction. Consistent across implementations of CORI are extended opportunities for the 
+integration of motivational-engagement supports in classroom activities, typically lasting at least 
+six weeks or longer (Guthrie et al. 2004; Guthrie & Klauda, 2014; Rosenzweig & Wigfield, 
+2017). 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  8 
+While a rich reading comprehension literature exists in offline environments, attention is 
+increasingly drawn to digital texts that are replacing printed texts as children‟s preferred 
+interfaces for reading (Eutsler & Trotter, 2020). CBLEs facilitate comprehension of expository 
+texts in multifarious ways, by supporting students to identify text structures (e.g., Meyer et al. 
+2002), through vocabulary supports (Dalton et al., 2011), or through the explicit training of 
+metacomprehension strategies (McNamara et al., 2006). In some cases CBLEs have been 
+associated with gains in reading comprehension on both standardized and researcher-developed 
+measures of reading comprehension (e.g., Wijekumar et al., 2013; Wijekumar et al., 2017), 
+however they focus solely on providing explicit instruction of reading strategies in an interface 
+not considered engaging and hence may lead to feelings of monotony and boredom (Kaakinen et 
+al., 2018; Jackson & McNamara, 2017). The few CBLE studies that have examined the 
+motivational impact of their intervention have not found significant effects in comparison to 
+conventional instruction (e.g., ter Beek et al., 2019) and there appears to be a propensity for 
+students to disengage before reaching mastery (Bell & McNamara, 2007). Moreover, motivation 
+tends to be measured using a single motivational construct (e.g., “choice” in Meyer et al., 2010).  
+Reading Motivation as a Multidimensional Construct 
+In line with the CORI perspective (Guthrie, et al., 2004) and other scholars (Conradi et 
+al., 2014; Davis et al., 2020), the current study operationalized reading motivation as a 
+multidimensional construct that includes an individual‟s reasons for reading driven by their 
+attitudes, values, goals, interest, and self-beliefs. Five dimensions were selected from scales 
+developed within the CORI framework (Guthrie et al., 2012; Wigfield et al., 1996) for the 
+current study that included reading value, intrinsic motivation for reading, reading efficacy, 
+curiosity, and extrinsic motivation constructs (i.e., grades, competition, and recognition) for 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  9 
+reading (see Table 1). The extant literature includes other dimensions such as achievement goals 
+and social motivation, under the umbrella of reading motivation, however, these constructs have 
+not yet been contextualized to reading for elementary-aged children (e.g.,  Conradi et al., 2014; 
+Davis et al., 2018). The included dimensions are described further below. 
+Reading value pertains to the inherent value one affords to the reading task, specifically 
+importance and utility (Guthrie et al., 2012). According to expectancy-value theory (Eccles & 
+Wigfield, 2002) a reader‟s subjective task value depends upon their expectancy for success and 
+perceived value of the activity. This involves consideration of previous achievement-related 
+experiences, personal importance of performing well on the task, affect, intrinsic value, utility 
+value, and cost. Reading value has been shown to have a negative relationship with boredom for 
+elementary students when reading multiple online texts (Raccanello, et al., 2022).  
+Intrinsic motivation to read refers to an individual‟s willingness to read because they 
+derive satisfaction and pleasure from the act in and of itself. Self-determination theory (Ryan & 
+Deci, 2020) centers on the encouragement of intrinsic motivation in autonomy supportive 
+learning environments. Results from meta-analyses support the importance of intrinsic 
+motivation for school achievement (Taylor et al., 2014). Qiao et al., (2022) found that a gamified 
+English reading instruction improved intrinsic motivation relative to a non-gamified version for 
+8th grade students.  
+Reading efficacy refers to readers‟ evaluations of their competence to accomplish a given 
+reading task (Conradi et al., 2014). Reading efficacy is shaped by one‟s past experiences, 
+observations of others engaged in similar reading tasks, social persuasion, and one‟s 
+physiological reactions (Bandura, 1997). Differential exposure to these sources of self-efficacy 
+can lead to significant variation in the development and rate of change in primary school students 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  10 
+(Peura et al., 2021). Reading efficacy has been found to be a predictor of digital reading 
+performance (Chen et al., 2022) and text comprehension (Guthrie et al., 1999).  
+Curiosity is characterized by information seeking that is independent of external rewards 
+or structure (Gottlieb & Oudeyer, 2018), and translates to repeatedly reading to satisfy one‟s 
+interests (Wigfield & Guthrie, 1997) . Curiosity has overlapping theoretical relationships with 
+interest to the extent that the prior literature has yet to draw clear distinctions between the two 
+concepts. (Murayama, 2022). We operationalized this dimension using the curiosity subscale of 
+the Motivation to Read Questionnaire (Wigfield, et al., 1996) that focuses on one‟s positive 
+orientation towards reading about a particular topic and relates directly to the current study 
+involving numerous different science topics.  
+Extrinsic motivation for reading is based on possible incentives or consequences 
+associated with reading. Extrinsic motivation to read involves reading to obtain something rather 
+than reading for the activity itself (Wigfield & Guthrie, 1997). In the current study extrinsic 
+motivation to read was operationalized with three sub-dimensions that included grades, 
+recognition, and competition mirroring theoretical frameworks posited by Davis et al (2020) and 
+Syal et al. (2023). Within the context of literacy-based GBLEs it is important that extrinsic 
+motivation elements within the game mechanics promote engagement yet do not increase 
+learners‟ reliance upon extrinsic motivation for reading, something tested in the current study. 
+Motivation in GBLEs 
+O‟Brien and Toms (2008) have described engagement in serious games as characterized by 
+focused attention, control, interactions with the interface, intrinsic motivation, and feedback. 
+There are a number of attributes that have been included in GBLEs to elicit such engagement 
+with evidence to support their connections to learning. Mayer (2019) emphasizes five such 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  11 
+value-added attributes including the use of spoken text, conversational language, pregame 
+information, in-game advice and feedback, and prompts that have players explain or reflect that 
+have been shown to boost learning by at least .4 standard deviations across multiple studies. 
+Other attributes that impact learning include the use of a rich narrative that incorporates 
+discovery and/or mystery (Hamari et al., 2016; Johnson et al., 2017; Wouters & van Oostendorp, 
+2017), the level of realism favoring the use of cartoon-like representations rather than photo-
+realistic representations (Wouters & van Oostendorp, 2017), and pedagogical agents that provide 
+communication and feedback (Goldberg & Cannon-Bowers, 2015). Some of these attributes 
+have been observed to have considerable effects on students‟ learning outcomes. For instance, in 
+the review by Wouters and van Oostendorp (2017) a large effect size was observed for cartoon-
+like representations as opposed to realistic representations. These design choices for GBLEs can 
+aid in engaging learners, likely by triggering learners‟ situational interest (Rodríguez-Aflecht, et 
+al., 2018) which can fuel the information search process thus increasing the depth of information 
+processing. The GBLE used in the current study employed all of the design attributes described 
+above with the exception of the use of spoken text. 
+MISSIONS WITH MONTY  
+The GBLE employed in the current study was MISSIONS WITH MONTY, a narrative-centered 
+learning environment (Rowe et al., 2012) that integrates narrative, subject matter, and gameplay, 
+focused on improving fifth graders‟ science literacy by developing their metacomprehension 
+skills on science expository texts. Gameplay begins by introducing the student to the narrative. 
+The student has been hired by Monty the monitor lizard, a world-famous scientist who 
+established Wildlife University in a remote, fictitious rainforest in the South-Eastern region of 
+Africa. As soon as the player arrives, they find that the university is closed because many of the 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  12 
+animals, who are students and professors, have fallen ill. The player also discovers that Monty is 
+missing. Thus, the player is challenged to determine the cause of illness and to locate Monty. To 
+do so, players first engage in a „training camp‟ to prepare for their missions that essentially 
+functions as a strategy instruction unit related to highlighting, monitoring, and summarizing led 
+by game characters. Players then embark on a set of missions that involve visiting various animal 
+researchers in their natural setting to read up on their “research”, which are science expository 
+passages (see Figure 1) related to the topics of ecosystems and the interdependence of organisms.  
+Motivation to read and comprehend the in-game research passages connects directly to 
+the narrative as players must piece together critical knowledge and understanding at each site in 
+order to develop informed hypotheses to solve the two game problems. After reading each text 
+presented at the various research stations, players are presented with a series of challenges that 
+assess their knowledge, monitor accuracy, and ability to identify main ideas. In addition, periodic 
+challenges occur that test the player‟s multiple source comprehension across passages. During 
+this process players obtain clues that help them solve the two overarching problems as they 
+proceed through the four units in the game, also referred to as “days”. This cyclical process of 
+completing challenges at each research site promotes extended distributed strategy practice 
+within the narrative of the game, scaffolded by characters that function as pedagogical agents, 
+while also providing customized immediate feedback. 
+As players progress through the game they are encouraged to support their hypotheses 
+with evidence that they gather during their investigation. Evidence constitutes saved highlights, 
+summaries, and images (Figure 2). Students must narrow down their collection of evidence on a 
+detective board before submitting their final hypothesis. After students submit their detective 
+boards, they also attempt to identify the culprit who kidnapped Monty.  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  13 
+The aims and development process of the GBLE used in the current study are akin to the 
+aforementioned CORI program, that is an emphasis on promoting student self-direction while 
+emphasizing both strategy instruction and motivation in goal-directed learning. Thus, the 
+expectation was that the gamified elements and narrative included in MISSIONS WITH MONTY 
+would support students‟ reading motivation. Reading value is encouraged by placing reading 
+within a purpose driven problem-solving context where comprehension becomes integral for 
+solving the narrative-based problems. Intrinsic motivation for reading is likely to arise from the 
+context, an animal-themed fantasy world wherein the player plays the role of protagonist in 
+helping to save Wildlife University and find Monty. Reading efficacy is potentially facilitated 
+with recurring challenges presented in the game that push players to organize information in 
+increasingly more complex ways (from highlights to summaries to multiple source 
+comprehension and finally narrowing on a detective board) with accompanying feedback. 
+Curiosity would be inspired by first presenting the gamified fantasy world to draw players into 
+reading about science topics as they meet characters and are „recruited‟ to help solve the in-game 
+dilemmas. As players progress through the game, their curiosity is maintained by meeting and 
+interacting with new characters that assist them in solving the game-based scientific problems. 
+The influence of extrinsic motivation to read is evident in the opportunity to earn badges, points, 
+and advance in levels during the game.  
+Purpose of the Study  
+ GBLEs that provide explicit instruction to help readers comprehend expository texts in 
+digital settings are few, with the most notable being McNamara and colleagues‟ Interactive 
+Strategy Training for Active Reading and Thinking-Motivation Enhancing (iSTART-ME: 
+Jackson et al., 2011). iSTART-ME was shown to be as effective as the CBLE version of the tool 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  14 
+(i.e., iSTART), yet more motivating for adolescent learners (Jackson, et al., 2013; Snow et al., 
+2016). Given the dearth of reading strategy-based GBLEs targeting upper elementary-aged 
+readers there is a need to examine the efficacy of these environments to foster expository text 
+comprehension and motivation during this crucial developmental period for strategic reading 
+(Soto et al., 2019). Therefore, this six-week study tested the impact of the MISSIONS WITH MONTY 
+GBLE on reading comprehension and reading motivation. A quasi-experimental between-
+subjects media comparison design (Mayer, 2019) allowed for the examination of the impact of 
+the GBLE on multiple dimensions of reading motivation. Classrooms were randomly assigned to 
+either the GBLE treatment condition or the CBLE comparison condition to examine potential 
+additive effects of game-based design elements included in the GBLE. Both conditions contained 
+identical science content and reading strategy instruction, and students in both conditions 
+received the same practice items; the primary difference being that students in the treatment 
+group engaged in a gamified version of the content, i.e., MISSIONS WITH MONTY, that included a 
+rich mystery-based narrative, interactions with pedagogical agents, and audio -visual effects. 
+These goals informed the following research questions: 
+What is the impact of playing the GBLE MISSIONS WITH MONTY relative to a matched 
+CBLE on students’ reading comprehension performance and reading motivation? Building off 
+the work within the CORI model from offline classroom-based contexts (Guthrie et al., 2000; 
+Guthrie et al., 2004; Guthrie et al., 2007; Guthrie et al., 2013; Guthrie, & Klauda, 2014) this 
+study sought to examine the role that motivation plays on reading comprehension and reading 
+motivation in a GBLE. In order to compare the relative impact of the GBLE and CBLE on 
+reading comprehension two measures were examined, a researcher-designed text comprehension 
+task and a standardized measure of reading comprehension. In line with prior studies that have 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  15 
+utilized researcher-designed outcomes (e.g., Wijekumar et al., 2013) and standardized reading 
+assessments as outcomes (e.g., Wijekumar et al., 2014), significant positive treatment effects 
+were expected for both measures.  
+Specific to motivation, we expected to find advantages for students in the GBLE 
+condition in similar fashion as in Jackson and McNamara (2013) study. However, given the 
+limited amount of prior research examining specific dimensions of reading motivation in 
+computer-based environments we did not determine a priori hypotheses for each dimension.   
+Does prior reading comprehension moderate treatment effects on self-reported 
+motivation? In addition to examining the efficacy of MISSIONS WITH MONTY, it was important to 
+ascertain if treatment effects on self-report reading motivation depended on students‟ prior 
+reading comprehension skill. Developing engaged readers results in important cognitive spinoffs 
+that include motivated readers becoming more proficient readers because they read more, 
+exertion of more cognitive effort on challenging texts, and the use of more reading strategies 
+(Baker et al., 2010; Guthrie & Wigfield, 2000; Guthrie, Wigfield et al., 2004; Lutz et al., 2006; 
+Tarchi, 2017). In turn, readers‟ increasing competence motivates them to read more and this 
+recursive relationship can exacerbate „Matthew effects‟ in reading because the skilled become 
+more skilled and the less skilled do not improve (Snow, 2017; Stanovich, 2009). Therefore, it 
+was important to test the extent to which prior knowledge moderated the relationship between 
+the GBLE experience and motivation. Findings from McBreen and Savage‟s (2021) systematic 
+review on the impact of motivational reading instruction interventions, which focused not just on 
+reading skill-based components but also on motivation, suggested that students‟ prior reading 
+skill (i.e., less-skilled struggling readers versus skilled readers) did not significantly moderate the 
+intervention effects on students‟ reading motivation. Because existing evidence was not 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  16 
+sufficient, the present study explored whether significant moderation effects would be obtained 
+in the context of GBLEs.  
+Methods  
+Participants  
+Participants included students from 13 fifth-grade classrooms in 4 public schools in the 
+Southeast USA. Although the present study adopted a quasi-experimental design, classrooms 
+were randomly assigned to the comparison (N = 83 from five classrooms) or the treatment 
+condition (N = 151 from eight classrooms). Efforts were taken to ensure that both groups had 
+equal sample sizes, however numbers in the comparison group were reduced due to attrition 
+related to the COVID-19 pandemic. After parental consent was obtained, a final sample of 234 
+fifth-grade students (Boys = 119, Girls = 107, Other = 3, and prefer not to disclose = 5) with 
+mean age of 10.34 years were recruited. Demographics included students from 67% White, 12% 
+Black or African American, 10% Hispanic or Latin American, 1% Native American/Pacific 
+Islander/Alaskan Native, 4% two or more races, and 2% Asian backgrounds along with 4.3% 
+who preferred not to disclose their backgrounds.  
+Procedure  
+The study took place over the course of nine weeks. During the first week students 
+completed a reading comprehension assessment along with motivation measures contextualized 
+to reading in the online Qualtrics environment. Classrooms were then randomly assigned to 
+either the comparison or the treatment condition. During the six weeks that followed all students 
+received a specific intervention. Students in the treatment condition played MISSIONS WITH 
+MONTY, a GBLE described in detail in the following section, whereas students in the comparison 
+condition played a non-gamified, CBLE version of MISSIONS WITH MONTY (Figure 1). Students in 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  17 
+both groups read the same set of expository texts in the same sequence, received the same 
+reading strategy training, and were provided with the same feedback. The primary difference 
+between the two groups was that the non-GBLE version did not have engaging elements like that 
+in MISSIONS WITH MONTY including the game narrative with overarching problems, interactive 
+pedagogical agents, and elements associated with the aesthetic appeal, such as ambient sounds 
+and visuals. Students in both groups engaged with MISSIONS WITH MONTY for two 45-min sessions 
+a week for six weeks. One exception to this was two classrooms in the treatment condition where 
+students engaged with the program daily for two weeks during their ELA and Science blocks 
+because their teacher was under quarantine due to the COVID-19 pandemic. In the eighth and 
+ninth week respectively, students completed posttest measures of motivation and reading 
+comprehension. 
+GBLE Treatment Condition  
+Students in the treatment condition were first shown a short video introducing them to the 
+narrative of MISSIONS WITH MONTY, including the introduction of the two problems described 
+above. After this short introduction students took part in “training camp,” strategy training 
+hosted on a digital platform separate from the GBLE and CBLE programs where explicit 
+instruction on each of the following strategies: highlighting main ideas, selecting a summary that 
+best represents the passage, and metacognitive monitoring on one‟s knowledge through 
+confidence judgments. Training involved MISSIONS WITH MONTY characters modeling the purpose 
+and use of each of the strategies through videos followed by students having the opportunity to 
+practice each strategy. Students completed this initial training in one 45-min session.  
+Upon completion of this initial strategy instruction session, students moved directly into 
+the MISSIONS WITH MONTY environment where they visited animal researchers to read science 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  18 
+expository passages about their various research topics over the course of six weeks. Players 
+were instructed in the narrative that they could gain important information from this „research‟ in 
+order to determine the cause of the mystery illness. After reading each text, players were 
+required to complete a set of challenges, presented by the animal characters, related to the target 
+reading strategies in a standard order. The animal characters functioned as embodied pedagogical 
+agents (Goldberg & Cannon-Bowers, 2015) as they introduced themselves to students and 
+provided directions and feedback via conversational text to the students. It is important to note 
+that explicit connections were not made to refer the students back to what was learned in the 
+strategy training session.  
+For each text, students first highlighted main ideas in the text. Next during a summary 
+challenge, students selected one summary from three options that best captured the essence of 
+the text. The three summary options were systematically created and varied in terms of quality 
+by the research team. If students chose the most appropriate summary on their first attempt, 
+feedback indicated this, and they moved to the next challenge. If not, students received another 
+opportunity to select the best option from the two remaining summaries. The knowledge 
+challenge required students to answer questions to check their understanding of the text. 
+Feedback included highlighting the correct answer regardless of the option chosen by the 
+student. The items measured both knowledge and conceptual understanding. Finally, a 
+monitoring challenge required students to provide confidence judgments for their answers from 
+the knowledge challenge on a 0-100 scale. Feedback provided students with their answer choice, 
+confidence estimate, degree of over or underconfidence, and the correct answer. Students were 
+able to gain badges based upon their level of performance in each challenge.  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  19 
+The length of the texts ranged from 250 to 350 words with Flesch-Kincaid levels ranging 
+from 4 to 7. Prior to this study, all passages and assessment items, created by the research team 
+in consultation with participating teachers, were examined and revised based on findings from a 
+validation study with 5th graders (N = 330) from four participating schools.  
+CBLE Comparison Condition  
+Students in the CBLE comparison group completed an identical version of the „training 
+camp‟ led by the MISSIONS WITH MONTY characters as those in the treatment condition. After 
+completing the strategy training they then proceeded to read the same expository texts and 
+complete the same assessments that were presented as challenges in the GBLE. The content and 
+timing of feedback in both conditions were also identical. However, the comparison condition 
+differed in that it did not contain the narrative, pedagogical agent characters, and other engaging 
+elements (audio-visual effects, badges). Instead, the e xperience was presented on a digital non-
+game based learning platform in Qualtrics as an in-class language arts and science activity.  
+Measures   
+Students in both groups were assessed on the following measures:  
+Reading Comprehension Outcomes 
+Standardized Reading Comprehension Measure. The Gray Silent Reading Test 
+(GSRT: Wiederholt & Blalock, 2000) Forms A and B were administered as pretest and posttest 
+measures of reading comprehension, respectively. Each form included a mix of 13 narrative and 
+expository texts, developmentally sequenced, each with five multiple-choice questions for a total 
+of 65 items. The texts were available to the students when answering the multiple-choice 
+questions that consisted of both declarative and inferential items. In accordance with the 
+administration instructions, students began at passage 3 and continued onwards until they 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  20 
+received a score less than or equal to 2 on a specific passage. The assessment ended when a 
+ceiling was determined. If a student received a score less than or equal to 2 on the third passage, 
+they were redirected to the second passage and then the first until a basal score was determined. 
+The GSRT took approximately 15 to 30 minutes to complete and was administered online via 
+Qualtrics. The GSRT has shown high reliability for both forms (Form A, α = .95 and Form B, α 
+= .94, respectively) as reported in Wiederholt and Blalock (2000). Scores ranged from 10 to 62 
+from the possible 65 items.  
+Researcher-Designed Passage Comprehension Measures.  Two expository texts, 
+previously created by a member of the research team (Hoffmann, 2010) and related to a larger 
+classroom-based intervention (Urban, et al., 2023) in alignment with the state‟s fifth-grade 
+science curriculum, were utilized as a posttest measure of text comprehension (see Appendix A). 
+The texts were standardized according to ease of readability (i.e., Flesch-Kincaid Grade Level = 
+5.0 to 6.0) and length (i.e., 399 and 412 words). The passages included topics unrelated to those 
+in the intervention (i.e., hurricanes and volcanoes) but were similar in length and complexity to 
+passages in the intervention. The passages were reviewed for content and difficulty level by 
+seven 5th grade teachers and a county-level senior administrator for elementary science 
+(Hoffmann, 2010). Five multiple choice items, measuring declarative knowledge, vocabulary, 
+determining main ideas, and inferences were included with each passage resulting in a total 
+possible score of ten.  
+Motivation Measures  
+Reading Motivation. In this study reading motivation was measured using a confluence 
+of reading motivation constructs taken from the Motivation to Read Informational Books 
+(MRIB-S: Guthrie, et al., 2012) and the Motivation to Read Questionnaire (MRQ: Wigfield, et 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  21 
+al., 1996). Table 1 presents detailed information about the constructs used in this study. These 
+measures were administered as pretests and posttests. Responses for the MRIB-S range from 1- 
+not at all true of me to 4 – Very true of me and those for the MRQ range 1-very different from me 
+to 4-very like to me. Reading value, intrinsic motivation, and reading efficacy were taken from 
+scales on the MRIB-S. From the MRQ, curiosity and three extrinsic motivation subscales (i.e., 
+grades, competition, and recognition) were used. (see Table 1 for a sample items). The three 
+extrinsic motivation subscales were combined into a factor score for the purpose of analysis. 
+Support for a one-factor solution for extrinsic motivation was obtained through factor analysis; 
+hence, subsequent analysis employed the single factor score of extrinsic motivation. Cronbach‟s 
+alpha for these subscales indicated an adequate reliability range from 0.67 to 0.84 (see Table 1). 
+Mean scores for these five subscales were used for analysis. 
+Transparency and Openness Statement. This study was not preregistered. However, 
+the data can be made available by emailing the corresponding author. 
+Results  
+This study employed hierarchical linear modeling (HLM: Raudenbush & Bryk, 2002) to 
+examine treatment effects on reading comprehension and reading motivation. Because 
+classrooms were randomly assigned to either the treatment or comparison condition, HLM is 
+appropriate as it considers effects owing to the nested nature of data.  
+A preliminary analysis was conducted to ascertain the extent of variability at levels 1 and  
+2 and whether this variability was sufficient to proceed with analysis (Raudenbush & Bryk, 
+2002). Performance on the standardized reading comprehension measure and motivation to read 
+were entered as outcomes in the models with time as a predictor to model unconditional change 
+in outcomes. Equations for all models can be found in Appendix B. Table 2 includes descriptive 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  22 
+statistics for the sample. Students in treatment classrooms did not differ from those in 
+comparison classes at baseline on reading comprehension using the GSRT (t = -0.15, p = .498). 
+Detailed findings from all of the HLM models that were conducted can be found in the 
+supplemental materials including Tables S1 to S3 for estimates from fixed and random effects 
+from the null model, the intercepts and slopes as outcomes for the reading comprehension and 
+reading motivation outcomes models in Table S2, and the Level 2 moderator variables in Table 
+S3.  
+Treatment Effects on Reading Comprehension  
+In order to examine the treatment effects of MISSIONS WITH MONTY on the standardized 
+reading comprehension measure, an intercepts and slopes as outcomes model was conducted 
+with time (i.e., pre-post measures) as a level 1 predictor and treatment (i.e., comparison versus 
+experimental) as a level 2 predictor (see Table 3). Results indicated significant main effects for 
+time (γ10 = 5.19, t = 5.12, p <.001; g = 0.52), where reading comprehension scores significantly 
+improved at posttest regardless of the condition. Additionally, significant interaction effects were 
+observed (γ11 = 5.49, t = 7.44, p < .001; g = 0.56), indicating significantly higher gains for 
+reading comprehension in the MISSIONS WITH MONTY GBLE condition when compared to the non-
+GBLE condition.  
+To evaluate the effect of the treatment condition on performance on the two researcher-
+designed text comprehension tasks controlling for prior reading skill, a one-way Analysis of 
+Covariance (ANCOVA) was conducted. HLM was not employed for this analysis given that the 
+text comprehension tasks were administered only as a posttest. Results from this ANCOVA 
+revealed a treatment effect on the researcher-designed comprehension tasks even after 
+controlling for prior reading comprehension skill measured by pretest GSRT, F(1, 231) = 6.65, p 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  23 
+= .011, ηp = 0.03. Marginal means indicated that students in the GBLE condition (M = 6.18) 
+significantly outperformed those in the comparison group (M = 5.66).  
+Treatment Effects on Reading Motivation 
+In order to examine changes in reading motivation as a function of the treatment, an 
+intercepts and slopes as outcomes model was conducted with time (i.e., pre-post measures) as a 
+level 1 predictor and condition as a level 2 predictor for each of the subconstructs of reading 
+motivation (i.e., intrinsic motivation, reading efficacy, reading value, and extrinsic motivation 
+constructs) (see Table 4). 
+Specific to intrinsic motivation, significant main effects for time (γ10 = -0.52, t = -6.91, p 
+< .001) with an effect size of g = -0.43, where intrinsic motivation decreased at the time of 
+posttest for the sample in general. However, a significant interaction effect was observed (γ11 = 
+0.70, t = 7.41, p < .001; g = 0.52), where improvements in intrinsic motivation were observed 
+among students in the treatment condition. With respect to reading efficacy, a significant main 
+effect for time was obtained (γ10 = 0.40, t = 4.37, p < .001, g = 0.30), where students reported 
+significantly higher reading efficacy at posttest regardless of the condition to which they 
+belonged. However, no significant interaction effect between students‟ condition and time on 
+reading efficacy was observed. In the case of reading value, a significant increase from pre to 
+posttest (γ10 = 0.34, t = 4.23, p < .001, g = 0.27) was found regardless of the group to which 
+students belonged. No significant interaction effects for reading value were observed. With 
+respect to curiosity, there was a significant main effect for time (γ10 = -0.92, t = -8.18, p < .001) 
+with an effect size of g = -0.67, where curiosity decreased at the time of posttest without 
+accounting for students‟ condition. When treatment was added as a predictor, a significant 
+interaction effect was obtained (γ11 = 1.54, t = 13.60, p < .001; g = 1.11) indicating higher scores 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  24 
+among students in the treatment condition relative to the comparison condition. Finally, with 
+respect to extrinsic motivation no significant main effects for time or treatment were observed.  
+Prior Reading Skill Moderating Motivation 
+ A three-way interaction model with time, condition, and prior reading comprehension 
+skill was conducted for each of the five reading motivation constructs to examine whether 
+treatment effects were contingent on students‟ prior reading comprehension skill (see Table 4). 
+Results from this analysis revealed a significant three-way interaction between time, condition, 
+and prior reading comprehension skill only for reading efficacy (γ13 = 0.03, t = 2.16, p < .05, g = 
+0.23). This indicates that prior reading comprehension skill significantly moderated the 
+relationship between condition and reading efficacy over time. That is, treatment effects on 
+reading efficacy over time were contingent on students‟ prior reading comprehension. For the 
+purpose of graphing this significant three-way interaction (see Figure 3), scores at or below 1SD 
+was considered low prior reading comprehension and scores at or above 1SD was considered 
+high prior reading comprehension.  
+Discussion 
+Prior research in offline reading programs has established that motivation plays a 
+powerful role in the text comprehension process (Guthrie et al., 2000; Guthrie et al., 2004; 
+Guthrie et al., 2007; Guthrie et al., 2013; Guthrie, & Klauda, 2014). Yet, less is known about this 
+relationship in online environments, particularly when focusing on the multidimensional nature 
+of motivation. Moreover, there remains a gap in the literature on reading comprehension as an 
+outcome variable with upper-elementary students in such environments. Therefore, the current 
+study examined the impact of a GBLE on reading comprehension and reading motivation for 5th 
+graders when compared to a CBLE, matched for content, in a media comparison design within a 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  25 
+classroom context. A number of important findings emerged that have implications for this field 
+of study. First, although both the CBLE and GBLE conditions showed significant gains on a 
+standardized reading comprehension measure, students who played MISSIONS WITH MONTY 
+significantly outperformed students in the CBLE on both the standardized reading 
+comprehension test (g = 0.56) and researcher-designed text comprehension task (ηp = 0.03), 
+highlighting the added benefit of motivational components in such instruction. Indeed, the fact 
+that both study conditions demonstrated significant improvements on the standardized reading 
+comprehension measure reflects the importance of strategy instruction more broadly. Second, the 
+MISSIONS WITH MONTY GBLE supported increases in intrinsic motivation to read and curiosity 
+relative to students in the comparison condition in addition to increases in reading value and 
+reading efficacy found across conditions. Third, of the five reading motivation dimensions 
+students‟ prior reading comprehension skill was a significant moderator only for reading 
+efficacy, a promising finding supporting the advantage of leveraging GBLEs to potentially 
+support reading value, intrinsic motivation, and curiosity within reading instruction for all 
+students. Finally, study findings highlight the nuances related to the multiple dimensions of 
+reading motivation suggesting a need to examine the unique contributions of these dimensions 
+more fully in future studies. Implications and future directions from these findings are described 
+in more detail below. 
+Impact of the GBLE on Reading Comprehension  
+Findings from this study supported our hypothesis that an engaging GBLE would have 
+positive effects on reading comprehension over and above effects found for a CBLE matched for 
+content and reading strategy instruction. From a theoretical standpoint, results support the value-
+added approach of pairing motivationally-supportive elements w ith strategy instruction in the 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  26 
+online learning environment, matching findings from offline environments (Guthrie et al., 2004; 
+Guthrie et al., 2013). We acknowledge that „one-to-one‟ comparisons are not possible between 
+the GBLE condition used in the current study with motivation-engagement elements employed in 
+classroom-based CORI designs. Rather, we argue more generally that a structured attempt to 
+enhance motivation in parallel with reading comprehension skills during the learning process 
+aids in the development of comprehension and reading motivation.  
+With regard to reading comprehension, findings were consistent with those from 
+Wijekumar et al. (2014) where significant treatment effects were obtained on both researcher-
+designed reading comprehension measures and the standardized measure of reading 
+comprehension. However, the present study differed from that of Wijekumar et al. (2014) in two 
+ways. The first difference centers on the intervention used wherein the treatment group in 
+Wijekumar et al. (2014) engaged in a CBLE that trained students to identify text structures as a 
+comprehension strategy. In the present study, the treatment group engaged in a GBLE, which 
+had pedagogical content integrated within the framework of the narrative. A second difference 
+between the Wijekumar et al. (2014) and the present study was the comparison group. In the 
+former, the comparison group engaged in business-as-usual language arts classroom instruction 
+which did not involve matched content with the treatment group, whereas the comparison group 
+in the present study engaged with matched science content without the game narrative. 
+Moreover, the CBLE condition in the current study engaged in strategy-training and 
+comprehension assessments with immediate feedback, making this a potentially more stringent 
+comparison than that employed by Wijekumar et al. (2014). Moderate effect sizes were found in 
+the current six-week study and small effect sizes in the Wijekumar et al. (2014) study that took 
+place over six months. In sum, these findings highlight the impact of the GBLE and emphasis 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  27 
+placed on motivation combined with concentrated cycles of distributed practice with feedback 
+when teaching reading comprehension and offer promise for other systems to incorporate similar 
+connections between motivation and strategy instruction. Applied implications suggest that 
+teachers can use this or similar GBLEs that offer self-pacing and customized feedback to 
+augment their classroom instruction to support reading comprehension.  
+Impact of the GBLE on Reading Motivation 
+With respect to motivation in reading contexts, significant effects consistent with findings 
+from Jackson and McNamara (2013) were found wherein students in the GBLE condition 
+reported higher posttest intrinsic motivation and curiosity than students in the CBLE comparison 
+condition. Reading value and reading efficacy increased across the two conditions while 
+extrinsic motivation did not change significantly in either condition. Our finding that MISSIONS 
+WITH MONTY had a positive impact on reading motivation contradicts Wouters et al. (2013) 
+conclusion that GBLEs offer no more motivational benefits than conventional classroom 
+instruction. Furthermore, unlike Jackson and McNamara‟s (2013) study, the present study 
+operationalized motivation specific to reading contexts. It is also important to note that most 
+studies included in Wouters et al. (2013) meta-analysis employed motivational measures 
+disconnected from learning contexts.  
+In the current study it is difficult to decompose elements of MISSIONS WITH MONTY to 
+ascertain which led directly to the differences in motivation that occurred between conditions. 
+Possible indicators include the mystery narrative, the rich audio-visual game world, and the 
+animal-themed pedagogical agents and also the role played by the student as the protagonist 
+tasked to solve the overall game dilemmas. Nonetheless, the overall effect of MISSIONS WITH 
+MONTY on intrinsic motivation for reading and curiosity is encouraging and makes a unique 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  28 
+contribution to the existing literature. The gains made across conditions for reading value and 
+reading efficacy are similarly encouraging. Both the CBLE and GBLE offered concentrated and 
+distributed practice opportunities with immediate feedback. Taking advantage of this, students 
+were able to use what they learned to solve game-based problems thus potentially impacting 
+perceptions of reading value and were also able to complete challenging tasks across sessions 
+that led to increased reading efficacy. 
+Encouragingly, no significant increases were found in the treatment condition for 
+extrinsic motivation to read, indicating that the use of badging, points, and game levels provided 
+for reading performance in the GBLE did not relate to an increased extrinsic motivation to read. 
+This finding, while non-directional, is an important finding particularly with regard to potential 
+challenges of presenting students with a learning environment that includes numerous 
+opportunities to earn external rewards and recognition. It seems likely that students disassociate 
+between extrinsic rewards and recognition earned for reading performance within the game 
+context with the act of reading outside of game contexts, given their familiarity with game 
+mechanics and exposure with games in daily life. This finding is critical if learners are able to 
+avoid the potentially undermining effects of extrinsic rewards presented in GBLEs while at the 
+same time benefiting from the engaging environment.  
+Another finding that deserves consideration is the fact that students in the comparison 
+group reported significant decreases in motivation. This outcome can be attributed to the nature 
+of the digital interface used. Although both GBLEs and CBLEs offer numerous practice 
+opportunities, CBLEs can run the risk of becoming redundant, monotonous, and in its extreme 
+form can result in boredom eventually leading to frustration and dread (McCarthy et al., 2020). 
+The very attributes that can make GBLEs engaging, namely a rich narrative with seamless 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  29 
+content integration, pedagogical agents with whom students can interact, and other 
+characteristics that can capture students‟ attention thereby triggering interest (Tobias & Fletcher, 
+2007), were absent in the comparison condition. As such, perhaps students in the comparison 
+condition experienced monotony, or lack of purpose such as that generated by a compelling 
+narrative, which may have resulted in the observed decrease in reported motivation.  
+The Moderating Effect of Prior Reading Comprehension Skill 
+ Findings related to the moderating effect of prior reading comprehension skill 
+demonstrate the importance of examining reading motivation as a multidimensional construct. 
+Results of the current study suggest that treatment effects on four of the five reading motivation 
+dimensions (i.e., intrinsic motivation, curiosity, and reading value, and extrinsic motivation) 
+were not moderated by prior reading comprehension skill. This finding has important 
+implications as it suggests that GBLEs, like MISSIONS WITH MONTY, can potentially provide 
+motivational benefits to students regardless of their reading comprehension level. Yet, crucially, 
+treatment effects on reading efficacy over time were significantly moderated by prior reading 
+comprehension. In essence, treatment effects for reading efficacy over time depended on 
+students‟ prior reading comprehension. Figure 3 provides a snapshot of this interaction and how 
+estimates of treatment effects on reading efficacy over time can be observed for students with 
+low reading comprehension (i.e., less than 1 SD) and those with high reading comprehension 
+(more than 1 SD). Findings from this analysis may have implications for understanding the role 
+GBLEs might play in the bidirectional relationship between reading and motivation, especially 
+since motivated readers are likely to become more competent readers because they engage in 
+more reading practice, are willing to exert cognitive effort on challenging texts, and are likely to 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  30 
+use appropriate reading strategies (Guthrie & Wigfield, 2000; Guthrie, Wigfield, et al., 2004; 
+Taboada et al., 2009). 
+Limitations  
+When evaluating findings for this study, it is important to note some caveats. Although 
+the viewpoint that reading motivation is multidimensional is agreed upon (e.g., Conradi et al., 
+2014; Davis et al., 2018; Neugebauer, & Fujimoto, 2020; Schiefele et al., 2012; Toste et al., 
+2020; Wigfield & Guthrie, 1997), there continues to be a lack of consensus on what constitutes 
+reading motivation (e.g., Forzani et al., 2020; McBreen & Savage, 2021). However, this 
+multidimensionality poses a problem as there is no consensus on the theoretical frameworks used 
+to operationalize reading motivation and even the number of dimensions that must be included in 
+reading motivation. Jéldrez et al. (2023) note that this lack of consensus makes it challenging to 
+draw comparisons between study findings. We chose five prevalently measured dimensions of 
+reading motivation that could potentially be impacted by playing a GBLE. However, additional 
+motivational constructs (e.g., achievement goals) are important to consider. As such, further 
+research focusing on the development of a guiding theoretical framework of reading motivation 
+is needed. 
+  A second limitation includes issues pertaining to fidelity of the intervention. This study 
+took place at a time when schools and teachers were grappling with after-effects of COVID-19 
+and, as a result, when students had to quarantine, they completed the intervention at home. 
+Teachers reported back to the researchers on a weekly basis through a short survey about such 
+accommodations. In one case, students in two classes engaged with the intervention daily for two 
+weeks during ELA and science hours totaling 9 hours because their teacher had to quarantine. 
+Nevertheless, this amount of time is consistent with playtime of the rest of the sample.  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  31 
+A third limitation is that due to technical problems trace measures were not used to 
+compare navigation and performance through the CBLE and GBLE. Trace data might contribute 
+important process-oriented information for comparison but also function to triangulate with self-
+report measures of motivation. For instance, process data may have informed student interactions 
+with the content and also the impact of the pedagogical agents and audio-visual effects on time 
+on task and completion of the text passages and associated text assessments. Finally, 
+collaborative learning is a cornerstone process in the CORI model, however the current study did 
+not integrate collaborative learning into the programs. This would be a logical next step to 
+examine how collaboration further impacts reading motivation and how potential co-regulatory 
+activities may impact learning.   
+Conclusions and Future Directions 
+Despite these limitations, findings from the current study are promising in that it 
+demonstrates potential benefits to students‟ reading comprehension skill and reading motivation. 
+That is, using a dual-pronged approach for explicit reading strategy instruction in the form of a 
+GBLE, can be advantageous to fostering students‟ reading skill and their motivation. Results 
+from this study also reinforce the argument that GBLEs can indeed be motivating at least in 
+comparison to a traditional CBLE irrespective of students‟ prior skill. Given that this study 
+utilized the construct of reading motivation as its motivational outcome, further research is 
+needed on how best to conceptualize reading motivation. For instance, from a game design 
+standpoint, further research is needed to ascertain how specific elements in GBLEs presented in 
+these environments contribute directly or indirectly to learning and motivation to comprehend 
+texts (Naumann, 2015). This might involve testing variations of motivational „scaffolds‟ and 
+their appropriateness across varying contexts, domains, and developmental levels of the learners. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  32 
+Altogether, the findings in the current study are promising for supporting diverse learning needs 
+as schools embrace educational technology to support virtual learning and supplement classroom 
+instruction. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  33 
+References  
+Adams, D. M., Mayer, R. E., MacNamara, A., Koenig, A., & Wainess, R. (2012). Narrative 
+games for learning: Testing the discovery and narrative hypothesis. Journal of 
+Educational Psychology, 104(1), 235-249. 
+Alexander, P. A. (2019). The art (and science) of seduction: Why, when, and for whom seductive 
+details matter. Special Issue in Applied Cognitive Psychology: Harmful or Helpful to 
+Learning? Boundary Conditions of Seductive Details Effects on Cognitive and Affective 
+Processing of Instruction, 33, 142-148. https://doi-
+org.prox.lib.ncsu.edu/10.1002/acp.3510 
+Andreassen, R., & Bråten, I. (2011). Implementation and effects of explicit reading 
+comprehension instruction in fifth-grade classrooms. Learning and Instruction, 21, 520-
+537. https://doi.org/10.1016/j.learninstruc.2010.08.003 
+Baker, R. S., D‟Mello, S. K., Rodrigo, M. M. T., & Graesser, A. C. (2010). Better to be 
+frustrated than bored: The incidence and persistence of affect during interactions with 
+three different computer-based learning environments. International Journal of Human 
+Computer Studies, 68(4), 223-241. https://doi.org/10.1016/j.ijhcs.2009.12.003. 
+Bandura, A. (1997). Self-efficacy: The exercise of control. New York, NY: Freeman.  
+Bell, C., & McNamara, D. S. (2007). Integrating iSTART into a high school curriculum. In 
+Proceedings of the 29th Annual Meeting of the Cognitive Science Society (pp. 809–814). 
+Austin, TX: Cognitive Science Society. 
+Conradi, K., Jang, B.G., & McKenna, M.C. (2014). Motivation terminology in reading research: 
+A conceptual review. Educational Psychology Review, 26, 127-164. 
+https://doi.org/10.1007/s10648-013-9245-z. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  34 
+Dalton, B., Proctor, C. P., Uccelli, P., Mo, E., & Snow, C. E. (2011). Designing for diversity: 
+The role of reading strategies and interactive vocabulary in a digital reading environment 
+for fifth-grade monolingual English and bilingual students. Journal of Literacy Research, 
+43(1), 68-100. https://doi.org/10.1177/1086296X10397872 
+Daniel, D. B., & Woody, W. D. (2013). E-textbooks at what cost? Performance and use of 
+electronic v. print texts. Computers & Education, 62, 18-23. 
+Davis, M. H., Tonks, S. M., Hock, M., Wang, W., & Rodriguez, A. (2018). A review of reading 
+motivation scales. Reading Psychology, 39, 121-187. doi: 
+10.1080/02702711.2017.1400482. 
+Davis, M. H., Wang, W., Kingston, N. M., Hock, M., Tonks, S. M., & Tiemann, G. (2020). A 
+computer adaptive measure of reading motivation. Journal of Research in Reading, 
+43(4), 434-453. 
+Duke, N. K., & Roberts, K. L. (2010). The genre-specific nature of reading comprehension and 
+the case of informational text. In D.Wyse, R.Andrews, & J.Hoffman (Eds.), The 
+international handbook of English language and literacy teaching (pp. 74–86). London, 
+UK: Routledge. 
+Eutsler, L., & Trotter, J. (2020). Print or iPad? Young Children‟s Text Type Shared Reading 
+Preference and Behaviors in Comparison to Parent Predictions and At-home Practices. 
+Literacy Research and Instruction, 59, 324-345. 
+https://doi.org/10.1080/19388071.2020.1777229 
+Forzani, E., Leu, D. J., Li., E. Y., Rhoads, C., Guthrie, J. T., & McCoach, B. (2020). 
+Characteristics and validity of an instrument for assessing motivations for online reading 
+to learn. Reading Research Quarterly, 56, 761–780. https://doi.org/10.1002/rrq.337 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  35 
+Fox, E. & Alexander, P.A. (2017). Text and comprehension: A retrospective, perspective, and 
+prospective. In S. E. Israel (Ed.), Handbook of research on reading comprehension (p. 
+335-352). The Guilford Press. 
+Goldberg, B., & Cannon-Bowers, J. (2015). Feedback source modality effects on training 
+outcomes in a serious game: Pedagogical agents make a difference. Computers in Human 
+Behavior, 52, 1-11. http://dx.doi.org/10.1016/j.chb.2015.05.008 
+Gottlieb, J., & Oudeyer, P. Y. (2018). Towards a neuroscience of active sampling and curiosity. 
+Nature Reviews Neuroscience, 19(12), 758-770.  
+Graesser, A. C., McNamara, D. S., & Louwerse, M. M. (2003). What do readers need to learn in 
+order to process coherence relations in narrative and expository text. In A. P. Sweet & C. 
+E. Snow (Eds.), Rethinking reading comprehension (pp. 82–98). New York: Guilford. 
+Guthrie, J. T., & Klauda, S. L. (2014). Effects of classroom practices on reading comprehension, 
+engagement, and motivations for adolescents. Reading Research Quarterly, 49(4), 387-
+416. 
+Guthrie, J. T., Lutz Klauda, S., & Ho, A. N. (2013). Modeling the relationship among reading 
+instruction, motivation, engagement, and achievement for adolescents. Reading Research 
+Quarterly, 48(1), 9-26. 
+Guthrie, J. T., McRae, A., & Klauda, S. L. (2007). Contributions of concept-oriented reading 
+instruction to knowledge about interventions for motivations in reading. Educational 
+Psychologist, 42, 237-250. https://doi.org/10.1080/00461520701621087 
+Guthrie, J. T., Van Meter, P., McCann, A. D., Wigfield, A., Bennett, L., Poundstone, C. C. Rice, 
+M. E., Faibisch, F. M., Hunt, B., & Mitchell, A. M. (1996). Growth of literacy 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  36 
+engagement: Changes in motivations and strategies during concept-oriented reading 
+instruction. Reading Research Quarterly, 31(3), 306-332. 
+Guthrie, J. T. & Wigfield, A., (2000). Engagement and motivation in reading. In M.L. Kamil, 
+P.B. Mosenthal, P. D. Pearson, & R. Barr (Eds.) Handbook of reading research, vol. 3 
+(pp. 403-422). Routledge. 
+Guthrie, J. T., Wigfield, A., VonSecker, C. (2000). Effects of integrated instruction on 
+motivation and strategy use in reading. Journal of Educational Psychology, 92(2), 331-
+341. 
+Guthrie, J. T., Wigfield, A., Barbosa, P., Perencevich, K. C., Taboada, A., Davis, M. H., 
+Scafiddi, N.T., Tonks, S. (2004). Increasing reading comprehension and engagement 
+through concept-oriented reading instruction. Journal of Educational Psychology, 96, 
+403-423. https://doi.org/10.1037/0022-0663.96.3.403. 
+Guthrie, J. T., Wigfield, A., & Klauda, S. L. (2012). Adolescents’ engagement in academic 
+literacy. University of Maryland, College Park. 
+Hamari, J. Shernoff, D. J., Rowe, E., Coller, B., Asbell-Clarke, J., & Edwards, T. (2016). 
+Challenging games help students learn: An empirical study on engagement, flow, and 
+immersion in game-based learning. Computers in Human Behavior, 54, 170-179. 
+https://dx.doi.org/10.1016/j.chb.2015.07.045 
+Hoffmann, K. F. (2010). The impact of graphic organizer and metacognitive monitoring 
+instruction on expository science text comprehension in fifth grade students (Publication 
+No. etd-03092010-135658) [Doctoral dissertation, North Carolina State University]. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  37 
+Jackson, G. T., Dempsey, K. B., & McNamara, D. S. (2011). Short and long term benefits of 
+enjoyment and learning within a serious game. In International Conference on Artificial 
+Intelligence in Education (pp. 139-146). Springer. 
+Jackson, G. T., & McNamara, D. S. (2013). Motivation and performance in a game-based 
+intelligent tutoring system. Journal of Educational Psychology, 105, 1036-1049. 
+https://doi.org/10.1037/a0032580. 
+Jackson, G. T., & McNamara, D. S. (2017). The motivation and mastery cycle framework: 
+Predicting long-term benefits of educational games. In Y. Baek (Ed.), Game -based 
+learning (pp. 97-121). Nova Science Publishers. 
+Jéldrez, E., Cain, K., Silva, M., & Strasser, K. (2023). The Problem of Reading Motivation 
+Multidimensionality: Theoretical and Statistical Evaluation of a Reading Motivation 
+Scale. Reading Psychology, 1-38. https://doi.org/10.1080/02702711.2023.2202175. 
+Johnson, C.I., Bailey, S.K.T., & van Buskirk, W.L. (2017). Designing effective feedback 
+messages in serious games and simulations: A research review. In P. Wouters & H. van 
+Oostendorp (Eds.), Instruction techniques to facilitate learning and motivation of serious 
+games (pp.119 – 140). Springer. 
+Kaakinen, J., Papp-Zipernovszky, O., Werlen, E., Castells, N., Bergamin, P., Baccino, T., & 
+Jacobs, A. M. (2018). Emotional and motivational aspects of digital reading. In M. 
+Barzillai, J. Thomson, S. Schroeder, & P. van den Broek (Eds.), Learning to read in a 
+digital world (pp.141-164). John Benjamins Publishing Company. 
+Kintsch, W. & Rawson, K. A. (2008). Comprehension. In M.J. Snowling & C. Hulme (Eds.). 
+The science of reading: A handbook (Vol. 9). John Wiley & Sons. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  38 
+Lee, J., Chow, S-M., Lei, P., Wijekumar, K., & Molenaar, P. C. M. (2021). Dynamics of 
+learning: Time-varying feedback effects within the intelligent tutoring system of structure 
+strategy (ITSS). Educational Technology Research and Development, 69, 2963-2984. 
+https://doi.org/10.1007/s11423-021-10049-w  
+Lutz, S. L., Guthrie, J. T., & Davis, M. H. (2006). Scaffolding for engagement in elementary 
+school reading instruction. The Journal of Educational Research, 100, 3-20. 
+https://doi.org/10.3200/JOER.100.1.3-20 
+Mayer, R. E. (2014). Computer games for learning: An evidence-based approach. Cambridge, 
+MA: MIT Press. 
+Mayer, R. E. (2019). Computer games in education. Annual Review of Psychology, 70, 531-549. 
+https://doi.org/10.1146/annurev-psych-010418-102744. 
+McBreen, M., & Savage, R. (2021). The impact of motivational reading instruction on the 
+reading achievement and motivation of students: A systematic review and meta-analysis. 
+Educational Psychology Review, 33, 1125-1163. https://doi.org/10.1007/s10648-020-
+09584-4.  
+McCarthy, K. S., Watanabe, M., Dai, J., & McNamara, D. S. (2020). Personalized learning in 
+iSTART: Past modifications and future design. Journal of Research on Technology in 
+Education, 52, 301-321. https://doi.org/10.1080/15391523.2020.1716201. 
+McNamara, D. S., O'Reilly, T. P., Best, R. M., & Ozuru, Y. (2006). Improving adolescent 
+students' reading comprehension with iSTART. Journal of Educational Computing 
+Research, 34(2), 147-171. 
+Meyer, B. J., Middlemiss, W., Theodorou, E., Brezinski, K. L., McDougall, J., & Bartlett, B. J. 
+(2002). Effects of structure strategy instruction delivered to fifth-grade children using the 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  39 
+Internet with and without the aid of older adult tutors. Journal of Educational 
+Psychology, 94, 486- 519. https://doi.org/10.1037/0022-0663.94.3.486. 
+Meyer, B. J., Wijekumar, K., Middlemiss, W., Higley, K., Lei, P. W., Meier, C., & Spielvogel, J. 
+(2010). Web-based tutoring of the structure strategy with or without elaborated feedback 
+or choice for fifth-and seventh-grade readers. Reading Research Quarterly, 45, 62-92. 
+https://doi.org/10.1598/RRQ.45.1.4 
+Morgan, P. L., & Fuchs, D. (2007). Is there a bidirectional relationship between children's 
+reading skills and reading motivation?. Exceptional Children, 73, 165-183. 
+https://doi.org/10.1177/001440290707300203 
+Murayama, K. (2022). A reward-learning framework of knowledge acquisition: An integrated 
+account of curiosity, interest, and intrinsic-extrinsic reward s. Psychological Review, 
+129(1), 175-198. 
+Naumann, J. (2015). A model of online reading engagement: Linking engagement, navigation, 
+and performance in digital reading. Computers in Human Behavior, 53, 263-277. 
+Neugebauer, S. R., & Fujimoto, K. A. (2020). Distinct and overlapping dimensions of reading 
+motivation in commonly used measures in schools. Assessment for Effective Intervention, 
+46, 39-54. https://doi.org/10.1177/1534508418819793. 
+O‟Brien, H.L. & Toms, E.G. (2008). What is user engagement? A conceptual framework for 
+defining user engagement with technology. Journal of the American Society for 
+Information Science and Technology, 59, 938-955. https://doi.org/10.1002/asi. 
+O'Reilly, T., Sinclair, G., & McNamara, D. S. (2004). iStart: A Web -Based Reading Strategy 
+Intervention That Improves Students' Science Comprehension. In CELDA (pp. 173-180). 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  40 
+Peura, P., Aro, T., Räikkönen, E., Viholainen, H., Koponen, T., Usher, E. L., Aro, M. (2021). 
+Trajectories of change in reading self-efficacy: A longitudinal analysis of self-efficacy 
+and its sources. Contemporary Educational Psychology, 64, 
+https://doi.org/10.1016/j.cedpsych.2021.101947 
+Plass, J. L., Homer, B. D., Mayer, R. E., & Kinzer, C. K. (2020). Theoretical foundations of 
+game-based and playful learning. In J. L. Plass, R. E. Mayer, & B. D. Homer (Eds.), 
+Handbook of game-based learning (pp. 3-24). The MIT Press. 
+Pressley, M., & Harris, K. R. (1990). What we really know about strategy instruction. 
+Educational Leadership, 48(1), 31-34. 
+Qiao, S., Chu, S. K. W., Shen, X., & Yeung, S. S. (2022). The impact of an online gamified 
+approach embedded with self-regulated learning support on students‟ reading 
+performance and intrinsic motivation: A randomized controlled trial. Journal of 
+Computer Assisted Learning, 38, 1379-1393. 
+Raccanello, D., Florit, E., Brondino, M., Rodà, A., & Mason, L. (2022). Control and value 
+appraisals and online multiple-text comprehension in primary school: The mediating role 
+of boredom and the moderating role of word-reading fluency. British Journal of 
+Educational Psychology, 92, 258-279. 
+Ragnarsdóttir, H., Aparici, M., Cahana-Amitay, D., van Hell, J., & Viguié, A. (2002). Verbal 
+structure and content in written discourse: Expository and narrative texts. Written 
+Language & Literacy, 5(1). 95-125. 
+Raudenbush, S. W., & Bryk, A. S. (2002). Hierarchical linear models: Applications and data 
+analysis methods. Sage. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  41 
+Ray, M. N., & Meyer, B. J. (2011). Individual differences in children's knowledge of expository 
+text structures: A review of literature. International Electronic Journal of Elementary 
+Education, 4(1), 67-82. 
+Rodríguez‐Aflecht, G., Jaakkola, T., Pongsakdi, N., Hannula‐Sormunen, M., Brezovszky, B., & 
+Lehtinen, E. (2018). The development of situational interest during a digital mathematics 
+game. Journal of Computer Assisted Learning, 34(3), 259-268. 
+Rosenzweig, E. Q., & Wigfield, A. (2017). What if reading is easy but unimportant? How 
+students‟ patterns of affirming and undermining motivation for reading information texts 
+predict different reading outcomes. Contemporary Educational Psychology, 48, 133-148. 
+Rowe, J., Mott, B., & Lester, J. Narrative-centered learning environments (p. 2423 -2426). In 
+Seel, N. M. (Ed.), Encyclopedia of the Sciences of Learning. Springer, Boston, MA.  
+Schiefele, U., Schaffner, E., Möller, J., & Wigfield, A. (2012). Dimensions of reading motivation 
+and their relation to reading behaviour and competence. Reading Research Quarterly, 47, 
+427-463. https://doi.org/10.1002/RRQ.030 
+Schraw, G., & Gutierrez, A. P. (2015). Metacognitive Strategy Instruction that Highlights the 
+Role of Monitoring and Control Processes. In A. Pena-Ayala (Ed.), Metacognition: 
+Fundaments, Applications, and Trends (pp. 3-16). Springer International Publishing 
+Switzerland. 
+Slavin, R. E., Cheung, A., Groff, C., & Lake, C. (2008). Effective reading programs for middle 
+and high schools: A best-evidence synthesis. Reading Research Quarterly, 43(3), 290-
+322. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  42 
+Snow, C.E. (2017). Motivation and engagement in language and literacy development. In E. 
+Segers & P. van den Broek (Eds.). Developmental perspectives in written language and 
+literacy (pp. 137-148). John Benjamins Publishing Co. 
+Snow, E. L., Jacovina, M. E., Jackson, G. T., & McNamara, D. S. (2016). iSTART-2: A reading 
+comprehension and strategy instruction tutor. In Adaptive educational technologies for 
+literacy instruction (pp. 104-121). Routledge. 
+Soto, C., de Blume, A.P.G., Jacovina, M., McNamara, D., Benson, N., & Riffo, B. (2019) 
+Reading comprehension and metacognition: The importance of inferential skills. Cogent 
+Education, 6, 1565067, https://doi.org/10.1080/2331186X.2019.1565067 
+Stanovich, K. E. (2009). Matthew effects in reading: Some consequences of individual 
+differences in the acquisition of literacy. Journal of Education, 189, 23-55. 
+Syal, S., Davis, M., Zhang, X., Schoeneberger, J., Spinney, S., Mac Iver, D. J., & Mac Iver, M. 
+(2023). A Person-Centered Approach to Understanding Adolescents‟ Reading Motivation 
+and Its Relation to Reading Outcomes. Reading Psychology, 45(1), 1-25. 
+https://doi.org/10.1080/02702711.2023.2252814 
+Taboada, A., Tonks, S. M., Wigfield, A., & Guthrie, J. T. (2009). Effects of motivational and 
+cognitive variables on reading comprehension. Reading and Writing, 22(1), 85–106. 
+https://doi.org/10.1007/s11145-008-9133-y. 
+Tarchi, C. (2017). Comprehending expository texts: The role of cognitive and motivational 
+factors. Reading Psychology, 38, 154. https://doi.org/10.1080/02702711.2016.1245229 
+Taylor, G., Jungert, T., Mageau, G. A., Schattke, K., Dedic, H., Rosenfield, S., & Koestner, R. 
+(2014). A self-determination theory approach to predicting school achievement over 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  43 
+time: The unique role of intrinsic motivation. Contemporary Educational Psychology, 39, 
+342-358. 
+ter Beek, M., Opdenakker, M. C., Spijkerboer, A. W., Brummer, L., Ozinga, H. W., & Strijbos, 
+J. W. (2019). Scaffolding expository history text reading: Effects on adolescents' 
+comprehension, self-regulation, and motivation. Learning and Individual Differences, 74, 
+101749. https://doi.org/10.1016/j.lindif.2019.06.003. 
+Thiede, K. W., & de Bruin, A. B. H. (2018). Self-regulated learning in reading. In D. H. Schunk 
+& J. A. Greene (Eds.), Handbook of self-regulation of learning and performance (pp. 
+124–137). Routledge/Taylor & Francis Group.  
+Tobias, S., & Fletcher, J. (2007). What research has to say about designing computer games for 
+learning. Educational Technology, 47(5), 20-29. Retrieved from 
+http://www.jstor.org/stable/44429439 
+Toste, J. R., Didion, L., Peng, P., Filderman, M. J., & McClelland, A. M. (2020). A meta-
+analytic review of the relations between motivation and reading achievement for K–12 
+students. Review of Educational Research, 90, 420-456. 
+https://doi.org/10.3102/0034654320919352. 
+Urban, M., Urban, K., & Nietfeld, J. L. (2023). The effect of a distributed metacognitive strategy 
+intervention on reading comprehension. Metacognition and Learning, 
+https://doi.org/10.1007/s11409-023-09334-1. 
+Wiederholt, J. L., & Blalock, G. (2000). Gray Silent Reading Tests GSRT. Pro-Ed. 
+Wigfield, A., & Eccles, J. S. (2002). The development of competence beliefs, expectancies for 
+success, and achievement values from childhood through adolescence. In Development of 
+achievement motivation (pp. 91-120). Academic Press. 
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  44 
+Wigfield, A., & Guthrie, J. T. (1997). Relations of children's motivation for reading to the 
+amount and breadth or their reading. Journal of Educational Psychology, 89, 420 -432. 
+Wigfield, A., Guthrie, J.T., & McGough., (1996). A Questionnaire Measure of Children's 
+Motivations for Reading. Instructional Resource No. 22.  
+Wijekumar, K. K., Meyer, B. J., & Lei, P. (2013). High-fidelity implementation of web -based 
+intelligent tutoring system improves fourth and fifth graders content area reading 
+comprehension. Computers & Education, 68, 366-379. 
+Wijekumar, K. K., Meyer, B. J., & Lei, P. (2017). Web-based text structure strategy instruction 
+improves seventh graders‟ content area reading comprehension. Journal of Educational 
+Psychology, 109, 741. 
+Wouters, P., Van Nimwegen, C., Van Oostendorp, H., & Van Der Spek, E. D. (2013). A meta-
+analysis of the cognitive and motivational effects of serious games. Journal of 
+Educational Psychology, 105, 249-265. 
+http://dx.doi.org.prox.lib.ncsu.edu/10.1037/a0031311. 
+Wouters, P., & Oostendorp, H. V. (2017). Overview of instructional techniques to facilitate 
+learning and motivation of serious games. In P. Wouters & H. van Oostendorp (Eds.), 
+Instructional techniques to facilitate learning and motivation of serious games (pp. 1-16). 
+Springer, Cham. 
+Xu, Z., Wijekumar, K., Lin, S., Yang, X., & Nan, B. (2022). Web-based text structure instruction 
+on Ells‟ high-order reading comprehension skills. Reading Psychology, 43, 211-231. 
+https://doi.org/10.1080/02702711.2022.2094037. 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  45 
+Tables and Figures 
+Table 1 
+Description of the Reading Motivation Scale Used in This Study 
+Construct Definition Sample Item Cronbach‟s 
+Alpha 
+Constructs from Motivation to Read Informational Books (MRIB -S: Guthrie, Wigfield, et al., 
+2012) 
+Reading 
+Value 
+Belief that reading is 
+important, relevant, or useful 
+Reading information books is more 
+useful than most of my other 
+activities for school 
+0.67 
+Intrinsic 
+Motivation 
+Intrinsic reasons to read and 
+having a desire to read often 
+I enjoy reading information books 
+for school 
+0.80 
+Reading 
+Efficacy 
+Beliefs about his or her 
+capacity to complete school 
+reading tasks. 
+I can explain what I have read in 
+information books to my classmates 
+or friends from school. 
+0.84 
+Constructs from the Motivation to Read Questionnaire (MRQ: Wigfield, Guthrie, & 
+McGough, 1996) 
+Curiosity Desire to read in order to learn 
+more about new topics 
+I read to learn new information 
+about topics that interest me 
+0.80 
+Grades Pursuit of high reading grades 
+in school 
+I read to improve my grade 0.82 
+Recognition Pursuit of recognition for 
+success in reading 
+I am happy when someone 
+recognizes my reading 
+0.81 
+Competition Desire to outperform others in 
+reading 
+I like being the best at reading 0.83 
+ 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  46 
+Table 2  
+Descriptive Statistics and Group Comparisons for Major Study Variables 
+Variable Pretest  Posttest 
+N Mean SD N Mean SD 
+Gray Silent Reading Test 
+Treatment 
+Comparison 
+  
+151 
+83 
+  
+27.04 
+26.84 
+  
+7.61 
+8.92 
+  
+149 
+83 
+  
+32.23 
+29.46 
+  
+9.32 
+7.81 
+Text Comprehension task 
+Treatment 
+Comparison 
+  
+- 
+  
+- 
+  
+- 
+ 
+149 
+83 
+  
+6.17 
+5.63 
+  
+1.71 
+1.38 
+Intrinsic Motivation 
+Treatment 
+Comparison 
+ 
+149 
+83 
+  
+2.41 
+2.46 
+  
+0.62 
+0.66 
+  
+149 
+83 
+  
+2.59 
+1.93 
+  
+0.75 
+0.50 
+Reading Efficacy 
+Treatment 
+Comparison 
+  
+149 
+83 
+  
+2.60 
+2.88 
+  
+0.66 
+0.53 
+  
+149 
+83 
+  
+2.73 
+3.14 
+  
+0.54 
+0.62 
+Reading Value 
+Treatment 
+Comparison 
+  
+149 
+83 
+  
+2.62 
+2.61 
+  
+0.53 
+0.51 
+  
+149 
+83 
+  
+2.96 
+2.95 
+  
+0.70 
+0.59 
+Curiosity 
+Treatment 
+Comparison 
+ 
+149 
+83 
+ 
+2.55 
+3.23 
+ 
+0.77 
+0.29 
+ 
+149 
+83 
+ 
+3.17 
+2.31 
+ 
+0.60 
+0.32 
+Grades 
+Treatment  
+Comparison 
+ 
+149 
+83 
+ 
+2.90 
+2.90 
+ 
+0.59 
+0.44 
+ 
+149 
+83 
+ 
+2.97 
+2.95 
+ 
+0.60 
+0.56 
+Competition 
+Treatment  
+Comparison 
+ 
+149 
+83 
+ 
+2.35 
+2.25 
+ 
+0.77 
+0.70 
+ 
+149 
+83 
+ 
+2.40 
+2.28 
+ 
+0.75 
+0.72 
+Recognition  
+Treatment  
+Comparison 
+ 
+149 
+83 
+ 
+2.78 
+2.51 
+ 
+0.76 
+0.65 
+ 
+149 
+83 
+ 
+2.83 
+2.63 
+ 
+0.69 
+0.70 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  47 
+Table 3 
+Estimates of Treatment Effects on Reading Comprehension  
+Fixed Effect Estimates Effect Size Sig 
+Time 4.98 -0.52 *** 
+Time x Treatment 5.49 0.46 ***  
+Note. *<.05, **<.01, ***<.001 
+Table 4  
+Estimates of Relevant Effects on Reading Motivation  
+ Intercepts and Slopes as Outcomes Model Level 2 Moderator Models 
+Fixed Effect Estimates Effect Size Sig Estimates Effect Size Sig 
+Intrinsic Motivation 
+Time -0.52 -0.43 ***    
+Time x Treatment 0.70 0.52 ***     
+Time x Treatment x PreRC -   -0.01 -0.12  
+Reading Efficacy 
+Time 0.40 0.30 ***     
+Time x Treatment 0.14 0.10     
+Time x Treatment x PreRC -   0.03 0.23 * 
+Reading Value 
+Time 0.34 0.27 ***     
+Time x Treatment 0.002 0.01     
+Time x Treatment x PreRC - - - 0.02 0.17  
+Curiosity 
+Time -0.92 -0.67 ***     
+Time x Treatment 1.54 1.11 ***     
+Time x Treatment x PreRC - -  0.01 0.11  
+Extrinsic Motivation 
+Time 0.07 0.06     
+Time x Treatment -0.01 -0.00     
+Time x Treatment x PreRC - -  -0.01 -0.12  
+Note. *<.05, **<.01, ***<.001 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  48 
+Figure 1 
+An Expository Text in MISSIONS WITH MONTY with Cici the Civet (Left) and the Comparison 
+Condition (Right) 
+  
+Figure 2 
+(Left–right, clockwise) Missions’ Journal Tablet with Summaries, Highlights, and Images Apps 
+ 
+ 
+  
+
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  49 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  50 
+ 
+Figure 3 
+Decomposing Moderation Effects for Reading Efficacy for the Comparison (Left) and GBLE 
+(Right) Conditions 
+ 
+
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  51 
+Appendices 
+Appendix A – Example Researcher-Designed Passage Comprehension Task 
+Hurricanes 
+ Hurricanes are large, powerful storms that develop over oceans. Hurricanes gather heat 
+and energy from warm ocean water. This heat increases the hurricane‟s power. A hurricane 
+grows bigger and stronger the longer it remains over warm water. When a hurricane reaches 
+land, heavy rain and strong winds damage buildings, cars and trees. Flooding occurs when large 
+waves called storm surges hit the beaches. Although hurricanes are dangerous, they weaken once 
+they make landfall. Hurricanes are classified into five categories based on characteristics like 
+wind speed and storm surge. This classification system is called the Safir-Simpson Hurricane 
+Scale.  
+ A tropical storm becomes a Category One hurricane when the winds reach 74 miles per 
+hour. A category one hurricane has wind that blows between 74 and 95 miles per hour. Its storm 
+surge produces waves four to five feet above normal. Trees and shrubbery are usually the only 
+things damaged during this type of storm. A Category Two hurricane has wind speeds between 
+96 and 110 miles per hour. This type of storm damages shrubbery and trees. The roofs and 
+windows of buildings can be slightly damaged. Its storm surge creates waves six to eight feet 
+above normal. Some coastal areas may flood.  
+ Category Three storms have winds that blow between 
+111 and 130 miles per hour and a storm surge nine to twelve 
+feet above normal. Large trees can be blown down and many 
+buildings can be damaged. Mobile homes can be destroyed. 
+Low-lying, coastal areas are in danger of flooding, and people 
+may be told to evacuate, or leave, those areas. Hurricane 
+Katrina was a category three storm when it hit southern 
+Louisiana. Category Four storms have wind speeds of 131 to 
+155 miles per hour. Their storm surge produces waves 
+thirteen to eighteen feet above normal and many areas are flooded. All shrubs, signs and trees are 
+blown down. Buildings suffer extensive damage, but mobile homes are usually completely 
+destroyed.  
+Category Five hurricanes are the most dangerous. They have wind speeds greater than 
+155 miles per hour. The storm surge creates waves greater than 18 feet above normal. Complete 
+roof failure on buildings is often seen and doors and windows are damaged. Mobile homes are 
+usually destroyed. All shrubs, trees and signs are blown down. Buildings within 500 yards, or 
+five football fields, of the coastline are often flooded. People in coastal areas are evacuated and 
+told to move to cities at least twenty miles away from the coast. 
+Please circle the BEST answer  
+1. Which of the following hurricanes would be the strongest and most damaging? 
+a. A hurricane that took 1 day to reach land.  
+b. A hurricane that took 2 days to reach land. 
+c. A hurricane that developed over land. 
+d. A hurricane that took one week to reach land. 
+
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  52 
+2. What is a storm surge? 
+a. The top speed of hurricane winds. 
+b. Large waves caused by a hurricane. 
+c. The center of a hurricane. 
+d. The time it takes for a hurricane to make landfall. 
+3. Which of the following would make a good title for this reading passage? 
+a. The Eye of the Storm 
+b. The Safir-Simpson Hurricane Scale. 
+c. Hurricane Damage 
+d. Hurricane Katrina 
+4. Which of the following people would probably be told to leave the area first if a 
+hurricane were about to hit? 
+a. A person living ten miles from the beach in a house.  
+b. A person living one block from the beach in a house.  
+c. A person living twenty-five miles from the beach in a mobile home.  
+d. A person living five miles from the beach in an apartment complex.   
+5. What is the main idea of this passage? 
+a. Hurricanes are large, dangerous storms.  
+b. Hurricanes develop quickly over land. 
+c. Hurricanes gather energy when they are over warm water.  
+d. Hurricanes are classified by their wind speed and storm surge. 
+ 
+  
+
+READING AND MOTIVATION IN GAME-BASED LEARNING  53 
+Appendix B: Equations for HLM models  
+Model Outcomes 
+Fully Unconditional 
+Models 2-level 
+model  
+Level 1: Outcomeit = β0i +β1i[time] + ri 
+Level 2: β0i = γ00 + u0i 
+              β1i = γ10 + u1i 
+RQ1: Intervention effects on reading comprehension and reading motivation 
+Intercepts and 
+Slopes as Outcomes 
+Level 1: Outcomesit = β0i + β1it[time] +rit 
+Level 2: β0i = γ00 + γ01[cond] + u0i 
+                         β1i = γ10 + γ11[cond] +u1i 
+ 
+RQ2: Prior comprehension moderating the relationship between treatment and reading 
+motivation 
+Moderator analysis Level 1: RM Outcomesit = β0i + β1i[time] + ri 
+Level 2: β0i = γ00 + γ01 [cond] + γ02 [Pre_GSRT] + γ03 [cond×PreGSRT] + u0i 
+                      β1i = γ10 + γ11[cond] + γ12 [Pre_GSRT] + γ13 [cond×PreGSRT] + u1i 
+* Level 3 fully unconditional models did not reveal significant variability at level 3, hence level 2 models are used. 
+ 
+ 

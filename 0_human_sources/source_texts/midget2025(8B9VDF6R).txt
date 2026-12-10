@@ -1,0 +1,1324 @@
+ 
+1129 
+Intellectual Property or Modern Folklore? The Problem 
+with Open Gaming Licenses in Tabletop Gaming 
+Rosie Midget* 
+ABSTRACT: 
+This Note addresses how courts and legislatures should address 
+“Open Gaming Licenses” commonly attached to tabletop roleplaying 
+games (TTRPGs), which game publishers use to promote a false image of 
+accessibility—misleading consumers and building goodwill from the mis-
+understanding. Part I discusses what TTRPGs are, including the defining 
+features of the hobby and culture surrounding it, as well as the unique in-
+terplay between publishers and players. Part II explores the question of 
+which elements in a TTRPG system may be subject to copyright protec-
+tion. Part III examines these elements in practice using Wizards of the 
+Coast’s Dungeons and Dragons TTRPG as a case study. Part IV looks at 
+two examples of illustrative license agreements: Wizards of the Coast’s 
+Open Gaming License 1.0 and Paizo’s Open RPG Creative License, dis-
+cussing possible contracting and licensing issues and the potential for cop-
+yright misuse. Part V reviews Wizards of the Coast’s history of legal ac-
+tion against other creators and how this history conflicts with the brand 
+image they project. Last, Part VI proposes that courts find that a publisher 
+commits copyright abuse when it creates licenses that seek to expand the 
+licensor’s control over noncopyrightable elements and subsequently bar 
+any claims of copyright infringement while in effect. Alternatively, courts 
+should find the licenses are unenforceable as contracts because they lack 
+the traditional elements of consideration and notice. Courts and regulatory 
+bodies should respond to these lawsuits with appropriate sanctions for 
+meritless lawsuits and anticompetitive behavior. Last, other players and 
+publishers can promote the use and proper implementation of open li-
+censes that fulfil the promise of “openness.” 
+ 
+* J.D. Candidate 2025, Seattle University School of Law. I would like to thank Margaret Chon, the 
+Donald and Lynda Horowitz Endowed Chair for the Pursuit of Justice at Seattle University for her 
+mentorship, insight, and guidance in drafting this Note. Special thanks to the tireless editors on the 
+Seattle University Law Review who worked on this Note. Finally, thank you to my spouse and our 
+table’s forever Dungeon Master, El Marshall, for their endless support. 
+
+1130 Seattle University Law Review [Vol. 48:1129 
+CONTENTS 
+INTRODUCTION .................................................................................... 1131 
+I. THE STRUCTURE AND CULTURE OF TTRPGS ................................... 1132 
+II. COPYRIGHT PRINCIPLES RELEV ANT TO TTRPGS ........................... 1134 
+A. The Idea-Expression Distinction ................................................. 1135 
+B. The Merger Doctrine ................................................................... 1137 
+C. The Scènes-à-faire Doctrine ....................................................... 1138 
+III. CASE STUDY: DUNGEONS AND DRAGONS AND THE  
+OPEN GAMING LICENSE 1.0A .............................................................. 1140 
+IV . CONTRACT AND LICENSING ISSUES ............................................... 1143 
+A. Publisher’ s rights ........................................................................ 1143 
+B. Open Licenses ............................................................................. 1143 
+1. Offer and Acceptance in Open Gaming Licenses: 
+Analysis Through Analogy .......................................................... 1144 
+2. Consideration in Open Gaming Licenses ................................ 1148 
+3. Consideration in the OGL 1.0A and ORC License .................. 1150 
+C. Contract Enforceability and Copyright Misuse .......................... 1152 
+V. PROBLEMS BEYOND LEGAL ANALYSIS ........................................... 1155 
+VI. THE ROAD TO TRUE COLLABORATION .......................................... 1157 
+CONCLUSION ........................................................................................ 1158 
+ 
+  
+
+2025] Intellectual Property or Modern Folklore? 1131 
+INTRODUCTION 
+In early January of 2023, a draft1 of an updated version of Wizards 
+of the Coast’s (publishers of Dungeons and Dragons) Open Gaming Li-
+cense (OGL 1.1)2 was leaked on the Roll for Combat YouTube channel,3 
+and the online tabletop community exploded. So great was the outrage and 
+protest that Wizards of the Coast released a much more lenient draft of the 
+license a few days later, the OGL 1.2.4 When that still did not satisfy the 
+community, Wizards of the Coast released its entire System Reference 
+Document (SRD)5 for the current edition of Dungeons and Dragons under 
+a Creative Commons license6 and its original OGL.7 But why did this new 
+OGL outrage the community so deeply, to the point where many long-time 
+players, including some personal friends, disavowed Dungeons and Drag-
+ons entirely, turning to competitors like Pathfinder or Monster of the 
+Week? Were the terms of this new license enforceable retroactively, lead-
+ing to legal trouble for extant derivative works? Or was the reaction over-
+blown? To untangle these questions, it is essential to understand the com-
+munity that has grown around TTRPGs and the ways that their actions are 
+in tension with the norms and expectations that shape current copyright 
+law. 
+Unlike television, trading cards, or even video games, TTRPGs are 
+inherently collaborative and personalized. A group of players, usually led 
+by a game master, tell a largely improvised story together. It is akin to a 
+ 
+ 1. Open Gaming License 1.1,  ROLLCOMBAT, [hereinafter OGL 1.1], http://ogl.battlezoo.com/ 
+[https://perma.cc/7TTW-BHJN] (last visited Oct. 14, 2024) . This is a leaked document, but prior 
+statements by Wizards of the Coast and its response to the leak (such as numbering its subsequently 
+proposed OGL “1.2”) suggests it may be authentic. See DDB_Staff, OGLs, SRDs, & One D&D, D&D 
+BEYOND: POSTS (Dec. 21, 2022), https://www.dndbeyond.com/posts/1410-ogls-srds-one-d-d (men-
+tioning the implementation of a royalty scheme like the one found the leaked OGL 1.1). 
+ 2. Linda Codega, Dungeons & Dragons’ New License Tightens Its Grip on Competition , 
+GIZMODO (Jan. 5, 2023), https://gizmodo.com/dnd-wizards-of-the-coast-ogl-1-1-open-gaming-li-
+cense-1849950634 [https://perma.cc/5A6J-24H9]. 
+ 3. Roll for Combat, We Received the Original and FIRST Leak of the Open Gaming License 1.1 
+(OGL) Live On Air!, YOUTUBE (Jan. 4, 2023), https://www.youtube.com/watch?v=1h93Q8Bc6FQ. 
+ 4. DDB_Staff, OGL 1.2: Where to Find the Latest Information, Plus FAQs, D&D BEYOND: 
+POSTS (Jan 20, 2023), https://www.dndbeyond.com/posts/1433-ogl-1-2-where-to-find-the-latest-in-
+formation-plus. See also Wizards of the Coast, Open Gaming License 1.2 Draft: For Discussion Pur-
+poses Only, D&D BEYOND, [hereinafter OGL 1.2], https://www.dndbeyond.com/attach-
+ments/39j2li89/OGL1.2_DraftForDiscussionPurpose.pdf (last visited Oct. 14, 2023).  
+ 5. Kyle Brink, OGL 1.0a & Creative Commons, D&D BEYOND: POSTS (Jan. 27, 2023), 
+https://www.dndbeyond.com/posts/1439-ogl-1-0a-creative-commons [https://perma.cc/85R2 -
+4GSM]. 
+ 6. CC by 4.0, Attribution 4.0 International Legal Code, CREATIVE COMMONS, https://crea-
+tivecommons.org/licenses/by/4.0/legalcode [https://perma.cc/Y9FK-3A3Y] (last updated Sept. 24, 
+2019). 
+ 7. WIZARDS OF THE COAST, SYSTEM REFERENCE DOCUMENT 5.1, at 1–2 (2016) [hereinafter 
+OGL 1.0A], https://media.wizards.com/2016/downloads/DND/SRD-OGL_V5.1.pdf. Pages 1–2 of the 
+System Reference Document contain the legal notice and terms of the license known as the OGL 1.0A. 
+
+1132 Seattle University Law Review [Vol. 48:1129 
+grown-up version of the fantasy games kids play on the playground, but 
+structured (and with more math). Due to the personal nature of the hobby, 
+values of accessibility, collaboration, and innovation define the commu-
+nity—the internet is rife with people posting homemade TTRPG content 
+for anyone to use and iterate upon. Thus, the restrictive nature of the draft 
+OGL upset many people who felt it went against the values of their com-
+munity. 
+While Wizards of the Coast appears to have walked back the dra-
+matic changes to the OGL for now, its actions exposed the fragility of the 
+open nature of this hobby.8 Even more importantly, the controversy raised 
+questions about these “open” licensing agreements. Because TTRPGs ex-
+ist primarily as a set of rules and systems, this Note will first examine the 
+elements that make up a TTRPG and the culture that surrounds them. Sec-
+ond, this Note will inquire into which of those parts a publisher can protect 
+through copyright. Third, this Note will explore the contract issues with 
+Wizards of the Coast’s OGLs—how notice and consideration interact with 
+this kind of non-exclusive license. Fourth, this Note will assess whether a 
+license drafted by one of Wizards of the Coast’s competitors, Paizo, could 
+be an answer to the problems with the OGL. Last, this Note will recom-
+mend how courts and regulators should respond to lawsuits in which pub-
+lishers sue creators for violating their licenses and reflects on the role pub-
+lishers must play to maintain the flourishing hobby. 
+I. THE STRUCTURE AND CULTURE OF TTRPGS 
+Unlike board games, card games, or video games, in which the prod-
+uct is the game itself (like a Scrabble board or Uno cards), publishers of 
+TTRPGs, such as Wizards of the Coast and Paizo, do not sell the game.9 
+Instead, the primary products associated with TTRPGS are rulebooks. Of-
+ten, there are one or more core rulebooks, with additional supplementary 
+books containing settings, plotlines, and additional rules. One example is 
+the Player’s Handbook, used in Wizards of the Coast’s popular game, 
+Dungeons and Dragons. The Player’s Handbook includes the game’s 
+basic rules, explains the various dice and the general concept of roleplay, 
+the rules for twelve unique character classes, tables of items and prices, 
+and the rules and descriptions for 362 different magic spells.10 But this 
+book is just what it claims to be, a handbook, not the game itself. In this 
+ 
+ 8. See Kit Walsh, Beware the Gifts of Dragons: How D&D’s Open Gaming License May Have 
+Become a Trap for Creators, ELEC. FRONTIER FOUND. (Jan. 10, 2023), https://www.eff.org/deeplinks/ 
+2023/01/beware-gifts-dragons-how-dds-open-gaming-license-may-have-become-trap-creators 
+[https://perma.cc/PPH6-Q2JE]. 
+ 9. A game of Dungeons and Dragons is called a “campaign.” 
+ 10. WIZARDS OF THE COAST, PLAYER’S HANDBOOK (5th ed. 2014). 
+
+2025] Intellectual Property or Modern Folklore? 1133 
+way, it is analogous to a recipe book in that it provides instructions,11 but 
+the reader generates the real product. Furthermore, Dungeons and Drag-
+ons has no game board, tokens, counters, or pieces. The players sometimes 
+make or purchase those items but frequently play with only dice, scratch 
+paper, and a pen. It is the players who are responsible for constructing a 
+unique game by determining its plot, characters, and setting, and they do 
+so independently of any publisher. 
+Despite much of the actual game taking place outside of Wizards of 
+the Coast’s control and out of reach of direct monetization, the blurred 
+distinction between creator and consumer has been a boon for Wizards of 
+the Coast’s business. Dungeons and Dragons was initially a niche hobby, 
+the primary province of stereotypical “nerds.” Yet, in the mid-2010s, its 
+popularity surged, and sales from 2014 to 2018 grew by double digits 
+yearly.12 Commentators, including Wizards of the Coast’s parent com-
+pany, Hasbro, credit the boom to the launch of the game’s fifth edition and 
+the emergence of shows like Critical Role, an “actual play” show in which 
+a group of players livestream themselves playing their original Dungeons 
+and Dragons campaign every week.13 Not only have these “actual play“ 
+shows garnered interest in the game, but Wizards of the Coast has also 
+been able to capitalize on the success of others by publishing official 
+source books based on some of the popular shows.14 
+In addition to benefiting from big successes like Critical Role, Wiz-
+ards of the Coast benefits from having an active and creative community. 
+This helps keep players invested and willing to purchase more products. 
+There is a vibrant community of people making compatible game content, 
+colloquially dubbed “homebrew.” In fact, at the time of this Note’s draft-
+ing, the Dungeons and Dragons homebrew subreddit had over 235,000 
+ 
+ 11. See  Richard E. Kay, Annotation, Application of Copyright Law to Cookbooks, Recipes, 
+Cooking Shows, and the Like, 61 A.L.R. Fed. 2d 81 (2012). See also Lapine v. Seinfeld, 375 F. App’x 
+81, 82–84 (2d Cir. 2010) (determining similarities between two cookbooks were similarities of un-
+copyrightable aspects, such as the including health advice, person narrative, and illustrations of pre-
+pared dishes, but the overall concept and feel of the books were different); Publ’ns Int’l, Ltd. v. Mer-
+edith Corp., 88 F.3d 473 (7th Cir. 1996) (holding the recipes at issue described procedures to make a 
+variety of recipes and were thus uncopyrightable). But see Barbour v. Head, 178 F. Supp. 2d 758 (S.D. 
+Tex. 2001) (finding genuine issue of material fact precluded finding as a matter of law that the plain-
+tiff’s recipes were uncopyrightable because they contained expressive content such as commentary 
+and presentation suggestions). 
+ 12. Sarah Witten, ‘Dungeons and Dragons’ has Found Something Its Early Fans Never Ex-
+pected: Popularity, CNBC (Mar. 18, 2019), https://www.cnbc.com/2019/03/15/dungeons-and-drag-
+ons-is-more-popular-than-ever-thanks-to-twitch.html [https://perma.cc/J8TC-QDRZ]. 
+ 13. Id. 
+ 14. Charlie Hall, The Next D&D Book Is a Critical Role Tie-in, POLYGON (Jan. 13, 2020), 
+https://www.polygon.com/2020/1/13/21063626/critical-role-dungeons-and-dragons-book-pre-order-
+release-date-price [https://perma.cc/2MZK-DESL]. 
+
+1134 Seattle University Law Review [Vol. 48:1129 
+members.15 Similarly, the Dungeon Masters Guild—a homebrew market-
+place partnered with Wizards of the Coast—boasts tens of thousands of 
+products ranging from new classes to item compendiums and full adven-
+ture guides.16 The community has also made products such as virtual tab-
+letop software that makes Dungeons and Dragons more accessible by re-
+moving the past requirement that games occur in person.17 In short, Dun-
+geons and Dragons would not have the standing it does today without the 
+ecosystem of players feeding their ideas and creativity back into the 
+hobby, a fact openly acknowledged by Wizards of the Coast on their “Who 
+We Are” page.18 
+But this symbiosis exists in tension with intellectual property rights, 
+which seek to promote the creative arts by securing an owner’s exclusive 
+right to use their work. Copyright as a regime is ill-suited to govern mutu-
+alistic creative spaces where people cannot be neatly divided into creators 
+and customers, with individuals and even companies often being both. But 
+copyright is the regime we have, so that leaves the question: what parts of 
+a TTRPG can it protect in the first place? 
+II. COPYRIGHT PRINCIPLES RELEVANT TO TTRPGS 
+Congress is granted authority to create a federal copyright scheme by 
+the Copyright Clause of the Constitution;19 most of the protections are 
+found in the Copyright Act of 1976.20 The Act’s goal is to promote origi-
+nal, creative expression by granting property rights to the creator.21 Nota-
+bly, though, the constitutional goal of copyright is not to protect an au-
+thor’s labor or hard work but instead “[t]o promote the Progress of Science 
+and useful Arts.”22 To promote these two sometimes conflicting goals, 
+courts apply various principles that guide the application of copyright 
+ 
+ 15. D&D Homebrew, REDDIT, https://www.reddit.com/r/DnDHomebrew (last visited Mar. 15, 
+2025). 
+ 16. DUNGEON MASTERS GUILD, https://www.dmsguild.com/index.php [https://perma.cc/4FGX-
+5NWF] (last visited Mar. 15, 2025). The site does not state how many products are listed in total, but 
+for an idea of the scale, at the time or writing, the “adventures” category contained 13,619 items and 
+the “character options” category containing 12,734 items. Id. 
+ 17. See, e.g., ROLL20, https://roll20.net [https://perma.cc/6FRP-EPK8] (last visited Feb. 18, 
+2024); FOUNDRY VIRTUAL TABLETOP, https://foundryvtt.com [https://perma.cc/7NL9-5P74] (last vis-
+ited Feb. 18, 2024). 
+ 18. Who We Are, WIZARDS OF THE COAST, https://company.wizards.com/en/who-we-are 
+[https://perma.cc/GN7J-58RM] (last visited Jan. 5, 2024) (stating, “Our games seek to harness the 
+boundless energy and imagination of our players”). 
+ 19. U.S. CONST. art. I, § 8, cl. 8.3. 
+ 20. Copyright Act of 1976, Pub. L. No. 94-553, 90 Stat. 2541 (codified as amended in scattered 
+sections of 17 U.S.C.). 
+ 21. James L. Buchwalter, Annotation, Construction and Application of Copyright Act—Supreme 
+Court Cases, 24 A.L.R. Fed. 3d Art. 6 (2017). 
+ 22. U.S. CONST. art. I, § 8, cl. 8.3. 
+
+2025] Intellectual Property or Modern Folklore? 1135 
+law.23 Three relevant principles are necessary to understand the full scope 
+of what aspects of a TTRPG a publisher may copyright: the idea-expres-
+sion distinction, the merger doctrine, and the scènes-à-faire doctrine. 
+A. The Idea-Expression Distinction 
+Copyright protects a person’s expression, but for the statute to apply, 
+a court must first determine what constitutes “expression.” In the seminal 
+1879 case Baker v. Selden, the United States Supreme Court distinguished 
+between expression and ideas, holding that only the former was protected 
+under copyright.24 In that case, Selden had created a method of bookkeep-
+ing, then wrote a treatise explaining the technique; Baker took this method 
+and started selling forms with the same organization of columns.25 The 
+Court held Selden’s valid copyright of the treatise did not grant him the 
+exclusive right to make, sell, or use account books based on his established 
+method.26 In so holding, the Court reasoned if the art that a book “teaches 
+cannot be used without employing the methods and diagrams used to il-
+lustrate the book, or such as are similar to them, such methods and dia-
+grams are to be considered as necessary incidents to the art, and given 
+therewith to the public.”27 These exclusive rights to an idea or process are 
+eligible for protection through patents, which have stricter requirements 
+and require more effort to register.28 When creating the Copyright Statute 
+of 1976, Congress reaffirmed the central holding of Baker v. Selden, 
+providing, “[i]n no case does copyright protection for an original work of 
+authorship extend to any idea, procedure, process, system, method of op-
+eration, concept, principle, or discovery, regardless of the form in which it 
+is described, explained, illustrated, or embodied in such work.”29 
+Courts have extended this logic to board and card games, holding 
+that rules and gameplay elements are not copyrightable but game features 
+ 
+ 23. See 1 MELVILLE B. NIMMER & DAVID NIMMER, NIMMER ON COPYRIGHT §§ 2.01–.03 (Mat-
+thew Bender, rev. ed., 2023) (describing the general requirements of copyrightable material, including 
+originality, eligible subject matter, what kind of writings are “works of authorship”); 4 MELVILLE B. 
+NIMMER & DAVID NIMMER, NIMMER ON COPYRIGHT § 13.03 (Matthew Bender, rev. ed., 2023) (de-
+scribing what makes a potentially infringing work “substantially similar,” along with doctrines that 
+describe when “substantial similarity” is not infringing, such as the idea/expression distinction, the 
+merger doctrine, and the scènes-à-faire doctrine). 
+ 24. 101 U.S. 99, 102 (1879). 
+ 25. Id. at 99–100. 
+ 26. Id. at 103. 
+ 27. Id. 
+ 28. Id. at 102. See also Cong. Rsch. Serv., Inventorship and Utility, CONST. ANNOTATED, 
+https://constitution.congress.gov/browse/essay/artI-S8-C8-4-1/ALDE_00013066 (last visited Jan. 5, 
+2024) (explaining that Copyright protects original, creative work; patents protect novel, useful, non-
+obvious inventions). 
+ 29. 17 U.S.C. § 102(b). 
+
+1136 Seattle University Law Review [Vol. 48:1129 
+such as the board design, illustrations, and characters are.30 This distinc-
+tion was discussed in depth in the case DaVinci Editrice S.R.L. v. ZiKo 
+Games, LLC., in which DaVinci Editrice S.R.L., creators of the card game 
+Bang!, sought to enjoin ZiKo Games, LLC from selling its card game, 
+Legend of the Three Kingdoms (LoTK).31 The gameplay of the card games 
+is nearly identical, and in fact, ZiKo Games admitted it was directly in-
+spired by Bang! for its own game.32 Both games involve players acting as 
+characters with abilities, and the specific gameplay mechanics and win 
+conditions are substantially similar.33 The difficulty in analyzing this case 
+hinged on whether specific character roles and interactions are copyright-
+able when those roles have no underlying script or plot.34 In resolving this 
+quandary, the District Court for the Southern District of Texas analogized 
+to basketball—a game that similarly contains players in specific roles and 
+is similarly governed by rules dictating how players may engage with each 
+other.35 The court did so to illustrate how the presence of detailed rules 
+and interactions fails to create a protectable expression because none of 
+these rules determine how any game will play out.36 The mechanics, win 
+conditions, and rules of a game are not themselves artistic or literary con-
+tent eligible for protection; rather, these systems merely “create the envi-
+ronment for expression.”37 Thus, despite ZiKo Games acknowledging that 
+Bang! was a major influence on their game and the fact that Bang! con-
+tained aspects protected by copyright, the court held it did not infringe 
+upon the plaintiff’s intellectual property rights because ZiKo Games only 
+copied non-protectable aspects.38 This idea-expression distinction is es-
+sential in determining where the rules (ideas) of a TTRPG end and the 
+creator’s original creative expression begins. 
+ 
+ 30. 1 MELVILLE B. NIMMER & DAVID NIMMER, NIMMER ON COPYRIGHT § 2A.14(C)(1) (Mat-
+thew Bender, rev. ed., 2023). See, e.g., Incredible Techs., Inc. v. Virtual Techs., Inc., 400 F.3d 1007 
+(7th Cir. 2005) (holding a golf videogame’s use of arrows to indicate where a ball was going was 
+uncopyrightable); Landsberg v. Scrabble Crossword Game Players, Inc., 736 F.2d 485 (9th Cir. 1984) 
+(defendant did not infringe plaintiff’s copyright when basing its own Scrabble strategy guide off the 
+plaintiff’s). 
+ 31. DaVinci Editrice S.R.L. v. ZiKo Games, LLC, 183 F. Supp. 3d 820, 822 –23 (S.D. Tex. 
+2016). 
+ 32. Id. at 825. 
+ 33. Id. 
+ 34. Id. at 832. 
+ 35. Id. 
+ 36. Id. 
+ 37. Id. at 830. 
+ 38. Id. at 834. 
+
+2025] Intellectual Property or Modern Folklore? 1137 
+B. The Merger Doctrine 
+Courts have also narrowed what counts as original expression by ex-
+cluding works from protection when the expression and idea have 
+“merged.” The merger doctrine states that even a work that would other-
+wise qualify as an original expression is nonetheless ineligible for copy-
+right protection if the expression is the only way, or one of a limited num-
+ber of ways, to express the core idea.39 The concern driving this limitation 
+is that copyrighting such expression would essentially remove the ability 
+to convey the idea from its native language.40 For example, in Morrissey 
+v. Procter & Gamble Co., plaintiff Morrissey created a set of rules for a 
+sweepstakes that relied on entrants’ social security numbers.41 Proctor and 
+Gamble, the defendant, used a similar form for its sweepstakes, which bore 
+a “precise similarity” to Morrissey’s rules.42 Morrissey’s claim was not 
+that he had a copyright to the idea of sweepstakes rules, but that only he 
+had rights to his expression of the rules, and the defendant had infringed 
+upon that expression.43 The First Circuit dismissed the defendant’s argu-
+ment that the relatively simple substance of the expression disqualified it 
+from copyright protection but nevertheless ruled in the defendant’s favor 
+due to the merger doctrine.44 The court reasoned that when the subject 
+matter is very narrow, there may be more than one but still only a limited 
+number of expressions.45 Thus, to “permit copyrighting would mean that 
+a party or parties, by copyrighting a mere handful of forms, could exhaust 
+all possibilities of future use of the substance.”46 
+Subsequent court decisions have defined the limits of the merger 
+doctrine since its pre-Copyright Act articulation in Morrisey. For example, 
+in Tetris Holding, LLC v. Xio Interactive, Inc., the District Court of New 
+Jersey held that the defendant had infringed upon the plaintiff’s copyright 
+when it “captured the total concept and feel” of the puzzle game Tetris in 
+its game Mino.47 Like Tetris, Mino was a puzzle game involving falling 
+blocks in various shapes, each made of four squares.48 The court rejected 
+the defendant’s argument that it merely copied the plaintiff’s rules, which 
+led to a similarly appearing game, stating that the “style, design, shape, 
+ 
+ 39. 4 MELVILLE B. NIMMER & DAVID NIMMER, NIMMER ON COPYRIGHT § 13.03[B][3] (Matthew 
+Bender, rev. ed., 2023). 
+ 40. Id. 
+ 41. 379 F.2d 675, 676 (1st Cir. 1967). 
+ 42. Id. at 678. 
+ 43. Id. 
+ 44. Id. at 679. 
+ 45. Id. 
+ 46. Id. 
+ 47. Tetris Holding, LLC v. Xio Interactive, Inc., 863 F. Supp. 2d 394, 409–10 (D.N.J. 2012). 
+ 48. Id. at 409–11. The case contains images of the two games side by side for reference. 
+
+1138 Seattle University Law Review [Vol. 48:1129 
+and movement of the pieces are expression; they are not part of the ideas 
+. . . of the game nor are they essential or inseparable from the ideas.”49 The 
+court concluded that reliance on the merger doctrine was inappropriate 
+here because the defendant could design a falling block puzzle with 
+“nearly limitless shaped pieces and geometric shapes;” but that the defend-
+ant instead attempted to “avoid the difficult task of developing its own take 
+on a known idea.”50 There are two important takeaways from the merger 
+doctrine cases that effect the analysis of how copyright pertains to a 
+TTRPG: first, the merger doctrine seeks to protect a creator from monop-
+olizing technical or functional expression such as instructions; second, the 
+more abstract an idea, the more otherwise functional elements such as 
+form and movement become a part of expression. 
+C. The Scènes-à-faire Doctrine 
+Often analyzed alongside the merger doctrine, the scènes-à-faire doc-
+trine may defend a work against a claim of copyright infringement—even 
+if the copied work otherwise meets the standard of original expression—
+if the similar “incidents, characters, or settings which are . . . indispensa-
+ble, or at least standard, in the treatment of a given topic.”51 Examples of 
+these scènes-à-faire include storylines of sheriffs and outlaws clashing in 
+Wild West shootouts or saloons, a heist involving a team of criminals with 
+unique specialties, or a jaded femme fatale who seduces and betrays the 
+noir detective.52 Such stock elements cannot be the basis of a claim of sub-
+stantial similarity; elements are only protectable to the extent that they are 
+developed beyond their stock origins.53 
+The line between what material counts as scènes-à-faire and what 
+goes beyond it is subjective. Still, courts attempt to pin down this line by 
+analyzing the similarities between works and labeling which elements 
+arise from stock ideas. For example, in Data E. USA, Inc. v. Epyx, Inc., the 
+Ninth Circuit held that the defendant’s video game, World Karate Cham-
+pionship, had not infringed on the plaintiff’s game, Karate Champ, be-
+cause any similarities to Karate Champ stemmed from real-life depictions 
+of common Karate moves in settings reminiscent of Karate competitions.54 
+Specifically, the games’ similarities included the number and type of 
+moves—for example, a low kick, a somersault—single or multiplayer 
+game modes, a referee who says “begin,” “stop,” “white,” and “red” 
+ 
+ 49. Id. at 411. 
+ 50. Id. 
+ 51. Hoehling v. Universal City Studios, Inc., 618 F.2d 972, 979 (2d Cir. 1980) (quoting Alexan-
+der v. Haley, 460 F. Supp. 40, 45 (S.D.N.Y. 1978)). 
+ 52. See NIMMER, supra note 39, § 13.03[4]. 
+ 53. Id. 
+ 54. 862 F.2d 204, 209 (9th Cir. 1988). 
+
+2025] Intellectual Property or Modern Folklore? 1139 
+through speech bubbles, a thirty-second countdown, and a mechanic that 
+awards bonus points for time remaining.55 The court deemed these simi-
+larities were “either constraints inherent in the sport of karate or computer 
+restraints.”56 The court reasoned that the aspects of the plaintiff’s game 
+that were protectable, namely the design of the scoreboard and the back-
+ground scenes, were sufficiently different in the defendant’s game.57 Thus, 
+it concluded that a typical member of the target audience could not find 
+them substantially similar.58 
+Conversely, in Tetris Holding, the District Court of New Jersey also 
+addressed the scènes-à-faire doctrine.59 Under that analysis, it determined 
+that the abstract nature of the puzzle game made the doctrine inapplica-
+ble.60 As in Data East, the court noted similarities between the two games 
+including the board’s dimensions, “garbage lines,” “ghost” pieces, and 
+piece previews.61 Unlike the similarities in the Data East karate games, no 
+stock or standard similarities existed between Tetris and Minos.62 The 
+court emphasized that games like Karate Champ simulate a real-world ac-
+tivity, but “Tetris is a purely fanciful game, meaning it has no grounding 
+in the real world.”63 The court further reasoned that its abstract nature, re-
+moved from material reality, meant it did not have “expressive elements 
+‘standard, stock, or common.’”64 Since TTRPGs are often playing into 
+stock genre tropes, such as fantasy, science fiction, and horror, the scènes-
+à-faire doctrine is a vital consideration when determining the role of cop-
+yright in them. 
+  
+ 
+ 55. Id. 
+ 56. Id. 
+ 57. Id. 
+ 58. Id. at 210 n.6 (noting that “the average age of individuals purchasing ‘Karate Champ’ is 17.5 
+years, . . . predominantly male, and comprise a knowledgeable, critical, and discerning group”). 
+ 59. Tetris Holding, LLC v. Xio Interactive, Inc., 863 F. Supp. 2d 394, 408 (D.N.J. 2012). 
+ 60. Id. 
+ 61. Id. 
+ 62. Id. 
+ 63. Id. 
+ 64. Id. 
+
+1140 Seattle University Law Review [Vol. 48:1129 
+III. CASE STUDY: DUNGEONS AND DRAGONS AND THE OPEN GAMING 
+LICENSE 1.0A 
+With a foundation of what copyright can and cannot protect in a 
+game, this Note will apply this analysis to Dungeons and Dragons to ex-
+amine what elements are copyrightable expressions, focusing here on clas-
+ses,65 stat blocks,66 and spell descriptions.67 Then, it will look at Wizards 
+of the Coast’s OGL 1.0A to see what, if any, rights it grants a licensee to 
+the copyrightable material.68 
+Like many complex cases in copyright law, Dungeons and Dragons 
+contains a mix of protected and unprotected expression. Several elements 
+are easier to sort into one category or another. For example, the rules in 
+the Player’s Handbook’s “How to Play” section fall squarely outside the 
+bounds of copyright protection as laid out in DaVinci Editrice S.R.L. and 
+Morrissey. For example, the section on Game Dice reads: 
+The game uses polyhedral dice with different numbers of sides. 
+. . . 
+In these rules, the different dice are referred to by the letter d 
+followed by the number of sides: d4, d5, d8, d10, d12, and d20. For 
+instance, a d6 is a six-sided die . . . .  
+ . . . . 
+When you need to roll dice, the rules tell you how many dice to 
+roll of a certain type, as well as what modifiers to add. For example, 
+“3d8 + 5” means you roll three eight-sided dice, add them together, 
+and add 5 to the total.69 
+The above text explains rules without characters, plots, or setting details. 
+Because they are merely ideas, they are not copyrightable. As discussed in 
+ 
+ 65. A character class designates the role or archetype of a character, such as “fighter,” “wizard,” 
+or “rogue.” Each class has a specific set of powers that sets it apart from the other classes. For example, 
+a fighter has more health and can use a shield, a wizard can use magic spells, and a rogue can pick 
+locks and sneak around undetected. A class description lays out the rules for each power and provides 
+a progression of how that class gets more powers as they gain levels. See generally WIZARDS OF THE 
+COAST, supra note 10. 
+ 66. Fighting monsters and villains is one of the main pillars of Dungeons and Dragons and sim-
+ilar TTRPGs, so to help the game master run the opponent, stat blocks provide the rules for how the 
+opponent’s abilities and powers work in an easy to parse format. See generally, WIZARDS OF THE 
+COAST, MONSTER MANUAL (2014). 
+ 67. There are hundreds of spells in Dungeons and Dragons. Some are for combat, some help 
+with exploring, and some are for convenience. Spell descriptions set out the rules of what is required 
+to cast each spell, what they can do, and how long they last. See WIZARDS OF THE COAST, supra note 
+10 at 201–04. 
+ 68. See infra Part IV.B.3 for a discussion on how the OGL 1.0A implicates the doctrine of cop-
+yright misuse. 
+ 69. WIZARDS OF THE COAST, supra note 10, at 6–7. 
+
+2025] Intellectual Property or Modern Folklore? 1141 
+DaVinci Editrice S.R.L., even intricate, detailed mechanics of a game are 
+not copyrightable.70 The exact wording itself may also not be protected on 
+the same grounds as the rules in Morrissey. Here, too, there are only so 
+many ways to succinctly explain how the dice system works, such that “by 
+copyrighting a mere handful of forms, [the publisher] could exhaust all 
+possibilities of future use of the substance.”71 
+On the other end of the idea-expression spectrum, characters and set-
+tings in supplemental books are largely original expressions. Take the of-
+ficial adventure, Curse of Stahd, featuring the vampire Strahd von Za-
+rovich as the main antagonist and his Castle Ravenloft as the setting.72 
+Strahd has a fixed history, personality, and goals,73 and over forty-five 
+pages are dedicated to illustrations mapping Castle Ravenloft’s many 
+floors and notes detailing what is in each room.74 The literary expression 
+in the adventure guide describes specific people and places in a spooky, 
+atmospheric way.75 Tetris Holdings teaches that these original elements, 
+which put a unique spin and aesthetic on the underlying stock tropes, are 
+protected.76 Thus, a work cleaving too close to these few unique elements 
+may be infringing. But there are limits even here to copyright protection. 
+The narrative of adventurers trying to defeat a vampire lord terrorizing and 
+isolating the lands surrounding his castle has been popular since Bram 
+Stoker’s Dracula, meaning copyright protection only extends where ele-
+ments exceed their stock origins, such as: proper nouns, distinctive char-
+acter and setting details, visual art, page design, maps, and prose descrip-
+tions. These elements can be considered analogous to the protectable ele-
+ments in Karate Champ, like the scoreboard and user background scenes. 
+Other elements—such as the plot beats and general setting—draw from 
+standard tropes of gothic horror and vampire stories and are more like Ka-
+rate Champ’s unprotectable karate moves and tournament setting. 
+The rules for different classes and spell descriptions fall somewhere 
+between these two but are closer to the “How to Play” example. Most of 
+ 
+ 70. See DaVinci Editrice S.R.L. v. ZiKo Games, LLC, 183 F. Supp. 3d 820, 822–23 (S.D. Tex. 
+2016). 
+ 71. Morrissey v. Procter & Gamble Co, 379 F.2d 675, 678 (1st Cir. 1967). 
+ 72. WIZARDS OF THE COAST, CURSE OF STRAHD (2016) (a guidebook for a Dungeons and Drag-
+ons adventure). 
+ 73. Some unique characteristics of Strahd include being jealous the attention and affection his 
+mother gave to his younger brother, becoming a vampire by killing his brother and using his blood to 
+seal a pact between Strahd and the Dark Powers from another plane of existence, and his interest in 
+finding a successor among the player characters. Id. at 9–10. 
+ 74. Id. at 49–94. 
+ 75. For example, the book provides the following description for when the players first arrive at 
+Castle Ravenloft: “As the characters enter the castle, the weather worsens. Dismal rain starts to fall, 
+becoming a torrent within the hour. Lightning routinely lights the sky, followed by peals of thunder 
+that make the castle shudder.” Id. at 52. 
+ 76. See Tetris Holding, LLC v. Xio Interactive, Inc., 863 F. Supp. 2d 394, 409–10 (D.N.J. 2012). 
+
+1142 Seattle University Law Review [Vol. 48:1129 
+the text in these sections consists of simple, concise explanations of the 
+mechanics in question. For example, the cleric class has a feature called 
+Domain Spells that reads: 
+Each domain has a list of spells—its domain spells—that you gain at 
+the cleric levels noted in the domain description. Once you gain a 
+domain spell, you always have it prepared, and it doesn’t count 
+against the number of spells you can prepare each day.77  
+The spell clairvoyance has similarly illustrative text: 
+You create an invisible sensor within range in a location familiar 
+to you (a place you have visited or seen before) or in an obvious lo-
+cation that is unfamiliar to you (such as behind a door, around a cor-
+ner, or in a grove of trees). The sensor remains in place for the dura-
+tion, and it can’t be attacked or otherwise interacted with.  
+. . . . 
+A creature that can see the sensor . . . sees a luminous, intangible 
+orb about the size of your fist.78  
+Tetris Holdings states the merger doctrine did not apply where the expres-
+sion concerned a rule or function “[i]f other methods of expressing that 
+idea are not foreclosed as a practical matter.”79 However, the difference 
+between the text above and the games at issue in Tetris Holdings is that 
+the latter protected the game’s aesthetic expression—literally the visual 
+presentation of the pieces, how they moved, and the game board—which 
+were expressions of the underlying rules.80In contrast, the class and spell 
+descriptions in the Player’s Handbook are merely the rules. There is no 
+“total concept and feel” like there was in Tetris Holdings here because the 
+game—the expression entitled to copyright protection—does not exist un-
+til players fit the rules together to make it. Furthermore, there is no one 
+“concept and feel” the rules will invoke. Two players will often create 
+radically different stories and characters using identical rules, showing 
+how these rules are functional rather than expressive. Even evocative text, 
+such as the description of the luminous orb, is functional; many characters’ 
+and enemies’ abilities can reveal invisible objects, so the rules need a way 
+to account for that possibility.81 
+ 
+ 77. WIZARDS OF THE COAST, supra note 10, at 58. 
+ 78. Id. at 222. 
+ 79. Tetris Holding, LLC v. Xio Interactive, Inc., 863 F. Supp. 2d 394, 408 (D.N.J. 2012). 
+ 80. Id. 
+ 81. See WIZARDS OF THE COAST, supra note 10, at 274 (for example, the spell “See Invisibility” 
+reveals invisible creatures and objects). 
+
+2025] Intellectual Property or Modern Folklore? 1143 
+In conclusion, while there are elements of Wizards of the Coast’s 
+products that may be copyrightable, the fact that many of their products 
+are collections of extensive rules limits what content they may protect. 
+IV. CONTRACT AND LICENSING ISSUES 
+A. Publisher’s rights 
+To analyze the OGL as a contract, one must first determine Wizards 
+of the Coast’s rights before exploring what rights it can license. Wizards 
+of the Coast, as the copyright owner, has the sole right to reproduce, create 
+derivative works, distribute,82 and publicly perform or display any of its 
+copyrighted work.83 Based on the OGL’s language, it is clear that Wizards 
+of the Coast seeks to license rights granted by copyright.84 However, as 
+exemplified in the previous Section, copyright protects only some of the 
+content that Wizards of the Coast has produced. Thus, there is a new ques-
+tion: Can Wizards of the Coast use a license agreement to restrict activities 
+that require no authorization because they are uncopyrightable? This Note 
+will first explore whether this is possible per se, and then it will examine 
+the validity of the OGL 1.0A through a contractual lens. 
+B. Open Licenses 
+Copyright holders have the power to grant multiple non-exclusive 
+licenses to use their work, allowing many licensees to use the same rights 
+simultaneously and in the same territory.85 Black’s Law Dictionary defines 
+“license” in relevant part as: “A permission, usu. revocable, to commit 
+some act that would otherwise be unlawful.”86 In line with this definition, 
+some courts have described non-exclusive licenses as merely an agreement 
+not to sue for infringement.87 However, other commentators have con-
+tended that non-exclusive licenses constitute transactions capable of cre-
+ating enforceable rights, even where no underlying intellectual property 
+rights exist.88 In the former interpretation, Wizards of the Coast’s OGL 
+ 
+ 82. Distribution rights include the rights to sell, transfer ownership of, rent, lease, or lend copies 
+of a work. 17 U.S.C. § 106. 
+ 83. Id. 
+ 84. OGL 1.0A, supra note 7, at 1 (the license defines distribute as, “to reproduce, license, rent, 
+lease, sell, broadcast, publicly display, transmit or otherwise distribute,” which are all rights granted 
+by 17 U.S.C. § 106). 
+ 85. THOMAS D. SELZ, MELVIN SIMENSKY & PATRICIA NASSIF ACTON, ENTERTAINMENT LAW: 
+LEGAL CONCEPTS AND BUSINESS PRACTICES, § 16:81 (3d ed. 2022) (discussing non-exclusive li-
+censes). 
+ 86. License, BLACK’S LAW DICTIONARY (11th ed. 2019). 
+ 87. Lulirama Ltd., Inc. v. Axcess Broad. Servs., 128 F.3d 872, 882 (5th Cir. 1997). 
+ 88. 11 RAYMOND T. NIMMER, HAWKLAND U.C.C. SERIES § UCITA 102:19, 102:22 (Carl S. 
+Bjerre ed., 2023). 
+
+1144 Seattle University Law Review [Vol. 48:1129 
+extends only as far as its underlying intellectual property rights because an 
+agreement not to sue for infringement is only meaningful if infringing con-
+tent exists. In the second interpretation, the OGL is a transactional contract 
+that imposes obligations and responsibilities on both sides, and its terms 
+are enforceable like any other contract. 
+If a court were to rely on this second interpretation of non-exclusive 
+licenses, Wizards of the Coast would not necessarily be barred from re-
+stricting licensees’ use of its uncopyrightable materials. The enforceability 
+of a TTRPG publisher’s attempt to limit other parties’ use of its uncopy-
+rightable material through licensing would come down to the fundamental 
+principles of contract enforceability: offer, acceptance, and consideration. 
+To examine this further, this Note will revisit Wizards of the Coast’s OGL 
+1.0A as a case study. 
+1. Offer and Acceptance in Open Gaming Licenses:  
+Analysis Through Analogy 
+The contractual concepts of offer and acceptance are challenging to 
+analyze in this situation; most caselaw concerning non-exclusive licenses 
+involves a defendant proving the license exists as an affirmative defense 
+to a claim of copyright infringement.89 Here, the roles are inverted—Wiz-
+ards of the Coast would be arguing that the terms of their OGL applied to 
+an alleged violator, and the violator would be arguing they were not sub-
+ject to the license. Furthermore, the Copyright Act of 1976 and the caselaw 
+interpreting licenses that are protected by the Act only address the licens-
+ing of copyrighted material, leaving little guidance on what to do with a 
+license that purports to control both copyrightable and non-copyrightable 
+expression. Without clear guidance, we can seek answers by analogy from 
+areas of contract law where similar issues have been litigated: shrinkwrap, 
+boxtop, and “clickwrap” licenses. 
+Shrinkwrap and boxtop licenses are found either inside the packag-
+ing of a product or printed on the box of a product—usually software—
+and restrict what the customer can do with the product once purchased. 
+Since the purchaser often cannot review the terms until after they have 
+purchased the product, courts debate the enforceability of these licenses.90 
+Most take effect upon an action specified in the license, such as breaking 
+the shrinkwrap. Further evolution of these licenses specify that they take 
+ 
+ 89. See RAYMOND J. DOWD, COPYRIGHT LITIGATION HANDBOOK § 13:13 (2d ed. 2024) (De-
+fenses to commonly arising copyright litigation—License). 
+ 90. See, e.g., Step-Saver Data v. Wyse Tech., 939 F.2d 91 (3d Cir. 1991) (analyzing a license 
+printed on packaging that disclaimed all warranties, restricted available remedies, and stated that Step-
+Saver had only purchased a non-transferable license, not the software itself); ProCD, Inc. v. Zei-
+denberg, 86 F.3d 1447 (7th Cir. 1996) (examining a shrinkwrap license agreement prohibiting com-
+mercial use that was attached to a less expensive version of the plaintiff’s software). 
+
+2025] Intellectual Property or Modern Folklore? 1145 
+effect upon installing or using the software —called “clickwrap” and 
+“browsewrap” licenses, respectively.91 Courts vary in how they analyze 
+the enforceability of these agreements.92 Still, most courts have held that 
+these “licenses are enforceable unless their terms are objectionable on 
+grounds applicable to contracts in general.”93 Whether licenses limiting 
+the use of uncopyrightable material would be inherently objectionable is 
+still a contested issue.94 Courts have generally held that private contracts, 
+such as shrinkwrap and clickwrap licenses, are not preempted by the Cop-
+yright Act because they are not equivalent to any of the exclusive rights 
+enumerated in Section 106 of the Copyright Act.95 Because there is active 
+debate about whether it violates the public policy behind copyright laws 
+to allow licenses to restrict uncopyrightable material, this Note will ana-
+lyze the contract issues under the OGL as if these types of licenses could 
+be enforceable as valid contracts. 
+As articulated in ProCD, Inc. v. Zeidenberg, “[a] copyright is a right 
+against the world. Contracts . . . generally affect only their parties; 
+strangers may do as they please.”96 The question becomes, if these licenses 
+could be enforceable, what could make them fail? 
+When determining the enforceability of a shrinkwrap license—or its 
+subsequent evolutions—courts often focus on whether the purchaser had 
+reasonable notice of the license terms and whether they manifested assent 
+to the license.97 “Mutual manifestation of assent, whether by written or 
+spoken word or by conduct, is the touchstone of contract.”98 For example, 
+in Specht v. Netscape Commc’ns Corp., the Second Circuit held that an 
+arbitration clause was unenforceable because users were not required to 
+express assent, view the license, or become aware of the license’s exist-
+ence before proceeding with downloading the software. 99 Netscape’s 
+ 
+ 91. Kevin W. Grierson, Annotation, Enforceability of “Clickwrap” or “Shrinkwrap” Agree-
+ments Common in Computer Software, Hardware, and Internet Transactions, 106 A.L.R.5th 309, § 
+2(a) (2003). 
+ 92. Compare Hill v. Gateway 2000, Inc., 105 F.3d 1147, 1148–49 (7th Cir. 1997) (holding li-
+cense agreement inside the computer box was enforceable because the license was only accepted if 
+the consumer did not return the product for thirty days, allowing the consumer time to review and 
+agree to the license), with Ariz. Retail Sys., Inc. v. Software Link, Inc., 831 F. Supp. 759, 764 (D. 
+Ariz. 1993) (concluding that if parties entered into an agreement before the consumer opened the 
+shrinkwrap package, the license was considered a proposal of modification governed by U.C.C. § 2-
+209, and merely continuing to use the software was not assent to the modification). 
+ 93. ProCD, Inc. v. Zeidenberg, 86 F.3d 1447, 1449 (7th Cir. 1996). 
+ 94. Id. 
+ 95. Id. at 1455. Section 106 includes the right to distribute copies by sale, transfer, and lease, but 
+is silent regarding the terms of such sales, transfers, or leases. 
+ 96. Id. at 1454. 
+ 97. Grierson, supra note 91, § 2.5. 
+ 98. Specht v. Netscape Commc’ns Corp., 306 F.3d 17, 29 (2d Cir. 2002). 
+ 99. Id. at 23. 
+
+1146 Seattle University Law Review [Vol. 48:1129 
+website advertised a free plugin, SmartDownload, and provided a button 
+labeled “download” that, when clicked, installed the plugin on the user’s 
+computer.100 There was neither a clear indication that the software was 
+subject to a license prior to downloading it, nor was it made apparent af-
+terward while using the software.101 The terms required users to read and 
+agree to the license before acquiring the product, specifying that users con-
+sented to the terms by either clicking the acceptance button or by merely 
+using the software.102 
+The court rejected defendant Netscape’s argument that a reasonably 
+prudent offeree would have scrolled down to check for license terms, put-
+ting the users on constructive notice.103 Instead, the court determined that 
+when a writing does not appear to be a contract and the terms are not con-
+spicuous, those non-conspicuous terms do not become part of the con-
+tract.104 The court further noted that the problem of non-conspicuousness 
+was compounded for one particular user plaintiff who did not download 
+SmartDownload from the Netscape website, instead opting to download it 
+from a shareware site.105 The court explained that for this plaintiff to ac-
+cess the terms of the license, the plaintiff would have had to click through 
+an initial hyperlink that did not mention a license, and then click through 
+two additional non-conspicuous hyperlinks.106 The court found this to be 
+an unacceptably arduous process and thus concluded that Netscape could 
+not enforce the arbitration clauses against the plaintiffs.107 
+To fully illustrate the shortcomings of the SmartDownload license, 
+the court examined Netscape’s Communicator software, which many of 
+the user plaintiffs downloaded alongside SmartDownload.108 When initi-
+ating the download of Communicator, a scrollable text of the license ap-
+peared automatically, cancelling the download if the user failed to scroll 
+through the license and select “yes.”109 The court’s distinguishment be-
+tween the Communicator and SmartDownload licenses comports with the 
+general pattern in caselaw: shrink- and clickwrap licenses provide enough 
+notice to be enforceable.110 However, browsewrap licenses must be closely 
+ 
+ 100. Id. at 22. 
+ 101. Id. at 23 (noting that only if the user scrolled past the download button would they see the 
+invitation to review and agree to the terms of the license). 
+ 102. Id. at 24. 
+ 103. Id. at 30. 
+ 104. Id. 
+ 105. Id. at 24. The shareware site had a link to “more information” about the SmartDownload 
+plugin, which took the user to a Netscape page with a separate link to the license agreement. 
+ 106. Id. 
+ 107. Id. at 30. 
+ 108. Id. at 21. 
+ 109. Id. at 21–22. 
+ 110. See Grierson, supra note 91. 
+
+2025] Intellectual Property or Modern Folklore? 1147 
+examined to see if they are conspicuous enough to give a prudent user 
+notice of their existence.111 
+Turning to offer and acceptance in the OGL 1.0A, the license states, 
+“By Using the Open Game Content You indicate Your acceptance of the 
+terms of this License.”112 As discussed in the previous section, the terms 
+of the license restrict uncopyrightable material, defining Open Game Con-
+tent as “methods, procedures, processes and routines to the extent such 
+content does not embody the Product Identity.”113 Here, OGL 1.0A’s plain 
+language indicates that methods, procedures, processes and routines may 
+embody “product identity” and that users accept the license even if they 
+“[d]istribute, copy, edit, format, modify, translate and otherwise create De-
+rivative Material”114 of solely uncopyrightable elements from Dungeon 
+and Dragons.115 Thus, the OGL 1.0A is more analogous to a browsewrap 
+license than a shrink- or clickwrap license because the licensee does not 
+manifest ascent in a clear way, such as checking a box or hitting agree.116 
+Notably, the OGL 1.0A is located at the beginning of the System Refer-
+ence Document,117 but is not present in the most common resource players 
+will see—namely, the sourcebooks.118 This notable absence renders it pos-
+sible, even likely, for someone to unintentionally or unknowingly “assent” 
+to the license by performance. 
+The possibility of unknowing acceptance defies the definition of con-
+tractual acceptance: “a manifestation of assent to the terms thereof made 
+by the offeree in a manner invited or required by the offer.”119 As one 
+commentator puts it, generally “an offeree cannot actually assent to an of-
+fer unless the offeree knows of its existence.”120 Thus, in the case of OGL 
+1.0A, someone publishing a guide to make the best wizard, curating 
+printer-friendly monster stat blocks, or creating a custom subclass to slot 
+into an existing character class—all common uses of the noncopyrightable 
+rules in the Player’s Handbook and Monster Manual—may not know the 
+material they are using is subject to a license. 
+ 
+ 111. See Kurtis A. Kemper, Annotation, Validity, Construction, and Application of Browsewrap 
+Agreements, 95 A.L.R.6th 57, III § 7 (2014). 
+ 112. OGL 1.0A, supra note 7, at 2. 
+ 113. Id. at 1 (referencing section 1(d) of the license, defining “Open Game Content”). 
+ 114. Id. (referencing section 1(g) of the license, defining the term “use”). 
+ 115. Id. at 2 (referencing section 3 of the license: Offer and Acceptance). 
+ 116. Compare OGL 1.0A, supra note 7, with Specht v. Netscape Commc’ns Corp., 306 F.3d 17, 
+29 (2d Cir. 2002). 
+ 117. This is an abridged version of the rules in the Player’s Handbook, Dungeon Master’s Guide, 
+and Monster Manual. See generally OGL 1.0A, supra note 7. 
+ 118. Cf. WIZARDS OF THE COAST, supra note 10. 
+ 119. RESTATEMENT (SECOND) OF CONTRACTS § 50 (AM. L. INST. 1981) (emphasis added). 
+ 120. RICHARD A. LORD, 1 WILLISTON ON CONTRACTS § 4.16 (4th ed. 2023). 
+
+1148 Seattle University Law Review [Vol. 48:1129 
+The lack of any manifestation of assent is particularly stark when 
+compared to the assent given in analogous software contracts. Many 
+browsewrap licenses were deemed unenforceable because the links to the 
+licenses’ terms and conditions were inconspicuous.121 Here, the terms are 
+not just inconspicuous, they are wholly absent from the main products 
+most people buy to play Dungeons and Dragons.122 In contrast, Wizards 
+of the Coast competitor Paizo’s ORC License states that a person agrees 
+to the license when they include an attribution notice, a notice of which 
+materials are reserved and which are expressly designated licensed, and 
+the following statement: “This product is licensed under the ORC License 
+located at the Library of Congress at TX 9-307-067 and available online 
+at various locations. All warranties are disclaimed as set forth therein.”123 
+Assenting to the ORC License inherently shows the user has knowledge 
+of its existence and requires the user to demonstrate some understanding 
+of the terms and conditions. While this much notice is not necessary for 
+browsewrap or shrinkwrap licenses, the ephemeral nature of TTRPG rules 
+justifies such heightened notice. The expression covered by the license is 
+fixed in Paizo’s rulebooks, but it does not need to be fixed in any medium 
+to be used. Unlike software, where the use lies in the capabilities of the 
+product, the use of TTRPG books lies in the concepts they explain; that is 
+to say, rules recited from memory are just as effective as rules read from a 
+sourcebook.124 Thus, the use of licensed material alone, even if the license 
+agreement were included in the most popular products, cannot clearly en-
+sure users have notice of the license agreement. 
+2. Consideration in Open Gaming Licenses 
+In many typical licensing agreements, consideration is fulfilled by 
+permission to use the licensor’s copyrighted material in exchange for roy-
+alty payments from the licensee.125 Non-exclusive licenses, however, are 
+unusual in that a revocable non-exclusive license may be granted absent 
+consideration, but if the licensee provides consideration, the license is 
+ 
+ 121. See, e.g., Specht, 306 F.3d at 17, 29; Nguyen v. Barnes & Noble, Inc., 763 F.3d 1171 (9th 
+Cir. 2014). 
+ 122. Compare WIZARDS OF THE COAST, supra note 10, with OGL 1.0A, supra note 7. 
+ 123. Azora Law, ORC License Final, PAIZO, [hereinafter, ORC License], https://down-
+loads.paizo.com/ORC_LicenseFINAL.pdf (last visited Oct.14, 2023).  
+ 124. While probably uncommon, it is entirely plausible for someone to play Dungeons and Drag-
+ons without ever looking at any official source material, learning the rules from word of mouth, from 
+watching others play, or by using built-in tools in a virtual tabletop. 
+ 125. RAYMOND J. DOWD, supra note 89, § 13:13 (“Copyright holders are often paid royalties by 
+the licensees for the exploitation of their copyrighted work.”). 
+
+2025] Intellectual Property or Modern Folklore? 1149 
+irrevocable126 because “a nonexclusive license supported by consideration 
+is a contract.”127 Similar to the analysis of offer and acceptance, the anal-
+ysis of consideration is challenging because most of the caselaw consists 
+of defendant users trying to prove they are a licensee as an affirmative 
+defense to copyright infringement.128 That dynamic is inverted here be-
+cause it would be a plaintiff publisher trying to prove a defendant user was 
+a licensee in breach of the licensing contract. Despite the parties’ role re-
+versals, the caselaw articulates the contractual principles in play, which 
+remain relevant here. 
+For example, in Carson v. Dynegy, Inc., the plaintiff, Carson, worked 
+as a scheduler for Dynegy, an energy company.129 Over the course of Car-
+son’s employment, he created a spreadsheet program called 24HA that fa-
+cilitated Dynegy’s energy trading business.130 Carson permitted and en-
+couraged his colleagues to adopt the program throughout the firm.131 For 
+his work, he was nominated for a company award, set to receive an annual 
+bonus, and recommended for a promotion, but he never received these 
+benefits because he was terminated for reasons unrelated to the litiga-
+tion.132 When Dynegy continued to use the 24HA program despite Car-
+son’s objections, Carson sued for copyright infringement.133 The Fifth Cir-
+cuit held that any license granted would be revocable due to a lack of con-
+sideration, rejecting Dynegy’s argument that Carson’s continuing employ-
+ment and the promise of rewards were not sufficient consideration to ren-
+der the license irrevocable.134 The court determined these were illusory 
+promises because Carson was an at-will employee, and the governing 
+Texas statute explicitly precluded the promise of continuing employment 
+as consideration in a contract.135 Because the promises of promotion, an-
+nual bonus, and company award were all reliant on Carson’s continuing 
+employment, the court found these promises could not be consideration 
+either.136 
+ 
+ 126. 3 MELVILLE B. NIMMER & DAVID NIMMER, NIMMER ON COPYRIGHT § 10.02[B][5] (Mat-
+thew Bender, rev. ed., 2023) (“It remains true that nonexclusive licenses are revocable absent consid-
+eration. It therefore follows that they are irrevocable if supported by consideration.”). 
+ 127. Carson v. Dynegy, Inc., 344 F.3d 446, 451–52 (5th Cir. 2003). 
+ 128. See, e.g., id.; I.A.E., Inc. v. Shaver, 74 F.3d 768, 778 (7th Cir. 1996) (holding defendant 
+paying half of the agreed upon fee was sufficient consideration to make the non -exclusive license 
+irrevocable). 
+ 129. Carson, 344 F.3d, at 449. 
+ 130. Id. at 448–49. 
+ 131. Id. at 449. 
+ 132. Id. at 450. 
+ 133. Id. 
+ 134. Id. at 451. 
+ 135. Id. at 452. 
+ 136. Id. 
+
+1150 Seattle University Law Review [Vol. 48:1129 
+The Carson case provides the anatomy of a legal battle over a non-
+exclusive license applicable to a hypothetical claim of a violation of the 
+OGL 1.0A. The defendant user in our case is not making an affirmative 
+defense, meaning the burden of proof never shifts. Thus, the plaintiff pub-
+lisher must show the defendant was subject to the license—and because 
+copyright protections should not be implicated in many cases regarding 
+reproduction of rules and processes—the plaintiff must rely on the OGL 
+1.0A as a valid contract. Because a non-exclusive license does not require 
+consideration from the licensee to be valid, the defendant cannot argue that 
+their lack of consideration conditions the license’s failure. However, the 
+defendant user may still argue there was never a valid license to begin 
+with.137 Therefore, it appears that unless the plaintiff publisher can show 
+their license included permission to do something otherwise unlawful, 
+there is no license to enforce. 
+3. Consideration in the OGL 1.0A and ORC License 
+Turning to the Wizards of the Coast’s OGL 1.0A, the license states, 
+“In consideration for agreeing to use this License, the Contributors grant 
+You a perpetual, worldwide, royalty-free, non-exclusive license with the 
+exact terms of this License to Use, the Open Game Content.”138 The “Open 
+Game Content” at issue is defined in the license as “methods, procedures, 
+processes, and routines,”139 all of which falls squarely outside the reach of 
+copyright protection.140 The one exception is the vaguely defined “addi-
+tional content clearly identified as Open Game Content.”141 This could the-
+oretically include protectable material, though even this category “specif-
+ically excludes Product Identity.”142 The consideration Wizards of the 
+Coast offers through this license agreement does not appear to contain an-
+ything the licensee could not already lawfully use under public copyright 
+law.143 Furthermore, the “product identity” defined in the OGL 1.0A co-
+vers uncopyrightable material, including thematic elements, formats, con-
+cepts,144 themes, and, arguably, descriptions of spells and special 
+ 
+ 137. See BLACK’S LAW DICTIONARY, supra note 86. 
+ 138. OGL 1.0A, supra note 7, at 2 (referencing section 4 of the license agreement). 
+ 139. Id. at 1 (section 1(d) of the license agreement). 
+ 140. See supra Part II. 
+ 141. OGL 1.0A, supra note 7, at 2 (referencing section 1(d) of the license agreement). 
+ 142. Id. 
+ 143. See DaVinci Editrice S.R.L. v. ZiKo Games, LLC, 183 F. Supp. 3d 820, 822–23 (S.D. Tex. 
+2016); MARK S. LEE, ENTERTAINMENT AND INTELLECTUAL PROPERTY LAW § 16:15 (2023) (“Even 
+game characters’ abilities and interactions have been held unprotectable ‘because they are essentially 
+rules of game play.’” (quoting DaVinci, 183 F. Supp. 3d at 834)). 
+ 144. The Copyright Act of 1976 includes “concepts” in its enumerated list of material to which 
+copyright protections do not extend. 17 U.S.C. § 102(b). 
+
+2025] Intellectual Property or Modern Folklore? 1151 
+abilities.145 Thus, under the guise of openness, the OGL 1.0A potentially 
+gives users no new rights,146 and instead may manufacture new rights that 
+Wizards of the Coast could use to control through contract law what it 
+otherwise could not under copyright law. 
+Comparatively, Paizo’s ORC License addresses some of the consid-
+eration problems that undermine Wizard’s OGL 1.0A. It does so by 
+providing a more precise definition of “Licensed Material” and by only 
+including material clearly protected by copyright in the definition of “Re-
+served Material.” To begin, the ORC License defines “Licensed Material” 
+as: “any material contained in a Work that would otherwise constitute Re-
+served Material but that has been expressly designated as Licensed Mate-
+rial by that material’s Licensor,” followed by an exhaustive section de-
+scribing the “expressions reasonably necessary to convey functional ideas 
+and methods of operation.”147 While superficially similar to the analogous 
+term in the OGL 1.0A, this provision does not have the OGL 1.0A’s con-
+fusing and undermining addendum excluding the mixed copyrightable and 
+uncopyrightable category “product identity.” Additionally, this section is 
+far more transparent and exhaustive about what the licensee can use re-
+garding the game rules. This includes all material that can reasonably be 
+categorized as an idea rather than an expression, unlike in the OGL 1.0A, 
+whereby “idea” materials are split between Open Game Content (recall, 
+processes, methods, and routines) and Product Identity (thematic elements 
+and concepts). As discussed above, a user may not need the ORC License 
+to use the game rules lawfully, but their redundant inclusion is not legally 
+problematic. 
+In addition to more straightforward terms defining licensed content, 
+the ORC License better explains what rights the licensor reserves. Further, 
+it reserves for itself only the rights entitled to it under copyright and similar 
+laws. The license uses the language of caselaw, reserving, “creative ex-
+pressions that are not essential to, or can be varied without altering, the 
+ideas or methods of operation of a game system.”148 This definition uses 
+the particular language of the merger doctrine and the idea-expression 
+ 
+ 145. OGL 1.0A, supra note 7, at 1 (section 1(e)). 
+ 146. The material contained in the current SRD appears to contain only material that excluded 
+from copyright under the merger doctrine or scènes-à-faire doctrines. See id. at 3-403. The SRD, des-
+ignated Open Game Content by the attached license, removes references to named, distinct characters 
+(subject to copyright protection) that are otherwise found in the equivalent sections of the Player’s 
+Handbook. For example, the spell “Tasha’s Hideous Laughter,” WIZARDS OF THE COAST, supra note 
+10, at 280, is renamed “Hideous Laughter,” OGL 1.0A, supra note 7, at 154. 
+ 147. ORC License, supra note 123, at 1 (section I.e). 
+ 148. Id. at 2 (section I.h). 
+
+1152 Seattle University Law Review [Vol. 48:1129 
+distinction to distinguish protectable elements from the unprotectable.149 
+Unlike the definition of “product identity” in the OGL 1.0A, it is primarily 
+a list of elements—whether protectable or not—that it reserves rights to. 
+Despite being a better license overall, Paizo’s application of its ORC 
+License to its own products nevertheless results in some of the same pit-
+falls as Wizards of the Coast’s OGL 1.0A, namely that the material pur-
+ported to be licensed is likely considered an idea or is subject to the merger 
+or scènes-à-faire doctrines. Thus, the following fact remains for both Wiz-
+ards of the Coast and Paizo: unless the license grants permission to use 
+some protected material, the purported licensors may not have provided 
+the consideration necessary to create a valid license. 
+C. Contract Enforceability and Copyright Misuse 
+The constitutionally prescribed purpose of copyright is to “promote 
+the Progress of Science and useful Arts,” and the selected vehicle of fur-
+thering this purpose is a limited monopoly.150 Licenses are often the means 
+a copyright holder uses to control the limited monopoly granted to them, 
+and the doctrine of copyright misuse acts as a check on the power of the 
+monopoly to ensure copyright use does not undermine its underlying pub-
+lic policies. As a defense to copyright infringement, copyright misuse is 
+rooted in the equitable defense of unclean hands,151 intending to prevent 
+copyright holders from abusing the processes that protect copyright.152 It 
+is an equitable doctrine, with the central inquiry being whether “[e]quity 
+may rightly withhold its assistance from such a use of the [copyright] by 
+declining to entertain a suit for infringement . . . until . . . the improper 
+practice has been abandoned and [the] consequences of the misuse of the 
+[copyright] have been dissipated.”153 A showing of copyright misuse is a 
+complete bar to a plaintiff’s claim of copyright infringement.154 
+ 
+ 149. See, e.g., Tetris Holding, LLC v. Xio Interactive, Inc., 863 F. Supp. 2d 394, 411 (D.N.J. 
+2012) (“[S]tyle, design, shape, and movement of the pieces are expression; they are not part of the 
+ideas . . . of the game nor are they essential or inseparable from the ideas.”). 
+ 150. U.S. CONST. art. I, § 8. 
+ 151. qad. inc. v. ALN Assocs., Inc., 770 F. Supp. 1261, 1266 (N.D. Ill. 1991), aff’d, 974 F.2d 
+834 (7th Cir. 1992). 
+ 152. Id. at 1267 (qad misused both the judicial process and copyright laws by suing to restrain 
+ALN from using material over which qad had no rights to). See also Assessment Techs. of WI, LLC 
+v. WIREdata, Inc., 350 F.3d 640, 647 (7th Cir. 2003) (justifying applying copyright misuse outside of 
+an antitrust context because plaintiff abused the processes of copyright protection by bringing copy-
+right suite to protect uncopyrightable data hoping to force a settlement or defeat a legally unsophisti-
+cated defendant). 
+ 153. Omega S.A. v. Costco Wholesale Corp., 776 F.3d 692, 701 (9th Cir. 2015) (Wardlaw, J., 
+concurring) (alterations original) (quoting Morton Salt Co. v. G.S. Suppiger Co., 314 U.S. 488, 493 
+(1942)). 
+ 154. qad. inc., 770 F. Supp. at 1266. 
+
+2025] Intellectual Property or Modern Folklore? 1153 
+One situation where courts have applied the copyright misuse doc-
+trine is when a copyright holder attempts to “leverag[e] their limited mo-
+nopoly to allow them control of areas outside the monopoly.”155 In the 
+seminal copyright misuse case Lasercomb America, Inc., v. Reynolds, the 
+Fourth Circuit exported the principles of patent misuse to the realm of cop-
+yright.156 There, Holiday Steel, a company that manufactured steel die 
+rules, licensed several copies of Lasercomb’s manufacturing software. It 
+circumvented the software’s protective devices and used unauthorized 
+copies to create its own software program, which it marketed as its own 
+despite being a nearly direct copy of Lasercomb’s product.157 Though it 
+determined that Holiday Steel infringed Lasercomb’s copyright, the court 
+took note of language in Lasercomb’s standard licensing agreement for the 
+software that contained a noncompete clause forbidding “the licensee to 
+develop or assist in developing any kind of computer-assisted die-making 
+software” for ninety-nine years.158 Notably, the court found copyright 
+abuse barred Lasercomb’s infringement suit, even though Holiday Steel 
+had never signed the standard license agreement and was not subject to the 
+anticompetitive language.159 The court held that copyright misuse focuses 
+exclusively on the copyright holder, reasoning that public policy and pub-
+lic interest in free competition barred the suit.160 Thus, the court reversed 
+the district court’s award of an injunction and damages for copyright in-
+fringement.161 
+In addition to anticompetitive license terms, courts have also found 
+copyright misuse when a copyright holder seeks to use copyright protec-
+tions to protect uncopyrightable material, such as data or facts. In Assess-
+ment Techs. of WI, LLC v. WIREdata, Inc., Assessment Technologies (AT) 
+created and copyrighted a computer program called “Market Drive” that 
+municipalities used for compiling data on their local properties from tax 
+assessors.162 Another company, WIREdata, wanted to obtain data on spe-
+cific properties from several municipalities for use by real estate brokers, 
+but the municipalities did not furnish the data, citing a fear that doing so 
+would infringe AT’s copyright.163 AT brought suit to stop WIREdata from 
+demanding the data from the municipalities, asserting it would be 
+ 
+ 155. Apple Inc. v. Psystar Corp., 658 F.3d 1150, 1157 (9th Cir. 2011) (quoting A&M Recs., Inc. 
+v. Napster, Inc., 239 F.3d 1004, 1026 (9th Cir. 2001)). 
+ 156. Lasercomb Am., Inc. v. Reynolds, 911 F.2d 970, 976–77 (4th Cir. 1990). 
+ 157. Id. at 971. 
+ 158. Id. at 978 (emphasis original). 
+ 159. Id. at 979. 
+ 160. Id. 
+ 161. Id. However, the court did uphold the district court’s finding of fraud against Holiday Steel. 
+Id. at 980. 
+ 162. 350 F.3d 640, 642 (7th Cir. 2003). 
+ 163. Id. 
+
+1154 Seattle University Law Review [Vol. 48:1129 
+copyright infringement.164 The court emphasized that the data WIREdata 
+sought was compiled by the municipality and that it only wanted to copy 
+the uncopyrightable raw data that were in the public domain.165 AT argued 
+that even if WIREdata only sought uncopyrightable data, AT’s license 
+agreements with the municipalities could be interpreted to forbid releasing 
+the raw data under contract.166 The court rejected this argument, reasoning 
+that this theory would prevent municipalities from releasing their own 
+data, granting AT property protection in data, which it had no legal or 
+ownership interest in.167 The court described using a license this way as an 
+“abuse of process.”168 
+Applying these concepts to the OGL 1.0A, two provisions in the li-
+cense suggest the license agreement leverages the copyrightable parts of 
+its system to extend its control to uncopyrightable material: the definition 
+of Open Game Content and the definition of Product Identity. 
+First, the OGL 1.0A defines Open Game Content in relevant part as 
+including “methods, procedures, processes and routines to the extent such 
+content does not embody the Product Identity and is an enhancement of 
+the prior art.”169 As discussed in Part II, methods, procedures, processes, 
+and routines are categorically excluded from copyright protection.170 By 
+conditioning the grant of (unnecessary) permission to use these elements 
+on the licensee’s work not embodying the Product Identity and the work 
+being an enhancement of the prior art, the license attempts to claw back 
+control of otherwise uncopyrightable material. Wizards of the Coast does 
+not provide examples of which methods, procedures, processes, and rou-
+tines “embody” Product Identity, but presumably, it means to include rules 
+like those in the spell and class descriptions discussed in Part III. Though 
+these descriptions required creativity and originality to produce, they are 
+still fundamentally game rules, with the merger and scènes-à-faire doc-
+trines keeping them out of reach of copyright protection.171 
+Wizards of the Coast’s use of the phrase, “enhancement of prior art,” 
+is similarly without explanation, for example, though the language is evoc-
+ative of patent law’s non-obviousness requirement. A potential example 
+of a work that would violate this provision would be an encyclopedia or 
+wiki, where various rules are reproduced, usually in more utilitarian for-
+mat, perhaps printer-friendly or conveniently linked to other pages. Again, 
+ 
+ 164. Id. 
+ 165. Id. at 643–44. 
+ 166. Id. at 646. 
+ 167. See id. at 646–47. 
+ 168. Id. at 647. 
+ 169. OCL 1.0A, supra note 7, at 1 (section 1(d). 
+ 170. 17 U.S.C. § 102(b). 
+ 171. See discussion supra Part III. 
+
+2025] Intellectual Property or Modern Folklore? 1155 
+Wizards of the Coast appears to be trying to expand its monopoly beyond 
+the boundaries permitted by copyright law. As discussed in Assessment 
+Techs., a company cannot use its copyright to withdraw data from the pub-
+lic domain and prevent another party from copying wholly uncopyrighta-
+ble data. Here, Wizards of the Coast is not trying to control housing as-
+sessment data, but rules and processes, which, like data, are uncopyright-
+able. Furthermore, the invocation of patent law’s non-obviousness require-
+ment is inappropriate when Wizards of the Coast is trying to protect ma-
+terial that it has not patented. 
+Second, the OGL 1.0A’s definition of Product Identity includes, 
+among other items, “concepts,” “themes,” and “thematic elements.”172 
+These terms are as vague as they are expansive. The term “concept” is 
+included in the Copyright Act’s enumerated list of elements that copyright 
+“in no case” protects.173 “Theme” fairs little better, defined as, “a subject 
+or topic of . . . artistic representation.”174 If a copyright holder could pull 
+entire concepts and themes from the public domain for their exclusive use, 
+it would undermine the constitutional purpose of copyright to promote the 
+creation of creative works.175 
+Overall, the terms of the OGL 1.0A seek to leverage Wizards of the 
+Coast’s limited copyright monopoly beyond its legal bounds, extending its 
+reach and control over the TTRPG market. Thus, if Wizards of the Coast 
+were to pursue a claim of copyright infringement in court, under the rea-
+soning of Lasercomb and Assessment Tech., equity would permit that 
+claim to be barred (regardless of its merit) until Wizards of the Coast cures 
+the misuse of copyright in its license. 
+V. PROBLEMS BEYOND LEGAL ANALYSIS 
+Unfortunately, even convincing legal analysis does not secure the ac-
+cessibility and collaboration so essential to the TTRPG community be-
+cause big publishers like Wizards of the Coast use the threat of expensive 
+legal action to force smaller creators into taking down permissible material 
+that the publisher disapproves of. Dungeons and Dragons has a notorious 
+history of litigious owners,176 and Wizards of the Coast has continued this 
+ 
+ 172. OCL 1.0A, supra note 7. 
+ 173. 17 U.S.C. § 102(b). 
+ 174. Theme, MARRIAM-WEBSTER.COM DICTIONARY, https://www.merriam-webster.com/dic-
+tionary/theme [https://perma.cc/3PNY-JXQM] (last accessed Apr. 21, 2024). 
+ 175. The license as written suggests fair use of Wizards of the Coast’s material is also restricted, 
+but that is beyond the scope of this Note. 
+ 176. Shannon Appelcline, Games & The Law, Part Seven: The D&D Dilemma, SKOTOS F. (July 
+16, 2008), http://www.skotos.net/articles/TTnT_/TTnT_209.phtml [https://perma.cc/A74F-FRMW] 
+(a historical discussion of Dungeons and Dragons former owner’s legal campaign to try to shut down 
+third party publications that were compatible with the Dungeons and Dragons rules). 
+
+1156 Seattle University Law Review [Vol. 48:1129 
+pattern despite its public celebration of collaboration.177 In 2014, the web-
+site D&D Tools received a cease and desist letter from Wizards of the 
+Coast.178 The site contained the rules for races, items, classes, feats, and 
+spells, many of which were not licensed by the OGL.179 As discussed in 
+previous Sections, these rules were probably not protected by either cop-
+yright or contract law.180 Nevertheless, the owner took down the site be-
+cause they had “neither time nor law skills nor resources to do other-
+wise.”181 
+Contrast that result with a similar case in which Robert Bodine, 
+owner of the website Play What You Want, received a cease and desist 
+notice requesting he remove the printable stat blocks available on his 
+site.182 Unlike the webmaster of D&D Tools, who obliged his lack of legal 
+expertise, Bodine is an intellectual property lawyer.183 Bodine responded 
+to the letter stating he disagreed with their legal conclusion and requested 
+that Wizards of the Coast identify the specific infringing text.184 In the 
+years since, Wizards of the Coast has not responded to his request for more 
+information,185 and Bodine’s site still hosts the stat blocks.186 The differ-
+ence in outcome between these two instances may have little to do with 
+their relative legal merits and more to do with one target having a back-
+ground and education in copyright law, thus enabling him to call Wizards 
+of the Coast’s bluff.  
+In addition to the general problem of access to legal help for laypeo-
+ple, marketing licensing agreements as “open” contributes to the commu-
+nity’s lack of understanding about what material publishers can protect 
+through copyright. An “open” gaming license connotes generosity and a 
+ 
+ 177. See, e.g., Morrus, D&D Tools Website Closed , ENWORLD (Nov. 23, 2014), 
+https://www.enworld.org/threads/d-d-tools-website-closed.662630/ [https://perma.cc/T4RL-L9BV] 
+(discussing the closing of DnD Tools, a website that allowed easy searching of Dungeons and Dragons 
+3.5e rules, after the site owners received a cease and desist letter from Wizards of the Coast), and 
+Robert E. Bodine , WotC Complaint, PLAY WHAT YOU WANT (May 20, 2019), 
+https://gsllcblog.com/2019/05/10/wotc-complaint-dnd-5e-rpg/ [https://perma.cc/R6AA-RCQX] (dis-
+cussing a cease and desist letter Bodine received regarding the simplified stat blocks shared on his 
+site). 
+ 178. Morrus, supra note 177. 
+ 179. Id. 
+ 180. See supra, Part IV. 
+ 181. Morrus, supra note 177. 
+ 182. Bodine, supra note 177. 
+ 183. Robert E. Bodine , About, PLAY WHAT YOU WANT, https://gsllcblog.com/about/ 
+[https://perma.cc/BR3G-G7GZ] (last visited Jan. 6, 2024). 
+ 184. Email from Robert E. Bodine, owner of Play What You Want, to Author (Nov. 11, 2023, 
+11:22 AM) (on file with author). 
+ 185. Id. 
+ 186. ROBERT BODINE, ONE-STOP STAT BLOCKS: TALES OF THE YAWNING PORTAL FOR 5TH 
+EDITION DUNGEONS & DRAGONS (2019), https://gsllcblog.com/wp-content/uploads/2019/09/ossb-
+yawning-portal.pdf. 
+
+2025] Intellectual Property or Modern Folklore? 1157 
+willingness to collaborate that is directly at odds with the language in the 
+license itself and publishers like Wizards of the Coast’s history of litigious 
+behavior. The TTRPG community treated Wizards of the Coast’s retreat 
+from its proposed OGLs 1.1 and 1.2 back to the OGL 1.0A as a victory 
+because of the pervasiveness of the idea that this “open” license was ben-
+eficial to the ethos of the community. Notably, criticism of the OGL 1.0A 
+largely came from lawyers in the community,187 but these criticisms do not 
+seem to have taken hold broadly, allowing Wizards of the Coast to market 
+“openness” without truly adopting it.  
+VI. THE ROAD TO TRUE COLLABORATION 
+If the TTRPG community is going to maintain and expand its com-
+mitment to collaboration and accessibility, publishers like Wizards of the 
+Coast must not continue to present these current licenses as “open” gaming 
+licenses, and players of games such as Dungeons and Dragons must be 
+made aware of what copyright protects and what it does not protect.  
+Courts can play a role in this process by strictly applying the idea-
+expression distinction, merger doctrine, and scènes-à-faire doctrine when 
+determining what elements to protect in products such as source books, 
+where complicated rules may at first appear to be expressive content. Then 
+by deploying the doctrine of copyright misuse, courts can simultaneously 
+stop unmerited claims of copyright infringement and pressure publishers 
+to fix their licenses by making it clear that copyright misuse bars all claims 
+of copyright infringement until it is cured. If courts are hesitant to employ 
+the copyright misuse doctrine, they can still find that attempts to restrict 
+use of unprotected material—such as those laid out in OGL 1.0A’s agree-
+ment—are unenforceable as contracts due to a lack of proper acceptance 
+on the user’s part and a lack of consideration undermining the validity of 
+the agreement as a license. Furthermore, courts could deter future under-
+handed attempts to enforce unenforceable licenses by imposing sanctions 
+on publishers who send cease and desist letters as an intimidation tactic, 
+should the cases end up in court. 
+Nonetheless, courts are limited in their effectiveness at combatting 
+this issue because, as discussed above, intimidation tactics, such as spuri-
+ous cease and desist letters, work because their targets lack the resources 
+or legal expertise to pursue a just outcome. Such a problem may make 
+these companies and contracts a good subject of regulation from consumer 
+protection agencies, such as the Federal Trade Commission (FTC). The 
+FTC is empowered to act “to stop and prevent unfair business practices 
+that are likely to reduce competition,” defined in relevant part as “to 
+ 
+ 187. See Linda Codega, supra note 2, and Bodine, supra note 177. 
+
+1158 Seattle University Law Review [Vol. 48:1129 
+maintain or acquire a dominant position by excluding competitors or pre-
+venting new entry” or to attempt to do so.188 Here, Wizards of the Coast 
+have used a misleading license agreement to intimidate competitors or col-
+laborators from lawfully using the rules and systems Wizards of the Coast 
+has published. 
+The industry itself can also help avoid this problem by switching to 
+licenses like Paizo’s ORC License and pressuring other publishers to do 
+the same. The caveat is that even a potentially beneficial license like 
+Paizo’s ORC License is only as good as its implementation; it can easily 
+fall into the same problematic scheme that plagues licenses like the OGL 
+1.0A. Successful implementation must embody the spirit of open collabo-
+ration, with publishers willingly including otherwise copyrightable mate-
+rial in the licensed material. 
+CONCLUSION 
+Tabletop roleplaying games occupy a unique sector in gaming, de-
+fined by collaboration and a sense of mutual ownership. Publishers make 
+and publish the rules. Players create stories, characters, plots, and settings 
+from those rules, making up their own rules along the way and often put-
+ting those new rules back into the shared ecosystem of the hobby. Despite 
+this symbiotic relationship between publisher and player, some publishers 
+attempt to leverage restrictive, unenforceable licenses against their players 
+while simultaneously proclaiming values of collaboration, openness, and 
+accessibility. These practices are not just damaging to the hobby’s com-
+munity; they are ultimately self-destructive. This is shown by the inextri-
+cably linked successes of Dungeons and Dragons’ latest edition and the 
+rise of third-party creative works and gameplay tools based on its rules. 
+Paizo’s ORC License shows that better licenses are possible and, if 
+paired with thoughtful implementation, they could help many TTRPG 
+publishers successfully walk the line between fostering their community 
+and protecting their creative intellectual property. 
+ 
+ 188. Anticompetitive Practices, FED. TRADE COMM’N, https://www.ftc.gov/enforcement/anti-
+competitive-practices [https://perma.cc/FS9L-TW8E] (last visited Jan. 6, 2024). 
