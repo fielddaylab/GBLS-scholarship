@@ -20,11 +20,13 @@ jobs:
       - run: pip install mkdocs-material mike mkdocs-print-site-plugin
       - run: |
           git config user.name "gbls-docs"; git config user.email "noreply@github.com"
-          # mkdocs.yml lives with the pages it builds, so mike runs from there.
-          cd living-lit-review/output
+          # mkdocs.yml sits at living-lit-review/ because mkdocs requires
+          # docs_dir to be a CHILD of the config's directory; the pages are in
+          # living-lit-review/output. mike must run where the config is.
+          cd living-lit-review
           if [ "${{ github.event_name }}" = "schedule" ]; then
             last=$(git describe --tags --abbrev=0 --match 'v*')
-            if git diff --quiet "$last" HEAD -- living-lit-review/output/manuscript.md; then echo "No change since $last"; exit 0; fi
+            if git diff --quiet "$last" HEAD -- :/living-lit-review/output/manuscript.md; then echo "No change since $last"; exit 0; fi
             echo "Manuscript changed since $last but is untagged: publishing as 'dev' only"
             mike deploy --push dev
           else
