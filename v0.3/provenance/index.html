@@ -885,6 +885,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provenance
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -901,6 +919,75 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-recorded-for-v03" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is recorded for v0.3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What is recorded for v0.3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-the-changes-landed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where the changes landed
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-this-record-does-not-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What this record does not cover
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1031,8 +1118,220 @@
 
 
 <h1 id="provenance">Provenance<a class="headerlink" href="#provenance" title="Permanent link">&para;</a></h1>
-<p>Every sentence added by the pipeline gets a record that says who or what wrote it and why.
-The records are kept in <code>living-lit-review/output/provenance/sentences.csv</code>, one row per sentence.</p>
+<p>Every sentence the pipeline added or revised in this version has a record
+saying what changed, which article it came from, which model wrote it, and what
+checked it. The records are in
+<a href="https://github.com/fielddaylab/GBLS-scholarship/blob/main/living-lit-review/output/provenance/sentences.csv"><code>provenance/sentences.csv</code></a>,
+one row per sentence.</p>
+<h2 id="what-is-recorded-for-v03">What is recorded for v0.3<a class="headerlink" href="#what-is-recorded-for-v03" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>paragraphs the pipeline changed</td>
+<td><strong>85</strong></td>
+</tr>
+<tr>
+<td>sentences recorded</td>
+<td><strong>538</strong></td>
+</tr>
+<tr>
+<td>sentences added, carrying new evidence</td>
+<td><strong>141</strong></td>
+</tr>
+<tr>
+<td>sentences revised, same claim reworded</td>
+<td><strong>190</strong></td>
+</tr>
+<tr>
+<td>sentences unchanged within a changed paragraph</td>
+<td>207</td>
+</tr>
+<tr>
+<td>added sentences naming their source article</td>
+<td><strong>141</strong></td>
+</tr>
+<tr>
+<td>distinct source articles cited by new sentences</td>
+<td><strong>122</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Added and revised sentences in v0.3 were written by <code>claude-fable-5-1</code> from
+claims extracted from newly summarised articles, and then checked by
+deterministic verification before replacement: content preservation, padding,
+attribution strength, and repeated openers. A rewrite that dropped or
+re-attributed existing content was rejected rather than published, which is why
+<strong>13 proposed rewrites do not appear here</strong> — they were never applied.</p>
+<h3 id="where-the-changes-landed">Where the changes landed<a class="headerlink" href="#where-the-changes-landed" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>section</th>
+<th>sentences added or revised</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instruction, Orientation, and Information Literacy</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Games for Learning, Health and Well Being</td>
+<td>24</td>
+</tr>
+<tr>
+<td>Community, Belonging, Wellness, and the Public Commons</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Escape Rooms and Breakout Games</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Virtual Reality, Augmented Reality, and Immersive Technologies</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Professional Practice, Education, and Training Gaps</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Research, Scholarship, and Creative Production</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Games, Gamification, and Play</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Games as Cultural Media and Heritage</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Review and Synthesis Approach</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Ground Services in Purpose, Audience, and Institutional Contex</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Games as Mainstream Cultural Media</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Games as Participatory and Expressive Media</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Evaluate, Adapt, and Decide What to Sustain</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Game Evaluations are Not Without Concern</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Challenges to Cataloging Games</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Description, Discovery, and Games Advisory</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Circulating and In-Library Game Collections</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Game Modalities in Library Contexts</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Facilitate Inclusive and Meaningful Participation</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Tabletop Role-Playing and Live-Action Role-Playing Programs</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Game Design Workshops, Jams, and Participatory Creation</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Evidence Quality and Outcome Gaps</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Clubs and Recurring Play Groups</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Libraries, Public Knowledge, and the Contemporary Information</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Defining Games-Based Library Services</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Existing Library Information Systems</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Build Institutional Capacity and Sustainable Service Models</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Infrastructure, Metadata, Licensing, and Preservation Gaps</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Outreach, Participation, and New Audiences</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Tournaments and Esports</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Library Services Inside Games and Virtual Worlds</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Equity, Accessibility, and Participation Gaps</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Conclusion</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Historical Continuities and the Evolving Library Mission</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Comparative, Longitudinal, and Implementation Research</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Cross-Cutting Conditions for Effective Games-Based Library Ser</td>
+<td>1</td>
+</tr>
+<tr>
+<td>National Survey and Needs-Assessment Agenda</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -1043,41 +1342,81 @@ The records are kept in <code>living-lit-review/output/provenance/sentences.csv<
 <tbody>
 <tr>
 <td><code>sentence_id</code></td>
-<td>Stable ID, for example <code>s0412</code>. Does not change when text moves.</td>
+<td>Stable ID within this record, for example <code>s00042</code>.</td>
 </tr>
 <tr>
 <td><code>version_added</code></td>
-<td>Tag where the sentence first appeared (<code>v0.3</code>).</td>
+<td>Version in which the sentence was added or revised.</td>
+</tr>
+<tr>
+<td><code>paragraph_id</code></td>
+<td>The manuscript paragraph it belongs to, as used by the integration pipeline.</td>
 </tr>
 <tr>
 <td><code>section</code></td>
 <td>Section heading it sits under.</td>
 </tr>
 <tr>
+<td><code>status</code></td>
+<td><code>added</code> (new evidence), <code>revised</code> (same claim reworded), <code>moved</code>, or <code>unchanged</code>.</td>
+</tr>
+<tr>
 <td><code>source_keys</code></td>
-<td>Zotero keys of the articles it cites.</td>
+<td>Zotero keys of the articles whose claims produced the sentence.</td>
+</tr>
+<tr>
+<td><code>source_citation</code></td>
+<td>Full citation of the first such article.</td>
+</tr>
+<tr>
+<td><code>evidence_strength</code></td>
+<td>How the classifier rated that evidence: measured, descriptive, argued, or anecdotal.</td>
 </tr>
 <tr>
 <td><code>author</code></td>
-<td><code>human:&lt;name&gt;</code> or the model name, for example <code>claude-opus-5</code>.</td>
+<td>Model or person that wrote it.</td>
 </tr>
 <tr>
 <td><code>audited_by</code></td>
-<td>Model or person who checked it, or blank.</td>
+<td>What checked it before publication.</td>
 </tr>
 <tr>
 <td><code>rationale</code></td>
-<td>One line: why this sentence was added.</td>
+<td>One line on why the paragraph changed.</td>
 </tr>
 <tr>
 <td><code>date</code></td>
-<td>Date added.</td>
+<td>Date recorded.</td>
+</tr>
+<tr>
+<td><code>sentence</code></td>
+<td>The sentence itself, so a reader can match a record to the text.</td>
 </tr>
 </tbody>
 </table>
-<p>Hand edits by the authors are recorded as <code>human:&lt;name&gt;</code>; the git history shows who and when.
-Records are written at the moment a sentence is inserted, because the reason cannot be recovered afterwards.</p>
-<p>Status: the sentence IDs and records start with the next version. v0.1 and v0.2 predate this record.</p>
+<h2 id="what-this-record-does-not-cover">What this record does not cover<a class="headerlink" href="#what-this-record-does-not-cover" title="Permanent link">&para;</a></h2>
+<p>Four limits, stated because a provenance record that overstates its coverage is
+worse than none:</p>
+<ol>
+<li><strong>Hand edits by the authors are not in the CSV.</strong> They are attributed to the
+   authors through the git history, which shows who changed what and when. The
+   reason for a hand edit cannot be recovered from the text afterwards, so it is
+   not invented here.</li>
+<li><strong>v0.1 and v0.2 predate this record.</strong> They were a human-written draft and a
+   snapshot of the public review draft, assembled before sentence-level
+   provenance existed. Nothing is back-attributed to them.</li>
+<li><strong>Sentences the pipeline left alone are not listed</strong>, except where they sit
+   inside a paragraph it rewrote. The review contains far more sentences than
+   appear here.</li>
+<li><strong><code>status</code> is inferred from a sentence-level diff</strong>, not from the model's own
+   report. A sentence that gained a citation absent from the earlier version is
+   recorded as <code>added</code>; one that changed wording while carrying the same claim is
+   <code>revised</code>. The distinction is deliberate: calling a rewording "added" would
+   overstate how much new evidence entered the review.</li>
+</ol>
+<p>The record is rebuilt from the pipeline's own outputs by
+<code>living-lit-review/pipeline/stages/9_verify/37_build_provenance.py</code>, so it is
+regenerated on every run rather than maintained by hand.</p>
 
 
 
