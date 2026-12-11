@@ -1120,7 +1120,7 @@
         data-reactions-enabled="1"
         data-emit-metadata="0"
         data-input-position="top"
-        data-theme="preferred_color_scheme"
+        data-theme="light"
         data-lang="en"
         crossorigin="anonymous"
         async>
@@ -1129,8 +1129,11 @@
 <script>
   /* Keep giscus's theme in step with Material's light/dark toggle. */
   function applyGiscusTheme() {
-    var palette = __md_get("__palette");
-    var scheme = palette && palette.color && palette.color.scheme;
+    var scheme = null;
+    try {
+      var palette = __md_get("__palette");
+      scheme = palette && palette.color && palette.color.scheme;
+    } catch (e) { /* no palette toggle on this site */ }
     var theme = scheme === "slate" ? "dark" : "light";
     var frame = document.querySelector(".giscus-frame");
     if (frame && frame.contentWindow) {
@@ -1139,10 +1142,25 @@
     }
   }
 
+  /* Sync on palette change AND once the iframe is ready. data-theme was
+     "preferred_color_scheme", which follows the READER'S OPERATING SYSTEM
+     rather than this page: a reader with a dark desktop got a dark comment box
+     embedded in a light page. The site has no dark palette, so the widget is
+     pinned to light and then kept in step if a palette toggle is ever added. */
   var ref = document.querySelector("[data-md-component=palette]");
   if (ref) {
     ref.addEventListener("change", function () { setTimeout(applyGiscusTheme, 100); });
   }
+
+  /* giscus announces itself when the iframe has mounted; theme it then, because
+     a theme sent before the frame exists is dropped. */
+  window.addEventListener("message", function (event) {
+    if (event.origin !== "https://giscus.app") return;
+    var data = event.data && event.data.giscus;
+    if (data && (data.discussion || data.resizeHeight)) {
+      applyGiscusTheme();
+    }
+  });
 
   /* FALLBACK, and it must not cry wolf.
      The first version flagged a failure whenever .giscus-frame was absent after
@@ -1165,19 +1183,28 @@
     if (intro) intro.hidden = true;
   }
 
+  /* "Discussion not found" is the NORMAL state of a page nobody has commented
+     on: giscus renders a working comment box and creates the GitHub discussion
+     when the first comment is posted. It arrives on the error channel, but it
+     is not a failure, and showing a warning above a functioning editor tells
+     the reader the opposite of the truth. (I wrote this reasoning in a comment
+     on the previous pass and then failed to implement it here, which is what
+     David saw.)
+
+     Only surface conditions a reader can act on. */
+  var BENIGN = /discussion not found|not found/i;
+
   window.addEventListener("message", function (event) {
     if (event.origin !== "https://giscus.app") return;
     var data = event.data && event.data.giscus;
-    if (data && data.error) {
-      var text = String(data.error);
-      showFallback(
-        /not installed/i.test(text)
-          ? "The giscus app is not installed on this repository yet."
-          : "giscus reported: " + text
-      );
-    }
-    /* A discussion that does not exist yet is NOT an error: giscus creates the
-       thread when the first comment is posted. Do not fall back on it. */
+    if (!data || !data.error) return;
+    var text = String(data.error);
+    if (BENIGN.test(text)) return;          // no thread yet: expected, stay quiet
+    showFallback(
+      /not installed/i.test(text)
+        ? "The giscus app is not installed on this repository yet."
+        : "giscus reported: " + text
+    );
   });
 
   /* Only if giscus injected nothing at all. 20s, because the fallback appearing
