@@ -100,6 +100,11 @@ python3 living-lit-review/pipeline/stages/9_verify/36_split_sections.py || \
   echo "   section split failed"
 
 echo
+echo "── stage 9d: per-sentence provenance record"
+python3 living-lit-review/pipeline/stages/9_verify/37_build_provenance.py || \
+  echo "   provenance record failed"
+
+echo
 echo "── citations"
 python3 living-lit-review/pipeline/stages/9_verify/35_version_citations.py || \
   echo "   citation generation failed"
