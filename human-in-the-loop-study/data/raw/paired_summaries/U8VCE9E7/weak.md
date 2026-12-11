@@ -1,0 +1,45 @@
+The article sets out to develop SPEAR (Sovereignty, Positionality, Equity, Advocacy, and Reciprocity), a framework for the design and development of Indigenous cultural games, informed by the author's own game *Thunderbird Strike*. It aims to address the lack of best practices for designing and developing games that specifically portray Indigenous cultures, with an emphasis on involving Indigenous people in meaningful roles throughout the process and building capacity for Indigenous self-determination.
+
+Evidence: "This call to action informs SPEAR (Sovereignty, Positionality, Equity, Advocacy, and Reciprocity), a framework for design and development informed by the Indigenous cultural game Thunderbird Strike."
+Confidence: high
+
+The study uses a design research approach grounded in Indigenous ways of knowing, specifically Anishinaabe-centered methodology called *biskaabiiyang* ("returning to ourselves"). The author reflects on and describes the design and development of *Thunderbird Strike* as a case study that informs the SPEAR framework. The article also compares *Thunderbird Strike* with other Indigenous cultural games (*Honour Water*, *Terra Nova*, *When Rivers Were Trails*).
+
+Evidence: "this design research study… includes recalling, describing, and reflecting on the design and development of Thunderbird Strike as a case study that informs SPEAR."
+Confidence: high
+
+The primary case study is the development process of *Thunderbird Strike*, a 2D side-scroller game by the author (Anishinaabe, Métis, and Irish). The development involved Anishinaabe elders, storytellers, knowledge carriers (Isaac Murdoch, Jim LeBlanc, Nathan Wright), Métis artist Dylan Miner, Tlicho Dene musician Casey Koyczan, and programmers Aubrey Jane Scott and Adrian Cheater. Comparative games include *Honour Water*, *Terra Nova*, and *When Rivers Were Trails*. No formal empirical data collection with participants is described; the study is reflective and auto-ethnographic in nature.
+
+Evidence: "Thunderbird Strike involved integrated teachings from growing up hearing thunderbird stories, reciprocally revisited stories by making offerings to and involving Anishinaabe elders and storytellers."
+Confidence: high
+
+The article presents SPEAR as a five-component framework derived from the development of *Thunderbird Strike*. Key findings include: (1) sovereignty in game development means Indigenous self-determination in governance and expression, including economic control, intellectual property, and access control; (2) positionality requires games to be rooted in specific Indigenous worldviews, as demonstrated by *Thunderbird Strike*'s right-to-left scrolling to reflect Anishinaabe orientation; (3) equity requires addressing disparities in technology access and building capacity for Indigenous developers; (4) advocacy should be integrated from the conceptualization phase, not added later; (5) reciprocity involves giving back to communities through free distribution, workshops, and land acknowledgements. The article also finds that only 5% of game developers identify as Indigenous and that capacity building is paramount for future Indigenous cultural games.
+
+Evidence: "Genuine sovereignty is achieved through the capacity for Indigenous people to self-determine their own representations in games and more deeply engrain Indigenous ways of knowing throughout design and development."
+Confidence: high
+
+The article calls for implementation of the SPEAR framework in future Indigenous cultural game development. It emphasizes that Indigenous cultural games should involve Indigenous people as collaborators from the beginning, build capacity for Indigenous developers, address access inequities, and be freely available to Indigenous communities. The framework is intentionally accessible for adaptation and is not prescriptive—there is "no one right way, but rather, many ways."
+
+Evidence: "As a call to action, this research encourages the implementation of the SPEAR framework to inform the design and development of Indigenous cultural games that aim to reify sovereignty."
+Confidence: high
+
+# Summary
+
+Elizabeth LaPensée's 2020 article introduces SPEAR—standing for Sovereignty, Positionality, Equity, Advocacy, and Reciprocity—as a conceptual framework for the design and development of Indigenous cultural games. The framework emerges from the author's own experience developing *Thunderbird Strike*, a 2D side-scrolling video game that draws on Anishinaabe and Métis stories about thunderbirds protecting lands and waters from the threats of oil extraction. The article is published in *ANTARES* and is grounded in Indigenous studies and game studies as intersecting disciplines.
+
+LaPensée begins by noting that only 5% of game developers identify as Indigenous, according to the International Game Developers Association (2019), yet self-expression of Indigenous cultures in video games is increasing. Commercial titles like *Assassin's Creed 3* and *Never Alone* have involved Indigenous cultural consultants, and Indigenous developers are creating their own games. However, the author argues there is little work on best practices for designing and developing Indigenous cultural games—defined as games that specifically aim to portray Indigenous cultures. The central question is how design and development can relate to sovereignty, which she draws from Anishinaabe scholar Carol Nadjiwon's definition as "sustaining the right to self-determine governance and expression."
+
+The methodological foundation of the study is *biskaabiiyang*, an Anishinaabe-centered research methodology meaning "returning to ourselves" or "returning home after a journey with something to offer the community." LaPensée parallels this with game development: connecting with collaborators through listening, continuing to make connections during development, and iteratively revisiting to reinforce connections and maintain responsibility. The study is a design research study that recalls, describes, and reflects on the development of *Thunderbird Strike* as a case study.
+
+*Thunderbird Strike* is optimized for mobile devices with limited Internet access. Players fly as a thunderbird protecting Turtle Island, balancing storm clouds to gather lightning energy and swooping to strike targets. Points are earned through Destruction (eliminating oil infrastructure) and Restoration (reviving animals and activating people). The game's development involved Anishinaabe elders, storytellers, and artists including Isaac Murdoch and Dylan Miner, with music by Tlicho Dene musician Casey Koyczan and programming by Indigenous coder Aubrey Jane Scott and Adrian Cheater. LaPensée maintained sovereignty in decisions while integrating input from Indigenous collaborators throughout.
+
+The article then elaborates each component of SPEAR. **Sovereignty** refers to Indigenous self-determination in game design—economic control over funds, maintaining intellectual property rights, and controlling access to the game. In *Thunderbird Strike*, the programmer collaborated using agile development with respect for Indigenous sovereignty. **Positionality** involves situating one's self and work, and for Indigenous people, recognizing where they and their work come from. *Thunderbird Strike* uniquely scrolls right to left to orient the player to the Anishinaabe worldview positioned at the north of the Great Lakes. **Equity** addresses disparities in Internet access, hardware, and education for technology careers. The game was released for free and designed to work offline after download. **Advocacy** should be integrated from the start of conceptualization, not added later. LaPensée traveled to all places represented in the game, offered semaa (tobacco), and consulted with knowledge carriers to validate stories. **Reciprocity** stems from Indigenous responsibilities to lands, waters, and interconnected life, enacted through workshops, free distribution, and land acknowledgements.
+
+LaPensée also compares *Thunderbird Strike* with three other Indigenous cultural games: *Honour Water* (a singing game for language learning), *Terra Nova* (a cooperative platformer about future first contact), and *When Rivers Were Trails* (a point-and-click adventure set in the 1890s). All were developed with Indigenous-led teams, and the comparison illuminates disparities in access to resources and education for Indigenous game developers.
+
+The article concludes that SPEAR centralizes involving Indigenous contributors as collaborators throughout design and development. It calls for future work in applying SPEAR to additional Indigenous cultural games and encourages implementation of the framework to reify sovereignty. The framework is intentionally non-prescriptive, emphasizing that there are many valid approaches to Indigenous cultural game development.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

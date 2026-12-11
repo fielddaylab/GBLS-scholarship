@@ -1,0 +1,45 @@
+The paper seeks to contextualize the area of social impact games within the Games for Change movement, compare perspectives on social impact games, and create connections and comparisons with Survivance—a social impact game addressing healing from intergenerational historical trauma experienced by Indigenous communities.
+
+Evidence: "This paper seeks to contextualize the area of social impact games within the Games for Change movement, compare perspectives on social impact games, and create connections and comparisons with Survivance."
+Confidence: high
+
+The paper is a conceptual and comparative analysis. It reviews existing literature on serious games, Games for Change, and social impact games; describes the design and development of Survivance; and draws comparative parallels with two other projects (Yegna and Smoke?). It references a Survivance study involving 10 Indigenous players and 2 validation players but does not present primary empirical data in this paper.
+
+Evidence: The paper uses literature review, project description, and cross-comparison with Yegna and Smoke? projects. It states: "In cross-comparisons of Yegna, Smoke?, and Survivance, it is clear that early collaboration with players and communities shapes games that have more apparent purpose for the players."
+Confidence: high
+
+The paper references Survivance's 10 Indigenous players and 2 Indigenous validation players, Toma Villa as a case study of a Survivance player, and comparative data from the Yegna project (ten groups of girls aged 10–16 in Ethiopia) and the Smoke? study (141 participants aged 17–25 from Victoria University of Wellington). However, the primary data presented in this paper is qualitative and descriptive rather than statistical.
+
+Evidence: "the Survivance study looks very closely at 10 Indigenous players and 2 Indigenous validation players"; "ten groups of girls either living in the capital or the rural Northern community"; "The Smoke? study includes 141 participants from various ethnicities."
+Confidence: high
+
+The paper finds that early collaboration with players and communities shapes games with more apparent purpose. Survivance demonstrates social, ethical, and effectual design principles: it embeds Indigenous storytelling and healing, encourages self-determined creative expression (acts of survivance), and fosters community connections. Comparative analysis with Yegna and Smoke? shows that culturally relevant design improves effectiveness—Smoke? proved that culture of players is imperative to consider in games for change. Survivance's design prioritizes Indigenous self-representation rather than objectivity, which the Advisory Council considers ethical.
+
+Evidence: "early collaboration with players and communities shapes games that have more apparent purpose for the players"; "the team determined that culturally relevant design improves persuasion objectives"; "Survivance has the potential to create awareness about history, contemporary stories, and holistic Indigenous wellbeing."
+Confidence: high
+
+The paper implies that social impact games benefit from collaborative design with communities, inclusion of subject matter experts from the beginning, and culturally relevant design. For Indigenous communities specifically, Indigenously-determined game design that protects knowledge, traditions, and stories is essential. The author suggests that Survivance can create awareness about history and holistic Indigenous wellbeing and encourage players toward positive change for self and community.
+
+Evidence: "the importance of involving Indigenous voices and Indigenously-determined game design became clear"; "Survivance has the potential to create awareness about history, contemporary stories, and holistic Indigenous wellbeing in relation to self and community, as well as encourage players on a path toward positive change."
+Confidence: high
+
+# Summary
+
+Elizabeth LaPensée's 2014 article "Survivance Among Social Impact Games," published in *Loading… The Journal of the Canadian Game Studies Association*, situates the game Survivance within the broader landscape of social impact games and the Games for Change movement. The paper's purpose is threefold: to contextualize social impact games within Games for Change, to compare perspectives on social impact games, and to draw connections between Survivance and comparable projects.
+
+LaPensée, an Anishinaabe, Métis, and Irish game designer and researcher at Simon Fraser University, begins by mapping the terrain of serious games and Games for Change. She traces the movement's lineage from the New Games Movement of the 1960s and 1970s through the Serious Games Initiative (2004), Ian Bogost's "persuasive games," and Jane McGonigal's work on Alternate Reality Games. She distinguishes serious games from "edutainment," noting that serious games encourage higher-order thinking through engaging gameplay rather than drill-and-practice mechanics. Within this landscape, social impact games are identified as a subset that creates social awareness, educates players, changes attitudes and behaviors, and promotes activism and social engagement around specific issues.
+
+The article then introduces Survivance, a social impact game designed collaboratively with Wisdom of the Elders, Inc., a non-profit in Portland, Oregon. The game addresses healing from intergenerational historical trauma experienced by Indigenous communities. Its title draws on Anishinaabe scholar Gerald Vizenor's concept of "survivance"—an active sense of presence and continuance of Native stories that renounces dominance, tragedy, and victimry. The game is delivered as an online website with non-linear gameplay organized around five phases of a life journey (The Orphan, The Wanderer, The Caretaker, The Warrior, The Changer). Each phase contains three quests involving watching videos of Indigenous elders and storytellers, followed by real-world challenges that culminate in the creation of an "act of survivance"—self-determined expression in any medium such as oral stories, paintings, beadwork, or film.
+
+LaPensée illustrates the game's impact through the case of Toma Villa, a Yakama Nation fisherman and artist who completed The Searching Quest, spent a summer recovering a traditional story, adapted it into a written narrative, and created a linocut print that was subsequently shared at the Northwest Indian Storytelling Festival. His experience demonstrates how Survivance motivated creative engagement and community participation.
+
+The paper then proposes three design principles for social impact games: social design (incorporating community and cooperative mechanics), ethical design (respectful, credible content that promotes ethical action), and effectual design (engaging gameplay that empowers players toward change). LaPensée argues that Survivance embodies all three, though its ethical design departs from Swain's call for objectivity. Instead, Survivance deliberately centers Indigenous voices without presenting colonizer perspectives, which the Discovering Our Story Advisory Council considers ethically necessary given the historical obscuring of Indigenous voices.
+
+To ground these claims comparatively, LaPensée examines two parallel projects. Yegna, a transmedia project for girls aged 10–16 in Ethiopia, used collaborative co-design and brightspots methodology to create game clubs that empowered girls to change their circumstances. Despite constraints such as limited access to mobile phones, the project showed that gameplay gave girls opportunities to express themselves and that community members supported the clubs. Smoke?, a persuasive smoking cessation game developed at Victoria University of Wellington, designed separate versions for European New Zealanders ("individualists") and Māori players ("collectivists"). A study of 141 participants found that culturally relevant design improved persuasion outcomes, confirming that culture must be considered in games for change.
+
+LaPensée concludes that early collaboration with players and communities shapes games with more apparent purpose. The importance of involving Indigenous voices and Indigenously-determined game design became clear through the Survivance process. She asserts that Survivance has the potential to create awareness about history, contemporary stories, and holistic Indigenous wellbeing, and to encourage players on a path toward positive change for self and community. The paper positions Survivance as a model for culturally responsive social impact game design, particularly for Indigenous contexts, while contributing broader lessons about collaborative design, cultural relevance, and the role of games in facilitating healing and social engagement.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

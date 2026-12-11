@@ -1,0 +1,3 @@
+# Summary
+
+This article presents a case study evaluating the suitability of CollectiveAccess (CA), an open-source collection management software, for organizing complex video game metadata. The primary objective was to determine if off-the-shelf applications like CA can effectively manage specialized digital cultural heritage collections with intricate attributes and relationships, and to identify necessary improvements for such software. The study was conducted by implementing the Video Game Metadata Schema (VGMS), developed by the GAme MEtadata Research Group (GAMER) at the University of Washington, into the CA system.

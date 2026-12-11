@@ -15,7 +15,7 @@ RUN cd site && npm ci --only=production
 RUN mkdir -p /mnt/persistent
 
 # Ensure public data directory exists (for PDFs)
-RUN mkdir -p /app/site/public/data/articles
+RUN mkdir -p /app/human-in-the-loop-study/web-app/public/data/articles
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
@@ -25,8 +25,8 @@ HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
 ENV NODE_ENV=production \
     PORT=8787 \
     DATA_DIR=/mnt/persistent \
-    CORPUS_DIR=../1_coded_gbls_corpus_articles \
-    METRICS_DIR=../2_calculated_metrics \
+    CORPUS_DIR=../../living-lit-review/sources/coded \
+    METRICS_DIR=../data/calculated-metrics \
     DEBUG_MODE=true
 
 # Expose port

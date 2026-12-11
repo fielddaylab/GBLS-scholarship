@@ -1,0 +1,45 @@
+The book explores the use of game-based learning and gamification by school library staff, illustrating how game play can be developed through blended theory and practice, exemplified by international case studies. It aims to provide school library professionals with both the pedagogical rationale and practical methods for incorporating games into library lessons and services to enhance student learning, engagement, and the promotion of library resources.
+
+Evidence: "This book explores the use of games-based learning and gamification by school library staff. It illustrates how game play can be developed through blended theory and practice, exemplified by case studies taken from a variety of international contexts."
+Confidence: high
+
+The book uses a blended approach combining pedagogical theory with practical application. It draws on international case studies collected through school library organisations, mailing lists, and social media, where respondents completed a template describing their game-based learning or gamification approaches. The theoretical sections review established learning theories (behaviourism, cognitive constructivism, social constructivism, social learning theory, multiple intelligences, brain-based learning) and game design frameworks (SAMR, magic circle model, Integrated Design Framework).
+
+Evidence: "Case studies were collected through school library organisations, mailing lists and social media where respondents were asked to complete a template."
+Confidence: high
+
+The case studies involve school library students across a range of age groups (from 5–6 year olds to 16–17 year olds) in international contexts including England, USA, Spain, China, Serbia, Singapore, India, Australia, Northern Ireland, and Africa. Contributing librarians come from primary, secondary, independent, and international schools. Students are identified only by age group; participating schools by country and type of education.
+
+Evidence: "The participating schools have only been identified by country and type of education and the students only by age group." Case studies reference schools in England, USA, Spain, China, Serbia, Singapore, India, Australia, Northern Ireland, and Africa.
+Confidence: high
+
+The book finds that game-based learning, when carefully designed with attention to learning theory and emotional/social factors, can effectively develop information literacy skills, promote reading for pleasure, enhance motivation and engagement, and foster transferable skills such as problem-solving, teamwork, resilience, and communication. It distinguishes between gamification (incentive-based) and game-based learning (learning through play), arguing that the latter, particularly when designed at the modification and redefinition levels of the SAMR framework, produces deeper learning outcomes. The book demonstrates that games can be adapted to meet the needs of diverse learners including those who are disengaged, afraid of failure, have English as an additional language, have dyspraxia, are on the autistic spectrum, are competitive, shy, or have low self-esteem.
+
+Evidence: "Game-based learning can help students practise their skills in communication, oracy, team building and working, creativity and problem solving, and teach them how to cope with failure within a safe environment, in addition to achieving the learning objectives of the task or lesson."
+Confidence: high
+
+The book implies that school librarians are well positioned to lead game-based learning initiatives because they have more autonomy over schedules and content than classroom teachers, and because the library space already supports independent learning and life skills development. It recommends that librarians collaborate with teaching staff, senior leaders, and parents to embed game-based approaches across the school community. It also suggests that game-based learning can promote library resources and services beyond the curriculum, enhance the library's role in the school, and develop future-ready skills aligned with what universities and employers seek.
+
+Evidence: "As librarians we bridge the gap between formal lessons and leisure time activities and perhaps have more opportunity to explore the worlds of game-based learning and gamification as we have more autonomy over our work schedules and content."
+Confidence: high
+
+# Summary
+
+Sarah Pavey's *Playing Games in the School Library* (2021) is a comprehensive practitioner guide that explores how school librarians can use game-based learning and gamification to enhance student learning, promote library services, and develop transferable skills. The book blends pedagogical theory with practical application, drawing on case studies from school librarians across multiple countries including England, the USA, Spain, China, Serbia, Singapore, India, Australia, Northern Ireland, and Africa.
+
+The book opens by distinguishing between gamification—using incentive structures like points and badges to motivate engagement with tasks—and game-based learning, which is learning through play with defined learning outcomes. Pavey argues that while gamification has a strategic place, the greater focus of the book is on game-based learning as a pedagogical approach that can transform library lessons.
+
+A substantial theoretical foundation underpins the practical chapters. Pavey reviews six established learning theories—behaviourism, cognitive constructivism, social constructivism, social learning theory, multiple intelligences, and brain-based learning—and explains how each relates to game design in library settings. She also introduces the SAMR framework (substitution, augmentation, modification, redefinition) as a tool for evaluating whether games achieve deep learning or merely serve as technological gimmicks. The "magic circle" model of Gentile, Groves and Gentile (2014) and the Integrated Design Framework of Plass, Homer and Kinzer (2015) are presented as guides for balancing game mechanics with learning objectives.
+
+Chapter 2 addresses the emotional and social dimensions of game-based learning, using hypothetical student profiles—a disengaged student, one afraid of failure, a student with English as an additional language, a student with dyspraxia, an autistic student, a competitive student, a shy student, and one with low self-esteem—to illustrate how game design must account for diverse learner needs. Maslow's hierarchy of needs is applied to argue that games must create safe, belonging-oriented environments before students can achieve self-actualised, independent learning.
+
+The practical chapters (3–7) explore different game formats: simple slide-based games (reveal/disappear, motion pathways, commercial game adaptations), digital games (video games, coding games, library management system games, social media games, smart device apps), physical games (quiz games, card-based games, board games), mixed media games (auditory, visual, mixed reality), and active learning/live games involving movement, communication, empathy, and problem-solving. Each chapter provides case studies from real school libraries, analysed against design criteria including goals and objectives, accessibility, rules and instructions, interaction, challenge, and outcomes and feedback.
+
+Chapter 8 addresses gamification specifically, covering the psychology of gamification, pros and cons of reward schemes, gamification design principles, and applications to reading schemes and information literacy. The final chapters consider the broader impact of game-based learning on the school community, including promoting library resources beyond the curriculum, sharing ideas with other schools, and collaborating with teachers, senior leaders, and parents.
+
+Throughout, Pavey emphasises that games in the library should not be mere gimmicks or end-of-term treats but purposeful tools underpinned by learning theory. She argues that librarians, with their autonomy over schedules and content and their existing role in fostering independent learning, are uniquely well placed to lead game-based learning initiatives. The book positions playful learning as developing competencies—resilience, adaptability, creativity, problem-solving, and social interaction—that are increasingly valued by universities and employers in a world where routine cognitive tasks are being automated. The case studies demonstrate that even simple games, such as slide-based quizzes or scavenger hunts using the library catalogue, can effectively teach information literacy skills, promote reading for pleasure, and enhance students' understanding of library services when designed with careful attention to pedagogical principles and the emotional and social needs of diverse learners.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

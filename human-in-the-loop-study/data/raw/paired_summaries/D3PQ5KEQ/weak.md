@@ -1,0 +1,38 @@
+The article analyzes the effectiveness of replacing one-shot information literacy instruction with four interactive sessions delivered across two English courses (ENG 111 and ENG 112) at a community college, aiming to improve student research skills, confidence, and information literacy outcomes.
+Evidence: "This study analyzes the effectiveness of implementing four information literacy sessions within two different English classes in a community college setting." (Abstract)
+Confidence: high
+
+Quasi-experimental pre/post survey design. Anonymous surveys were administered to ENG 111 students before and after instruction and to ENG 112 students after instruction. Surveys included fill-in-the-blank, multiple choice, and 1–5 rating scale questions on confidence levels.
+Evidence: "Anonymous surveys from fall 2014 to spring 2015 semesters were taken by the English 111 students prior to their first IL library instruction and after the final IL library instruction of each class." (Methodology section)
+Confidence: high
+
+Students enrolled in ENG 111 and ENG 112 at South Piedmont Community College, a small community college in North Carolina. A total of 244 students responded to the ENG 111 pre-survey, 150 to the ENG 111 post-survey, and 29 to the ENG 112 post-survey. Students under 18 were excluded. The sample was predominantly female (66.67% in ENG 111 pre-survey).
+Evidence: "The remaining responses were collected from 244 students (66.67% female and 33.33% male) at the beginning of ENG 111 classes. A total of 150 students... responded to the ENG 111 post-survey... A total of 29 students... responded to the survey at the end of ENG 112." (Results section)
+Confidence: high
+
+Students showed significant improvement in comfort levels for starting research papers, library research skills, and writing academic papers. Understanding of library databases rose 7.63%, Google Advanced Search understanding rose 10.34%, and recognition of reliable URL endings (.edu, .gov) increased. However, correct responses on narrowing topics dropped from 45.93% to 39.72%, and understanding of thesis statements declined nearly 7%. Gender analysis showed males consistently scored higher on online resource understanding and Google Advanced Search. ENG 112 results were limited by a small sample size (29 students).
+Evidence: "The most significant improvements indicated by the survey came in the three qualitative questions... Students rated their feelings on a scale of 1–5... in the areas of getting started with a paper, library research skills, and writing an academic paper." (Results section); "correct responses dropped from 45.93% at the beginning of ENG 111 to 39.72% at the end of the semester." (Results section)
+Confidence: high
+
+The authors recommend continuing the multi-session approach, placing more emphasis on topic narrowing and thesis statement construction, simplifying survey questions to multiple choice, and expanding the ENG 112 sample for more robust results. They argue community colleges must strengthen information literacy instruction to prepare students for transfer, employment, and civic life.
+Evidence: "The double-shot approach will continue to be used to teach information literacy at South Piedmont Community College." (Conclusion); "Community colleges must step up and fill this information gap, ensuring that students are prepared for their futures." (Conclusion)
+Confidence: high
+
+# Summary
+
+This article by Jo Henry, Dana Glauner, and Grant LeFoe reports on an information literacy intervention at South Piedmont Community College (SPCC), a small community college in North Carolina. The librarians sought to move beyond the traditional one-shot instruction model, which they found overloaded with information, and instead implemented four interactive information literacy sessions distributed across two English composition courses: ENG 111 and ENG 112. The study was motivated by faculty feedback indicating that students needed help finding topic information in library databases and reliable internet sources, as well as discipline-specific database searching skills for ENG 112.
+
+The instructional plan involved two sessions per course. In ENG 111, the first session focused on creating online mind maps using Popplet.com, generating search terms, and conducting database searches in Academic Search Complete. The second session covered website analysis using the CRAAP framework (currency, relevancy, authority, accuracy, purpose), Google Advanced Search, and URL evaluation. Students worked in small groups, completed worksheets, and presented findings to the class. In ENG 112, the first session addressed discipline-specific database research, with students watching tutorials before class and completing reflective essays. The second session involved article analysis, where students compared magazine and scholarly journal articles in small groups and completed individual analysis worksheets.
+
+The study used anonymous pre- and post-surveys administered from fall 2014 to spring 2015. ENG 111 students completed surveys before and after instruction, while ENG 112 students were surveyed only after their final session. The ENG 111 pre-survey collected 244 responses, the post-survey 150, and the ENG 112 survey 29. Students under age 18 were excluded. The survey instruments combined fill-in-the-blank, multiple choice, and 1–5 confidence rating questions.
+
+Results showed meaningful improvements in student confidence. Uncomfortable students in getting started with research papers dropped from 33.53% to 19.2% by the end of ENG 111, and further to 10.71% by the end of ENG 112. Confident students rose from 31.10% to 46.40% in ENG 111 and to 57.15% in ENG 112. Similar positive shifts appeared in library research skills and confidence in writing academic papers. Knowledge gains were also measured: understanding of library databases rose 7.63%, Google Advanced Search understanding rose 10.34%, and recognition of .edu and .gov as reliable domains increased substantially. However, some areas showed decline—correct responses about narrowing topics fell from 45.93% to 39.72%, and thesis statement understanding dropped nearly 7%. The authors attributed these declines to the fact that these concepts were covered only in an online tutorial rather than during interactive sessions.
+
+Gender-based analysis revealed that males consistently outperformed females in understanding online resources and Google Advanced Search, though both groups improved after instruction. The ENG 112 results were acknowledged as limited by the small sample size of 29 respondents.
+
+The authors concluded that the multi-session, interactive approach positively affected learning outcomes and recommended continuing the "double-shot" model. They identified the need for greater emphasis on topic narrowing and thesis construction, suggested simplifying survey instruments, and called for larger samples in future ENG 112 assessments. The article positions community college information literacy instruction as essential for student success in transfer, employment, and civic participation, drawing on the League for Innovation in the Community Colleges framework. The study contributes practical evidence supporting the shift from one-shot to multiple interactive sessions in community college library instruction settings.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

@@ -1,0 +1,42 @@
+The article argues that the video game industry's stagnation and lack of innovation can be addressed by hiring librarians into information and knowledge management roles. Ludgate contends that poor information exchange infrastructure is a root cause of inefficiency and stifled creativity in game studios, and that librarians are uniquely qualified to solve this problem.
+Evidence: "I'm suggesting that game companies should hire librarians" and "if we want to see more creative and innovative games, game companies need to be willing to tap into their entire workforce of creative minds… and that sort of creative collaboration… is simply impossible without a solid information exchange infrastructure operated by – you guessed it – librarians."
+Confidence: high
+
+None. This is an opinion/commentary blog post. The author draws on personal experience in the games industry, a quoted passage from librarian Francesca Frati, and a published post-mortem of Final Fantasy XIII to support his argument.
+Evidence: The article is labeled "Featured Blog" and "Game Platforms Commentary" on the Gamasutra/Game Developer site; no research methodology is described.
+Confidence: high
+
+Not applicable. No empirical study is conducted. The author references his personal work experience at game companies (Strategy First, Electronic Arts, Gameloft), a quote from librarian Francesca Frati about health-sector information reform, and a post-mortem of Final Fantasy XIII from Game Developer Magazine Volume 17 Issue 9 (October 2010).
+Evidence: "I've experienced a hostile opposition to change, a crushing oppression of creativity" (personal experience); "Consider this example from Volume 17 Issue 9, October 2010's post-mortem of Final Fantasy XIII" (cited source).
+Confidence: high
+
+The article asserts rather than measures. Key claims include: (1) the games industry has become stagnant, with big companies producing clones and sidelining innovation; (2) game studios are hostile to change and unconventional solutions, unlike librarians and health professionals who are described as creative and risk-tolerant; (3) game companies suffer from poor information management—disorganized drives, misconfigured permissions, redundant software—with no expert oversight; (4) the Final Fantasy XIII post-mortem demonstrates how poor information exchange caused wasted work and communication breakdowns; (5) good information exchange follows the principle "store more, find less," which librarians are trained to implement; (6) proper knowledge management enhances creativity by enabling meaningful contributions from the entire workforce without overloading leads.
+Evidence: "The biggest problem was that the project became bloated with the increase in staff within each department. And because roles were so specific, the communication flow became faulty and information was not being shared properly." (FFXIII post-mortem quote); "The key to good information exchange is 'store more, find less.'"
+Confidence: high
+
+Ludgate recommends that game companies hire librarians with Master's degrees in Library or Information Science (MLIS, MLS, MI, or equivalent from ALA-accredited universities) for Knowledge Management positions. He argues this would reduce wasted work, improve productivity, and—most importantly—enable broader creative collaboration across large teams, ultimately leading to more innovative games.
+Evidence: "So if you're working for a video game company and you feel the need for better creativity in your workplace, take a moment and pass on this suggestion to your boss: Hire a Librarian!"
+Confidence: high
+
+# Summary
+
+In this 2012 blog post for Gamasutra (now Game Developer), Simon Ludgate—a blogger and information professional with a Master of Information from the University of Toronto iSchool and work experience at Strategy First, Electronic Arts, and Gameloft—argues that the video game industry's creative stagnation can be remedied by hiring librarians into knowledge management roles.
+
+Ludgate opens by acknowledging a widely shared sentiment in the games industry: that big publishers have become risk-averse, producing clone after clone while innovation is left to indie developers. He notes that sales are declining and customers are fickle, putting the future of the "triple-A game" in peril. His proposed solution is unconventional: game companies should require or at least seek candidates with a Master's degree in Library or Information Science.
+
+To support this claim, Ludgate draws a contrast between the games industry and the medical/library sector. He quotes librarian Francesca Frati, who observed that health professionals and librarians are among the most creative and unconventional thinkers she has encountered, willing to take risks and embrace change. Ludgate contrasts this with his own experience in game studios, where he encountered "a hostile opposition to change, a crushing oppression of creativity, and downright refusals to consider unconventional solutions." He suggests this hostility may be so pervasive that it influences hiring decisions, causing companies to recycle the same types of employees rather than bringing in fresh perspectives.
+
+Ludgate then defines what librarians actually do: they are information professionals, experts in organizing, maintaining, and facilitating access to information repositories. They are central to information management and knowledge management, frequently experts in project management and digital records management. He argues that the games industry is deeply reliant on information yet manages it poorly. He cites examples from his experience: companies running four different information management software suites without an expert to interconnect them, content management systems with permissions set to "public" for nearly every document, and shared network drives with hundreds of folders and no coherent access strategy.
+
+To illustrate the consequences of poor information management, Ludgate quotes the published post-mortem of Final Fantasy XIII from Game Developer Magazine (October 2010). The post-mortem describes how Square Enix's project became bloated with staff, communication flow broke down, and teams continued working without knowledge of the most up-to-date specifications. Information was not transferred properly between departments, causing artists and designers to work from conflicting assumptions. Ludgate argues that hiring a single librarian would have alleviated these problems and saved thousands of hours of wasted work.
+
+He then addresses a common counterargument: that information exchange is a personal communication problem rather than a structural one. Ludgate counters that simply encouraging more communication leads to information overload—too many emails, forum posts, and comments that no one can process. Good information exchange, he argues, is a complex science involving collection, transmission, filtering, delivery, and storage/retrieval. The key principle is "store more, find less": building a sufficiently complete system so that a properly formulated query returns exactly the result needed, rather than the current practice of generic Googling and skimming top results.
+
+Ludgate concludes that proper knowledge management, operated by librarians, greatly enhances creativity rather than impeding it. It enables every member of a large workforce to make meaningful contributions without overloading lead designers with overlapping feedback. Creative collaboration at scale, he argues, is simply impossible without a solid information exchange infrastructure. His final recommendation is direct: game companies seeking better creativity should hire librarians.
+
+The article is a passionate advocacy piece rather than an empirical study. It makes a case grounded in the author's professional observations and one cited industry post-mortem, but it presents no systematic data on the effects of librarian hiring in game studios. Its relevance to games-based library services lies in its argument for the value of information science expertise within the games industry, though it addresses library services in a corporate game development context rather than in public or academic library settings.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

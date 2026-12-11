@@ -1,0 +1,49 @@
+The article introduces geocaching as a concept and activity, describes its various types and mechanics, and argues that libraries—particularly academic libraries—can benefit from participating in geocaching as a means of community outreach, attracting non-traditional users, and publicizing library resources.
+
+Evidence: "Why should libraries care about geocaching? … geocaching provides a way for the library to become more involved in the local community by becoming an active contributor to a popular recreational activity."
+Confidence: high
+
+Descriptive essay with a case-study component. The author describes geocaching generally, then presents the EMS Library geocache at Penn State as a practical example, including participant comments from the cache logbook. No formal research design, survey instrument, or systematic data collection is described.
+
+Evidence: The article moves from a general introduction to geocaching through types of caches to a detailed account of "By George," the EMS Library Geocache, with selected logbook quotes.
+Confidence: high
+
+The case-study data consist of informal comments from geocache logbooks at the EMS Library and anecdotal observations from library staff. The annual open-house geocache activity involved new students at Penn State. No formal sample size or systematic data collection is reported.
+
+Evidence: "A sampling of comments from the geocache log book include the following…" followed by six quoted comments; "Student responses were very positive."
+Confidence: high
+
+Responses to the EMS Library geocache were "extremely positive." Geocachers reported that the cache brought them into the library for the first time, exposed them to library resources, and provided a fun, unique experience. Library staff noted that geocachers expressed pleasant surprise at an academic library's involvement in a recreational activity. The annual open-house geocache activity was also well received and has been repeated annually. Geocaching has spread to other Penn State campus libraries, and the author has been contacted by librarians across the United States for advice.
+
+Evidence: "Responses to the EMSL geocache have been extremely positive." "A recurring theme is pleasant surprise that a stuffy 'academic organization' would be involved in something that is—fun." "Geocaching has now spread to include other Penn State libraries."
+Confidence: high
+
+The article recommends that libraries use geocaching to introduce people to the library, embed clues in the online catalog or databases to highlight resources, design multicaches that double as library tours, and support outreach missions. It also connects geocaching to broader shifts in student expectations—citing OCLC and CLIR reports that students want libraries to provide recreation and relaxation opportunities—and argues that libraries need to participate in new social groupings to remain vital.
+
+Evidence: "Libraries can capitalize on the popularity of geocaching in several ways." "To remain vital, libraries need to pay attention and participate in these new social groupings."
+Confidence: high
+
+# Summary
+
+Linda Musser's chapter "Geocaching," published in *Gaming in Academic Libraries* (2008), provides an introduction to geocaching as an activity and makes the case for library participation in it. The piece combines a general overview of geocaching—its history, types, and mechanics—with a detailed account of the Earth and Mineral Sciences (EMS) Library at Penn State University, which established its own geocache in October 2005.
+
+The article begins by defining geocaching as "essentially a treasure hunting game using Global Positioning System (GPS) technology," noting that the first geocache was hidden near Portland, Oregon in May 2000 after the U.S. government unscrambled GPS satellite signals. By the time of writing, over 200,000 active caches existed in 218 countries. Musser explains the standard cache contents (a logbook, writing tool, and trinkets such as small toys, CDs, books, tickets, and coupons), the rules and etiquette of the activity (no food, family-appropriate content, obtaining permission before placing a cache on property one does not own, avoiding dangerous or alarming locations), and the role of the central website geocaching.com in listing and indexing caches by location, keyword, waypoint, type, and owner. Each cache has a web page giving coordinates, clues, a difficulty rating, and a terrain rating reflecting factors such as wheelchair accessibility or trail steepness.
+
+She then describes the variety of cache types: traditional caches (roughly a one-quart container), microcaches (film-canister-sized), letterbox caches (containing rubber stamps for a geocaching "passport"), multicaches (involving several steps or clues), mystery caches (requiring puzzle-solving), offset caches (commonly starting at a historic marker), puzzle caches, virtual caches (landmark-based, now registered at waymarking.com), earthcaches (educational virtual caches featuring geological features, approved by the Geological Society of America), and event caches (gatherings of enthusiasts). Caches are found in diverse locations—urban, suburban, rural, and remote, including twenty-two in Antarctica as of 2007—with the vast majority placed outdoors because many GPS units have limited capability indoors.
+
+Musser also explains the culture of trackable items: travel bugs (items tagged with unique identification numbers that finders move between caches and log online) and geocoins (custom-designed signature items for individuals or groups). She notes that a travel bug had recently arrived at the library's geocache as part of its owner's request that it visit all Big Ten conference universities.
+
+The core argument of the chapter is that libraries should care about geocaching. Musser acknowledges the apparent tension—libraries are indoor environments while most caches are outdoors—but contends that geocaching at minimum "deserves a place in our collections" (the first book on geocaching appeared in 2003) and, more importantly, offers libraries a low- to no-cost way to engage their communities, attract non-traditional users, publicize resources, and alter public perceptions of what libraries do. As users increasingly visit libraries online, she argues, geocaching provides "a creative way to bring them back to the physical library."
+
+The EMS Library account centers on "By George," a multicache hidden inside the library in a container shaped like a book and shelved in the stacks. GPS coordinates lead searchers to a geological formation displayed outside the building; clues (including a short arithmetic problem) then guide them inside, where they must find a secondary clue sheet hidden on a bust of George Deike near the entrance. The clue sheet contains basic information about the library and directs the user to calculate the call number GV1200—the Library of Congress classification for geocaching—and locate the cache in the stacks. Along the way, participants encounter the library's art collection and other resources. The cache was created "as a way of making the library more fun to our users as well as attracting more folks to our library," with outreach explicitly framed as part of the library's mission.
+
+Responses were "extremely positive." Logbook comments expressed delight at the uniqueness of the cache, surprise at finding it in an academic library, and acknowledgment that it brought visitors into a building they had often passed but never entered; one noted, "Not only did I experience a truly unique caching adventure, but I learned something as well." Staff reported enjoying watching visitors search, fielding questions about the library and university, and encountering recurring "pleasant surprise that a stuffy 'academic' organization would be involved in something that is just—fun."
+
+The geocache concept was also adapted for the University Libraries' annual open house for new students, where a separate cache was built around a sports theme. Clues introduced students to the Library of Congress classification system and led them into the stacks; participation was optional and rewarded with inexpensive prizes. Student responses were "very positive," and the activity has been repeated annually with variations that include looking up a book in the online catalog, checking the library website for hours, exploring particular collections, and sometimes using an online database. Geocaching has since spread to other Penn State campus libraries, where community engagement is part of the mission, and the author reports being contacted for advice by academic and public librarians across the United States.
+
+Musser concludes that libraries can capitalize on geocaching in several ways: as an introduction to the library, as a creatively designed multicache that "can double as a library tour," as a vehicle for embedding clues in the online catalog or database records to highlight resources and explain classification, and as support for an outreach mission by contributing to local recreational opportunities. She connects this to broader trends identified by OCLC and CLIR—students increasingly expect academic libraries to provide recreation and relaxation as well as study and learning—and quotes Margot Kelley on the geocaching community as a social grouping that "offers insights into what might come in the near future as people struggle to live well in both the physical and virtual worlds." To remain vital, she argues, libraries need to pay attention to and participate in such new social groupings.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua / claude-opus-5
+Version: 1.2

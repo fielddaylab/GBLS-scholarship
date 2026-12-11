@@ -1,0 +1,38 @@
+The article aims to introduce school and public librarians to cooperative tabletop games as educational tools, arguing that such games promote participation, teamwork, and learning across subjects including history, writing, vocabulary, and mathematics. It also seeks to encourage librarians to make games available in library settings.
+Evidence: "Cooperative games can simulate history, spark ideas for writing, explore complex problems, deal with math concepts, and more." The article opens by contrasting quiz-like classroom games with cooperative alternatives that "promote participation and teamwork, are challenging, and encourage players to have fun."
+Confidence: high
+
+None. This is a practical guide/opinion piece by a teen librarian recommending specific games and providing pedagogical rationale. No empirical study was conducted.
+Evidence: The article is structured as a series of game reviews with brief educational justifications, signed by "Jami Schwarzwalder is teen librarian at Pierce County Library System, South Hill Branch, WA."
+Confidence: high
+
+Not applicable. No empirical study. The intended audience is school and public librarians serving middle- and high-school students (grades 3 and up depending on the game).
+Evidence: "There are many different types of tabletop games for middle- and high-school students."
+Confidence: high
+
+The article asserts that cooperative tabletop games offer educational value across multiple curricular areas: history (Chrononauts, Settlers of Catan), reading/writing/vocabulary (Nanofictionary, Balderdash), role-playing (Dungeons & Dragons), and mathematics/patterns (SET, Ingenious). It claims these games develop planning, decision-making, and peaceful conflict resolution while providing low-cost social experiences. It also notes that commercial publishers are beginning to offer lesson plans aligned with their games.
+Evidence: "These games often involve planning, decision making, and peaceful conflict resolution while providing a low cost, social experience for students, emphasizing play and encouraging teamwork." "Commercial publishers are beginning to realize that their games are classroom friendly."
+Confidence: high
+
+Schwarzwalder recommends that librarians make tabletop games available during game nights in public libraries, invite local gaming store employees to bring demo games, encourage students to write fan fiction and highlight it in the library, and use games like 10 Days in… to create book displays. She points to online resources (BoardGameGeek, Board Game Central, Board Games with Scott) and publisher-provided lesson plans as supplementary tools.
+Evidence: "Make them available during game nights." "You may have to explain the rules to students at first, but soon they will be hooked and teaching everyone else how to play." "Be supportive of gamers by encouraging them to write fan fiction, and highlight it in the library."
+Confidence: high
+
+# Summary
+
+In this practical guide published in *School Library Journal* in November 2007, Jami Schwarzwalder, a teen librarian at Pierce County Library System in South Hill Branch, Washington, introduces school and public librarians to cooperative tabletop games as educational tools for middle- and high-school students. The article argues that while quiz-like classroom games have limited usefulness as teaching tools—often leading to aggressive play and early elimination of players—cooperative tabletop games and games in which players compete to attain a specific score promote participation, teamwork, challenge, and fun.
+
+Schwarzwalder begins by surveying the landscape of tabletop games available to young people. She describes board games (which use a cardboard playing field with movable pieces), tile placement games (where the board changes during play), miniatures games (using small figurines to represent soldiers in battle), role-playing games (using paper, pencil, dice, and imagination to venture through fictional worlds), traditional card games, and collectable/customized card games (CCG) such as *Magic the Gathering*. She notes that many games developed in the past ten years, particularly in Germany and by independent designers, combine these elements in non-competitive ways.
+
+The core of the article is a curated list of recommended games organized by educational domain. For history, Schwarzwalder highlights *Chrononauts* (Looney Labs, $20, grade 5 up), in which players act as time travelers who must collect artifact cards or change events to reshape history, thereby developing a deeper understanding of major historical events. She also recommends *Settlers of Catan* (Mayfair, $38, grade 5 up), a board game in which players manage limited resources and must work together through trade while competing to be the first colony to achieve ten improvements. For geography, she suggests the *10 Days in…* series (Out of the Box, grade 5 up), which challenges players to create a ten-day trip through Europe, Africa, or Asia in logical order, and notes that librarians can use this game to create book displays accompanying a winning expedition.
+
+For reading, writing, and vocabulary, Schwarzwalder recommends *Nanofictionary* (Looney Labs, $7, grade 5 up), a storytelling game in which players use character, setting, problem, and resolution cards to tell stories, and suggests adapting it into a writing exercise. She also highlights *Balderdash* (Mattel, $22.99, grade 8 up), a vocabulary bluffing game, and its educational variant *Beyond Balderdash* (Parker Brothers), which includes questions across five categories. For role-playing, she points to *Dungeons & Dragons: Basic Game* (Wizards of the Coast, $24.99, grade 5 up), noting it is rich in fantasy and medieval history and contains everything beginners need to start a group. For mathematics and pattern recognition, she recommends *SET* (S.E.T. Enterprises, $12, grade 3 up), a card game based on identifying sets where each of four elements is either all similar or all different, and *Ingenious* (Fantasy Flight Games, $34.95, grade 5 up), a hex-grid strategy game involving shape-based pattern placement that she calls "terrific for casual play in the library."
+
+Schwarzwalder draws several implications for librarians. She notes that commercial publishers are beginning to recognize the classroom-friendliness of their games, with many offering lesson plans and educational activities on their websites; Looney Labs Academy, for example, provides teacher-created lesson plans. She encourages librarians to make games available during game nights at public libraries, noting that students will quickly learn the rules and begin teaching others. She also suggests inviting employees from local gaming or hobby stores to bring demo games to the library. For general information about board games, she directs readers to online resources including BoardGameGeek, Board Game Central, and Board Games with Scott. Additionally, she encourages librarians to support young gamers by promoting fan fiction writing and highlighting it in the library.
+
+The article is a practitioner-oriented recommendation piece rather than a research study. Its contribution lies in connecting specific commercially available tabletop games to curricular areas and library programming, making it a practical resource for school and public librarians seeking to integrate games into their services.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

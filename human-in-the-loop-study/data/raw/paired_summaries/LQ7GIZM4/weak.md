@@ -1,0 +1,40 @@
+The article explores the origins and evolution of a gaming program at the Libraries of The Claremont Colleges, examining how the library applied marketing and customer service principles to develop the program, while also suggesting avenues for future research on gaming experiences inside and outside the library.
+Evidence: "This chapter addresses the origins and follows the evolution of the gaming program at the Claremont University Consortium, specifically at the Libraries of The Claremont Colleges. I explore how the library applied marketing and customer service principles in the development of a gaming program, while also suggesting additional avenues for research based on the gaming experiences inside and outside of the library."
+Confidence: high
+
+The article is a practice-based case study/narrative account of program development. It draws on informal surveys, environmental scans, ongoing informal assessment through conversations and feedback, and the author's own experience as library staff involved in the program. No formal experimental or controlled research design is employed.
+Evidence: The author describes conducting an "environmental scan," distributing surveys (Appendix A and B), and relying on "informal, ongoing assessment, which the staff conducted by talking with gamers and conducting surveys." The survey is described as "not necessarily intended for scientific research and scholarly publication."
+Confidence: high
+
+The program served students, faculty, and staff across the seven institutions of The Claremont Colleges. A survey distributed during study breaks in December 2006 returned twelve responses. Ongoing feedback came from game night attendees, Facebook interactions, and anecdotal comments from students, parents, and staff families.
+Evidence: "Twelve surveys were returned." The program targeted "the entire Claremont Colleges community of students, faculty, and staff." Staff and their families, visiting parents, and students from other colleges also participated.
+Confidence: high
+
+The gaming program successfully attracted an underserved student population into the library and transformed perceptions of the library as a social space. Survey results showed nine of twelve respondents found the event beneficial. Anecdotal evidence indicated the library was recognized as a social venue by students. Moving events outside the library building attracted new participants including staff families and demonstrated intergenerational engagement. The program evolved from serving individual students to serving broader communities.
+Evidence: Survey results: "Was this event beneficial? Yes: 9." Student comment: "it feels good to hear laughter instead of tortured whining." Students at an outside fair referred to "the library parties." Summer events "attracted new players" and "encouraged interaction among people of different generations."
+Confidence: high
+
+The author recommends that academic libraries consider developing gaming programs, emphasizing continuous feedback, community building, and adapting services to meet users where they are. The author suggests future research on effective publicity, social networking tools for user involvement, and determining who uses library gaming services and why. The author also notes that libraries should consider empowering users to take more active roles in programming rather than solely responding to requests.
+Evidence: "I hope our informal examples, experiences, and preliminary analysis can serve to recommend a games program to academic libraries." The author identifies future research directions including "effective publicity and marketing for the audience, the impact of a social networking tool on user involvement (e.g., use of Facebook), and determining who uses library services such as game nights and why."
+Confidence: high
+
+# Summary
+
+Sheree Fu's chapter "Hosting Game Events in a Small, Liberal Arts Academic Library" documents the development, growth, and evolution of a gaming program at the Libraries of The Claremont Colleges, a consortial library system serving seven institutions in Southern California. The chapter is written from the perspective of an insider—Fu was a member of the library staff gaming team—and traces the program from its conceptual origins through its adaptation to changing circumstances.
+
+The program began after Fu attended Internet Librarian 2006, where Liz Lawley's keynote on games and libraries inspired the idea of using games to bring students into the library and revitalize an underused space. Fu drafted a proposal with ambitious goals: involving students who did not normally visit the library, providing entertainment and intellectual stimulation, encouraging creativity and teamwork, promoting community, and—crucially—enjoying the process. The proposal was accepted, and in Fall 2006 the library made games and puzzles available during study breaks, inviting a local game store owner to bring additional games and instruct players.
+
+A survey distributed during these study breaks (twelve responses returned) showed that nine respondents found the event beneficial, and six wanted games available in the library at all times. The positive feedback encouraged the gaming team to establish weekly game nights during the academic year, held in the evenings when students were most active socially and academically.
+
+The chapter then details the marketing and customer service approaches the library employed. An environmental scan helped staff understand who their potential users were, what games they wanted, where events should be held, how to deliver services, and why games mattered. The library identified overlapping subgroups: casual gamers seeking diversion, and experienced gamers building communities around regular play. Marketing combined mass outreach to the entire Claremont community with customized engagement through a gaming listserv, word of mouth, and a Facebook profile ("Joe Games") that connected with incoming students before classes began. The library also created a website with event calendars and game collection descriptions, and aired a public service slideshow.
+
+Customer service emphasized knowledgeable help from expert gamers both inside and outside the library, empathy, greeting people by name, anticipating needs, and sincere apologies when mistakes occurred. Staff kept players informed through regular communications and maintained consistent event times and locations. Conversations at game nights extended beyond games to politics, academic experiences, and personal struggles, treating attendees as individuals first.
+
+A significant evolution occurred when library hours shortened in summer and most students left campus. Weekly game nights moved to a nearby college's twenty-four-hour living room space. This transition proved valuable: it attracted new participants including staff and their families, demonstrated that attendance was not solely motivated by free food, and created intergenerational interactions as staff children played with college students. The program expanded beyond promoting the library as a physical space toward serving the broader community and supporting "nomadic gamers" with library resources.
+
+Fu reflects that the library staff supported and responded to requests rather than empowering the community to take creative roles in programming. She suggests that future iterations could involve students more actively through internships or short-term projects. The chapter concludes with a practical checklist for sustaining a gaming program—emphasizing continuous communication, recording statistics, building relationships, giving back, and having fun—and offers the account as a recommendation for academic libraries considering similar programs. The chapter contributes a detailed, practice-grounded narrative of how marketing and customer service principles can be applied to library gaming events in a small liberal arts consortium setting.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0
