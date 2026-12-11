@@ -48,3 +48,7 @@ build/
 # them from there (GBLS_SOURCE_PDF_DIR); committing a second copy under site/
 # put 361 MB of duplicate blobs in git.
 site/public/data/articles/*.pdf
+
+# Integration caches: regenerable, and large
+data/integration/claims_cache.jsonl
+data/integration/rewrites_cache.jsonl
