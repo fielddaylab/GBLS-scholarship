@@ -1,0 +1,45 @@
+The article sets out to design and evaluate CollabCoder, a workflow and system that integrates Large Language Models (LLMs) into key stages of Collaborative Qualitative Analysis (CQA)—independent open coding, iterative discussions, and codebook creation—with the goal of lowering the barrier to adhering to a rigorous CQA process while enhancing efficiency and collaboration quality.
+
+Evidence: "Our primary objective is to lower the bar of adherence to the rigorous CQA process, thereby providing a potential for enhancing the quality of qualitative interpretation with controllable and manageable effort."
+Confidence: high
+
+The authors used a design-based approach grounded in a semi-systematic literature review, examination of existing CQA platforms, and preliminary expert interviews to derive eight design goals. They then built the CollabCoder system and conducted a within-subject user study with 16 participants (8 pairs) comparing CollabCoder to Atlas.ti Web across two qualitative coding tasks. Data were analyzed via thematic analysis of interview transcripts, observation notes, and post-study questionnaires, supplemented by log data analysis (discussion time, IRR).
+
+Evidence: "We conducted an evaluation of the CollabCoder system, addressing the following key questions: RQ1… RQ2… RQ3…" and "We analyzed interview transcripts and observation notes… using thematic analysis as described in Braun and Clarke's methodology."
+Confidence: high
+
+Sixteen participants (8 pairs) with varying qualitative analysis experience (2 experts, 3 intermediate, 4 beginners, 7 with no experience) were recruited via public channels and university email lists. Two datasets of Amazon book reviews (15 reviews each on "Business" and "History" topics) were used as coding material. Five researchers with QA experience participated in preliminary design interviews.
+
+Evidence: "We invited 16 participants with varying qualitative analysis experiences via public channels and university email lists… 2/16 participants identified as experts, 3/16 considered themselves intermediate, 4/16 as beginners, and 7/16 had no qualitative analysis experience."
+Confidence: high
+
+CollabCoder was rated significantly better than Atlas.ti Web on effectiveness in coming up with codes, producing final code groups, identifying disagreements, resolving disagreements, understanding the level of agreement, and understanding others' thoughts (all p < .05). It was also learned more quickly (M = 4 vs. 3.1, p < .01). Discussion time was significantly longer under CollabCoder (~24 min vs. ~11 min), and IRR was substantially higher (CollabCoder M ≈ 1 vs. Atlas.ti M = 0.06, p < .001). Key collaboration dynamics included "amicable cooperation," "follower-leader," and "swift but less cautious" patterns. GPT suggestions were used 76.46% of the time on average in Phase 1. The certainty function and individual codebook features saw limited use.
+
+Evidence: "Pairwise t-tests showed that participants rated CollabCoder significantly (all p < .05) better than Atlas.ti Web for effectiveness in 1) coming up with codes, 2) producing final code groups, 3) identifying disagreements, 4) resolving disagreements and making decisions, 5) understanding the current level of agreement, and 6) understanding others' thoughts."
+Confidence: high
+
+The authors argue that CollabCoder demonstrates the value of theory-driven, end-to-end workflow design for CQA, and that LLMs can serve distinct roles at different stages—as "suggestion provider" during open coding, "mediator" during discussions, and "facilitator" during code grouping. They caution against over-reliance on LLMs and emphasize preserving user autonomy. They identify limitations including the assumption of two-person teams, fixed data units, and the need for further investigation into how users incorporate LLM suggestions.
+
+Evidence: "Our study consequently paves the way for LLMs-powered (C)QA tools and also uncovers critical challenges and insights for both human-AI and human-human interactions within the context of qualitative analysis."
+Confidence: high
+
+# Summary
+
+This paper presents CollabCoder, a web-based system designed to streamline Collaborative Qualitative Analysis (CQA) by integrating Large Language Models (LLMs) into three key stages of the CQA workflow: independent open coding, iterative team discussions, and codebook/code group development. The authors' primary motivation is that while CQA is recognized as essential for rigorous qualitative research—producing richer, more nuanced interpretations through multiple coders' perspectives—the actual practice of CQA is demanding and costly. Existing tools like Atlas.ti Web, NVivo, and MaxQDA either fail to support coder independence, lack centralized workflow management, or require cumbersome coordination steps that discourage adherence to the rigorous process. The authors aim to lower this barrier.
+
+The design of CollabCoder was informed by three sources: a semi-systematic literature review of CQA theories (Grounded Theory and Thematic Analysis), an examination of existing CQA platforms, and preliminary interviews with five researchers experienced in qualitative analysis. These yielded eight design goals, including supporting key CQA phases, preserving coding independence at appropriate stages, enabling streamlined data management, standardizing data units across coders, providing LLM assistance while maintaining user autonomy, facilitating deeper discussions, promoting fair coding outcomes, and enhancing code group generation efficiency.
+
+CollabCoder operates in three phases. In Phase 1 (Independent Open Coding), each coder works in a private workspace, creating codes for pre-defined data units (sentences or paragraphs). GPT-3.5-turbo provides on-demand code suggestions and identifies relevant codes from the coder's history. Coders also select supporting keywords and assign certainty ratings. In Phase 2 (Merge and Discussion), once both coders finish, their codes are revealed in a shared workspace. The system calculates semantic similarity scores between code pairs and intercoder reliability metrics (Cohen's Kappa, Agreement Rate), sorting results by similarity to help coders identify agreements and disagreements. GPT serves as a mediator, suggesting merged code expressions when coders cannot reach consensus. In Phase 3 (Code Group Generation), coders organize final code decisions into thematic groups, with GPT offering a "top-down" approach by generating preliminary group suggestions that coders can then refine.
+
+The evaluation involved 16 participants (8 pairs) with varying levels of qualitative analysis experience. Each pair used both CollabCoder and Atlas.ti Web in a counterbalanced within-subject design, coding two sets of Amazon book reviews (Business and History topics, 15 reviews each). The study lasted 2–3 hours per pair and included pre/post questionnaires, semi-structured interviews, and screen recordings.
+
+Results showed that CollabCoder was significantly preferred over Atlas.ti Web on six effectiveness dimensions (all p < .05), including coming up with codes, producing code groups, identifying and resolving disagreements, and understanding others' thoughts. Participants found CollabCoder easier to learn (M = 4 vs. 3.1, p < .01). Discussion time was significantly longer under CollabCoder (~24 minutes vs. ~11 minutes), reflecting more thorough engagement with code pairs. Intercoder reliability was substantially higher under CollabCoder (M ≈ 1) compared to Atlas.ti Web (M = 0.06, p < .001), as CollabCoder enabled coders to systematically resolve all disagreements rather than leaving many unaddressed.
+
+The study identified three collaboration dynamics: "amicable cooperation" (most common, where coders respected each other's views and used GPT as mediator), "follower-leader" (where one coder dominated, often due to experience asymmetry), and "swift but less cautious" (where coders over-relied on GPT to finish quickly). GPT suggestions were used 76.46% of the time on average in Phase 1, though some beginners expressed concerns about the level of detail in GPT summaries and the risk of bias. The certainty function saw limited use, and the individual codebook feature was largely overlooked during the short study sessions.
+
+The authors discuss the distinct roles LLMs play across CQA stages—as suggestion provider, mediator, and facilitator—and emphasize the importance of balancing AI assistance with user autonomy. They note limitations including the assumption of two-person teams, fixed data units, and the need for further research on how users process and incorporate LLM suggestions. The paper contributes design guidelines, a working system, and empirical insights into human-AI and human-human collaboration in qualitative analysis.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

@@ -1,0 +1,43 @@
+The article argues that the library profession has overemphasized the "user in the life of the library" perspective—focusing primarily on information access and services—while neglecting the equally important concept of "library as place." Wiegand seeks to develop a richer vocabulary and analytical framework for understanding how libraries function as civic spaces and public realms that serve multiple social purposes beyond information storage and retrieval.
+
+Evidence: "I would argue that not only is it important to understand how library as place functions as a playing field for citizenship, it is also essential to understand how library patrons use this public space in their everyday lives."
+Confidence: high
+
+The article is a conference presentation (essay/argumentative) that synthesizes theoretical frameworks from urban studies, sociology, and library history. It draws on three key scholarly works—Tony Hiss's *The Experience of Place*, Ray Oldenburg's *The Great Good Place*, and Lyn Lofland's *The Public Realm*—and supplements them with historical examples and contemporary press accounts. No original empirical study is conducted.
+
+Evidence: The article is structured as a presentation ("Presentation to the 56th Biennial Conference") and uses the phrase "Let me start with Tony Hiss's *The Experience of Place*" to introduce analytical frameworks from other authors.
+Confidence: high
+
+Not applicable. The article does not present original empirical data. It references library users through anecdotal press accounts (e.g., the Washington Post Magazine article by Eric Wee about the Southeast Neighborhood Library in Washington, D.C.) and historical examples (Carnegie libraries, early twentieth-century library social centers).
+
+Evidence: "I can easily prove that the library as place has a very long history" followed by historical examples; contemporary examples drawn from press reporting (Tacoma News Tribune, Boston Globe, Washington Post Magazine).
+Confidence: high
+
+Wiegand argues that: (1) libraries have historically functioned as civic spaces and community gathering places, not merely information repositories; (2) existing theoretical frameworks from urban sociology (Hiss, Oldenburg, Lofland) provide useful vocabulary for understanding library as place but have not been adequately applied in library science; (3) the profession's shift toward an "information" identity has narrowed its understanding of libraries' multiple social roles; (4) the social value of library as place cannot be measured by traditional metrics like circulation statistics or turnstile counts; and (5) libraries serve functions including informal learning, social leveling, community building, personal empowerment, and cosmopolitan interaction.
+
+Evidence: "Not seeing the value of the social nature of reading or the library as place robs us of a deeper understanding of the library in the life of the user, and automatically elevates information storage and retrieval to a higher plane in our professional services than it deserves."
+Confidence: high
+
+Wiegand recommends that librarians: (1) adopt new vocabulary from place studies (e.g., "prospect," "refuge," "spatially anchored," "neutral ground," "leveling") to deepen professional discourse; (2) observe "the totality of uses and experiences that occur" in libraries; (3) let users tell their own stories to demonstrate library value; (4) place "library as place" centrally in professional thinking and advocacy; and (5) use personal empowerment narratives to counter narrow metrics-driven assessments of library value.
+
+Evidence: "'Library as place' needs to be central in our thinking. If we focus on it, we may be able to craft better arguments by citing numerous stories of personal empowerment... in order to confront the tunnel vision of the bean counters of our world."
+Confidence: high
+
+# Summary
+
+Wayne A. Wiegand's 2005 conference presentation "Library As Place," delivered at the North Carolina Library Association's 56th Biennial Conference, argues that the library profession has systematically undervalued one of its most significant functions: serving as a civic space and public realm. Writing as a social historian of libraries, Wiegand contends that the profession's self-understanding has been dominated by a "user in the life of the library" perspective—one that privileges information access, collection development, and service delivery—while neglecting the equally important concept of "library in the life of the user," particularly the library's role as a place.
+
+Wiegand's argument unfolds through a close reading of three scholarly works that together provide an analytical vocabulary largely absent from library science discourse. First, he draws on Tony Hiss's *The Experience of Place* (1990) to establish that public places create experiences, that people have preferences for environments offering both "prospect" (wide views, information gathering) and "refuge" (places to see without being seen), and that enriched environments stimulate brain activity. Hiss's summary of Gunther Barth's work on how European immigrants learned citizenship through experiencing urban places—apartment houses, department stores, baseball parks—suggests that libraries belong in this lineage of civic-educational institutions. Hiss also cites Toni Sachs Pfeiffer's finding that public space must be "spatially anchored" and offer both passive and active reasons for people to frequent it.
+
+Second, Wiegand turns to Ray Oldenburg's *The Great Good Place*, which introduced the concept of "third place"—informal public gathering spaces distinct from home (first place) and work (second place). Oldenburg identifies characteristics of third places including neutrality, leveling of social class differences, accessibility, conversation as the main activity, a low profile, and the importance of "regulars." These places empower people by letting them decide whether to participate or observe, and they display the right of free assembly in informal social associations. Wiegand notes that libraries exhibit many of these characteristics but that the profession has not carefully documented or measured these social benefits.
+
+Third, Wiegand employs Lyn Lofland's *The Public Realm* to argue that public realms are social, not physical territories, and that they provide informal learning, respite and refreshment, face-to-face communication, informal civic education, and cosmopolitanism. Lofland redefines words like "learning," "communication," and "politics" by relocating their value in the everyday lives of people who appropriate public space for their own purposes.
+
+Wiegand supports his theoretical argument with historical evidence showing that libraries have long functioned as community spaces—from the Alexandrian Library's meeting rooms in the third century BC, through Carnegie libraries that prioritized community rooms over librarian workspace, to early twentieth-century libraries that hosted social centers, billiard rooms, radio stations, and television viewing. He then turns to contemporary press accounts—particularly Eric Wee's Washington Post Magazine article about Washington, D.C.'s Southeast Neighborhood Library—to illustrate the transformative social value of library as place through stories of a homeless chess player who becomes a teacher ("They call him Mr. Conrad"), a functionally illiterate grandmother who gains self-worth through reading tutoring ("Now I feel that I'm as good as you"), and families who value the library as one of the last places where cross-sections of society still mix.
+
+Wiegand concludes that the profession's infocentric research agenda has overlooked public realm activities as peripheral, and that this narrow focus elevates information storage and retrieval to a plane it does not deserve from a user's perspective. He argues that libraries cannot be all things to all people, but that "library as place" must be central in professional thinking. By adopting the vocabulary of place studies and observing "the totality of uses and experiences" in libraries, Wiegand believes librarians can craft better arguments for library value, broaden their own vision, and connect libraries more closely to their host communities. The article calls for moving beyond circulation statistics and turnstile counts to recognize the multiple, often unmeasurable ways libraries serve as essential civic infrastructure.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

@@ -1,0 +1,38 @@
+The article reflects on the design, delivery, and outcomes of escape room-style code-breaking events run by the Squire Law Library at Cambridge University, aimed at introducing law students to the library's electronic and print resources. It considers the practicalities of running such events and weighs their benefits against or alongside traditional library orientation tours.
+Evidence: "This article … reflects on the practicalities of running and promoting code-breaking events within the library and considers the benefits of this style of event in addition to, or instead of, more traditional law library orientation tours."
+Confidence: high
+
+Practice-based reflection based on the author's presentation at the BIALL virtual conference 2020. The article describes the design and iterative delivery of the escape room game across two runs (November 2018 and December 2019) and draws lessons learned. No formal research methodology is employed.
+Evidence: "This article, based on Lizz Edwards-Waller's presentation at the BIALL (virtual) conference 2020, reflects on the practicalities of running and promoting code-breaking events within the library."
+Confidence: high
+
+The events targeted masters and undergraduate law students at the Squire Law Library, Cambridge University, serving approximately 900 law students. Groups of 2–8 students participated in each game session. The library ran three-hour sessions with one game per hour. All available slots were fully booked within hours of being advertised in both 2018 and 2019.
+Evidence: "The library … provides electronic and print resources and study facilities for nearly 900 law students." "We recommended a group size of between 2–8 participants." "In both November 2018 and December 2019 the available time slots were fully booked within a few hours of being advertised."
+Confidence: high
+
+The initial 30-minute time allowance was too short for most teams to solve all puzzles, particularly smaller groups. After increasing the time to 40 minutes and introducing a "legal librarian" hint character in the December 2019 run, over 80% of teams successfully completed the game and all teams had the opportunity to try all puzzles. Demand exceeded capacity, prompting the library to develop social media engagement and email newsletters as supplementary communication channels. Follow-up emails with team photos received very positive responses. The authors note they did not conduct longer-term studies on whether participation correlated with greater library resource use.
+Evidence: "Over 80% of teams successfully completed the game and all teams had the opportunity to try all of the puzzles." "We didn't carry out any longer term studies to explore whether participation in the escape rooms correlates with greater use of library resources or facilities."
+Confidence: high
+
+The escape room format proved a popular and effective complement to traditional orientation tours, gamifying the same learning themes. The authors note that initial creation time is substantially higher than for a traditional tour, making repetition worthwhile. They have since developed a second escape room plot and are exploring a virtual alternative. The activity also served as a starting point for broader student communication channels.
+Evidence: "The 'gamification' of themes from our existing orientation tours provided an opportunity to present these in a different way." "The time involved in the initial creation of puzzles and acquisition of props is substantially higher than that which would be needed for a traditional orientation tour." "We have since developed a second escape room plot and puzzles for future use."
+Confidence: high
+
+# Summary
+
+The Squire Law Library at Cambridge University designed and ran a series of escape room-style code-breaking events called "The Courtroom Conundrum" for law students, as described in this practice-based article by Lizz Edwards-Waller, based on her presentation at the BIALL virtual conference in 2020. The library, which supports approximately 900 law students across BA, LLM, MCL, and PhD programmes, had an established programme of orientation tours and welcome events at the start of each academic year. However, the escape room events were scheduled towards the end of the first term, offering a second opportunity to engage students who had missed the initial orientation and providing a distinct activity for those who had already attended.
+
+The game was built around three learning themes drawn from the library's existing orientation content: familiarity with the library catalogue (iDiscover), availability of legal databases for case law searching, and understanding the library's physical layout by subject area. A fourth theme of general puzzles was added for fun. Two puzzles were developed per theme, each yielding a single digit. Six digits together formed the combination to open a locked safe, framed within a light-hearted plot about a fictional law firm, Squire Law Chambers, whose court documents were locked away. Example puzzles required participants to search the library catalogue to match classmarks to book titles, or to use a map and string to trace routes between UK cities.
+
+The event was hosted in a multi-purpose seminar room within the library. Props were borrowed or repurposed from around the library—clocks, maps, desk fans, combination locks—and all had to be portable since the room was also used for teaching. Participants were asked to bring their own devices to search online databases, mirroring their normal study experience, though an additional PC was provided. Groups of 2–8 students were recommended, and bookings were managed through a free ticketing website. All available slots were fully booked within hours in both the November 2018 and December 2019 runs.
+
+The initial 30-minute time limit proved too short for most teams, especially smaller groups of 2–3 students, and some teams asked for additional time. The library recognised that key learning opportunities were being lost if students could not attempt all puzzles. For the December 2019 re-run, the time allowance was increased to 40 minutes and a "legal librarian" character was introduced who could offer up to three hints on request. These two changes ensured that over 80% of teams successfully completed the game and all teams had the opportunity to try every puzzle.
+
+Beyond the games themselves, the high demand led the library to develop supplementary communication channels, including social media posts with team photos and example puzzles, an email newsletter, and follow-up emails to participants that received very positive responses. However, the authors candidly note that no longer-term study was conducted to determine whether escape room participation correlated with increased use of library resources or facilities.
+
+The article positions the escape room as a popular complement to, rather than replacement for, traditional orientation tours. The gamification of existing tour themes allowed the library to present familiar content in a different format. The authors acknowledge that the initial investment in puzzle creation and prop acquisition is substantially higher than for a standard tour, making repetition across multiple cohorts essential to justify the effort. Staff time for running the games also needed to be factored into planning. The library has since developed a second escape room plot and is exploring a virtual alternative for the 2020–2021 academic year, reflecting ongoing commitment to this format as part of its student engagement repertoire.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

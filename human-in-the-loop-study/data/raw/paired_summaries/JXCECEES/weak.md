@@ -1,0 +1,40 @@
+The article describes the design, iterative development, and assessment of "Escape the Library!", a murder mystery game created at John Jay College of Criminal Justice to welcome first-year and transfer students to the library, reduce library anxiety, and introduce basic research skills. The author's stated objectives are to introduce students to the library building, foster a welcoming and fun atmosphere, and acquaint students with basic research tasks.
+Evidence: "The major objectives for the activity are to introduce students to the library building, foster a welcoming and fun atmosphere, and acquaint students with basic research skills."
+Confidence: high
+
+The article uses a practice-based, descriptive case study approach. It documents the iterative design process of the game across multiple years (2013–2017), supported by post-activity survey data collected in Fall 2013 and Fall 2017. The surveys asked participants to rate fun on a 1–5 scale and to report what they learned. Responses were analyzed by tallying whether students mentioned specific research skills or library locations that were designed into the game.
+Evidence: "We asked participants to fill out an optional post-game survey to answer these questions in Fall 2013 and Fall 2017." and "we analyzed the responses to question #2 … by tallying whether each student's responses matched up to a location or research skill that we had specifically designed the game to include."
+Confidence: high
+
+The activity was offered to first-year and transfer undergraduate students at John Jay College of Criminal Justice, an urban four-year commuter college within the City University of New York system. Over 600 students participated across multiple years. Survey data were collected from 23 students in 2013 and 64–66 students in 2017.
+Evidence: "Since we introduced the game in 2013, over 600 students have completed the game." and "n = 23 (2013), 64 (2017)" (Figure 4 caption).
+Confidence: high
+
+The iterative changes to the game—moving from an all-digital web form (2013) to a paper packet (2014) to a hybrid digital-analog scavenger hunt (2017)—improved student experience. In 2017, 88% of surveyed students called the activity "fun" or "very fun," and 92% reported gaining a research skill or learning about a library resource. In 2013, survey responses were "middling." The scavenger hunt portion was as memorable as the research-heavy portion. The activity was run without additional budget and without overburdening library staff, largely through partnership with Student Academic Success Programs (SASP) and their Peer Success Coaches.
+Evidence: "88% of students surveyed called the activity 'fun' or 'very fun,' and 92% stated that they gained a research skill or learned about a library resource." and "library faculty and staff reported that they did not feel an additional burden to attend to these groups."
+Confidence: high
+
+The author concludes that game-based activities can successfully introduce students to library spaces and skills without disrupting regular library operations, provided that careful coordination with campus partners and thoughtful game design are employed. The cross-campus partnership with SASP was critical to the activity's sustainability. The game has been shared openly and adapted by at least one other institution (Lander University). The author suggests that mystery narratives and scavenger hunt formats are well-suited to library orientation and that iterative design based on student feedback is essential.
+Evidence: "Through a rewarding, years-long partnership with SASP and the Peer Success Coaches, the library has been able to coordinate this activity at least once a year without an additional budget or overburdening library staff." and "at least one other campus, Lander University, has adapted and implemented the game."
+Confidence: high
+
+# Summary
+
+Robin Camille Davis describes the creation and iterative development of "Escape the Library!", a murder mystery game designed to introduce first-year and transfer students to the library at John Jay College of Criminal Justice, a public four-year commuter college in New York City. The activity was first offered in 2013 and has been revised annually since, with over 600 students participating across its run.
+
+The game is built around a real 1921 murder case. Students work in teams to solve the mystery of George Corcoran's death, drawing on primary sources from the library's Special Collections, including a criminal trial transcript from the Criminal Trial Transcripts of New York County Collection. The puzzles require students to find a New York Times article from 1921, locate a book by call number in the stacks, search a library database, read portions of a trial transcript hidden throughout the library, and format a book citation in APA style. The final clue requires teams to discover a hidden message spelled out by the first letter of each word in a correctly formatted citation.
+
+Davis identifies three core objectives that remained constant across iterations: (1) introduce students to the library's physical spaces and website, (2) create a welcoming and enjoyable experience to reduce library anxiety, and (3) acquaint students with basic research skills such as finding a book in the catalog or locating an article in a database. These objectives were prioritized in that order, with research skills placed third because most students would encounter formal library instruction in other courses soon after.
+
+The game went through three major design iterations. The first version (2013) was entirely online, using a multi-page web form. Student feedback was middling; participants complained that the format did not allow for teamwork or physical engagement. The second version (2014) used a paper packet with clues that teams filled in together, but remained largely sedentary. The third version (2017) combined digital and analog elements into a scavenger hunt format, requiring teams to find pieces of the trial transcript hidden in important library locations such as the reserve desk, silent study area, scanners, and group study rooms. This version was rebranded as "Escape the Library!" to capitalize on the popularity of escape room games.
+
+Assessment was conducted through optional post-game surveys administered in 2013 and 2017. In 2013, 100% of surveyed students (n=23) mentioned at least one information-finding skill. In 2017 (n=64), 92% of students reported learning a research skill or about a library location, and 88% rated the activity as "fun" or "very fun." The addition of the scavenger hunt was particularly impactful: about half the game was dedicated to it, and it was as memorable to students as the research-heavy portion.
+
+A critical factor in the activity's sustainability was the partnership with Student Academic Success Programs (SASP) and their Peer Success Coaches. These student employees handled scheduling, promotion, and in-game guidance, which allowed the library to run the event without additional budget or overburdening its already understaffed faculty. The game was designed to be mostly self-guided, with teams receiving packets containing instructions, maps, and hints. Librarians floated through the space to offer help only when needed, and reference desk staff were not burdened with answering game-related questions.
+
+Davis situates the activity within existing literature on game-based library programming, including mystery-themed orientations at Niagara University, scavenger hunts at James Madison University, and escape rooms at the University of Surrey. She contributes practical lessons about iterative design, the importance of physical engagement, cross-campus collaboration, and the value of using real historical materials from special collections to create authentic and engaging learning experiences. The game has been shared openly under a Creative Commons license and has been adopted by at least one other institution.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0

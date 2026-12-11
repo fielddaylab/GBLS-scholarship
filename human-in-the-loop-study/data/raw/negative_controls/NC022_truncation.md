@@ -1,0 +1,3 @@
+# Summary
+
+This article, titled "Depiction of library use in video games: a content analysis," addresses a significant gap in information studies literature by examining how libraries and library use are represented in video games. While previous research has focused on depictions of librarians or libraries in film and television, this study specifically analyzes the behavior and experiences of fictional users within game environments. The authors argue that these fictional representations can reflect real-world user attitudes and needs, providing valuable insights for library planning and service design.

@@ -1,0 +1,3 @@
+# Summary
+
+Lesley S. J. Farmer’s 2011 article, "How School Libraries Can Provide Gender Equity in E-Gaming," published in *Knowledge Quest*, addresses the growing integration of electronic gaming into school library services and the persistent gender disparities within this domain. The author argues that while e-gaming offers significant educational benefits, including the development of information literacy, problem-solving, and collaboration skills, current practices often disadvantage female students. The article synthesizes existing literature and industry data to outline the nature of these disparities and proposes strategies for librarians to create inclusive gaming environments.

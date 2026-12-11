@@ -1,0 +1,3 @@
+# Summary
+
+This article, titled "Looking for Creative Information Strategies and Ecological Literacy," presents a theoretical framework for understanding creativity within the domain of information literacy. Authored by Jela Steinerová and published in the proceedings of the Third European Conference on Information Literacy (ECIL 2015), the work addresses the gap in information science research regarding the role of creativity in information behavior. The primary objective is to identify creative information strategies and define "ecological information literacy" as a holistic approach to information use that considers the environment and context.

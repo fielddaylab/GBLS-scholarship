@@ -1,0 +1,47 @@
+site_name: Games-Based Library Services
+site_description: A versioned living literature review
+repo_url: https://github.com/fielddaylab/GBLS-scholarship
+edit_uri: edit/main/living-lit-review/output/
+docs_dir: .
+site_dir: build/site
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.tabs
+    - navigation.top
+    - toc.follow
+    - toc.integrate
+    - content.action.edit
+    - content.action.view
+  palette:
+    - scheme: default
+  icon:
+    repo: fontawesome/brands/github
+nav:
+  - Home: index.md
+  - Review: manuscript.md
+  - Changelog: changelog.md
+  - Provenance: provenance.md
+markdown_extensions:
+  - toc:
+      permalink: true
+      toc_depth: 4
+  - footnotes
+  - tables
+  - attr_list
+hooks:
+  - ../pipeline/tools/mkdocs_hooks.py
+plugins:
+  - search
+  - print-site:
+      add_to_navigation: true
+      print_page_title: Print or save as PDF
+      add_print_site_banner: true
+      add_table_of_contents: true
+      enumerate_headings: false
+extra:
+  version:
+    provider: mike
+extra_css:
+  - stylesheets/extra.css

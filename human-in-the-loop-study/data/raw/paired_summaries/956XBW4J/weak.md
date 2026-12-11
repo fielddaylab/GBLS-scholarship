@@ -1,0 +1,47 @@
+The article examines the application of innovative approaches in information literacy training of library and information science (LIS) students in Bulgaria, specifically at the State University of Library Studies and Information Technologies (SULSIT). It presents active learning strategies suitable for information literacy skills development and outlines prospects for transforming information literacy instruction through digital educational games and a game-based learning model within the international tiLIT project.
+
+Evidence: "The article examines the application of innovative approaches in the information literacy training of library and information science students in Bulgaria… The prospects for transforming information literacy instruction through the elaboration of digital educational games and a game-based learning model in the frame of the international project tiLIT are also outlined."
+Confidence: high
+
+The article is primarily descriptive and conceptual. It draws on institutional experience at SULSIT and a 2015 departmental project ("Studying of innovative practices in the LIS education at SULSIT") to examine three active learning methods. It also describes the design and planned activities of the Erasmus+ funded tiLIT project (initiated 2016). No formal empirical study with measured outcomes is reported; the approach is an analytical/expository review of institutional practices and a project proposal.
+
+Evidence: "The active learning strategies suitable for information literacy skills development courses are studied by the use of three methods: 'learning by doing,' 'interaction in the learning group,' 'learning by trial and error' within the practical training of students." The tiLIT project section describes planned tasks and responsibilities rather than completed results.
+Confidence: high
+
+The institutional context is SULSIT in Sofia, Bulgaria, specifically its Library Studies Department and Bachelor's and Master's programs in LIS. The tiLIT project involves partners from the University of Gävle (Sweden), Fondazione Politecnico di Milano (Italy), and the University of Parma (Italy). No specific student sample size or empirical dataset is reported.
+
+Evidence: "the State University of Library Studies and Information Technologies (SULSIT)" is identified as the primary institution. Project partners are listed: "the Library/Learning Center at the University of Gävle (HiG), Sweden; the Digital Learning and Collaboration Area, Fondazione Politecnico di Milano (FPM), Italy; and the Department of Information Engineering at the University of Parma (UNIPR)."
+Confidence: high
+
+The article reports that experimentation with webinar-based learning activities at SULSIT raised student motivation compared to traditional forms of education. It describes three active learning methods—"learning by doing," "learning by trial and error," and "interaction in the learning group"—and explains how each applies to the "finding the information" and "using the information" phases of information literacy. It asserts that serious games are one of the most effective strategies for active learning and that the tiLIT project will produce multilingual digital games for information literacy training. No quantitative outcome data are presented.
+
+Evidence: "The experimentation with this new method as a form of learning activity for SULSIT showed that student motivation was raised when compared with their attitudes toward the traditional forms of education." The article states: "Nowadays the application of serious games is one of the most effective strategies for active learning."
+Confidence: medium
+
+The article argues that information literacy teaching methods should be reconsidered to emphasize participatory learning activities and serious games. It implies that the tiLIT project's game-based learning model, if successfully implemented, will help produce a realistic evaluation of the effect of innovative educational approaches in contemporary university environments. It recommends a learner-centered approach that shifts focus from teacher to students.
+
+Evidence: "Since information literacy skills are obligatory for everyone nowadays, teaching methods should be reconsidered; methods that put the emphasis on participatory learning activities and more specifically on the implementation of the so-called serious games in learning." The article concludes that training based on digital educational games "will help produce a realistic evaluation of the effect of the implementation of innovative educational approaches."
+Confidence: high
+
+# Summary
+
+Marina Encheva's 2016 article, published in the *Journal of Library Administration*, examines how information literacy training for library and information science (LIS) students in Bulgaria can be improved through innovative, active learning approaches. The institutional focus is the State University of Library Studies and Information Technologies (SULSIT) in Sofia, one of the oldest Bulgarian institutions preparing librarians and information specialists. The article traces the institution's evolution from the State Library Institute (founded 1950) through its transformation into a university, noting its expansion into new specialties such as information brokering, information security, and digital content management.
+
+The article's central concern is the need to shift from traditional, transmission-oriented teaching toward methods that make students active participants in their own learning. Encheva draws on a 2015 departmental project at SULSIT that explored three active learning strategies: "learning by doing," "learning by trial and error," and "interaction in the learning group." These strategies are mapped onto two critical phases of the information literacy process as defined by the American Library Association: "finding the information" and "using the information."
+
+In the "finding the information" phase, the "learning by doing" approach engages students directly with library catalogs, databases, and the Internet, while "learning by trial and error" encourages systematic experimentation with keywords, search strategies, and database architectures. Students refine their queries based on evaluated results, developing increasingly sophisticated retrieval skills. The "interaction in the learning group" method emphasizes collaborative learning, drawing on the idea that knowledge and skills are distributed among people rather than possessed by any single individual.
+
+In the "using the information" phase, students work with tools such as EndNote to manage and organize information, and they engage in product creation tasks that require design, construction, and testing. Here again, "learning by doing" involves hands-on engagement with systems and materials, while "learning by trial and error" focuses on critical analysis of errors and refinement of functional processes. Students interact in pairs or groups within SULSIT's LibLab (a laboratory for library experiments established in 2013), exchanging ideas and distributing tasks among themselves.
+
+The article reports that early experimentation with webinar-based learning activities at SULSIT raised student motivation compared to traditional education formats, though no quantitative data are presented to substantiate this claim.
+
+A significant portion of the article is devoted to describing the tiLIT project ("Transforming Information Literacy Instruction in the University Environment through the Serious Games Approach"), a three-year Erasmus+ initiative launched in early 2016. Partners include the University of Gävle (Sweden), Fondazione Politecnico di Milano (Italy), and the University of Parma (Italy). The project aims to develop multilingual digital serious games (in English, Bulgarian, Italian, and Swedish) for information literacy training, integrated into an open-source digital platform. The game-based learning model has two components: asynchronous individual or peer learning through a competency tree with learning objects, and synchronous cooperative learning through serious games delivered via web-conference tools or game-based webinars.
+
+The project tasks include conducting sociological surveys, validating digital competences, exploring existing information literacy frameworks, creating a competency tree chart, developing a game design form, and building an evaluation methodology. Encheva positions serious games as "one of the most effective strategies for active learning," arguing that they raise student commitment and provide opportunities to practice skills in a motivating environment. The article concludes that the tiLIT project's international, multi-institutional approach will enable a realistic evaluation of whether game-based learning can effectively transform information literacy instruction in higher education.
+
+The article is primarily conceptual and descriptive rather than empirical. It does not report measured outcomes from the tiLIT project, which had only just begun at the time of publication. Its contribution lies in articulating a rationale for active learning and game-based approaches to information literacy education in the Bulgarian LIS context and in outlining a collaborative international framework for developing and testing such approaches.
+
+# Subjective Metadata
+
+Coded_By: qwen4-35b-a3b-w4a16 / joshua
+Version: 1.0
