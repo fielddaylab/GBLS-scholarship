@@ -21,6 +21,18 @@ theme:
 nav:
   - Home: index.md
   - Review: manuscript.md
+  - By section:
+      - Overview: sections/index.md
+      - Abstract: sections/01-abstract.md
+      - "Introduction: Why Games-Based Library Services Matter": sections/02-introduction-why-games-based-library-services-matter.md
+      - Defining Key Terms: sections/03-defining-key-terms.md
+      - Scope, Definition, and Review Approach: sections/04-scope-definition-and-review-approach.md
+      - "Conceptual Terrain: Games, Play, and Library Service": sections/05-conceptual-terrain-games-play-and-library-service.md
+      - Service Purposes and Library Functions: sections/06-service-purposes-and-library-functions.md
+      - Programming Formats and Service Models: sections/07-programming-formats-and-service-models.md
+      - Cross-Cutting Conditions for Effective Games-Based Library Services: sections/08-cross-cutting-conditions-for-effective-games-based-library-s.md
+      - Gaps in the Literature and Future Research Agenda: sections/09-gaps-in-the-literature-and-future-research-agenda.md
+      - Conclusion: sections/10-conclusion.md
   - Needs resolution: needs-resolution.md
   - Changelog: changelog.md
   - How to cite: citation.md

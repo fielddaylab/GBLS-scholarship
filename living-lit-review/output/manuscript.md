@@ -1,3 +1,7 @@
+---
+comments: false
+---
+
 # Game Based Library Services
 
 David J. Gagnon, David McHugh, Magdalene Strittmater, Spencer Micka, Leah Maitland, Lyann Gao, Scott Rice, David Nguyen, Travis Willingham Windleharth, Jonathan Gronli, Christopher Baker, Marianne Kellogg, Lane D. Koughan, Diane Robson, Melanie Grey, Sara White
@@ -9,6 +13,11 @@ Contributors: Natalie Beacom, Gavin Downing, Dustin Karls, Danielle Parks, Miles
 
 > **Version 0.3, published 2026-12-11.** Cite this version as: Gagnon, D. J., McHugh, D., Strittmater, M., Micka, S., Maitland, L., Gao, L., Rice, S., Nguyen, D., Windleharth, T. W., Gronli, J., Baker, C., Kellogg, M., Koughan, L. D., Robson, D., Grey, M., & White, S. (2026). Games-based library services: A living literature review (v0.3). Field Day Lab, University of Wisconsin–Madison. https://fielddaylab.github.io/GBLS-scholarship/v0.3/manuscript/  
 > See [How to cite](citation.md) for earlier versions.
+
+> **Comment on this review.** This page is the full text and does not take
+> comments. Each section has its own comment thread — go to
+> [Review by section](sections/index.md) and comment on the section your point
+> concerns, so it lands against the passage it is about.
 
 > **Unresolved items.** This version carries 3 claims that contradict what the
 > review states, 54 claims that fit nowhere in the current outline, and 164 that

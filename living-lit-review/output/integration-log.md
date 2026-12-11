@@ -1,3 +1,7 @@
+---
+comments: false
+---
+
 # Integration changelog
 
 Generated 2026-12-11 by `pipeline/9_verify/33_verify_and_write.py`

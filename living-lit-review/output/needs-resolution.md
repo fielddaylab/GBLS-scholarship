@@ -1,3 +1,7 @@
+---
+comments: true
+---
+
 # Needs resolution
 
 Generated 2026-12-11 from `human-in-the-loop-study/data/integration/claim_placements.csv`.

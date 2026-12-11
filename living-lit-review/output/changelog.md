@@ -1,3 +1,7 @@
+---
+comments: false
+---
+
 # Changelog
 
 Each version is a git tag; the text of a version is `living-lit-review/output/manuscript.md` at that tag. Compare any two versions at

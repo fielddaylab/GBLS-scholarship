@@ -1,3 +1,7 @@
+---
+comments: false
+---
+
 # Provenance
 
 Every sentence added by the pipeline gets a record that says who or what wrote it and why.

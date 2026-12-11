@@ -97,6 +97,8 @@ fi
 step 6 "QA — prose and provenance detection"
 if [ "$DRY" = 0 ] && [ "$FROM" -le 6 ]; then
   python3 living-lit-review/pipeline/stages/6_qa/11_model_provenance.py || echo "   provenance check reported issues"
+  python3 living-lit-review/pipeline/stages/9_verify/36_split_sections.py --check || \
+    echo "   section pages are stale: run 36_split_sections.py"
   python3 living-lit-review/pipeline/stages/6_qa/29_prose_detect.py || \
     echo "   prose defects found — fix the flagged spans by hand, never with a
     whole-document rewrite pass"

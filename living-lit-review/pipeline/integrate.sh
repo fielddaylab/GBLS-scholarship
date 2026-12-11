@@ -87,6 +87,23 @@ else
   }
 fi
 
+# ── 9b/9c. DERIVED DOCUMENTS ──────────────────────────────────────────────
+# Both are generated from the manuscript, never edited, so they cannot drift.
+echo
+echo "── stage 9b: park unresolved claims"
+python3 living-lit-review/pipeline/stages/9_verify/34_needs_resolution.py || \
+  echo "   needs-resolution generation failed"
+
+echo
+echo "── stage 9c: split into per-section pages for commenting"
+python3 living-lit-review/pipeline/stages/9_verify/36_split_sections.py || \
+  echo "   section split failed"
+
+echo
+echo "── citations"
+python3 living-lit-review/pipeline/stages/9_verify/35_version_citations.py || \
+  echo "   citation generation failed"
+
 echo
 echo "────────────────────────────────────────────────────────────────────"
 echo "Review before merging:"

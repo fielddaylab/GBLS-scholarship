@@ -1,3 +1,7 @@
+---
+comments: false
+---
+
 # How to cite
 
 Each version of this review is a permanent, separately citable release.
