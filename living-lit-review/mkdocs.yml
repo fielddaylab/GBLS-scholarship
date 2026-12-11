@@ -21,6 +21,7 @@ theme:
 nav:
   - Home: index.md
   - Review: manuscript.md
+  - Needs resolution: needs-resolution.md
   - Changelog: changelog.md
   - Integration log: integration-log.md
   - Provenance: provenance.md

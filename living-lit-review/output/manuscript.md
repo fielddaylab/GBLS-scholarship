@@ -1,6 +1,17 @@
 # Game Based Library Services
 
-David J. Gagnon, Christopher Baker, Travis Willingham Windleharth, Adam Davis, Ben Miller, Jeff Brunner, Russel Roe, Sara White, Kim Cochran Kiesewetter
+David J. Gagnon, David McHugh, Magdalene Strittmater, Spencer Micka, Leah Maitland, Lyann Gao, Scott Rice, David Nguyen, Travis Willingham Windleharth, Jonathan Gronli, Christopher Baker, Marianne Kellogg, Lane D. Koughan, Diane Robson, Melanie Grey, Sara White
+
+Contributors: Natalie Beacom, Gavin Downing, Dustin Karls, Danielle Parks, Miles Schwartz, Kathleen Smith, Katryna Starks, Christina Sylka, Laura Turpin, Angela M. Vanden Elzen, Simon Baumgart
+
+**How we included people.** This review is written openly by a community of library practitioners, state library staff, and library and information science faculty, students, and researchers. Everyone who attended at least one project meeting and made a substantive contribution — adding sources, coding articles against the shared taxonomy, reviewing machine-generated summaries, or commenting substantively on the draft — is listed as an author. Everyone who attended a meeting or contributed in a smaller way is listed as a contributor. Contribution was defined broadly on purpose: several authors joined through article coding and summary review rather than drafting prose, and that work is treated as authorship because the review's claims rest on it. Participation was also uneven — a single reviewer wrote just over half of all comments on the public draft — so this list records who shaped the document rather than an equal division of labour. Twelve of the fourteen people who commented on the public draft hold a verified library or LIS position.
+
+
+> **Unresolved items.** This version carries 3 claims that contradict what the
+> review states, 54 claims that fit nowhere in the current outline, and 164 that
+> need a new paragraph in an existing section. None has been applied to the text.
+> See **[Needs resolution](needs-resolution.md)** for each one, its source, and the
+> decision it requires.
 
 # Abstract
 
