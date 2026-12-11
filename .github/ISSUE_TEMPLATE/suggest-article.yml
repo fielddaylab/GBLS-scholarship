@@ -1,0 +1,21 @@
+name: Suggest an article
+description: Suggest a paper, report or resource for the games-based library services review.
+title: "[Suggest] "
+labels: ["suggested-article"]
+body:
+  - type: input
+    id: ref
+    attributes:
+      label: DOI or URL
+      description: A DOI is best. A stable link to the full text also works.
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong in the review?
+      description: One or two sentences. Which section or claim does it bear on?
+    validations: {required: true}
+  - type: input
+    id: who
+    attributes:
+      label: Your name or affiliation (optional)

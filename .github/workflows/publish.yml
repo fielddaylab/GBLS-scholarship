@@ -1,0 +1,32 @@
+name: Publish review site
+# Builds the site and publishes each version under its own URL (/v0.2/, /latest/) with the `mike` version switcher.
+# Runs on every version tag, and weekly: the weekly run only publishes if 3_outputs/manuscript.md changed since the last tag.
+on:
+  push:
+    tags: ['v*']
+  schedule:
+    - cron: '0 12 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install mkdocs-material mike mkdocs-print-site-plugin
+      - run: |
+          git config user.name "gbls-docs"; git config user.email "noreply@github.com"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            last=$(git describe --tags --abbrev=0 --match 'v*')
+            if git diff --quiet "$last" HEAD -- 3_outputs/manuscript.md; then echo "No change since $last"; exit 0; fi
+            echo "Manuscript changed since $last but is untagged: publishing as 'dev' only"
+            mike deploy --push dev
+          else
+            v="${GITHUB_REF_NAME:-dev}"
+            mike deploy --push --update-aliases "$v" latest
+            mike set-default --push latest
+          fi
