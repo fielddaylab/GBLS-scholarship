@@ -50,13 +50,13 @@
 
 <div id="giscus-fallback" hidden>
   <div class="admonition warning">
-    <p class="admonition-title">Comments are not available yet</p>
+    <p class="admonition-title">Comments could not be loaded</p>
+    <p id="giscus-fallback-reason">The comment widget did not load.</p>
     <p>
-      In-page commenting needs the giscus app installed on this repository.
-      Until then you can comment directly on GitHub:
+      You can comment directly on GitHub instead:
       <a href="https://github.com/fielddaylab/GBLS-scholarship/discussions/new?category=general"
          target="_blank" rel="noopener">open a discussion</a>
-      and paste the page title so the comment can be matched to this section.
+      and paste this page's title so the comment can be matched to the section.
     </p>
   </div>
 </div>
@@ -95,24 +95,50 @@
     ref.addEventListener("change", function () { setTimeout(applyGiscusTheme, 100); });
   }
 
-  /* Show the fallback if giscus reports it is not installed, or never loads.
-     giscus posts its errors to the parent, so listen rather than poll. */
+  /* FALLBACK, and it must not cry wolf.
+     The first version flagged a failure whenever .giscus-frame was absent after
+     8 seconds. That is wrong twice over: giscus only adds that class once it has
+     finished initialising, so a slow network shows the fallback on a working
+     install, and the message then tells the reader the app is missing when it is
+     not. David saw exactly that after installing the app.
+
+     So: only show the fallback on an error giscus actually reports, or if
+     NOTHING has been injected at all after a generous wait. And distinguish the
+     two causes, because "not installed" and "could not load" need different
+     actions from the reader. */
+  function showFallback(reason) {
+    var box = document.getElementById("giscus-fallback");
+    if (!box || !box.hidden) return;
+    box.hidden = false;
+    var msg = document.getElementById("giscus-fallback-reason");
+    if (msg && reason) msg.textContent = reason;
+    var intro = document.getElementById("giscus-intro");
+    if (intro) intro.hidden = true;
+  }
+
   window.addEventListener("message", function (event) {
     if (event.origin !== "https://giscus.app") return;
     var data = event.data && event.data.giscus;
     if (data && data.error) {
-      document.getElementById("giscus-fallback").hidden = false;
-      var intro = document.getElementById("giscus-intro");
-      if (intro) intro.hidden = true;
+      var text = String(data.error);
+      showFallback(
+        /not installed/i.test(text)
+          ? "The giscus app is not installed on this repository yet."
+          : "giscus reported: " + text
+      );
     }
+    /* A discussion that does not exist yet is NOT an error: giscus creates the
+       thread when the first comment is posted. Do not fall back on it. */
   });
 
-  /* Belt and braces: if no iframe has appeared after 8 seconds, the script was
-     blocked or the app is missing, and a reader should still see how to comment. */
+  /* Only if giscus injected nothing at all. 20s, because the fallback appearing
+     on a working install is worse than a slow reader waiting. */
   setTimeout(function () {
-    if (!document.querySelector(".giscus-frame")) {
-      document.getElementById("giscus-fallback").hidden = false;
+    if (!document.querySelector(".giscus-frame") &&
+        !document.querySelector(".giscus iframe") &&
+        !(document.querySelector(".giscus") || {}).childElementCount) {
+      showFallback("The comment widget did not load. This can be a blocked script or a network problem.");
     }
-  }, 8000);
+  }, 20000);
 </script>
 {% endif %}

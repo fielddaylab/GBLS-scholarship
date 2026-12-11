@@ -59,6 +59,13 @@ plugins:
       add_print_site_banner: true
       add_table_of_contents: true
       enumerate_headings: false
+      # The printable version is the REVIEW, not the website. The home page and
+      # the section index are site furniture -- navigation, how to comment, how
+      # the pipeline works -- and printing them puts two pages of orientation
+      # ahead of the Abstract.
+      exclude:
+        - index.md
+        - sections/index.md
 extra:
   version:
     provider: mike
