@@ -1,7 +1,7 @@
 # Provenance
 
 Every sentence added by the pipeline gets a record that says who or what wrote it and why.
-The records are kept in `3_outputs/provenance/sentences.csv`, one row per sentence.
+The records are kept in `living-lit-review/output/provenance/sentences.csv`, one row per sentence.
 
 | Field | Meaning |
 |---|---|

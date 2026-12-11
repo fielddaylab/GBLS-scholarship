@@ -1,4 +1,4 @@
-# 3_outputs: the published review
+# living-lit-review/output: the published review
 
 - `manuscript.md`: the review text. Edit this file; every version is a git tag (`v0.1`, `v0.2`, ...).
 - `changelog.md`: what changed in each version. Add an entry under "Unreleased" as you work.

@@ -52,3 +52,6 @@ site/public/data/articles/*.pdf
 # Integration caches: regenerable, and large
 data/integration/claims_cache.jsonl
 data/integration/rewrites_cache.jsonl
+
+# mkdocs build output
+build/
