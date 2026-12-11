@@ -23,6 +23,7 @@ nav:
   - Review: manuscript.md
   - Needs resolution: needs-resolution.md
   - Changelog: changelog.md
+  - How to cite: citation.md
   - Integration log: integration-log.md
   - Provenance: provenance.md
 markdown_extensions:
