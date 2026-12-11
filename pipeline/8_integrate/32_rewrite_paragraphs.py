@@ -50,7 +50,14 @@ GATEWAY = "http://10.130.0.208:8000/v1"
 MODEL = "class:code.paid.advanced"
 
 AUTO_ROLES = ("corroborates", "extends")
-MAX_GROWTH = 1.25  # a rewrite may not exceed the original by more than 25%
+
+# David, 2026-12-11: "this review can be as long as it wants to be." So length
+# is not the constraint; PADDING is. A paragraph that doubles because it
+# absorbed four real claims is correct, while one that grows 30% by restating
+# itself is not. The ceiling is therefore per-claim rather than absolute, and
+# stage 9 checks density instead of size.
+MAX_GROWTH = 4.0            # hard stop only: something has gone wrong above this
+WORDS_PER_CLAIM = 70        # reasonable room to state and attribute one claim
 
 PROMPT = """You are revising one paragraph of a living literature review so that newly
 summarised articles are properly integrated into it.
@@ -84,8 +91,12 @@ RULES, IN ORDER OF PRIORITY
    argues. Getting this wrong produces exactly the inflated apparent rigour
    that reviewers of this draft rejected.
 
-4. LENGTH. The rewrite may not exceed {max_words} words. A paragraph that grows
-   more than a quarter has usually absorbed padding rather than evidence.
+4. LENGTH. Aim for at most {max_words} words, which allows roughly 70 words per
+   claim you are integrating. The review may be as long as the evidence
+   requires, so do not compress a real finding to save space -- but do not pad
+   either. Every added sentence must carry a claim, a qualification, or an
+   attribution. Restating what the paragraph already says is the failure mode
+   to avoid, not length itself.
 
 5. DO NOT OPEN WITH A FORMULA. These openers are already overused in this
    document and are being removed, so do not add more: "Across the same body of
@@ -179,7 +190,8 @@ def main():
         para_id, rows = item
         para = source_map[para_id]
         original = para["text"]
-        max_words = int(len(original.split()) * MAX_GROWTH)
+        # room to integrate every pending claim properly, not a size limit
+        max_words = len(original.split()) + WORDS_PER_CLAIM * len(rows)
         sources = ", ".join(
             e["surname"] for e in para["explicit"]
         ) or ", ".join(f"{i['key']} (inferred)" for i in para["inferred"][:3]) or "none identified"
@@ -193,8 +205,16 @@ def main():
             section=para["h2"], sources=sources, original=original,
             claims=claims, max_words=max_words,
         )
+        # Token budget is driven by CLAIM COUNT, not paragraph length. First
+        # attempt used a flat 3,000 and truncated 75 of 109; a words*12 formula
+        # never cleared its own 6,000 floor and still truncated 30, whose median
+        # was 3 claims against 1 for the successes. The model reasons about every
+        # claim before writing, so the budget has to scale with them.
+        budget = 8000 + 2500 * len(rows) + len(original.split()) * 8
         try:
-            reply = harness.call_model(GATEWAY, args.model, prompt, max_tokens=3000, timeout=600)
+            reply = harness.call_model(
+                GATEWAY, args.model, prompt, max_tokens=budget, timeout=900
+            )
             m = re.search(r"\{.*\}", reply, re.S)
             parsed = json.loads(m.group(0)) if m else {}
             error = None if parsed else "unparseable"

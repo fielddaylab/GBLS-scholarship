@@ -46,7 +46,16 @@ MANUSCRIPT = os.path.join(REPO, "3_outputs", "manuscript.md")
 OUT = os.path.join(REPO, "data", "integration")
 ARTICLES = os.path.join(REPO, "site", "public", "data", "articles")
 
-MAX_GROWTH = 1.25
+# Length is not a defect (David, 2026-12-11: "as long as it wants to be"), so
+# check B measures PADDING instead of size: growth has to buy new content
+# words, not restatement. A paragraph may double if it absorbed four claims.
+# The hard stop scales with how many claims the paragraph absorbed. A flat 4.0x
+# rejected P0187 (15 claims, 179 -> 777 words) and P0141 (7 claims), which are
+# exactly the paragraphs the batching design exists to serve. Padding, not size,
+# is the defect -- see MIN_NEW_CONTENT_RATIO below.
+GROWTH_PER_CLAIM = 0.9        # allowance added to the 1.0x baseline per claim
+GROWTH_FLOOR = 2.0            # even a 1-claim rewrite may reasonably double
+MIN_NEW_CONTENT_RATIO = 0.35  # of the added words, this share must be NEW terms
 MIN_PRESERVED = 0.85          # share of original content words that must survive
 OVERUSED_OPENERS = [
     "across the same body of evidence", "within research on",
@@ -70,6 +79,11 @@ def content_words(text):
     }
 
 
+def growth_ceiling(n_claims):
+    """How much a paragraph may grow, given how many claims it absorbed."""
+    return max(GROWTH_FLOOR, 1.0 + GROWTH_PER_CLAIM * max(n_claims, 1))
+
+
 def check(rec, strengths_by_claim):
     """Return (passed, [failure reasons])."""
     fails = []
@@ -81,7 +95,7 @@ def check(rec, strengths_by_claim):
     if len(rewritten.split()) < 20:
         return False, ["rewrite implausibly short"]
 
-    # A. preservation
+    # A. preservation (also supplies the term sets check B needs)
     before, after = content_words(original), content_words(rewritten)
     kept = len(before & after) / max(len(before), 1)
     if kept < MIN_PRESERVED:
@@ -90,9 +104,23 @@ def check(rec, strengths_by_claim):
             f"preservation {kept:.0%} < {MIN_PRESERVED:.0%}; dropped e.g. {', '.join(lost)}"
         )
 
-    # B. growth
-    if rec["growth"] > MAX_GROWTH:
-        fails.append(f"grew {rec['growth']:.0%} of original, ceiling {MAX_GROWTH:.0%}")
+    # B. padding, not size. Growth must buy new content words.
+    ceiling = growth_ceiling(len(rec.get("claims") or []))
+    if rec["growth"] > ceiling:
+        fails.append(
+            f"grew {rec['growth']:.1f}x on {len(rec.get('claims') or [])} claim(s); "
+            f"ceiling {ceiling:.1f}x"
+        )
+    added_words = len(rewritten.split()) - len(original.split())
+    if added_words > 25:
+        new_terms = len(after - before)
+        ratio = new_terms / added_words
+        if ratio < MIN_NEW_CONTENT_RATIO:
+            fails.append(
+                f"padding: +{added_words} words but only {new_terms} new content "
+                f"terms ({ratio:.0%} < {MIN_NEW_CONTENT_RATIO:.0%}) — restatement, "
+                "not integration"
+            )
 
     # C. repetition
     low = rewritten.lower()
