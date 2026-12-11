@@ -1,5 +1,9 @@
 ---
 comments: false
+# Intentionally absent from the nav (David, 2026-12-11: remove the link to the
+# single page). It stays PUBLISHED because the v0.3 APA citation resolves to
+# /v0.3/manuscript/ and every section page links back to it for reading the
+# review end to end. Removing the file would break both.
 ---
 
 # Game Based Library Services

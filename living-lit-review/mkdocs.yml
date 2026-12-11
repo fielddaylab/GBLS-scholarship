@@ -20,8 +20,7 @@ theme:
     repo: fontawesome/brands/github
 nav:
   - Home: index.md
-  - Review: manuscript.md
-  - By section:
+  - Manuscript:
       - Overview: sections/index.md
       - Abstract: sections/01-abstract.md
       - "Introduction: Why Games-Based Library Services Matter": sections/02-introduction-why-games-based-library-services-matter.md
@@ -51,6 +50,9 @@ hooks:
   - pipeline/tools/mkdocs_hooks.py
 plugins:
   - search
+  # manuscript.md is deliberately off the nav but still published: the APA
+  # citation resolves to /vX.Y/manuscript/ and the section pages link to it.
+
   - print-site:
       add_to_navigation: true
       print_page_title: Print or save as PDF
@@ -62,3 +64,6 @@ extra:
     provider: mike
 extra_css:
   - stylesheets/extra.css
+
+not_in_nav: |
+  manuscript.md
