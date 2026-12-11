@@ -1,0 +1,50 @@
+﻿Lit Review Community Meeting — November 16 Summary
+Meeting: Games-Based Library Services literature review, first community workshop Convener: David Gagnon Sources for this summary: Zoom transcript and chat log, Community Meeting Agenda (Nov 16), Room 1/2/3 output docs, GBLS_Nov16_meeting.pptx — all in the November 16 folder. Attended: David Gagnon, Chris Baker, Diane Robson, Kathleen Smith, Laura Turpin, Melanie Grey, Christina Sylka, Leah Maitland, Maggie Strittmater, Travis Windleharth, David McHugh, Spencer Micka, Natalie Beacom, Dustin Karls (departed early).
+Why we met
+The public draft drew 244 comments from 15 reviewers, touching every section. None of it was fundamental — it was all fixable. The comments were deliberately left unresolved as part of the record, to be closed by the people who raised them rather than by the author.
+
+
+The format was intentional: rather than a researcher going off to write a thing, we used the draft, the comments, and this meeting as back-and-forth activities so the result is communally developed. Three breakout rooms of about 25 minutes, report-outs, then commitments and a deadline.
+Decisions and ground taken
+1. We need a dedicated vocabulary section. Laura's point carried the room: nomenclature in this field is genuinely unsettled — which terms are subsets of which, what each word includes. No settled set of definitions exists for libraries. We will not solve it here, but we will call it out explicitly and establish scholarly definitions for the contested terms (appropriate, advisory, play, gamification, tabletop). Room 1 also flagged that we must distinguish "gaming" in our sense from gaming in the gambling sense — Melanie noted that in video game law, gaming is assumed to mean gambling, and ALA material has recently conflated the two.
+
+
+2. Chris's GBLS definition is useful but public-library-skewed, and the fix is a second axis. The proposed definition — "Library experiences and offerings directly centered around modern multi-format gaming media" — reads as public-library focused, especially around events and programs. Diane and Laura named what it misses: managing a technology- and games-rich space as part of the service profile, and academic and school library practice generally. The resolution: keep defining games-based library services, and separately define games-based librarianship by institution type — what does it look like for academic, public, and school librarians? Services then follow from role. David Gagnon's framing: these are orthogonal dimensions, and we still owe a definition of GBLS itself.
+
+
+3. The guiding question for the whole paper: what do we want to teach new librarians in library school? Diane's question, and Room 1 marked it as the question that should drive definitions, scale, and terminology. The lit review's utility is as something LIS instructors can point to — "all these people already thought about this" — as the framework for teaching games-based librarianship. Melanie's caution: break the definition into smaller areas rather than bloating one holistic definition.
+
+
+4. We should issue a community brief on digital lending — and we are honest that we have no negotiating body. We have individual connections at Steam, GOG, Xbox, but nothing coordinated; the only existing digital lending platform (Australia, five local studios) has no scale. What we can do is put a communally signed, roughly one-page document in front of industry: here is the formal definition of library needs, here are the attributes a real solution must have, here are the IP and pay-model requirements. Explicitly: we learned our lesson from ebooks — not more expensive, not a new middleman, no Hoopla/Kanopy of games. Low-hanging fruit first: abandonware and titles that don't compete with new sales, which is a win-win for access and name recognition, and it ties directly into preservation (recovering and archiving older IP, including games built for research and then neglected).
+
+
+5. On evaluation: only measure what matters; don't elevate what you can measure into what matters. Privacy is a tenet of librarianship, so we will never have Steam-style aggregate data — and that is partly a benefit. Playtime is a bad proxy for meaning (thousands of hours that mattered less than ten). Games uniquely offer evidence of impact that books never did — you'd never say a book was read for 47,000 minutes — but the infrastructure doesn't exist yet, and we must not slip into what schools do: holding games to an obscenely high evidence standard never applied to any other medium or learning activity. Practical directions from Room 2: streamlined, mostly multiple-choice instruments, possibly at return; post-mortems and player debriefs (where most current data comes from, with its own tradeoffs, including consent about what we collect and why); clear separation between registered library-hosted programs, checkouts, and passive play areas, which measure very different things; and qualitative evidence as legitimate — libraries as a place for good experiences, meeting community needs, local expertise in curating games for specific educational goals. Metadata should start affordance-first (controllers, platform, what it takes to run the game), not just physicality and genre.
+
+
+6. Structure: move the scope rationale up front. Room 3's core finding — readers hit historical sources before learning why they're included, and the Scope and Boundaries section that explains it sits around page 8. Move that explanation to the top. Also: tie sections to each other with cross-references rather than repeating, convert some historical references into clauses attached to newer citations to cut repetition, and bring in modern literature on opinion rather than resting on the 1980s satanic panic. Add the TTRPG media that brings outsiders in — Critical Role, Dimension 20.
+Open questions
+* Should we offer different frameworks per user base (public / academic / school), or one framework with institutional variants?
+* Multilingual and multicultural collections — games in Spanish, Mandarin, Hindi; Indigenous community collections. Raised by Kathleen and Melanie, not yet placed in the paper.
+* Revenue versus engagement as the frame for the scale argument. Healthy distinction, possibly unanswerable, since the available citations are revenue-centric.
+* Coverage versus limitations: David McHugh's proposal — either commit to covering all library types and tie each to robust sources, or move the thin ones (school libraries especially) into Limitations.
+* How the digital lending brief relates to a literature review. David Gagnon: "I'll think about how to reconcile that as a lit review instead of, like, action."
+* When does a circulating collection become a retro one? Still no answer. Related: copyright lockout and obsolescence; Chris noted the speedrunning community's territoriality about specific patches as a preservation wrinkle, which Travis confirmed the GAMER group has studied.
+Commitments
+* Numbers and words / glossary (Room 1) — No single lead claimed. Laura Turpin will work on vocabulary; Chris Baker and Melanie Grey will collaborate on a glossary, both explicitly declining lead (Chris: plate too full; Melanie: end of semester). Melanie proposed an email chain among the three to divide and conquer. Lead still unresolved. Contacts offered in chat: Chris.Baker@dpi.wi.gov, cmgrey@wisc.edu.
+* Infrastructure and evidence (Room 2) — David McHugh and Spencer Micka, jointly. David can commit time but not a fixed point of delivery (hiring ten people in ten days); Spencer offered to pick up whatever David can't. They agreed in chat to schedule a live working session soon.
+* Structure and coverage (Room 3) — Maggie Strittmater leads, on overall structure and TTRPGs (Strittmater@FDLPL.org / msstrittmater@gmail.com). Leah Maitland on modern citations, TTRPGs, and general help (lmaitland@wisc.edu / leahmaits@gmail.com). Travis Windleharth offered esports, TTRPGs, and/or school libraries — scope not yet pinned; he is sending a student to the next meeting and will follow up.
+* Backfill — David Gagnon will cover anything not picked up, and will send a follow-up email with the editing assignments plus this summary.
+
+
+Expected effort per section pass: a couple of hours.
+Next steps and deadline
+* Next meeting: Dec 1, that is the deadline for taking a substantive pass on the text.
+* Section leads take a pass on the text with these decisions in mind, and close the comments they resolve rather than leaving them open.
+* Still outstanding beyond the room assignments: about 80 volunteered citations need triage, and thin coverage of school libraries, esports, and non-D&D role-playing.
+* Most remaining section work depends on the survey timeline.
+* Two workshop meetings were the plan; we'll see where we stand after the second and decide whether more are needed.
+Also mentioned
+* Travis: foundry10 is fundraising now for a metadata project very close to what Room 2 described — capturing practitioner knowledge about which games fit which goals and contexts, across learning and (blurrily) entertainment games, paid and unpaid. Early stages. travis@foundry10.org.
+* Christina: vendor database usage stats report time-within-database, a possible precedent for engagement measures.
+* Laura shared the Wisconsin cohort write-up of the staff in-service Chris described — librarians playing pre-made characters in different library roles (board member, Friends of the Library, municipality) on a quest to recover an overdue book: https://wlresources.dpi.wi.gov/groups/wisconsin-games-learning-libraries-cohort/173/discussions/4158
+* Project site: https://gamesandlibraries.org/

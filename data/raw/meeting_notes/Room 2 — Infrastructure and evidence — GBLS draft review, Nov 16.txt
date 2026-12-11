@@ -1,0 +1,229 @@
+﻿Room 2 — Infrastructure and evidence
+Decide whether we issue the digital lending recommendation, and what we realistically ask libraries to measure.
+GBLS public draft review — community meeting, November 16, 2026. Examples below are verbatim reviewer comments from the public draft (244 comments, 15 reviewers), each anchored to the draft section it sits on. Draft: https://docs.google.com/document/d/1H1GukYCMkcPLsB6_aDUxkmjSB2D8W4H2/edit
+Themes 4 and 5 are this room's decisions. Themes 1, 2 and 3 are included for context: the numbers and the definition determine what we are able to claim and measure.
+Decisions to leave with: (a) does the paper call for a convening function on digital games borrowing, and in what language; (b) what we say about obsolescence, copyright lockout and the retro threshold; (c) whether we state plainly that no shared evaluation instrument exists; (d) how we resolve the equity-data vs minimal-patron-data collision.
+
+
+Theme 4 — Preservation and digital lending: reviewers want us to act
+This is where reviewers stop editing and ask the paper to make a recommendation.
+Examples from the comments
+Christopher Baker, with David McHugh replying — on “Build Institutional Capacity and Sustainable Service Models”
+Draft passage: Digital games introduce accounts, authentication, licensing...
+Comment: This. Is. HUGE... We NEED to develop a digital games-borrowing solution for public and academic libraries ASAP. There have been conversations involving GOG, EFGAMP, the VGHF, and others, but it's very slow-moving. There are a lot of motivated people nationally and worldwide seemingly doing segmented work in different areas, but communications and project work is decentralized. — McHugh: Might be useful to have something called the National Games & Libraries study make a clear recommendation for this to be figured out! Even the most watered down version could be a good foot in the door.
+
+
+Christopher Baker — on “Infrastructure, Metadata, Licensing, and Preservation Gaps”
+Draft passage: (section heading)
+Comment: Proper preservation and archiving of games literally cannot occur without the application of library & information science, so archiving and preservation of games firmly roots the work in libraries (more than museums). Only ~13% of video games (throughout all of history) are technically playable. There is an archiving / preservation / access crisis on our hands. gamehistory.org/87percent
+
+
+Diane Robson (reply) — on “Infrastructure, Metadata, Licensing, and Preservation Gaps”
+Draft passage: (same thread)
+Comment: There comes a time in every game collection where the library has decided if they will preserve games or not. When does your new game collection become a retro game collection? If you have a Wii console, it's retro. Do you play it until it breaks? Pull it back into a retro collection? There are lots of questions and few answers for libraries who aren't archives but have game collections that age quite rapidly.
+
+
+Simon, with replies from Laura (Anonymous) and Lane Koughan — on “Libraries, Public Knowledge, and the Contemporary Information Environment”
+Draft passage: A game may be nominally available yet remain unusable without hardware, broadband, accounts, controllers, accessible interfaces...
+Comment: This might be a good section to mention the issues with access, emulation and legality in games. Further than physical and staff resources, some games and other experiences lay effectively lost behind IP, copyright and distribution laws. — Laura: And technological obsolescence. — Koughan: UWash GAMER highlights this in the 2026 Save The Games presentation; I can send a copy of the deck your way to build out the citation.
+
+
+David McHugh — on “Infrastructure, Metadata, Licensing, and Preservation Gaps”
+Draft passage: Bianchini and Munini (2025) show that infrastructure gaps also include the absence of practical classification systems...
+Comment: may be worth noting that usable collections and preservation-focused ones are usually opposite. A high circ collection may aspire to the games to be played to their last ounce of usability (til one too many card rips).
+
+
+David McHugh — on “Infrastructure, Metadata, Licensing, and Preservation Gaps”
+Draft passage: Proprietary platforms can change authentication, remove content, end server support...
+Comment: Legacy style board games are quite popular and very complicated, given that they're intended to be played once. Some libraries have gotten creative with making them reusable, though I'm guessing not in fully copyright compliant ways... e.g., is it best practice to make copies of the rules or high-use cards?
+
+
+David McHugh — on “Description, Discovery, and Games Advisory”
+Draft passage: Relationship and version metadata are equally central because games are unstable, networked works...
+Comment: emulation is probably out of scope but is another interesting related topic, getting into the challenges of access, preservation, and IP
+
+
+Room notes
+—
+
+
+Theme 5 — Evaluation has no shared instrument
+If no published framework exists for GBLS evidence, reviewers want us to say so plainly, and to resolve the collision between the equity data we ask for and libraries' minimal-patron-data value.
+Examples from the comments
+David McHugh — on “Equity, Accessibility, and Participation Gaps”
+Draft passage: Studies rarely report disability, language, income, transportation, technology ownership, caregiving...
+Comment: this is tough to collect in library settings and library records collection conventions skew towards minimal patron data collection (privacy is a core value). So... what are we realistically recommending here?
+
+
+Spencer Micka — on “Evaluate, Adapt, and Decide What to Sustain”
+Draft passage: Evaluation should also examine implementation and participation. Completion, repeat attendance, observation, interviews, facilitator records...
+Comment: a significant barrier to the collection, retention, and evaluation of such data is not only a consequence of competing institutional factors related to patron data privacy measures, but also guidance on a framework-based implementation exemplar... if there is not already study (or studies) published with empirical or proposed framework exemplars for collecting such evidence, I would suggest it be explicitly noted as such.
+
+
+David McHugh — on “(privacy framing)”
+Draft passage: (patron data / privacy)
+Comment: ALA should have some relevant resources, values, etc. on privacy, some of which would be relevant here.
+
+
+David McHugh — on “Game Evaluations are Not Without Concern”
+Draft passage: (section heading)
+Comment: heading makes it sound like the concerns are with the evaluations which does not match the next paragraph
+
+
+David McHugh — on “Evaluate, Adapt, and Decide What to Sustain”
+Draft passage: Finally, assessment should inform decisions rather than merely defend continuation...
+Comment: Might be worth checking on Wardrip & Millerjohn's work for makerspace assessments (most of it done in libraries, I believe). May have transferable designs.
+
+
+David McHugh — on “Select, Describe, and Provide Access to Appropriate Games”
+Draft passage: Tabletop accessibility frameworks identify visual, physical, cognitive... barriers
+Comment: I've used Meeple Centred Design: A Heuristic Toolkit for Evaluating the Accessibility of Tabletop Games (meeplelikeus.co.uk)
+
+
+David McHugh — on “Library Services Inside Games and Virtual Worlds”
+Draft passage: Chow et al. (2012) provide empirical grounding... through a mixed-method usability and needs assessment
+Comment: NN/g is a leader in UX and has a couple relevant articles for usability, could be useful to librarians looking for guidance on how to start such assessments: nngroup.com/articles/usability-heuristics-board-games/ and .../usability-heuristics-applied-video-games/
+
+
+David McHugh — on “Defining Games-Based Library Services”
+Draft passage: (assessment framing)
+Comment: Maybe relevant: Valerie Shute's “stealth assessment”
+
+
+Christopher Baker, with David Gagnon replying — on “Circulating and In-Library Game Collections”
+Draft passage: (section heading)
+Comment: This is going to be SO heavily informed by our surveying... We are going to get some really strong numbers related to check-outs, turnover rates, and games-based collection “health” throughout the nation. — David Gagnon: I'd love to add the survey into this piece. It will make it truly “complete.” That means we should get that published ASAP so we can cite it here. I can take lead on that.
+
+
+Room notes
+—
+
+
+Report out (4 minutes)
+Decision made:
+—
+Still open:
+—
+Owner and deadline:
+—
+Context — the other themes
+These themes belong to another room. They are recorded here so this room can see the full set of five and flag anything that collides with its own decisions.
+Theme 1 — The opening numbers need work
+Market and participation figures carry no stated scope, sources disagree, and several claims are uncited. This drew more comment than anything else in the draft.
+Anonymous (6 reviewers added +1: Sara White, Christina Sylka, Mackenzie Johnson, Spencer Micka, Melanie GREY, Leah Maitland) — on “Games as Mainstream Cultural Media”
+Draft passage: Recent market analyses estimate global game revenues at approximately $189-197 billion annually, generated by an estimated 3.6 billion players...
+Comment: What is the scope of this data? Is it just the video game industry, or does it also incorporate board/card/RPG games?
+
+
+Melanie GREY (reply on the same thread) — on “Games as Mainstream Cultural Media”
+Draft passage: (same revenue passage)
+Comment: Also, does this include streaming? Because some studies include that as part of the game industry.
+
+
+Jonathan Gronli — on “Games as Mainstream Cultural Media”
+Draft passage: In the United States, approximately 60 percent of adults report playing... more than 212 million Americans
+Comment: While “more than 212 million Americans” sounds impressive, it is a number that could use more context. Some slight descriptive elements as to which surveys are being referenced and what the surveys are covering specifically within games could drive this statement and number harder. For example, the ESA's survey shows around 212.6 million video game players in the US.
+
+
+Lane Koughan — on “Games as Mainstream Cultural Media”
+Draft passage: (the $189-197 billion revenue passage)
+Comment: This needs a citation. An alternative approach is using engagement statistics instead of $$$. (Cable/Streaming engagement vs game participation.)
+
+
+David McHugh — on “Games as Mainstream Cultural Media”
+Draft passage: approximately 60 percent of adults report playing...
+Comment: is this up to date? how reliable is the source? (the one's I've seen are in this ballpark but games industry sources read differently than academic, etc.)
+
+
+David McHugh — on “Professional Practice, Education, and Training Gaps”
+Draft passage: Elkins and Hollister (2020)... in a survey of 24 U.S. LIS educators
+Comment: when the N is so small, I find percentages a little misleading, relative to just stating 10 out of 24, etc.
+
+
+David McHugh — on “Community, Belonging, Wellness, and the Public Commons”
+Draft passage: (section heading)
+Comment: lots of good examples here, could potentially benefit from clearer sense for which parts generalize under what circumstances. percentages are often presented without useful context like N size or study limits
+
+
+Spencer Micka, seconded by Melanie GREY — on “Games as Mainstream Cultural Media”
+Draft passage: (the 60-percent adoption paragraph)
+Comment: A data visualization here would be helpful to illustrate comparison of “gaming”. As the overall paragraph appears to reference video games, distinction between what constitutes “games” here is needed (are TableTop games included in this metric?) — Melanie GREY: particularly if it compares games with other entertainment activities and media.
+
+
+Theme 2 — We have not settled our own vocabulary
+Appropriate, advisory, play, gamification and tabletop are contested or undefined. Rehearsal spaces was the best-received phrase in the draft, yet we drop it where it applies.
+Sara White, with replies from Lane Koughan, David Gagnon, Melanie GREY — on “Abstract”
+Draft passage: ...collection development, description and discovery, advisory, programming...
+Comment: What does “advisory” mean in this context? — Lane Koughan: if this is trying to avoid using facilitate again, possibly “facilitator guidance”. — David Gagnon: Good catch... advisory was being used as a synonym for “facilitation” in the prior clause. — Melanie GREY: I agree that advisory in this context might be too confusing.
+
+
+M. Strittmater — on “Select, Describe, and Provide Access to Appropriate Games”
+Draft passage: (section heading: ...Appropriate Games)
+Comment: The word appropriate is incredibly subjective. who is to say what is and is not appropriate, for who, when, where and how... I find it tends to censor things more than it helps define things. I suggest a different way to express what you are trying to convey. I would avoid the word appropriate.
+
+
+Lane Koughan — on “Games as Mainstream Cultural Media”
+Draft passage: approximately 60 percent of adults report playing
+Comment: It might be worth it to define the definition of play that you are using for this work. Play as a word is extra loaded, so if someone really focuses on the participants motivation, rather than interaction, it could cause some issues.
+
+
+Jonathan Gronli, Christopher Baker, Lane Koughan, Melanie GREY — on “Games for Learning, Health and Well Being”
+Draft passage: Gagnon (In Press) argues that games are uniquely suited as cognitive and affective “rehearsal spaces.”
+Comment: Gronli: Rehearsal Spaces is a bit more wildly of an accessible term for people than Huizinga's “Magic Circle.” — Baker: YES, Rehearsal Spaces is such a good way of putting it. — Koughan: Is it worth establishing the association to Huizinga/Salen&Zimmerman, and reinforcing why “rehearsal spaces” is the language used for this work?
+
+
+Lane Koughan — on “Libraries, Public Knowledge, and the Contemporary Information Environment”
+Draft passage: The case for GBLS is especially consequential in an information environment marked by abundance, fragmented attention...
+Comment: Is there a reason rehearsal spaces isn't used here?
+
+
+Spencer Micka — on “Defining Games-Based Library Services”
+Draft passage: Full games organize participation through interdependent rules, choices, goals, feedback...
+Comment: Citation needed for clarity on whose definition of Gamification is being utilized here. I would suggest Deterding, Dixon, Khaled, and Nacke (2011) for their proposal that gamification extends to non-game contexts.
+
+
+David McHugh — on “Defining Games-Based Library Services”
+Draft passage: (the games / gamification distinction passage)
+Comment: is this our own definition or should we cite someone here?
+
+
+David McHugh — on “Games, Gamification, and Play”
+Draft passage: Scholars in game studies and library science draw a clear conceptual distinction between games and gamification...
+Comment: “Book It” being a classic library gamification example. More examples and list of research: ala.org/future/trends/gamification
+
+
+David McHugh — on “Abstract”
+Draft passage: (abstract definition clause)
+Comment: seems to overlap with our definition of gamification
+
+
+David Gagnon — on “Analog, Digital, and Hybrid Affordances”
+Draft passage: (section heading)
+Comment: I'm noticing this section uses Seay far too much. We may need to go outside of the library world to get these definitions.
+
+
+Theme 3 — The definition of GBLS is contested
+Chris proposes his definition citing survey agreement; Diane names what it misses. This is a decision the paper owes its readers.
+Christopher Baker — on “Defining Games-Based Library Services”
+Draft passage: (section heading)
+Comment: I think we might want to include the particular definition of Games-based Library Services that I “created” here; based on our surveying, it seems the national library community agrees with my definition pretty handily. I think this is the chance for us to concretize our new term as being rooted in both thoughtful, practitioner-informed experience AND peer reviewed agreeance with librarians throughout the U.S. Thoughts?
+
+
+Diane Robson (reply) — on “Defining Games-Based Library Services”
+Draft passage: (same thread)
+Comment: Managing a technology-rich game space is a significant part of our daily responsibilities, so if that aligns with in-library access or spatial design, it's covered. If not, space management involves stacks management, technology troubleshooting, cleaning, and staying current with new and old technologies. While staying current with technology could be considered part of collection development, I don't believe it is commonly viewed that way.
+
+
+Diane Robson — on “(audience and expertise)”
+Draft passage: (cross-library / cross-campus framing)
+Comment: Cross-library and cross-campus. In an academic space we generally speak about cross-campus as well as interdisciplinary when we want to talk about audience and expertise... bringing down silos and building a community of gaming across campus and out into the community is key to sustainability for some special collections.
+
+
+Diane Robson — on “(collections framing)”
+Draft passage: (games as sources)
+Comment: Games are primary sources for students studying game design and narrative. They are used to support coursework. I'm not sure if that belongs here or elsewhere.
+
+
+David McHugh — on “Defining Games-Based Library Services”
+Draft passage: Games-Based Library Services is used here as an umbrella term for library work involving games, gameful systems, and play...
+Comment: what about related terms? (gaming, ttrpg, esports, etc.) and what about other databases?

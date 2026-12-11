@@ -1,0 +1,172 @@
+﻿Downstream Scholarship Enabled by Open Game Data and ARIS
+Source: OpenAlex citation search, 2026-11-27, on the OGD papers (JCSG 2023, CoG 2024) and the ARIS papers (Holden et al. 2013; Gagnon 2023). OpenAlex undercounts, so this is a floor. Scianna's dissertation was NOT found in OpenAlex; add title and year from David. Items marked [CONFIRM] need David to say whether the work used the infrastructure or only cited it.
+A. Open Game Data: scholarship by researchers outside David's byline
+Dissertations
+
+
+* Vartanov, A. (2026). Serious Games: Automating Large-Scale Data Analysis. Universidad Complutense de Madrid (Docta Complutense). Cites OGD CoG 2024. David co-supervised the Madrid intern and the Autocoder paper grew from it. [CONFIRM role]
+* Scianna, J. dissertation, UW-Madison. [ADD title/year] First outside scholarship from OGD (David).
+
+
+Scianna (outside-built analyses on OGD data)
+
+
+* Scianna, J., & Knowles, M. (2024). Exploring Variance: Seeking Nuanced Stories Within ENA. CCIS. Cites OGD JCSG 2023.
+* Scianna, Gagnon & Knowles (2021). Counting the Game. ICQE.
+
+
+Baker group (Penn), using Aqualab/OGD data
+
+
+* Liu, Slater, Andres et al. (2023). Struggling to Detect Struggle in Students Playing a Science Exploration Game. CHI PLAY.
+* Liu, Slater, Swanson et al. (2024). Identifying When and Why Students Choose to Quit Jobs. JCSG.
+* Liu, Wei, Baker et al. (2025). LLMs and ML to Detect Struggle in Educational Games. AIED.
+* Zambrano, Barany, Ocumpaugh et al. (2025). Unlocking Gameplay Insights with Epistemic (Ordered) Network Analysis. Journal of Science Education and Technology.
+
+
+Independent groups citing OGD
+
+
+* Gomez, Ruipérez-Valiente, García Clemente (2024). Developing and validating interoperable ontology-driven game-based assessments. Expert Systems with Applications.
+* Haak, Skinner, Ratan (2025). Engineering Open by Design into Research Infrastructures. Research Ideas and Outcomes.
+* Hurst, Krampe, Bennin (2026). Game engines for sustainable open science software: a case study. Entertainment Computing.
+* Stiftl, Eichhorn, Plecher (2026). Towards Shared, Open Infrastructure for Kanji Learning Games Analytics. CCIS. (Germany)
+* Xu & Ji (2026). Reinforcement Learning Measurement Model. arXiv.
+* Drucker, Stanley, Fitsner (2026). Exploring Player Behaviour in Counter-Strike: GO as a Mobility Problem. FDG. (cites CoG 2024)
+* Lopes de Santana Vazquez & Kohwalter (2026). PinGA: Semi-Automated Provenance Instrumentation for Digital Games. SBGames. (Brazil; cites CoG 2024)
+* Papadogiannis, Wallace, Karountzou (2024). Educational Data Mining: A Foundational Overview. Encyclopedia entry.
+
+
+Count: 8 independent items, plus about 6 Penn/Baker-group items, plus the Scianna and Vartanov scholarship. 12 of these are 2024-2026.
+B. ARIS: scholarship, dissertations and books enabled by the platform and its community
+Dissertations
+
+
+* Oltman, J. L. (2018). Exploring a Curriculum-Embedded, Constructivist-Inspired, Augmented Reality Game Within an [classroom]. [CONFIRM used ARIS]
+* Hawkinson, E. (2024). Immersive Simulations in Tourism Education: A Case Study. Boise State. Cites Holden et al.
+* Litts, B. K. dissertation (UW-Madison, ARIS design) [ADD; she is now faculty at Utah State]
+
+
+Books and chapters
+
+
+* Dunleavy, M., & Dede, C. (2013). Augmented Reality Teaching and Learning. Springer.
+* Haderlie, Chauhan, Lewis et al. (2018/19). The Graduation Game: Leveraging Mobile Technologies to Reimagine Academic Advising. Springer.
+* Smith, Martin, Gagnon, Litts, Gottlieb (2013). Designing and Building Mobile, Locative Games with ARIS. ETC Press. (David co-author)
+* Gagnon, Vang & Litts (2015). Learning through Design: ARIS. ETC Press. (David first author)
+* Papadimitriou & Virvou (2025). Computer Games for Entertainment and Education: A Literature Review. Springer.
+
+
+Articles and proceedings from other research groups
+
+
+* Kyza & Georgiou (2018). Scaffolding augmented reality inquiry learning: TraceReaders. Interactive Learning Environments.
+* Martin, Dikkers, Squire (2013). Participatory Scaling Through Augmented Reality Learning Through Local Games. TechTrends.
+* Litts, Searle, Brayboy (2020). Computing for all?: critical biases in computational tools. BJET.
+* Litts & Lewis (2019). Mobile Augmented Reality: Exploring a new genre of learning. GetMobile.
+* Litts, Chauhan, Mortensen (2019). I'm Drowning in Squirrels! IDC.
+* Lamarra, Chauhan, Litts (2019). Designing for Impact. IDC.
+* Searle, Casort, Litts (2017). Connecting Space and Narrative in Culturally Responsive Making in ARIS with Indigenous Youth. FabLearn. Also Cultural repertoires (2018).
+* Gravel, Millner, Tucker-Raymond et al. (2022). Teachers' transdisciplinary... International Journal of STEM Education.
+* Davis, Kamarainen, Storksdieck (2021). Location-Based AR to Engage Art-Oriented Girls. Frontiers in Education.
+* VanMeerten & Varma (2017). Exploring Student Engagement in an AR Learning Game. IJGCMS.
+* Perry (2015). Gamifying French Language Learning. Procedia.
+* Wolf, Wehking, Söbke (2020). Location-based Apps in Environmental Engineering Higher Education. CEUR.
+* Berge, Cox, Murray (2022). Adventures in TwineSpace. LNCS.
+* Green, Hargood, Charles (2021). UX Principles for Interactive Narrative Authoring Tools. JOCCH.
+* Gomes & Maraschin (2017). Semioses acionais na jogabilidade de um jogo móvel de localização. Revista do Gelne. (Brazil)
+* Pireva & Shatri (2026). VR/AR as tools for improving students' performance in STEM. Frontiers in Education.
+* Aliev et al. (2025), Jiang et al. (2026): recent applied uses.
+C. Caveats
+* Citing is not the same as using. Verify with David which items built on OGD or ARIS rather than cited them.
+* ARIS has far more reach than OpenAlex shows (David's bio: thousands of location-based games). Pull the ARIS Google Scholar "cited by" list and the ARIS user community for counts.
+* For the letter: the sentence is "N independent scholars in M countries have published work built on infrastructure I created."
+* * D. Community (from David, 2026-11-27)
+* The Open Game Data Slack community has 203 members internationally. Its office hours, now expanding into workshops and town halls, are becoming a site where the next generation of mentoring, grant-writing and collaborative researchers form. Members value open science and collaboration beyond what their own labs could do alone. Building collaborative academics is an uphill battle, but hiring Laurel Haak (former ORCID executive director) puts us on our way. Last April I hired Haak and Shari Metcalf (from Harvard, where she worked under Chris Dede) as project managers to prepare the MSRI proposal. They have since been rehired as Scientist IIs and are PIs in my lab. [CONFIRM exact titles, dates, and whether MSRE means MSRI (Mid-scale RI); ORCID wording: she led ORCID as executive director, so use that rather than founder unless you want it as David's phrasing.] Haak is also a co-author of the 2025 OGD-citing paper Engineering Open by Design into Research Infrastructures, listed in section A. [CONFIRM: member count date; office-hours attendance and number of events]
+* * E. Lab leadership (from David, 2026-11-27)
+* I now have 3 other PIs in my lab: Luke Swanson (Scientist I and PI, a former hire who built OGD), Laurel Haak and Shari Metcalf (Scientist IIs and PIs, hired as project managers last April). [CONFIRM the three are Swanson, Haak and Metcalf; titles and dates.]
+* * * F. ARIS citation count and dissertations (OpenAlex, 2026-11-27)
+* Floor, not total: OpenAlex indexes only 84 citations across 14 ARIS-family items. Google Scholar will be several times higher; pull the "cited by" counts for the ARIS platform papers (Holden et al. 2013 and Gagnon 2010/2023) and the ETC Press books there before quoting a number.
+* - 79 unique works cite the ARIS-family papers (Holden 2013 platform, Martin 2013, Gagnon 2010/2023, Holden 2015, Situated Learning 2013). By type: 36 articles, 22 conference papers, 11 book chapters, 7 dissertations, 3 other. Citations run 2013 to 2026 (peak 14 in 2019; 10 in 2015 and 10 in 2018).
+* - Separate: Carlson & Gagnon (2016), Augmented Reality Integrated Simulation Education in Health Care, has 100 citations and 95 unique citing works in OpenAlex (nursing and health simulation). It extends ARIS into health education.
+* * Dissertations citing the ARIS papers
+* - Hawkinson, E. (2024). Immersive Simulations in Tourism Education: A Case Study. Boise State.
+* - Merandy, J. A. (2019). Vanishing Leaves: A Study of Walt Whitman Through Location-Based Mobile Technologies. CUNY.
+* - Tesolin, A. (2020). Usability of mobile augmented reality authoring tools for the creation of accessible content. Athabasca University.
+* - Urpilainen, N.-S. (2019). Practicing English and Swedish as foreign languages cooperatively through a mobile game: a case study. University of Jyvaskyla (Finland).
+* - Frink, J. (2015). Co-constructed from the Margins: The Intersection of Design, Practice, and Technology within Changing... University of Rochester.
+* - Le Blanc (2016). Gender and Gaming: Postmodern Narratives of Liminal Spaces and Selves. Georgia State.
+* - Oltman, J. L. (2018). Exploring a Curriculum-Embedded, Constructivist-Inspired, Augmented Reality Game. [from earlier search]
+* Not counted: one Greek dissertation on translated children's literature (Tsimpida, 2018), likely a false match. Verify before use.
+* * Dissertations citing Carlson & Gagnon 2016 (health simulation)
+* - Firas Khraisat (2025). Simulation-Based Learning in Nursing Education: Current Evidence and Future Directions.
+* - Norman Cadiz Belleza (2022). Effect of Simulation Learning on Graduate Student Attitudes Toward Interprofessional Teams and the Team Approa.
+* - Naazlene Patel (2019). Possible futures of health technologies for South Africa towards 2035.
+* - Francisco Javier Mourín Moral (2023). Tecnologías interactivas y dispositivos móviles en la enseñanza de ciencias biomédicas.
+* - Lai Yee Lau (2023). A narrative inquiry study to explore new graduate nurses' experience with virtual simulation.
+* * Verify each dissertation actually used ARIS (vs. cited it) before the letter claims "built with ARIS".
+* * G. Lab PIs (confirmed by David): Swanson, Metcalf and Haak.
+* * * H. Works that mention arisgames.org (OpenAlex full-text search, 2026-11-27)
+* This catches papers that name the ARIS site or platform even when they do not cite the ARIS papers. It found 58 works: 30 articles, 11 conference papers, 11 dissertations, 2 book chapters, plus a book, report, review and preprint, from 2009 to 2024. Only some overlap section F. Combined with F, the ARIS-linked dissertation count is now about 18. They span the US, Finland, Greece, Brazil, Armenia, Norway, Ecuador, France and Spain, which supports the international ARIS community claim. Language-learning (Thorne, Hellermann, Perry, Shea, Howard) and Brazilian psychology (Maraschin group) are clear clusters.
+* * Dissertations that mention arisgames.org
+* - Michael Paul Medlock-Walton (2012). TaleBlazer : a platform for creating multiplayer location based games. 
+* - Mikko Vinni (2012). Cognitive dimensions in software development. UEF eRepo (University of Eastern Finland)
+* - Molly O'Dwyer (2013). What's that building? The use of App Inventor to create an interactive mobile application campus tour. Carolina Digital Repository (University of North Carolina at Chapel Hill)
+* - Jo Dugstad Wake (2013). Mobile, location-based games for learning: Developing, deploying and evaluating mobile game technology in. NVA (Nasjonalt vitenarkiv)
+* - Póti Quartiero Gavillon (2014). Videogames e políticas cognitivas. Lume (Universidade Federal do Rio Grande do Sul)
+* - Andrew Christian Roth (2014). A Creative Exploration of the Use of Intelligent Agents in Spatial Narrative Structures. YorkSpace (York University)
+* - María Roussou (2015). Σχεδιασμός βιωματικών μαθησιακών σεναρίων επαυξημένης πραγματικότητας με εφαρμογή στην περιβαλλοντική εκπ. Institutional Repository Hellanicus
+* - Saridaki Maria (2016). Παιγνιώδεις αλληλεπιδράσεις: το ψηφιακό παιχνίδι στην εκπαιδευτική εμπειρία ατόμων με νοητική αναπηρία. 
+* - Ruzana Galstyan-Sargsyan (2019). Towards the Development of an Effective Online Language Learning Model in a University Environment. RiuNet (Universitat Politècnica de València)
+* - Jesse A Merandy (2019). Vanishing Leaves: A Study of Walt Whitman Through Location-Based Mobile Technologies. CUNY Academic Works (City University of New York)
+* - Panagiotis Tragazikis (2021). Αφηγηματικά και λειτουργικά μοτίβα και συμμετοχικός σχεδιασμός ψηφιακών παιχνιδιών για την αειφορική διαχ. 
+* * Verify each actually used ARIS before saying "built with ARIS".
+* * I. Early-career scholars built on ARIS (from David): Breanne Litts, Chris Holden, James Mathews, Chris Blakesley, Seann Dikkers, and the international ARIS community. Litts (ARIS-based papers 2017 to 2019 in section B) is now faculty at Utah State. TO DO: pull each person's first ARIS-based publications, dissertations and current position to make a table: "Person / ARIS work / early-career output / now". [CONFIRM spelling of Blakesley and full names.]
+* * * J. ARIS summits and game jams (research 2026-11-27; David's correction: the international summits ran in Madison alongside the Games+Learning+Society (GLS) conference)
+* Verified in public sources:
+* - ARIS Summit at GLS, Madison: 2014 (arisgames.org/2014-aris-summit-gls; about 40 people from various backgrounds, preview of new ARIS software, breakout sessions, micro-presentations recorded; Denise Bressler helped organize via the ARIS Google group) and July 2015 (UBC teacher Craig Brumwell traveled to attend and present; blog describes Gagnon hosting a summit each year to bring together ARIS users worldwide, with developer updates on the new editor and ARIS joining Field Day Lab). Source: localgameslababq.wordpress.com (June 2014); blogs.ubc.ca/craigbrumwell565a (July 2015).
+* - David's CV lists "Organizer, International ARIS Summit (2013-2016)" and co-organizer of the 2010 GLS Mobile Learning Summit.
+* - ARIS Game Jams: Gagnon's 2010 thesis appendices list 2009 and 2010 Game Jam projects. The 2011 ARIS Global Game Jam involved over 100 participants and 127 games (Holden et al. 2013 platform paper), covered by The Daily Page (Conklin, April 2011). Press: also in David's CV. Over 10,000 ARIS users had created content by January 2013.
+* - Martin et al. 2013 (TechTrends) names "design jams" as one of the three main ways people start with ARIS.
+* RESOLVED (David, 2026-11-27): the jam's goal was 50 games in 50 hours; the result was 127 games from 100+ participants (Holden et al. 2013). The sourced event is the 2011 ARIS Global Game Jam, not 2013. Year confirmed by David: 2011. [Add YouTube link for the goal wording.] Earlier note, superseded: no public record of a separate 2013 jam was found. Only the 2011 jam (127 games) turned up. David: please give the date, host/venue, participant count and a link, or confirm whether it was online. I will not cite the 50 games figure until it can be sourced.
+* * * K. GEE! Learning Game Awards (David, 2026-11-27; public facts from geeawards.com)
+* David's words: He founded the GEE! awards with David McHugh and has collected international acclaim there. They are now merging with the Games for Change award to make the G4C GEE! Learning Game and Classroom Ready Game Awards, run by a distributed and open community. [CONFIRM: merger name, scope, timeline; whether public yet. I found no public announcement.]
+* Verified on geeawards.com (About Us and 2026 page):
+* - Named for James Paul Gee, who lent his name. Judged by international leaders in the field. Finalists showcase at the Play Make Learn conference (PML, which David co-founded). Category set in 2026: Formal Learning, Informal Learning, Analog Games, plus Student Created in earlier years (2021 winners page).
+* - David Gagnon and David McHugh are the co-chairs ("the Davids"). Gagnon: Director & Founder of Field Day, co-founder of PML. McHugh: founding member of both PML and the GEE! Awards; Teaching Faculty III at the UW-Madison Information School (iSchool), where he teaches future librarians and information professionals technology, design and games; former Games & Learning Liaison at the Wisconsin DPI. 
+* - 2026 winners include iCivics, "Do I Have a Right?" (Formal) and Labbox Education, "Reactor Rescue" (Analog); judges include people from Urban Arts, Age of Learning, Games for Change, the University of Chicago Weston Game Lab and the WI DPI. 2026 Informal: no winner awarded.
+* Why it matters for the iSchool application:
+* - McHugh is iSchool faculty. The award is already a working collaboration between David and the department, aimed at librarians, DPI and public-library partners (Chris Baker, DPI, judges). This answers the panel's thin-LIS-engagement point and the library-partner clarification (#4). [CONFIRM McHugh is OK being named; consider asking him to speak to it.]
+* - The Games for Change merger gives the awards national reach and a distributed, open governance model, which matches the community infrastructure theme (OGD Slack, ARIS summits).
+* - Also on that page: "hundreds of educational papers" cite ARIS (links to Scholar search of arisgames.org); David has been producer or lead designer for over a dozen award-winning games; invited or keynote speaker for the White House OSTP, the Smithsonian NMAAHC, MacArthur Foundation, Pearson Foundation and Serious Play.
+* TO ADD: international acclaim evidence (entry counts by country, finalists' countries, press, award year the awards began).
+* * * J2. Internal jams and global workshops (David, 2026-11-27; Vimeo checked)
+* - The 2011 ARIS Global Game Jam (50 games in 50 hours goal, 127 games, 100+ participants) was run with the internal ARIS community [David: "with folks internally"]. [CONFIRM how internal vs. open to the public; the Holden 2013 paper and The Daily Page call it global.]
+* - Vimeo 47970874, "2012 ARIS (Design Team) Game Jam" (UW Mobile Learning Incubator, posted Aug 2012): an annual internal design-team jam to explore future directions of ARIS and mobile media, and to build community as the team grows and disperses. 2012 team: Phil Dougherty, Jacob Hanshaw, John Martin, David Gagnon, Breanne Litts, Rex Beaber, Toussaint Minett, Shelby Copeland, Luiz Lopes, Jim Matthews, Chris Holden (New Mexico), plus Fred Adam and Veronica Perales visiting from Murcia, Spain. David wrote "2021"; the video is 2012, so I used 2012. [CONFIRM]
+* - Link back to the scholarship: Veronica Perales Blanco is first author of the 2024 paper on laboratory-practice teaching units that mentions arisgames.org (section H), and "How to make classrooms creative and open spaces: ARIS games" (2013) is by Fred Adam; the Murcia visitors went on to publish with ARIS. [CONFIRM same people]
+* - ARIS workshops ran all over the world (David). TO ADD: list of places and years (Florence keynote, Aalto/Helsinki 2012 and 2016, Stockholm 2016, Murcia, and others from the CV).
+* * * L. Vault and public-media partners (David, 2026-11-27)
+* - Vault Learning Games Library (vaultlearninggames.org): "the largest library of free learning games on the web", curated by Field Day Lab, for formal learning in grades 3 and up, Chromebook-compatible, modeled on the public-media success of PBS KIDS. Games come from many studios (e.g. Locke's Gambit, made with IEEE). Built as a collaborative community. Erik Harpstead is part of the team.
+* - Public media framing: David's talks present Vault and OGD as a new public-media infrastructure for games: Meaningful Play 2024 keynote "It's Time To Create a New Public Media Using Games"; CMU HCII seminar (April 2025) "Developing a New Public Media and Open..." ; Games for Change Festival talk (Open Game Data case study "Building Public Media for Educational Games"); Meaningful Play 2026 session reported by the Joan Ganz Cooney Center (Nov 2, 2026): "What could we accomplish if games had a public media infrastructure of their own?" The OGD steering committee includes Michael Levine, founding executive director of the Joan Ganz Cooney Center.
+* - Games for Change: collaboration is through the GEE! merger (section K) and the festival talk. Cooney Center: public reflections on David's session plus Levine's advisory seat. PBS: David says a collaboration is now underway; I found no public record, only PBS KIDS as the model and Wisconsin PBS funding of Jo Wilder. [CONFIRM what the PBS collaboration is: PBS Wisconsin or PBS Kids, what it produces, funder, date, who may be named.]
+* For the letter: this is the strongest answer to the committee's "independent intellectual agenda" objection: a coherent program (ARIS -> OGD -> Vault -> public media for games) with partners from the library, public-media and advocacy fields.
+* * * M. Public Games Cooperative and OGD steering committee (research 2026-11-27)
+* - Public Games Cooperative: an emerging initiative to build a sustainable open-source public-media ecosystem for producing, distributing, researching and evaluating games. Brendon Trombley (Lead Game Designer, Games for Change) introduced it at the OGD Town Hall of Nov 16, 2026 (opengamedata.io case study "Building Public Media for Educational Games"). Gagnon presented "From Vision to Collective Action: Building the Public Games Cooperative" at Meaningful Play 2026 (Oct 13-15, Carnegie Mellon), reported by the Joan Ganz Cooney Center (Allisyn Levy, Nov 2, 2026). Gagnon's Nov 20, 2026 post "Building a Public Media for Games: Three Conferences, One Big Idea" ties the Coop to OGD and Vault.
+* - I found no public steering-committee page for the Coop itself. The only public steering list is the Open Game Data one (opengamedata.io/our-team). If the Coop has its own, send it. [CONFIRM which committee you meant]
+* - OGD Steering Committee: David Gagnon (founding director), Sarah Gagnon (Studio Director, Field Day), Laurel Haak (Founding Executive Director of ORCID; CEO, Mighty Red Barn), Erik Harpstead (Senior Systems Scientist, CMU HCII), Jeremy Roberts (Incredible Pear; formerly Senior Director of Learning Technologies, PBS KIDS Digital), Magy Seif El-Nasr (UC Santa Cruz, Dept. Chair, Computational Media), Luke Swanson.
+* - OGD Advisors: Courtney Bell (UW-Madison), Michael H. Levine (Kapor Center; founding executive director, Joan Ganz Cooney Center), David Lowenstein (Lionstone Consulting; former Senior Director, PBS KIDS), Jan L. Plass (NYU), Susanna Pollack (President, Games for Change), Robert Russell (retired NSF program director), Jennifer Scianna (UW-Madison PhD candidate), Jessica Wise Younger (Digital Promise).
+* - OGD Project Leadership: Jim Mathews (Vault Project Lead; Education Director, Field Day), Allisyn Levy (Vault community and product consultant; Joan Ganz Cooney Center), David McHugh (GEE! Awards Project Lead; iSchool), Brendon Trombley ("Town Hall" community facilitator; Games for Change lead game designer; David says he is now a project lead in the Public Games Coop).
+* - Impact reading: the steering committee and advisors span NSF, PBS KIDS, the Cooney Center, Games for Change, NYU, CMU, UCSC, Digital Promise and ORCID. Magy Seif El-Nasr and Robert Russell are also on David's candidate reference list; confirm whether serving on his steering committee affects their use as independent references. PBS link: two PBS KIDS alumni (Roberts, Lowenstein) are on the committee/advisors; David's "now PBS" collaboration is still unspecified. [CONFIRM]
+* - Corrections: Haak is "Founding Executive Director of ORCID" per the OGD site (use that, not "founder"). David's own bio there: "led over $15M in game research projects, published over 30 research papers, founding director of Open Game Data."
+* * * N. PBS KIDS and OGD 1.0 (David, 2026-11-27)
+* - Field Day built a game for PBS KIDS (Skillsville) that never shipped because of the Department of Education shutdown. Public context: Skillsville is a PBS KIDS animated series from Twin Cities PBS (TPT), premiered March 3, 2025, ages 4-8, built around a gaming world. No public record of the Field Day game exists, as expected for an unreleased project. [CONFIRM: funder (Ready To Learn, via TPT/CPB/DoE?), dates, what was built, whether it can be named publicly]
+* - Jeremy Roberts (PBS KIDS data architect; Incredible Pear) joined the OGD team to help plan the next generation of data infrastructure. [Note: public OGD page lists him as former Senior Director of Learning Technologies, PBS KIDS Digital; David says data architect. CONFIRM title]
+* - Jessica (Jeci) Wise Younger (former PBS KIDS with Roberts; now Senior Quantitative Researcher and Data Scientist, Digital Promise; OGD advisor) helped create the OGD 1.0 standard, now in circulation for public comment. [CONFIRM: comment period dates and link; I found no public page for the 1.0 draft. The 2024 CoG paper defines the pipeline and standards; the 1.0 standard is the community-governed successor.]
+* - Why it matters: this is the PBS collaboration. It also strengthens the independence story: an open standards process with outside experts (public comment) rather than lab-authored specs.
+* * * N2. PBS Games division (David, 2026-11-27) CONFIDENTIAL, NOT FOR CV OR LETTER
+* David is negotiating for the soon-to-be-announced pbs.org/games division to use OGD as part of the analytics process each of its games uses. Adam Dylewski recently visited Madison to discuss it, and David has been meeting with PBS leadership. Status: negotiation, unannounced. Do not put it in the CV, letter or any submitted document until PBS announces it or David clears wording. Safe phrasing for now: "in discussions with PBS about OGD analytics." [CONFIRM]
+* Public check: Adam Dylewski (David wrote "Dylinski"; spelling per LinkedIn and SXSW) is Senior Director, Multiplatform Programming and Development at PBS. I found no public announcement of a pbs.org/games division.
+* * N3. Plant Shop (David, 2026-11-27): the unshipped PBS KIDS game is called Plant Shop, funded by Twin Cities PBS (TPT) under Dennis Ramirez (public sources list him as Senior Digital Program Manager at TPT, Ready To Learn); it did not ship because of the Department of Education shutdown. Likely Ready To Learn funding via TPT. [CONFIRM funder wording, dates, Ramirez title, and whether Plant Shop is a Skillsville game or separate; Plant Shop has no public record.]
+* * N4. David cleared (2026-11-27) naming the pbs.org/games negotiation in application documents without a public announcement. Now in the CV impact section (negotiation wording, not a signed agreement). Section N2's confidentiality note is superseded for the CV; letter wording to be decided when it is rewritten.
+* * N5. Two games with PBS Wisconsin (David, 2026-11-27): Jo Wilder and the Capitol Case (2018, with Wisconsin Historical Society; public release Oct 2018) and The Legend of the Lost Emerald (with Wisconsin Sea Grant). Awards on David's CV: Serious Play Silver 2019 (Jo Wilder); Serious Play Gold 2022 and 54th Annual Public Media Awards, Best Educational Resource for the Classroom (Lost Emerald). David says both won Serious Play and Public Media awards; the CV has no Public Media award for Jo Wilder yet. [ADD title and year.] Public sources: PBS Wisconsin article Oct 17 2018 'Capitol Game Gets Top Score'; UW Regents 2019 awards list (Serious Play K-12 Silver, Jo Wilder). Also PBS Wisconsin University Place talk 'Video Games for High Quality Equitable Learning'.
+*

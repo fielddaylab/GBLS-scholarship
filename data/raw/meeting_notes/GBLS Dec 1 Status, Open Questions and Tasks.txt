@@ -1,0 +1,58 @@
+﻿GBLS Lit Review: Dec 1 Status, Open Questions and Tasks
+Prepared by Joshua for David Gagnon, Tue 1 Dec 2026. Target: publishable lit review by Fri Dec 11 (8 working days). Source: Nov 16 meeting folder (summary, Room 1/2/3 output, agenda) and the live public draft with all 269 comments and tracked changes, read Dec 1.
+Where we are today
+* Comments: 269 in the draft. ~30 more than last meeting.. 0 resolved. The only replies are two "done!" notes from Strittmater on Nov 30.
+* Assignments from Nov 16 (due Dec 1): Room 3 partly done; Room 2 nothing visible; Room 1 not started; scale numbers untouched.[a]
+* Draft size: about 26,000 words, 155 references.
+* Timeline conflict: Room 3's notes say "Deadline: December 30th meeting"; the summary says Dec 1 was the deadline for a substantive pass. Dec 11 is the publication date. Confirm everyone knows Dec 11.
+Assignment check
+* Room 1 (Numbers and words): NOT STARTED. Owners: Laura Turpin (vocabulary), Chris Baker and Melanie Grey (glossary). No lead. No glossary, vocabulary section, gambling distinction or second definition axis in the draft.
+* Room 2 (Infrastructure and evidence): NO VISIBLE OUTPUT. Owners: David McHugh and Spencer Micka. No new text on digital lending or evaluation. McHugh could not commit to a date; working session only agreed in chat.
+* Room 3 (Structure and coverage): PARTLY DONE. Owner: Maggie Strittmater, with Leah Maitland and Travis Windleharth. Done: historical-sources rationale added to the opening; new Cultural Media and Heritage section; Games and Literacy heading; format sections reworked. Not done: Scope and Boundaries still mid-document; Critical Role and Dimension 20 absent; no replacement for the 1980s satanic-panic material; no non-D&D TTRPGs; school libraries and esports unclaimed.
+* Backfill (David Gagnon): follow-up email with assignments and summary. Unconfirmed whether sent.
+Open questions (need a decision)
+1. Scale numbers. Scope (video only vs board, card and RPG)? Mobile separated? 60% / 212M figures have no citation. Revenue vs engagement as the frame? Decider: David. Draft owner: unassigned.
+2. GBLS definition. Adopt Chris's definition? Add the second axis (games-based librarianship by institution type: public, academic, school)? Include managing a games-rich space? Include games as a delivery method for instruction and staff development (Christina)? "Collectible" vs "customizable/competitive" card games (survey comment).
+3. Framework per user base or one framework with variants.
+4. Coverage vs limitations (McHugh). Cover every library type with solid sources, or move the thin ones (school libraries) to Limitations?
+5. Digital lending brief. Part of the lit review, a recommendation within it, or a separate companion document?
+6. Retro vs circulating. When does a circulating collection become a retro one? No answer yet.
+7. Multilingual and Indigenous collections. Where do they go? Raised by Kathleen and Melanie; currently only Tanaka (2022).
+8. Evaluation vs privacy. The draft asks for equity data libraries decline to collect. How is longitudinal research framed (Micka's comment)?
+9. Authorship. The title block lists nine authors plus a "Contributors" pool. Contributor criteria were: comments by Nov 6 and 20 corpus ratings by Nov 16. Who qualifies, and is it final?
+10. Publication venue and format for Dec 11. Public release, a preprint, or journal submission? This sets the finish line and formatting needs.
+Tasks to hit Dec 11
+Owner and date are proposals except where the meeting named them. Dates assume text is frozen Wed Dec 9 for a Dec 10-11 final read and release.
+Do first (blocking, by Thu Dec 3)
+1. Confirm Dec 11 with all section leads and send the follow-up email with assignments. David.
+2. Name one lead for Room 1 (glossary and vocabulary). Chris and Melanie both declined lead; Laura is the default. David.
+3. Decide the open questions above that change structure: 1, 2, 4, 5, 10. David.
+4. Get a Room 2 working session on the calendar. McHugh and Micka.
+5. Assign school libraries and esports. Travis offered scope-unpinned; ask him for a yes by Thursday or backfill. David / Travis.
+Content (by Tue Dec 8)
+6. Scale section rewrite: state scope, cite or cut 60% / 212M, separate mobile, pick revenue/engagement frame. Unassigned; propose Leah (modern citations) or David.
+7. Vocabulary section and glossary: appropriate, advisory, play, gamification, gameful design, tabletop, gaming vs gambling; define acronyms at first use (Steam/Valve per Micka). Room 1 lead.
+8. GBLS definition revision with second axis. David with Chris and Diane.
+9. Move Scope and Boundaries to the front and cross-reference sections instead of repeating; compress historical citations. Strittmater.
+10. TTRPG coverage: Critical Role, Dimension 20, non-D&D systems; replace satanic-panic material with modern opinion literature. Strittmater / Leah / Travis.
+11. Digital lending and preservation: write the section as evidence plus recommendation; draft the one-page community brief separately if decided. McHugh / Micka.
+12. Evaluation section: low-burden instruments, post-mortems and debriefs, separate registered programs vs checkouts vs passive play, privacy-compatible longitudinal approach, no higher evidence bar than other media. McHugh / Micka.
+13. Multilingual and Indigenous collections paragraph. Kathleen / Melanie, or backfill.
+14. Triage the roughly 80 volunteered citations: accept, add to Limitations, or decline; add accepted ones. Leah plus a corpus reviewer.
+15. Survey integration: replace the "national survey agenda" gap section with actual findings once the Games in Libraries Report is published. David / Chris.
+Close-out (Wed Dec 9 to Fri Dec 11)
+16. Each lead resolves their comments in the doc (a tally by author is in the notes below).
+17. Freeze text Wed Dec 9; one consistency pass for headings, duplicated sections (the draft has two copies of "Games as Cultural Media and Heritage" and "Research, Scholarship, and Creative Production" under Service Purposes), tracked changes accepted, stray fragments cleaned.
+18. Reference check: every in-text cite listed, every listed cite cited, DOIs resolve.
+19. Remove contributor and instruction front matter; finalize author and contributor list.
+20. Release Fri Dec 11.
+Cleanup flags found in the draft
+* The "Games as Cultural Media and Heritage" and "Research, Scholarship, and Creative Production" sections appear twice (once under Service Purposes at about line 218 and again at 278 in the text export).
+* Several format-section paragraphs still contain fragment lead-ins from tracked edits (e.g. "Focusing on program design and facilitation,Across the same body of evidence,").
+* "Scope of the Review" and "Scope and Boundaries of the Review" are separate headings with overlapping content.
+* The front-matter "Community Contributions" instructions are still in the document.
+Comment counts by author (all open)
+David McHugh 126; M. Strittmater 31; Leah Maitland 22; David Gagnon 13; Christopher Baker 13; Lane Koughan 10; Katryna Starks 9; Jonathan Gronli 8; Spencer Micka 7; Sara White 7; Diane Robson 7; Anonymous 7; Melanie Grey 6; others 3.
+Related files
+Journal paper outline (argument version) is in this folder. Meeting folder: Nov 16 notes and recordings. Survey: Games in Libraries Report Draft.
+[a]add the room topics

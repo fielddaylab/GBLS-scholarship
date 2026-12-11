@@ -1,0 +1,51 @@
+﻿Authorship and Contribution Map (from Google Scholar list, 2026-11-27)
+Source: the Scholar list David pasted. Byline order is the only evidence used. "Student-led" rows are claims David must confirm paper by paper; nothing below asserts who had the key idea.
+A. David is first or sole author (verified from byline)
+Peer-reviewed conference papers and chapters (10):
+
+
+1. Gagnon & Gee (2026). Playable Epistemologies. JCSG 2026.
+2. Gagnon, Berson & Pfotenhauer (2025). Virtual Labs for Undergraduate Engineering. ASEE 2025.
+3. Gagnon, Ponto, Swanson & Tredinnick (2025). Demonstrating Replay. iLRN 2025.
+4. Gagnon, Swanson & Harpstead (2024). Open Game Data: pipeline and standards. IEEE CoG 2024.
+5. Gagnon, Pfotenhauer, Berson & Swanson (2024). ThermoVR. ASEE 2024.
+6. Gagnon & Swanson (2023). Open Game Data: A Technical Infrastructure for Open Science. JCSG 2023.
+7. Gagnon, Ponto, Verbeke, Nathan et al. (2023). Waddle. JCSG 2023.
+8. Gagnon, Baker, Gagnon et al. (2022). Humor and snark in a grade 3-6 history game. GLS 13.
+9. Gagnon, Harpstead & Slater (2019). Off-the-shelf data mining methodologies. EDM 2019.
+10. Gagnon, Kumar, Harpstead et al. (2019). Game Data Analysis to Understand Players, Design, and Learning. Connected Learning Summit 2019. (Not on the Feb 2026 CV.)
+
+
+Earlier first or sole items: Educause Quarterly "Mobile learning environments" (2010, sole); ARIS master's thesis (2010, sole, unpublished); Gagnon, Vang & Litts, Learning through Design: ARIS (ETC Press 2015); Gagnon, McGee, Litts et al., BioCore Plant Identification (ETC Press 2014); Gagnon, Educational Mobile Games (Florence 2015, sole abstract).
+
+
+Journals: David is first author on none. Carlson & Gagnon 2016 (140 citations) lists Carlson first; Martin et al. 2013 (TechTrends, 52), Siftr 2018, Stylinski et al. 2021 and Tredinnick et al. 2020 list others first.
+
+
+Distinct first-author venues, 2024-2026: four (IEEE CoG, JCSG, ASEE, iLRN). This supports the draft claim of "four first-author venues in the last three years", which was previously unverified.
+
+
+Awards where David is lead PI on the record: NSF #2243668 (Open Game Data RCN) and NSF #2142103 (ThermoVR) list him first. Aqualab #1907384 and Virtual Research Laboratories #2405549 do not appear in the pasted list; add from the CV.
+B. Student- or collaborator-led, David on byline (candidates for "PI-directed, student first")
+David must say, for each, what he supplied (CRediT roles: conceptualization, funding acquisition, supervision, data infrastructure, methodology).
+
+
+* Swanson & Gagnon (2024). Architecture for Repeatable, Large-Scale Educational Game Data Analysis. JCSG 2024. (Swanson first, David second.)
+* Vartanov, Gagnon, Swanson & Manjon (2026). Autocoder. JCSG 2026.
+* Swanson, Gagnon & Scianna (2022). Teacher-facing real-time dashboards. Meaningful Play.
+* Swanson, Gagnon, Scianna et al. (2022). Cluster analysis of player styles. GLS 13 (appears twice in Scholar; dedupe).
+* Scianna, Gagnon & Knowles (2021). Counting the Game. ICQE 2021 (27 citations, his most-cited conference paper).
+* Metcalf, Scianna & Gagnon (2024), and Metcalf, Gagnon & Slater (2023/24, two items). Immersion and attitudes in a life-science game.
+* Liu et al. (2023, 2024, 2025 x2). Struggle detection, quitting, ordered networks. Baker group, Penn; David is a mid-list author on Aqualab data.
+* Harpstead, Gagnon, Seif El-Nasr & Swanson (2023). Using Open Game Data. CHI PLAY 2023 Companion.
+* Wardrip, Gagnon, Mathews & Scianna (2022). Jo Wilder taxonomy.
+* Pfotenhauer & Gagnon (2021, ASEE); Pfotenhauer, Gagnon, Litzkow & Pribbenow (2015).
+C. Contributed, not led
+Ponto et al. (Waddle VRST 2023, VRW 2025), Tredinnick et al. (2020), Lake et al. (Public Library Quarterly 2026), Hlosta et al. LAK workshop proceedings 2025, Ismayilzada et al. (2025), Rachmatullah et al. (Scientia Medica 2026; confirm David is an author), Soebke et al. (Frontiers 2022, guest-editor role), Madsen et al. AGU abstracts (2017, 2022).
+D. Gaps between this list and the Feb 2026 CV
+Not on the CV: Connected Learning Summit 2019 (Gagnon first; Byrd et al. STEMports; Mortensen et al. 2018), ETC Press books (2013-2015), Holden et al. 2014 ARIS platform paper (26 citations), Madsen AGU abstracts, Soebke et al. 2022, LAK 2025 workshop items, Scaling virtual classrooms 2025. Date mismatch: iLRN 2023 proceedings paper appears as 2024 on the CV and 2023 here. Scholar duplicates: cluster analysis (x2), Slater et al. is credited to "Stefan SLATER" as first.
+E. Recommended framing (draft language, David's voice)
+"I write the proposals and build the infrastructure, then hand the first authorship to the student who did the analysis. Luke Swanson leads the architecture paper in Open Game Data. Xiner Liu leads the struggle-detection papers on Aqualab data. I am first author where the work is about the infrastructure itself, in the 2023 JCSG and 2024 CoG papers."
+
+
+Cautions for a tenure-level reader: (1) the claim needs a role table, using CRediT terms, so a committee can see the ideas are his; (2) it must not read as taking credit for student work, so say what students led; (3) without journal first-authorship, name one planned first-authored LIS-venue manuscript.

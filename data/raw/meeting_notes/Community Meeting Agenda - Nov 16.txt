@@ -1,0 +1,50 @@
+﻿/Lit Review Community Meeting
+November 16
+
+
+From 244 comments by 15 reviewers on the public draft.
+
+
+FIVE THEMES
+
+
+1. The opening numbers need work. Market and participation figures have no stated scope — video games only, or board, card, and RPG too? Sources disagree with each other. Several claims have no citation. This drew more comment than anything else in the draft.
+
+
+2. We have not settled our own vocabulary. Appropriate, advisory, play, gamification, and tabletop are all contested or undefined. Rehearsal spaces was the best-received phrase in the draft but we drop it where it applies. Acronyms appear before we define them.
+
+
+3. The definition of GBLS is contested. Chris proposes his definition, citing agreement in the survey. Diane names what it misses: managing a technology-rich game space, which is daily practice for her.
+
+
+4. Preservation and digital lending is where reviewers want us to act, not just synthesize. The strongest comment in the corpus asks the paper to call for a convening around digital games borrowing. Related: copyright lockout, obsolescence, and no answer for when a circulating collection becomes a retro one.
+
+
+5. Evaluation has no shared instrument. If no published framework exists for GBLS evidence, reviewers want us to say so. One collision to resolve: we ask for equity data that libraries deliberately do not collect, because minimal patron data is a professional value.
+
+
+Also outstanding: school libraries, esports, and non-D&D role-playing are thin. About 80 volunteered citations need triage. Most section work depends on the survey timeline.
+
+
+AGENDA
+
+
+0:00  Welcome and introductions
+0:05  Mission of the project
+0:07  The five themes, and the decisions each one asks of us
+0:15  Working groups, three rooms
+0:40  Report out, four minutes per room
+0:52  Next steps: survey timeline, citation triage, deadlines
+1:00  End
+
+
+ROOMS
+
+
+Room 1 — Numbers and words. Fix the scale argument and settle the glossary, including whether we adopt Chris's GBLS definition.
+
+
+Room 2 — Infrastructure and evidence. Decide whether we issue the digital lending recommendation, and what we realistically ask libraries to measure.
+
+
+Room 3 — Structure and coverage. Section order, prose conventions, and who closes the school library, esports, and TTRPG gaps.

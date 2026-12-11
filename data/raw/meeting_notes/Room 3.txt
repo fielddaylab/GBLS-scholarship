@@ -1,0 +1,100 @@
+﻿Room 3: Structure and coverage
+
+
+Strawman for the group to edit. Everything below is a proposal. Mark it up, cross out, replace. Write final decisions in the "Decisions" box at the bottom.
+
+
+A. Done since Nov 16 (from the draft on Dec 1) - Looking good!
+* A reason for including historical sources now appears near the opening.
+* A "Games as Cultural Media and Heritage" section was added.
+* A "Games and Literacy" heading was added.
+* Format sections were reworked. Maggie has marked two comments done.
+
+
+B. Structure fixes (tasks from current doc and Nov meeting discussion)
+1. Move Scope and Boundaries to the front. Merge "Scope of the Review" with "Scope and Boundaries of the Review" and keep one.
+2. Cross-reference sections instead of repeating them. Turn some historical references into clauses attached to newer citations.
+3. Remove the Community Contributions instructions from the front of the document before release.
+
+
+C. Coverage gaps (proposal)
+For each gap, decide: full coverage, short coverage, or Limitations. Then name an owner.
+
+
+TTRPGs
+- Not in the draft: Critical Role, Dimension 20, non-D&D systems.
+- Replace the 1980s satanic panic framing with modern literature on public opinion.
+- Owners offered: Maggie, Leah, Travis.
+
+
+School libraries
+- Thin in the literature. The draft survey shows 100% of school libraries offer games for in-library use, only 48% for checkout, and only one school library offers video games for checkout.
+- Decision: cover with the sources we have, or move to Limitations[a] (David McHugh's question)?
+- Owner: Travis offered, scope not set.
+
+
+Esports[b]
+- Short coverage in the draft under tournaments. Decide: expand or leave.
+- Owner: Travis, scope not set. 
+
+
+Multilingual and Indigenous collections
+- Raised by Kathleen and Melanie. The draft has only Tanaka (2022).
+- Decide where it sits: a short section, or inside Collections.
+
+
+Mobile games
+- Katryna notes mobile is likely counted in the player figures. [That is true]. 
+- Decide to Expand? 
+
+
+Games, reading and writing
+- Katryna proposed a section on games and literacy, including children reading game text. David McHugh linked Steinkuehler (2011) as a source.
+- Decide: full section, or cross-reference to the existing literacy material.
+
+
+Other ideas from comments
+- Finding items by franchise across books, games and soundtracks (Katryna). Probably a future-work line, but could be expanded here. What are the citations?
+- Games used in health research and therapy (Katryna offers to expand).
+- Longitudinal research under privacy limits (Spencer) were noted and added to issues for Room 2.
+
+
+D. Citation triage
+About 80 citations were volunteered at the Nov 16 meeting. 
+
+
+Proposal: 
+1. Leah sorts them into three piles (add, mention in Limitations, decline) using a copy of this spreadsheet before Dec 8. Optimally one more person does it as well.
+2. David uses this as a test case for the automations he is building which also sort them and calculates inter-rater reliability as part of the methods paper in preparation. 
+3. Where they agree, David writes summaries, classifies and adds where appropriate, further testing the future automations against human synthesis. 
+
+
+
+
+Decisions (fill in during the meeting)
+
+
+Structure fixes agreed: 
+
+
+Coverage [c]decisions: 
+TTRPGs: Short coverage of modern citations, limitations of D&D focus, ensure non D&D systems, modern[d][e] systems
+Multilingual and Indigenous collections will sit in Collections - NEED MORE
+Travis can do esports (a paragraph)
+Mentioning mobile in limitations
+
+
+Owners by topic: 
+
+
+Citation triage owner and date: 
+
+
+Deferred or still open: 
+[a]Potentially still use this info throughout the document, but still mention in limitations the lack of literature/potential for further study
+[b]1-2 paragraphs, touching on this and its growing use, but not a core idea
+[c]@travis@foundry10.org
+_Assigned to travis@foundry10.org_
+[d]@lmaitland@wisc.edu
+_Assigned to lmaitland@wisc.edu_
+[e]Please add some examples, optimally with citations

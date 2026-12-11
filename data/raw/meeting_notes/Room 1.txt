@@ -1,0 +1,155 @@
+﻿Room 1: Words and numbers
+
+
+Strawman for the group to edit. Everything below is a proposal. Mark it up, cross out, replace. Write final decisions in the "Decisions" box at the bottom.
+
+
+Your questions
+1. Do we adopt this two-part definition?
+2. Do we agree on these glossary terms and definitions?
+3. Does this new scale/numbers section work?
+4. Who can commit to finalize this work?
+* Scott Rice - ricese@appstate.edu
+* Kathleen Smith ksmith11@stanford.edu
+* Katryna Starks kmstarks@illinois.edu / kstarks@gmail.com
+
+
+A. Definition (proposal)
+Keep the project's working definition of games-based library services (GBLS), then add a second term.
+
+
+GBLS (services): library experiences and offerings directly centered around modern gaming media, such as video games, board games, tabletop role-playing games (TTRPGs), virtual and augmented reality, alternate reality games, collectible or competitive card games, and other contemporary gaming formats. "Services" covers programs, circulating collections, in-library collections, displays, take-home kits, and games used as a method for instruction or staff development.
+
+
+Games-based librarianship (roles): the knowledge and practice a librarian needs to deliver GBLS in a given institution. Described separately for public, academic, and school libraries. Includes managing a games- and technology-rich space.
+
+
+Why two terms: Services say what a library offers. Librarianship says what a person in a given kind of library needs to know. The teaching question (what should a new librarian learn in library school?) is answered by the second term.
+
+
+Small but important details
+1. "Collectible" card games: a survey comment suggests "customizable/competitive," because living card games are not sold in blind packs.
+2. Do we include the notion that games are also a delivery and educational method for library knowledge and skills. E.g. there are several projects in the literature that use games to teach patrons how to interact with the library. Is that part of the definition or just adjacent to it?
+
+
+B. Glossary skeleton (proposal)
+Working definitions are drafts to confirm. Each needs a source before it goes in the review. Add rows for any term you think is missing.
+
+
+Appropriate: ______ (needs definition; contested in the Nov 16 discussion)
+
+
+Advisory: helping a patron choose a game, similar to readers' advisory. Needs source.
+
+
+Gamification: adding external game-like markers such as points and leaderboards to a non-game activity.
+
+
+Gameful design: designing an experience using the psychology and user experience of games, a richer approach than gamification (comment from Katryna Starks on the draft; source to confirm).
+
+
+Tabletop: Katryna suggests keeping this to board and card games, since TTRPGs are largely analog but differ in kind. Decide: is TTRPG its own term? (I would like to differentiate board/card games vs. TTRPGs -Sara, ditto from Kathleen)
+
+
+Gaming: Clearly state that when this document uses the word gaming, it is not referring to any sort of gambling with real world external consequences. 
+
+
+Steam (Valve): a digital distribution platform for PC games. Define at first use (comment from Spencer Micka).
+
+
+Turnover rate: how many times the average item circulates per year. Define at first use (survey comment).
+
+
+Retro collections: ______ (came up in Room 2 discussion)
+
+
+Play: This is the big one. Here is some draft text.
+
+
+Play has no accepted definition, and the people who study it say so. Salen and Zimmerman (2004) open their chapter on play with Gilmore's remark that everyone knows what play is not, even if no one agrees on what it is. Sutton-Smith (1997) made the same point at book length. He sorted hundreds of studies into seven rhetorics of play: fate, power, identity, frivolity, progress, self, and the imaginary. Each rhetoric values a different kind of play for a different reason. He concluded that no single definition covers them all, then offered one anyway: play as "the potentiation of adaptive variability" (p. 231).
+
+
+The older definitions set play apart from ordinary life. Huizinga (1955) called it a free activity standing consciously outside ordinary life, connected with no material interest and bounded by its own time, space, and rules. Caillois (2001) extended this to six traits: play is free, separate, uncertain, unproductive, governed by rules, and make-believe. Caillois also split play into paidia, which is free improvisation, and ludus, which is rule-bound. So even his definition does not require rules in every case.
+
+
+Design writers define play by its relation to structure. Salen and Zimmerman (2004) call it free movement within a more rigid structure, and they separate three nested uses: game play, ludic activity without a game, and a playful attitude. Koster (2004) offers no one-line definition. He argues that play is how people learn the patterns of a system, and that fun is the reward for learning them. He has also rejected the split between rule-bound games and unstructured play, noting that a make-believe tea party is just another system to learn.
+
+
+The definitions disagree on points that matter for libraries.
+* Rules. Huizinga and the ludus half of Caillois require them. Caillois's paidia does not. Koster treats all play as a system with rules.
+* Productivity. Huizinga and Caillois treat play as unproductive. Koster and the progress rhetoric in Sutton-Smith treat it as how learning happens. A library program justified by literacy or learning outcomes is productive by the first group's standard.
+* Consequences. Play is often described as set apart from real consequences. Library programs have staff, budgets, and goals, so the “quality” of play within GBLS is quite consequential!
+
+
+This review therefore uses a working definition: free movement within a rule-bound system, in which players learn the system's patterns without real-world consequences. 
+
+
+It forefronts Salen and Zimmerman (2004) and Koster (2004). We offer it as a working definition for libraries, not as a settled one.
+
+
+References
+Caillois, R. (2001). Man, play and games (M. Barash, Trans.). University of Illinois Press.
+Huizinga, J. (1955). Homo ludens: A study of the play-element in culture. Beacon Press.
+Koster, R. (2004). A theory of fun for game design. Paraglyph Press.
+Salen, K., & Zimmerman, E. (2004). Rules of play: Game design fundamentals. MIT Press.
+Sutton-Smith, B. (1997). The ambiguity of play. Harvard University Press.
+
+
+C. Numbers (Current language)
+The growth of the game industry illustrates this transformation. Recent market analyses estimate global game revenues at approximately $189–197 billion annually, generated by an estimated 3.6 billion players worldwide (Newzoo, 2025). By comparison, global recorded music revenues reached approximately $31.7 billion in 2025 (IFPI, 2026), while global box office revenues remain substantially below game industry revenues even when combined with theatrical admissions worldwide. As a result, games now generate more revenue than the global film box office and recorded music industries combined, a position they have maintained for more than a decade. The scale of this market has helped establish games not merely as an entertainment sector but as one of the largest and most influential cultural industries in the world.
+
+
+Additional market summaries in the coded corpus broaden this scale argument across formats and devices. Statista's video-gaming compendium estimates a global market of $475.04 billion in 2024, forecasts growth to $691.31 billion by 2029, and reports that 84.1% of global internet users surveyed in Q2 2024 played games on some device, with smartphones the most common access point; its companion board/card games report estimates global board-game revenue at $8.3 billion in 2023 and card-game revenue at $2.75 billion, while also noting that roughly one quarter of U.S. adults ages 18-64 identified board or card games as a hobby in early 2024 (Statista, n.d.-a, n.d.-b). These figures do not evidence library outcomes, but they make clear that both digital and tabletop games are ordinary contemporary media forms rather than marginal youth interests.
+
+
+Economic indicators, however, tell only part of the story. Games have achieved widespread cultural adoption across demographic groups. In the United States, approximately 60 percent of adults report playing video games weekly, and the average player is now thirty-six years old. Recent surveys estimate that more than 212 million Americans play games regularly, reflecting participation across generations rather than within a narrowly defined youth market. Internationally, gaming has become one of the most common forms of media engagement, rivaling and often surpassing participation in other entertainment activities.
+
+
+
+
+Decisions (fill in during the meeting)
+
+
+Agreed on Definition: 
+* GBLS (services): library experiences and offerings directly centered around modern gaming media, such as video games, board games, tabletop role-playing games (TTRPGs), virtual and augmented reality, alternate reality games, collectible or competitive card games, and other contemporary gaming formats. "Services" covers programs, circulating collections, in-library collections, archiving/preservation, gamers’ advisory, displays, take-home kits, games used as a method for instruction or staff development, and general ‘gamification’ of other library services.
+
+
+* Games-based librarianship (roles): the knowledge and practice a librarian needs to deliver GBLS in a given institution. Best practices for games-based librarianship as applied to diverse library roles (including things like games metadata, MARC records, where to locate useful information for games-based librarianship, etc., relevant to all library types). Described separately for public, academic, and school libraries. Includes managing a games- and technology-rich space.
+
+
+* Note from Katryna: GBLS can be a little confusing because of the already well-accepted acronym of GBL meaning “Game-based Learning”; is this something we want to keep reviewing? Ludic Librarianship?
+
+
+
+
+
+
+Essential Glossary Terms: 
+
+
+
+
+
+
+
+
+Agreed on Impact/Numbers Text: 
+
+
+
+
+
+
+
+
+Lead for Room 1: Chris Baker
+
+
+
+
+
+
+
+
+Any Deferred or still-open issues: 
+* Archival games vs. games to be “used” (grubby). Quality assurance for different formats of games is a crucial topic to define. Also how to decide when/what to repair vs. replace.

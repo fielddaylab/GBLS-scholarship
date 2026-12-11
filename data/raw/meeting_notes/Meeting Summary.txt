@@ -1,0 +1,41 @@
+﻿GBLS Lit Review Community Meeting: December 1 Summary
+Attendees
+Active in the room docs: David Gagnon, Chris Baker, Katryna Starks, Scott Rice, Kathleen Smith, Sara White, David McHugh, Travis Windleharth, Leah Maitland, Maggie Strittmater.
+RSVP accepted, no trace in the docs: Melanie Grey, Lane Koughan, Angela Vanden Elzen, Greg Bem, Jenn Sutcliffe, Ryan Engley, Natalie Beacom, Christina Sylka.
+
+
+Goals
+* Close the open sections of the review together so the text is frozen Wed Dec 9 and released Fri Dec 11.
+* Make decisions in three breakout rooms and put a name next to each open item.
+Decisions
+Room 1: Words and numbers
+* Adopted a two-part definition. GBLS (services) now also covers archiving/preservation, gamers' advisory, and general gamification of other library services. Games-based librarianship (roles) is the knowledge and practice a librarian needs to deliver GBLS, including games metadata and MARC records, described separately for public, academic, and school libraries.
+* Proposed in the room doc, not yet confirmed: use "gaming" only in the non-gambling sense, and keep TTRPGs separate from board/card games (Sara White and Kathleen Smith). A working definition of play is drafted (free movement within a rule-bound system, with no real-world consequences).
+* The Essential Glossary Terms and Agreed Numbers boxes were left blank. The 60% and 212 million figures are still undecided.
+Room 2: Infrastructure and evidence
+* Evaluation section: edits go in suggest mode. Assessment must be coupled with the program design it measures. Assessment plans (methods, instruments, metrics) can be developed for each toolkit service or collection.
+* Digital lending: David Gagnon will move a simple "requirements for a digital lending solution" document to the GBLS site. It goes out for public comment for about 6 months, members of this community promote it for edits, and reviewers should represent diverse geography, budget, library type, and size.
+* Retro vs circulating: no decision recorded. The proposal was to leave it undefined and state the question under Limitations or Future Work.
+* Writer and date for each section, and the working session date: blank.
+Room 3: Structure and coverage
+* TTRPGs: short coverage of modern citations, name the limits of the D&D focus, and include non-D&D systems (Leah Maitland asked to add examples, ideally with citations).
+* Multilingual and Indigenous collections will sit in Collections. More material is needed.
+* Esports: Travis Windleharth writes 1-2 paragraphs, not a core idea.
+* Mobile games: mention in Limitations.
+* School libraries: use the sources we have throughout, and note the thin literature in Limitations.
+* Structure fixes (move Scope and Boundaries up front, merge the two scope sections, cross-reference instead of repeat, remove the Community Contributions instructions before release) were proposed and not marked agreed.
+Next steps and owners
+* Tuesday Dec 8
+   * Due date to finish Open Issues and Tasks 
+* Wed Dec 9
+   * Text freeze. Each person resolves their own comments in the draft by then.
+* Fri Dec 11
+   * (internal) release of the pre-print 12-15 page journal article
+   * Cleaned up exhaustive lit review
+* Early 2027
+   * IS methods paper, "Human-in-the-loop: Computation and community working together to define the field of Game Based Library Services” (or something like that)
+   * The language-model (RAG) interface to all the literature
+   * The podcast
+   * Automated inclusion of new articles in master lit review and RAG
+* Later 2027
+   * Want to help make/test the toolkit? Contact Chris Baker (chris.baker@dpi.wi.gov) for details.
