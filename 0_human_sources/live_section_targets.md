@@ -1,5 +1,5 @@
 # Live section targets (generated from the Living Lit Review Google Doc)
-# doc=1r948It6D2X8LhVmJU-C-Z9ab2WJyssEocWTk1HqVByc revision=AIABs5_Kqxpmxix8XqxgRRvVPR0fXgh6ikw8zVbR4vPt8zvdKFftqCxQF2BIz4T0TyyAAsKUy5zLAHylN5YpJ3ktXUPBSIAV43nTvs-qjQfHjKk
+# doc=1r948It6D2X8LhVmJU-C-Z9ab2WJyssEocWTk1HqVByc revision=AHj4eMSgXbvbjNa2byApVqAwjwpUhKrAs1Vcbdxz7AsQ2keG6IgTm3hgP8m0vlDCioa8LEjkSIWaiw0UNf0YePr7Zv5GoQ-AAkZOflhk4BEpeJQ
 # One `##` line per valid contribution target. Do not hand-edit; rerun tools/live_targets.py.
 
 ## Why Games-Based Library Services Matter

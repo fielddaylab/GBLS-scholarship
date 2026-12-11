@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:25:52.407999+00:00",
+ "generatedAt": "2026-12-11T04:44:42.932093+00:00",
  "articles": [
   {
    "id": "27GWFJ3D",
@@ -182,6 +182,11 @@
    "wordCount": 386
   },
   {
+   "id": "56RZA9FP",
+   "citation": "Brown, R. T. (2014). A literature review of how videogames are assessed in library and information science and beyond. *The Journal of Academic Librarianship*, 40(5), 447–451.",
+   "wordCount": 818
+  },
+  {
    "id": "58IPDIC3",
    "citation": "Ciornei, C. (2022). A literature review on games in libraries. *Qualitative and Quantitative Methods in Libraries (QQML)*, 11(4), 701–707.",
    "wordCount": 819
@@ -247,6 +252,11 @@
    "wordCount": 1072
   },
   {
+   "id": "69TXEZA5",
+   "citation": "Thomas, C. M., & Clyde, J. (2013). Game as book: Selecting video games for academic libraries based on discipline specific knowledge. *The Journal of Academic Librarianship*, 39(6), 522–527.",
+   "wordCount": 731
+  },
+  {
    "id": "6AN6EE2H",
    "citation": "Jorm, M. (2023). Immersive education in the library. *Access*, (September 2023), 33–39.",
    "wordCount": 870
@@ -302,6 +312,11 @@
    "wordCount": 476
   },
   {
+   "id": "7DGIQRM9",
+   "citation": "Goslen, A., Taub, M., Carpenter, D., Azevedo, R., Rowe, J., & Lester, J. (2025). Leveraging student planning in game-based learning environments for self-regulated learning analytics. *Journal of Educational Psychology*. https://doi.org/10.1037/edu0000901",
+   "wordCount": 825
+  },
+  {
    "id": "7GVIIXMR",
    "citation": "Baltezarević R. & Baltezarević I., (2025). Digital Game-Based Learning’s (DGBL) Effect on Students’ Academic Performance, International Journal of Cognitive Research in Science, Engineering and Education (IJCRSEE), 13(1), 127-140.",
    "wordCount": 475
@@ -345,6 +360,11 @@
    "id": "8896BQKL",
    "citation": "Bennett, S. (2005). Righting the balance. In K. Smith (Ed.), *Library as Place: Rethinking Roles, Rethinking Space* (pp. 10–24). Council on Library and Information Resources.",
    "wordCount": 930
+  },
+  {
+   "id": "8B9VDF6R",
+   "citation": "Rosie Midget, \"Intellectual Property or Modern Folklore? The Problem with Open Gaming Licenses in Tabletop Gaming,\" 48 Seattle University Law Review 1129 (2025)",
+   "wordCount": 843
   },
   {
    "id": "8GEHLKNA",
@@ -652,6 +672,11 @@
    "wordCount": 492
   },
   {
+   "id": "EX5NKB4S",
+   "citation": "Tang, Y. (2021). Help first-year college students to learn their library through an augmented reality game. *The Journal of Academic Librarianship*, 47, 102294.",
+   "wordCount": 766
+  },
+  {
    "id": "EXWIYDKK",
    "citation": "Nelson, S. B., & Matthews, A. (2025). Roll for Initiative: Balancing Player and Party in Library D&D Games. *Public Library Quarterly*, DOI: 10.1080/01616846.2025.2522620",
    "wordCount": 507
@@ -715,6 +740,11 @@
    "id": "FLHZXQRL",
    "citation": "Barz, N., Benick, M., Dörrenbächer-Ulrich, L., & Perels, F. (2023). The Effect of Digital Game-Based Learning Interventions on Cognitive, Metacognitive, and Affective-Motivational Learning Outcomes in School: A Meta-Analysis. Review of Educational Research, 93(4), 567–608.",
    "wordCount": 443
+  },
+  {
+   "id": "FNMUW2KV",
+   "citation": "Price, N. (2005). Dungeons & Dragons: Adventures in the Library. *Voice of Youth Advocates*, 27(6), February 2005.",
+   "wordCount": 688
   },
   {
    "id": "FR6RXCIL",
@@ -845,6 +875,11 @@
    "id": "J3RYW247",
    "citation": "Borgman, Christine L. (2007). *Scholarship in the Digital Age: Information, Infrastructure, and the Internet*. Cambridge, MA: The MIT Press. ISBN 978-0-262-02619-2.",
    "wordCount": 717
+  },
+  {
+   "id": "J9JTMVDA",
+   "citation": "Dahya, N., King, W.E., Lee, K.J., & Lee, J.H. (2021). Perceptions and experiences of virtual reality in public libraries. *Journal of Documentation*, 77(3), 617–637. https://doi.org/10.1108/JD-04-2020-0051",
+   "wordCount": 838
   },
   {
    "id": "JCR8I7M9",
@@ -1002,6 +1037,11 @@
    "wordCount": 767
   },
   {
+   "id": "M6JJ7XP2",
+   "citation": "Syal, S., & Nietfeld, J. L. (2024). Examining the effects of a game-based learning environment on fifth graders' reading comprehension and reading motivation. *Journal of Educational Psychology*. https://dx.doi.org/10.1037/edu0000874",
+   "wordCount": 791
+  },
+  {
    "id": "M983BURB",
    "citation": "Taylor, E., & Liew, C. L. (2023). Depiction of library use in video games: a content analysis. Journal of Documentation, 79(4), 685–705. https://doi.org/10.1108/JD-03-2023-0046",
    "wordCount": 385
@@ -1045,6 +1085,11 @@
    "id": "NI839YJM",
    "citation": "Boyle, C. (2018). Play Time: Why Video Games are Essential to Urban Academic Libraries. *Urban Library Journal*, 24(1), Article 3.",
    "wordCount": 547
+  },
+  {
+   "id": "NICH2009",
+   "citation": "Nicholson, S. (2009). Go back to start: Gathering baseline data about gaming in libraries. Library Review, 58(3), 203–214. https://doi.org/10.1108/00242530910942054",
+   "wordCount": 205
   },
   {
    "id": "NIJBM2YU",
@@ -1220,6 +1265,11 @@
    "id": "QKJ77I42",
    "citation": "Brennan, R. (2023). Wellbeing in the School Library. *School Librarian*, 71(2), 10.",
    "wordCount": 497
+  },
+  {
+   "id": "QTJW93UX",
+   "citation": "Moukachar, Merie B., and Santos, Regina Rosa L. dos. (2020). Toy library: Possibilities of Actions in the Education of Pedagogues. *Education Quarterly Reviews*, 3(3), 398–410. DOI: 10.31014/aior.1993.03.03.148",
+   "wordCount": 957
   },
   {
    "id": "QZN8Y3MZ",
@@ -1462,6 +1512,11 @@
    "wordCount": 535
   },
   {
+   "id": "W253IIRE",
+   "citation": "Ian Bogost (2007). *Persuasive Games: The Expressive Power of Videogames*. Cambridge, MA: The MIT Press.",
+   "wordCount": 398
+  },
+  {
    "id": "W2FRDQBY",
    "citation": "Adeyemi, I. O. (2025). Ethical issues in the adoption and use of gamified library services: A narrative review and future research directions. *Business Information Review*, 0(0), 1–8. https://doi.org/10.1177/02663821251328821",
    "wordCount": 845
@@ -1495,6 +1550,11 @@
    "id": "WEFGCFM2",
    "citation": "Dahya, N., King, W.E., Lee, K.J., & Lee, J.H. (2021). Perceptions and experiences of virtual reality in public libraries. *Journal of Documentation*, 77(3), 617–637. https://doi.org/10.1108/JD-04-2020-0051",
    "wordCount": 792
+  },
+  {
+   "id": "WEHDD4ZH",
+   "citation": "Wittmann, Paula, and Nancy Fisher-Allison. 2020. \"Going beyond School Libraries as Safe Havens.\" *Knowledge Quest* 48 (3): 40–49.",
+   "wordCount": 735
   },
   {
    "id": "WMWT6IVS",
