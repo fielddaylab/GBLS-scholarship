@@ -6,6 +6,7 @@ docs_dir: 3_outputs
 site_dir: build/site
 theme:
   name: material
+  custom_dir: overrides
   features:
     - navigation.tabs
     - navigation.top
