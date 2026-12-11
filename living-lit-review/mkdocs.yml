@@ -33,11 +33,13 @@ nav:
       - Cross-Cutting Conditions for Effective Games-Based Library Services: sections/08-cross-cutting-conditions-for-effective-games-based-library-s.md
       - Gaps in the Literature and Future Research Agenda: sections/09-gaps-in-the-literature-and-future-research-agenda.md
       - Conclusion: sections/10-conclusion.md
-  - Needs resolution: needs-resolution.md
-  - Changelog: changelog.md
-  - How to cite: citation.md
-  - Integration log: integration-log.md
-  - Provenance: provenance.md
+  - Metadata:
+      - Needs resolution: needs-resolution.md
+      - Changelog: changelog.md
+      - Integration log: integration-log.md
+      - Provenance: provenance.md
+      - Definitions provenance: definitions-provenance.md
+      - How to cite: citation.md
 markdown_extensions:
   - toc:
       permalink: true

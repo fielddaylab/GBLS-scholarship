@@ -9,7 +9,7 @@ published as a single page for reading end to end, printing, and citation.
 | --- | --- |
 | [Abstract](01-abstract.md) | 260 |
 | [Introduction: Why Games-Based Library Services Matter](02-introduction-why-games-based-library-services-matter.md) | 4,351 |
-| [Defining Key Terms](03-defining-key-terms.md) | 5,039 |
+| [Defining Key Terms](03-defining-key-terms.md) | 3,717 |
 | [Scope, Definition, and Review Approach](04-scope-definition-and-review-approach.md) | 1,819 |
 | [Conceptual Terrain: Games, Play, and Library Service](05-conceptual-terrain-games-play-and-library-service.md) | 1,884 |
 | [Service Purposes and Library Functions](06-service-purposes-and-library-functions.md) | 8,759 |

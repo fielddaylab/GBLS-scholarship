@@ -180,7 +180,7 @@ def check_hedges(text, paras):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--file", default="3_outputs/manuscript.md")
+    parser.add_argument("--file", default="living-lit-review/output/manuscript.md")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
 
