@@ -5,7 +5,7 @@ truth, so edit it IN PLACE (Docs API batchUpdate with requiredRevisionId); never
 
 ## Authority
 - Valid section targets = `0_human_sources/live_section_targets.md`, generated from the live doc by
-  `tools/live_targets.py`. `3_outputs/manuscript.md` is a versioned snapshot (see CHANGELOG.md) and is NOT the target list.
+  `tools/live_targets.py`. `3_outputs/manuscript.md` is a versioned snapshot (see 3_outputs/changelog.md) and is NOT the target list.
 - Run `tools/live_targets.py`, then `tools/normalize_targets.py` (use `--fix`; resolve anything it prints as
   unmapped by hand) before any coding or integration.
 

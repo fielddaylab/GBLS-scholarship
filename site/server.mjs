@@ -184,6 +184,19 @@ app.use((req, res, next) => {
 // Serve static files
 app.use(express.static(path.join(__dirname, 'public')));
 
+// Serve article PDFs from the corpus when they are not in public/. The static
+// handler above still wins for anything that is, so this is a fallback and not
+// a behaviour change for existing deployments.
+app.get('/data/articles/:id.pdf', async (req, res, next) => {
+  const id = req.params.id;
+  if (!/^[A-Z0-9]{8}$/.test(id)) return next();
+  const corpus = await pdfIndex();
+  const file = corpus.get(id);
+  if (!file) return next();
+  res.type('application/pdf');
+  res.sendFile(file, err => { if (err) next(err); });
+});
+
 // ==================== UTILITY FUNCTIONS ====================
 
 function cleanUsercode(value) {
@@ -693,13 +706,43 @@ app.get('/api/admin/feedback', requireAuth, (req, res) => {
 const QUEUE_INITIAL = 20;
 const QUEUE_STEP = 5;
 
+// Article PDFs live once, in the corpus, and are served from there.
+// They used to be committed a second time under public/data/articles/, which
+// put 361 MB of duplicate blobs in git. SOURCE_PDF_DIR is resolved at startup
+// so a deployment can point it elsewhere.
+const SOURCE_PDF_DIR = process.env.GBLS_SOURCE_PDF_DIR
+  || path.join(__dirname, '..', '0_human_sources', 'source_texts');
+
+// Zotero keys appear in corpus filenames as "author2024(KEY).pdf".
+let pdfIndexPromise = null;
+async function pdfIndex() {
+  if (!pdfIndexPromise) {
+    pdfIndexPromise = (async () => {
+      const index = new Map();
+      try {
+        for (const f of await fs.readdir(SOURCE_PDF_DIR)) {
+          if (!f.toLowerCase().endsWith('.pdf')) continue;
+          const m = f.match(/\(([A-Z0-9]{8})\)/);
+          if (m) index.set(m[1], path.join(SOURCE_PDF_DIR, f));
+        }
+      } catch (err) {
+        console.error(`[pdf] cannot read ${SOURCE_PDF_DIR}: ${err.message}`);
+      }
+      return index;
+    })();
+  }
+  return pdfIndexPromise;
+}
+
 async function listQueueableArticles() {
   const dir = path.join(__dirname, 'public', 'data', 'articles');
   const files = await fs.readdir(dir);
-  const set = new Set(files);
+  const local = new Set(files);
+  const corpus = await pdfIndex();
   return files
-    .filter(f => f.endsWith('.json') && !f.startsWith('.') && set.has(f.replace(/\.json$/, '.pdf')))
-    .map(f => f.replace(/\.json$/, ''));
+    .filter(f => f.endsWith('.json') && !f.startsWith('.'))
+    .map(f => f.replace(/\.json$/, ''))
+    .filter(id => local.has(`${id}.pdf`) || corpus.has(id));
 }
 
 function shuffled(arr) {

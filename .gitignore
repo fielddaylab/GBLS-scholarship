@@ -37,3 +37,14 @@ data/raw/draft_comments/contributor_map.csv
 
 # MkDocs build output
 build/
+
+# Build artefacts and dependencies (were tracked until 2026-12-11)
+site/node_modules/
+build/
+.playwright-mcp/
+.kilo/
+
+# Article PDFs live once, in 0_human_sources/source_texts/. The server resolves
+# them from there (GBLS_SOURCE_PDF_DIR); committing a second copy under site/
+# put 361 MB of duplicate blobs in git.
+site/public/data/articles/*.pdf
