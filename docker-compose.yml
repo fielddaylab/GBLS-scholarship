@@ -1,29 +1,63 @@
-version: '3.8'
+# GBLS review tool on fddatateam.
+#
+# Replaces Render (David, 2026-12-12: Render is being decommissioned).
+#
+#   cd /mnt/srv-projects/gbls-review
+#   sudo -u hermes docker compose up -d --build
+#
+# Port 8788: verified free on fddatateam 2026-12-12 with `ss -ltn`. NEVER 8000 —
+# that is the host landing page.
+#
+# Docker on fddatateam is the snap, so /srv is read-only to it. Bind under /mnt
+# (the projects SSD is /mnt/srv-projects = /srv/projects).
 
 services:
-  # GBLS Literature Reviewer
-  # Unified application for corpus exploration, summary review, and article classification
-  gbls:
+  gbls-review:
     build:
+      # The app reads the corpus and metrics from sibling directories, so the
+      # build context is the repository root.
       context: .
-      dockerfile: Dockerfile
-    container_name: gbls
-    ports:
-      - "8787:8787"
-    environment:
-      PORT: 8787
-      # Single persistent data root (mirrors the Render disk at /mnt/persistent).
-      DATA_DIR: /mnt/persistent
-      CORPUS_DIR: ../1_coded_gbls_corpus_articles
-      METRICS_DIR: ../2_calculated_metrics
-      NODE_ENV: production
-      DEBUG_MODE: "true"
-    volumes:
-      - ./data:/mnt/persistent
+      dockerfile: human-in-the-loop-study/web-app/Dockerfile
+    image: gbls-review:latest
+    container_name: gbls-review
     restart: unless-stopped
+    ports:
+      # Reachable by reviewers; the app has its own OAuth login, so this is not
+      # an unauthenticated surface.
+      - "8788:8787"
+    volumes:
+      # users.db, rater verdicts, submissions. Survives every rebuild — this is
+      # the data Render held on its persistent disk, and losing it would orphan
+      # the human ratings every quality claim rests on.
+      - /mnt/srv-projects/gbls-review/data:/mnt/persistent
+    environment:
+      NODE_ENV: production
+      PORT: 8787
+      DATA_DIR: /mnt/persistent
+      CORPUS_DIR: /app/living-lit-review/sources/coded
+      METRICS_DIR: /app/human-in-the-loop-study/data/calculated-metrics
+      PUBLIC_URL: ${PUBLIC_URL:-http://128.104.149.145:8788}
+      # Secrets come from .env beside this file, never from the image.
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      SESSION_SECRET: ${SESSION_SECRET:?set SESSION_SECRET in .env}
+      GITHUB_CLIENT_ID: ${GITHUB_CLIENT_ID:-}
+      GITHUB_CLIENT_SECRET: ${GITHUB_CLIENT_SECRET:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      ZOTERO_USER_ID: ${ZOTERO_USER_ID:-}
+      ZOTERO_API_KEY: ${ZOTERO_API_KEY:-}
     healthcheck:
-      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8787/health"]
+      # /health is defined in server.mjs and is in authRoutes, so it answers
+      # without a session. Checked in the source rather than assumed.
+      test: ["CMD", "node", "-e", "require('http').get('http://127.0.0.1:8787/health',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"]
       interval: 30s
       timeout: 5s
+      start_period: 25s
       retries: 3
-      start_period: 10s
+    logging:
+      # The root disk on fddatateam runs ~89% full; uncapped JSON logs are a
+      # known way to finish it off.
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
