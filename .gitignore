@@ -55,3 +55,6 @@ data/integration/rewrites_cache.jsonl
 
 # mkdocs build output
 build/
+
+# staging tree for publishing historical versions
+.historical-build/
