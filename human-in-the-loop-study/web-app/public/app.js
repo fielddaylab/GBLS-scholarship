@@ -311,6 +311,8 @@ function switchTab(tabName) {
        loadAllClassifications();
      } else if (tabName === 'leaderboard') {
       loadLeaderboard();
+    } else if (tabName === 'screening') {
+      initializeScreeningTab();
     }
  }
 
@@ -2431,4 +2433,200 @@ async function submitFeedback(event) {
     status.style.color = 'var(--error-color)';
     status.textContent = e.message;
   }
+}
+
+/* ==================================================================
+ * SOURCE SCREENING (exclusion criteria E1-E5), blind double-screening
+ *
+ * Blindness is the whole point: the agreement statistic is only
+ * meaningful if neither screener can see the other's verdict. The API
+ * enforces that (the queue returns your own decisions plus a COUNT of
+ * how many people screened each source, never what they said), and this
+ * UI never asks for anything more.
+ * ================================================================== */
+
+const SCREENING_CRITERIA = [
+  { id: 'E1', label: 'Vendor promotional material' },
+  { id: 'E2', label: 'Unreviewed self-published / blog, used as evidence of fact or effect' },
+  { id: 'E3', label: 'Non-textual source with no transcript' },
+  { id: 'E4', label: 'Not about games and/or libraries, and not foundational' },
+  { id: 'E5', label: 'Single-game appraisal outside the framing' },
+];
+
+const screeningState = { items: [], loaded: false, saving: new Set() };
+
+async function initializeScreeningTab() {
+  const list = document.getElementById('screening-list');
+  if (!screeningState.loaded) {
+    list.innerHTML = '<p class="screening-loading">Loading sources…</p>';
+    try {
+      const res = await fetch('/api/screening/queue');
+      if (!res.ok) throw new Error(`queue returned ${res.status}`);
+      const data = await res.json();
+      screeningState.items = data.items || [];
+      screeningState.loaded = true;
+    } catch (error) {
+      list.innerHTML = `<p class="screening-error">Could not load the screening queue: ${error.message}</p>`;
+      return;
+    }
+    document.getElementById('screening-filter')
+      .addEventListener('input', renderScreeningList);
+    document.getElementById('screening-show')
+      .addEventListener('change', renderScreeningList);
+  }
+  renderScreeningList();
+}
+
+function renderScreeningProgress() {
+  const items = screeningState.items;
+  const mine = items.filter((i) => i.screenedByMe).length;
+  const dbl = items.filter((i) => i.screenerCount >= 2).length;
+  document.getElementById('screening-progress-text').textContent =
+    `${mine} of ${items.length} screened by you · ${dbl} double-screened`;
+  const pct = items.length ? Math.round((mine / items.length) * 100) : 0;
+  document.getElementById('screening-progress-fill').style.width = `${pct}%`;
+}
+
+function renderScreeningList() {
+  const list = document.getElementById('screening-list');
+  const empty = document.getElementById('screening-empty');
+  const term = (document.getElementById('screening-filter').value || '').toLowerCase();
+  const show = document.getElementById('screening-show').value;
+
+  let items = screeningState.items;
+  if (show === 'todo') items = items.filter((i) => !i.screenedByMe);
+  else if (show === 'mine') items = items.filter((i) => i.screenedByMe);
+  else if (show === 'single') items = items.filter((i) => i.screenerCount === 1);
+  if (term) items = items.filter((i) => (i.citation || '').toLowerCase().includes(term));
+
+  renderScreeningProgress();
+  empty.style.display = items.length ? 'none' : 'block';
+
+  // Cap the rendered rows: the full corpus is ~350 sources and rendering every
+  // form at once made the tab unusable.
+  const shown = items.slice(0, 40);
+  list.innerHTML = shown.map(screeningRow).join('')
+    + (items.length > shown.length
+        ? `<p class="screening-more">Showing 40 of ${items.length}. Narrow the filter to see the rest.</p>`
+        : '');
+
+  shown.forEach((item) => wireScreeningRow(item.id));
+}
+
+function screeningRow(item) {
+  const id = item.id;
+  const v = item.myVerdict || '';
+  const checked = (c) => (item.myCriteria || []).includes(c) ? 'checked' : '';
+  const badge = item.screenedByMe
+    ? `<span class="screening-badge done">your verdict: ${v}</span>`
+    : (item.screenerCount >= 1
+        ? '<span class="screening-badge needs">needs a second screener</span>'
+        : '');
+
+  return `
+  <div class="screening-item" data-id="${id}">
+    <div class="screening-item-head">
+      <code class="screening-key">${id}</code>
+      ${badge}
+    </div>
+    <p class="screening-citation">${escapeHtml(item.citation || '(no citation)')}</p>
+    <p class="screening-meta">
+      ${item.sourceType ? `type: ${escapeHtml(item.sourceType)}` : 'type not recorded'}
+      ${item.hasSummary ? ' · summary available' : ' · no summary'}
+      · <a href="/data/articles/${id}.pdf" target="_blank" rel="noopener">open source PDF</a>
+    </p>
+
+    <div class="screening-verdicts">
+      <label><input type="radio" name="scr-${id}-verdict" value="include" ${v === 'include' ? 'checked' : ''}> Include</label>
+      <label><input type="radio" name="scr-${id}-verdict" value="exclude" ${v === 'exclude' ? 'checked' : ''}> Exclude</label>
+      <label><input type="radio" name="scr-${id}-verdict" value="unsure" ${v === 'unsure' ? 'checked' : ''}> Unsure</label>
+    </div>
+
+    <fieldset class="screening-criteria" id="scr-${id}-criteria">
+      <legend>Which criterion applies? (required to exclude)</legend>
+      ${SCREENING_CRITERIA.map((c) => `
+        <label title="${escapeHtml(c.label)}">
+          <input type="checkbox" name="scr-${id}-crit" value="${c.id}" ${checked(c.id)}>
+          ${c.id}
+        </label>`).join('')}
+    </fieldset>
+
+    <label class="screening-foundational">
+      <input type="checkbox" id="scr-${id}-foundational" ${item.myFoundational ? 'checked' : ''}>
+      Supplies conceptual or evidentiary grounding for the framing argument
+      <span class="screening-hint">(keeps a non-library source in — e.g. Homo Ludens)</span>
+    </label>
+
+    <textarea id="scr-${id}-notes" class="screening-notes" rows="2"
+      placeholder="Reason (required unless this is a plain include)">${escapeHtml(item.myNotes || '')}</textarea>
+
+    <div class="screening-actions">
+      <button class="btn-primary screening-save" data-id="${id}">Save decision</button>
+      <span class="screening-status" id="scr-${id}-status"></span>
+    </div>
+  </div>`;
+}
+
+function wireScreeningRow(id) {
+  const btn = document.querySelector(`.screening-save[data-id="${id}"]`);
+  if (btn) btn.addEventListener('click', () => saveScreening(id));
+}
+
+async function saveScreening(id) {
+  if (screeningState.saving.has(id)) return;
+  const status = document.getElementById(`scr-${id}-status`);
+  const verdict = (document.querySelector(`input[name="scr-${id}-verdict"]:checked`) || {}).value;
+  const criteria = Array.from(
+    document.querySelectorAll(`input[name="scr-${id}-crit"]:checked`)
+  ).map((el) => el.value);
+  const foundational = document.getElementById(`scr-${id}-foundational`).checked;
+  const notes = document.getElementById(`scr-${id}-notes`).value.trim();
+
+  // Validate here as well as server-side, so the reason is explained rather
+  // than returned as a bare 400.
+  if (!verdict) { status.textContent = 'Pick include, exclude, or unsure.'; return; }
+  if (verdict === 'exclude' && !criteria.length) {
+    status.textContent = 'An exclusion needs at least one criterion, so the decision can be audited.';
+    return;
+  }
+  if (verdict !== 'include' && !notes) {
+    status.textContent = 'A short reason is required for anything other than a plain include.';
+    return;
+  }
+
+  screeningState.saving.add(id);
+  status.textContent = 'Saving…';
+  try {
+    const res = await fetch('/api/screening', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ articleId: id, verdict, criteria, foundational, notes }),
+    });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || `save returned ${res.status}`);
+
+    const item = screeningState.items.find((i) => i.id === id);
+    if (item) {
+      const isNew = !item.screenedByMe;
+      item.screenedByMe = true;
+      item.myVerdict = verdict;
+      item.myCriteria = criteria;
+      item.myFoundational = foundational;
+      item.myNotes = notes;
+      if (isNew) item.screenerCount += 1;
+    }
+    status.textContent = 'Saved.';
+    renderScreeningProgress();
+    trackEvent('screening_saved', { verdict });
+  } catch (error) {
+    status.textContent = `Not saved: ${error.message}`;
+  } finally {
+    screeningState.saving.delete(id);
+  }
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (c) => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+  ));
 }

@@ -39,6 +39,7 @@
         <button class="tab-btn active" data-tab="instructions">Instructions</button>
         <button class="tab-btn" data-tab="summaries">Review & Classify</button>
         <button class="tab-btn" data-tab="leaderboard">Leaderboard <span id="leaderboard-badge" class="leaderboard-badge" style="display: none;">+1</span></button>
+        <button class="tab-btn" data-tab="screening">Screening</button>
         <button class="tab-btn" data-tab="metrics">GBLS Corpus Explorer</button>
         <button class="tab-btn" data-tab="view" style="display: none !important;">Admin</button>
         <button type="button" class="nav-feedback-btn" onclick="openFeedbackForm()">Tell us how this tool is workin' for you</button>
@@ -443,6 +444,68 @@
        </div>
 
       <!-- Leaderboard Tab -->
+      <div class="tab-pane" id="screening">
+        <div class="screening-container">
+          <h2>Source screening</h2>
+          <p class="screening-intro">
+            Decide whether each source belongs in the review, against the five
+            published exclusion criteria. Two people screen every source
+            independently — <strong>you will not see anyone else's decision</strong>,
+            because the point is to measure whether two readers agree.
+          </p>
+
+          <div class="screening-criteria-help">
+            <details>
+              <summary>The five exclusion criteria (and the two things they do not mean)</summary>
+              <dl class="criteria-list">
+                <dt>E1 — Vendor promotional material</dt>
+                <dd>Produced to sell something, where the producer's interest in the
+                  conclusion is direct. A market report sold commercially is not
+                  automatically promotional; a vendor's case study of its own product is.</dd>
+                <dt>E2 — Unreviewed self-published work, blog posts</dt>
+                <dd>Applies to claims of <em>fact or effect</em> only. A librarian's blog
+                  post is good evidence that a programme ran that way, and not evidence
+                  that it worked. Do not exclude practitioner writing for being
+                  practitioner writing.</dd>
+                <dt>E3 — Non-textual sources</dt>
+                <dd>Video, podcast, recorded talk with no transcript of record. The
+                  review audits claims against a retrievable text; a recording cannot be
+                  audited.</dd>
+                <dt>E4 — Not about games and/or libraries</dt>
+                <dd>Neither subject is present <strong>and</strong> the source supplies no
+                  conceptual or evidentiary grounding for the framing argument. Tick
+                  "foundational" instead of excluding if it grounds the argument —
+                  <em>Homo Ludens</em> never mentions libraries.</dd>
+                <dt>E5 — Single-game appraisal outside the framing</dt>
+                <dd>A review or design analysis of one game whose argument neither
+                  addresses games as cultural artifacts and educational tools nor
+                  concerns library use.</dd>
+              </dl>
+            </details>
+          </div>
+
+          <div class="screening-progress">
+            <span id="screening-progress-text">Loading…</span>
+            <div class="screening-progress-bar"><div id="screening-progress-fill"></div></div>
+          </div>
+
+          <div class="screening-controls">
+            <input type="text" id="screening-filter" placeholder="Search citations…">
+            <select id="screening-show">
+              <option value="todo">Not yet screened by me</option>
+              <option value="all">All sources</option>
+              <option value="mine">Screened by me</option>
+              <option value="single">Needs a second screener</option>
+            </select>
+          </div>
+
+          <div id="screening-list" class="screening-list"></div>
+          <div id="screening-empty" class="screening-empty" style="display:none;">
+            Nothing matches this filter.
+          </div>
+        </div>
+      </div>
+
       <div class="tab-pane" id="leaderboard">
         <div class="leaderboard-container">
           <h2>Leaderboard</h2>
