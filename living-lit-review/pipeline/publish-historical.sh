@@ -22,6 +22,12 @@
 #     inventing section pages for them would fabricate structure.
 #   - needs-resolution, provenance, integration log. None of it existed then.
 #
+# LINKS OUT OF AN ARCHIVED VERSION MUST BE SITE-ABSOLUTE. index.html sits at
+# /<tag>/ while manuscript/index.html sits at /<tag>/manuscript/, so a single
+# relative prefix cannot serve both: ../../latest/ resolves correctly from the
+# manuscript page and escapes the site root from the home page. The first run
+# shipped exactly that bug -- three buttons on each archived home page 404'd.
+#
 #   ./living-lit-review/pipeline/publish-historical.sh v0.1 v0.2
 
 set -euo pipefail
@@ -74,8 +80,8 @@ banner = (
     "---\ncomments: false\n---\n\n"
     f"> **Archived version {tag}, published {date}.** This is the text as it stood\n"
     f"> at {tag}, preserved so that citations of it resolve. It is **not** the current\n"
-    "> review — read the [current version](../../latest/manuscript/), or see\n"
-    "> [how to cite](../../latest/citation/) any version. The page styling is the\n"
+    "> review — read the [current version](/GBLS-scholarship/latest/manuscript/), or see\n"
+    "> [how to cite](/GBLS-scholarship/latest/citation/) any version. The page styling is the\n"
     f"> current site's; only the text is historical. Comments are disabled on\n"
     "> archived versions so that discussion stays on the current text.\n\n"
 )
@@ -94,8 +100,8 @@ This is an **archived version** of the living literature review, published
 $DATE and preserved so that citations of it resolve.
 
 [Read $TAG](manuscript.md){ .md-button .md-button--primary }
-[Current version](../../latest/manuscript/){ .md-button }
-[How to cite](../../latest/citation/){ .md-button }
+[Current version](/GBLS-scholarship/latest/manuscript/){ .md-button }
+[How to cite](/GBLS-scholarship/latest/citation/){ .md-button }
 
 It is not the current review. Later versions add, revise and in places
 contradict this text. Use the version selector at the top of the page to move
