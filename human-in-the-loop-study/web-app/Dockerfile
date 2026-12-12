@@ -51,7 +51,14 @@ VOLUME ["/data"]
 EXPOSE 8787
 
 # Fails the container, not just a log line, if the app stops serving.
-HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
-  CMD node -e "require('http').get('http://127.0.0.1:8787/api/debug-status',r=>{if(r.statusCode>=500)process.exit(1)}).on('error',()=>process.exit(1))"
+#
+# MUST exit explicitly on success. The first version only called process.exit
+# on an error or a 5xx, so a HEALTHY response left the process waiting on an
+# open socket until the 5s timeout — the container sat in `health: starting`
+# forever with "Health check exceeded timeout" while /health was answering
+# instantly. node itself cold-starts in 0.1s here; the hang was the missing
+# exit. /health is in authRoutes, so it answers without a session.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=25s --retries=3 \
+  CMD node -e "require('http').get('http://127.0.0.1:8787/health',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"
 
 CMD ["node", "server.mjs"]
