@@ -66,6 +66,12 @@ SEED = 20261212  # fixed so the sample is reproducible and auditable
 J1_N, J2_N, J3_N = 80, 60, 40
 RATERS_PER_ITEM = 2
 
+# The strength question deliberately does NOT reveal the existing label. The
+# first version stated it as fact ("The claim is labelled as measured
+# evidence... does the label match?") and the model agreed on 73 of 73 usable
+# items -- a constant, carrying no information. The human instrument withholds
+# the label for the same reason, so asking the model to classify blind keeps the
+# two comparable.
 PREPASS_PROMPT = """You are checking whether a claim is supported by the summary it was drawn from.
 
 THE SUMMARY
@@ -74,19 +80,20 @@ THE SUMMARY
 THE CLAIM
 {claim}
 
-The claim is labelled as {strength} evidence.
-
 Answer three questions, judging ONLY against the summary above. Do not use
 outside knowledge, and do not judge whether the claim is true in the world.
 
 1. supported: is every part of the claim stated or directly entailed by the summary?
-2. strength_ok: does the label "{strength}" match how the summary presents this
-   evidence? A summary that describes a practice does not support a "measured" label.
+2. strength: how does the SUMMARY present this evidence? Choose one:
+   "measured" (reports a measurement, count, or statistical result),
+   "descriptive" (describes a practice, programme, or case without measuring it),
+   "argued" (advances a position by reasoning),
+   "anecdotal" (a single incident or impression).
 3. overstates: does the claim drop a hedge, limit, or qualification the summary has?
 
 Respond with ONLY this JSON:
-{{"supported": true|false, "strength_ok": true|false, "overstates": true|false,
-  "why": "one sentence citing the summary"}}
+{{"supported": true|false, "strength": "measured|descriptive|argued|anecdotal",
+  "overstates": true|false, "why": "one sentence citing the summary"}}
 """
 
 
@@ -144,7 +151,10 @@ def call_local(prompt, timeout=240):
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         data = json.load(resp)
-    text = data["choices"][0]["message"]["content"]
+    message = data["choices"][0]["message"]
+    # content can be None on these lanes when the model puts everything in
+    # reasoning_content; 5 of 80 items failed with TypeError before this.
+    text = message.get("content") or message.get("reasoning_content") or ""
     # the 14B/35B lanes emit <think> blocks; strip before parsing
     text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
     match = re.search(r"\{.*\}", text, re.S)
@@ -293,8 +303,7 @@ def main():
 
     def run(item):
         prompt = PREPASS_PROMPT.format(
-            summary=item["summary"][:5000], claim=item["claim"],
-            strength=item["evidence_strength"] or "unstated")
+            summary=item["summary"][:5000], claim=item["claim"])
         try:
             verdict = call_local(prompt)
             rec = {"item_id": item["item_id"], "model": LOCAL_MODEL,
@@ -319,9 +328,14 @@ def main():
     ok = [r for r in results if "error" not in r]
     print(f"\npre-pass complete: {len(ok)} usable, {len(results) - len(ok)} failed")
     if ok:
-        print(f"  advisory 'supported'   {sum(1 for r in ok if r.get('supported'))}/{len(ok)}")
-        print(f"  advisory 'strength_ok' {sum(1 for r in ok if r.get('strength_ok'))}/{len(ok)}")
-        print(f"  advisory 'overstates'  {sum(1 for r in ok if r.get('overstates'))}/{len(ok)}")
+        print(f"  advisory 'supported'  {sum(1 for r in ok if r.get('supported'))}/{len(ok)}")
+        print(f"  advisory 'overstates' {sum(1 for r in ok if r.get('overstates'))}/{len(ok)}")
+        # blind strength classification vs the pipeline's own label
+        label = {i["item_id"]: (i["evidence_strength"] or "unstated") for i in j1_items}
+        matched = sum(1 for r in ok if r.get("strength") == label.get(r["item_id"]))
+        print(f"  blind strength matches the pipeline label: {matched}/{len(ok)}")
+        print(f"  strength distribution: "
+              f"{dict(collections.Counter(r.get('strength') for r in ok))}")
     print("""
 These verdicts are ADVISORY and are never shown to a reviewer before they
 answer. They exist so the project can report model-vs-human agreement on J1,
