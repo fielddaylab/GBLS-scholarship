@@ -146,3 +146,19 @@ The application uses vanilla JavaScript with no build step required. All code is
 To modify styling, edit `public/styles.css`.
 To modify functionality, edit `public/app.js`.
 To modify server logic, edit `server.mjs`.
+
+## Local development: Node version matters
+
+`better-sqlite3@11` **cannot build on Node 23 or newer.** It calls V8 APIs that
+were removed — `Object::GetPrototype`, `Context::GetIsolate`,
+`PropertyCallbackInfo::This` — so `npm rebuild` fails with a wall of
+`has no member named` errors. It is not a memory or toolchain problem, and
+rerunning the build will not fix it.
+
+Production runs `node:20-alpine`, which is why this has never affected the
+deployed app. `engines` now pins `>=18 <23` so npm warns before you lose an
+hour to it.
+
+If you are on a newer Node and need to exercise the database layer, run
+`node test-screening.mjs`: it tests the schema and queries against Node's
+built-in SQLite rather than the native binding.
