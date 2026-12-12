@@ -35,6 +35,8 @@ nav:
   - Metadata:
       - Changelog: changelog.md
       - Needs resolution: needs-resolution.md
+      - Inclusion and exclusion criteria: exclusion-criteria.md
+      - Excluded sources: excluded-sources.md
       - Integration log: integration-log.md
       - Provenance: provenance.md
       - Definitions provenance: definitions-provenance.md

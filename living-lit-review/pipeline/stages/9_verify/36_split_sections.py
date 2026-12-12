@@ -53,9 +53,21 @@ def slug(title):
     return re.sub(r"[\s-]+", "-", s)[:60]
 
 
+def strip_front_matter(text):
+    """Remove a leading YAML block. Its '#' comments are NOT headings, and
+    reading them as content produced a section page titled
+    'intentionally-absent-from-the-nav-david-2026-12-11-remove-th'."""
+    if not text.startswith("---\n"):
+        return text
+    end = text.find("\n---", 4)
+    if end < 0:
+        return text
+    return text[end + 4:].lstrip("\n")
+
+
 def split(text):
     """Split on H1 boundaries, keeping each heading with its body."""
-    lines = text.split("\n")
+    lines = strip_front_matter(text).split("\n")
     starts = [i for i, l in enumerate(lines) if re.match(r"^#\s", l)]
     out = []
     for n, start in enumerate(starts):
