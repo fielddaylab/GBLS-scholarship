@@ -9,7 +9,7 @@ WORKDIR /app
 COPY . .
 
 # Install dependencies for unified reviewer
-RUN cd site && npm ci --only=production
+RUN cd human-in-the-loop-study/web-app && npm ci --only=production
 
 # Create the persistent data root (database + submissions live here).
 RUN mkdir -p /mnt/persistent
@@ -32,6 +32,6 @@ ENV NODE_ENV=production \
 # Expose port
 EXPOSE 8787
 
-# Run server from site
-WORKDIR /app/site
+# Run server from the web app
+WORKDIR /app/human-in-the-loop-study/web-app
 CMD ["node", "server.mjs"]

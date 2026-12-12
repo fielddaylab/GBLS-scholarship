@@ -87,6 +87,24 @@ export function initializeDatabase() {
       FOREIGN KEY (user_id) REFERENCES users(id)
     );
 
+    -- Blind double-screening of sources against the published exclusion
+    -- criteria (E1-E5). One row per screener per source. Blind by
+    -- construction: no endpoint returns another screener's decision for a
+    -- source the caller has not yet decided, so agreement is measurable.
+    CREATE TABLE IF NOT EXISTS exclusion_screens (
+      id TEXT PRIMARY KEY,
+      article_id TEXT NOT NULL,
+      user_id INTEGER NOT NULL,
+      verdict TEXT NOT NULL,              -- 'include' | 'exclude' | 'unsure'
+      criteria TEXT NOT NULL DEFAULT '[]',-- JSON array of E1..E5
+      foundational INTEGER DEFAULT 0,     -- scope clause: supplies framing grounding
+      notes TEXT,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      saved_at DATETIME,
+      UNIQUE (article_id, user_id),
+      FOREIGN KEY (user_id) REFERENCES users(id)
+    );
+
     CREATE TABLE IF NOT EXISTS user_article_queue (
       user_id INTEGER NOT NULL,
       article_id TEXT NOT NULL,
@@ -617,4 +635,90 @@ export function getUserArticleCoding(userId, articleId) {
       timestamp: row.created_at
     };
   }
+}
+
+/* ------------------------------------------------------------------ *
+ * Exclusion screening (blind double-screening against E1-E5)
+ * ------------------------------------------------------------------ */
+
+/**
+ * Record or replace one screener's verdict on one source.
+ *
+ * verdict: 'include' | 'exclude' | 'unsure'
+ * criteria: array of criterion ids ('E1'..'E5'); required when excluding.
+ * foundational: 1 when the screener judges the source supplies conceptual or
+ *   evidentiary grounding for the review's framing argument. This is the scope
+ *   clause that keeps Homo Ludens and Nguyen (2019) in a review about
+ *   libraries, and it is recorded separately from the verdict so the two can be
+ *   analysed apart.
+ */
+export function saveExclusionScreen(id, articleId, userId, verdict, criteria, foundational, notes) {
+  const database = getDatabase();
+  const payload = JSON.stringify(Array.isArray(criteria) ? criteria : []);
+  const existing = database
+    .prepare('SELECT id FROM exclusion_screens WHERE article_id = ? AND user_id = ?')
+    .get(articleId, userId);
+
+  if (existing) {
+    database
+      .prepare(
+        `UPDATE exclusion_screens
+            SET verdict = ?, criteria = ?, foundational = ?, notes = ?,
+                saved_at = CURRENT_TIMESTAMP
+          WHERE id = ?`
+      )
+      .run(verdict, payload, foundational ? 1 : 0, notes ?? null, existing.id);
+    return existing.id;
+  }
+
+  database
+    .prepare(
+      `INSERT INTO exclusion_screens
+         (id, article_id, user_id, verdict, criteria, foundational, notes, saved_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)`
+    )
+    .run(id, articleId, userId, verdict, payload, foundational ? 1 : 0, notes ?? null);
+  return id;
+}
+
+/** This screener's own decisions. Never another screener's. */
+export function getExclusionScreensByUser(userId) {
+  return getDatabase()
+    .prepare('SELECT * FROM exclusion_screens WHERE user_id = ? ORDER BY saved_at DESC')
+    .all(userId)
+    .map((row) => ({ ...row, criteria: JSON.parse(row.criteria || '[]') }));
+}
+
+/** One screener's decision on one source, for resuming a part-done pass. */
+export function getExclusionScreen(articleId, userId) {
+  const row = getDatabase()
+    .prepare('SELECT * FROM exclusion_screens WHERE article_id = ? AND user_id = ?')
+    .get(articleId, userId);
+  return row ? { ...row, criteria: JSON.parse(row.criteria || '[]') } : null;
+}
+
+/**
+ * Per-source screening counts, with NO verdicts attached.
+ *
+ * Deliberately returns only how many people have screened each source, so the
+ * UI can show progress and still stay blind: revealing verdicts here would
+ * destroy the independence the agreement statistic depends on.
+ */
+export function getExclusionScreenCounts() {
+  return getDatabase()
+    .prepare('SELECT article_id, COUNT(*) AS n FROM exclusion_screens GROUP BY article_id')
+    .all();
+}
+
+/** Admin only: every screen, for computing agreement once a pass is complete. */
+export function getAllExclusionScreens() {
+  return getDatabase()
+    .prepare(
+      `SELECT s.*, u.initials, u.full_name
+         FROM exclusion_screens s
+         JOIN users u ON u.id = s.user_id
+        ORDER BY s.article_id, s.user_id`
+    )
+    .all()
+    .map((row) => ({ ...row, criteria: JSON.parse(row.criteria || '[]') }));
 }

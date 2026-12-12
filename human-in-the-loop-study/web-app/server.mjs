@@ -35,8 +35,13 @@ import {
    createOrUpdateSummaryReview,
    getSummaryReviews,
    getUserSummaryReview,
-   getUserArticleCoding
- } from './db.mjs';
+   getUserArticleCoding,
+  saveExclusionScreen,
+  getExclusionScreensByUser,
+  getExclusionScreen,
+  getExclusionScreenCounts,
+  getAllExclusionScreens
+} from './db.mjs';
 import {
   createToken,
   verifyToken,
@@ -981,6 +986,180 @@ app.post('/api/summaries', requireAuth, async (req, res) => {
  });
 
  // ==================== LEADERBOARD ====================
+
+
+/* ------------------------------------------------------------------ *
+ * Exclusion screening (E1-E5), blind double-screening
+ *
+ * The screening pass exists so the review can report AGREEMENT on its own
+ * exclusion decisions, which is the piece most LIS reviews cannot show. That
+ * only works if the two passes are independent, so no endpoint here returns
+ * another screener's verdict to a non-admin. /queue gives counts, never
+ * decisions.
+ * ------------------------------------------------------------------ */
+
+/**
+ * Minimal article list for the screening queue: id, citation, source type.
+ *
+ * Deliberately does NOT build the provided summary or read source text the way
+ * /api/articles does. A screening verdict is made on citation and venue, and
+ * loading 348 summaries to render a worklist made the page unusable.
+ */
+async function listArticlesForScreening() {
+  const dirs = [path.join(__dirname, 'public', 'data', 'articles'), CORPUS_DIR];
+  for (const dir of dirs) {
+    try {
+      const files = await fs.readdir(dir);
+      const out = [];
+      for (const file of files) {
+        if (!file.endsWith('.json') || file.startsWith('.')) continue;
+        const data = await readJSONFile(path.join(dir, file));
+        if (!data || !data.id) continue;
+        out.push({
+          id: data.id,
+          citation: data.citation || file,
+          sourceType: data.sourceType || data.source_type || '',
+          hasSummary: Boolean((data.summary || '').trim()),
+        });
+      }
+      if (out.length) {
+        out.sort((a, b) => a.citation.localeCompare(b.citation));
+        return out;
+      }
+    } catch (error) {
+      // try the next directory
+    }
+  }
+  return [];
+}
+
+const EXCLUSION_CRITERIA = ['E1', 'E2', 'E3', 'E4', 'E5'];
+const EXCLUSION_VERDICTS = ['include', 'exclude', 'unsure'];
+
+// The screening worklist: every source, with this screener's own decision and
+// a count of how many people have screened it. No other verdicts.
+app.get('/api/screening/queue', requireAuth, async (req, res) => {
+  try {
+    const articles = await listArticlesForScreening();
+    const mine = new Map(
+      getExclusionScreensByUser(req.user.id).map((s) => [s.article_id, s])
+    );
+    const counts = new Map(getExclusionScreenCounts().map((c) => [c.article_id, c.n]));
+
+    const items = articles.map((a) => {
+      const own = mine.get(a.id) || null;
+      return {
+        id: a.id,
+        citation: a.citation || '',
+        sourceType: a.sourceType || a.source_type || '',
+        hasSummary: Boolean(a.hasSummary ?? a.summary),
+        screenedByMe: Boolean(own),
+        myVerdict: own ? own.verdict : null,
+        myCriteria: own ? own.criteria : [],
+        myFoundational: own ? Boolean(own.foundational) : false,
+        myNotes: own ? own.notes : null,
+        screenerCount: counts.get(a.id) || 0,
+      };
+    });
+
+    res.json({
+      total: items.length,
+      screenedByMe: items.filter((i) => i.screenedByMe).length,
+      doubleScreened: items.filter((i) => i.screenerCount >= 2).length,
+      items,
+    });
+  } catch (error) {
+    console.error('[SCREENING] queue failed:', error);
+    res.status(500).json({ error: 'Could not load the screening queue' });
+  }
+});
+
+// Record one verdict. Excluding requires at least one criterion: an exclusion
+// without a stated reason cannot be audited, which is the whole point of
+// publishing the criteria.
+app.post('/api/screening', requireAuth, (req, res) => {
+  const { articleId, verdict, criteria, foundational, notes } = req.body || {};
+
+  if (!articleId || !EXCLUSION_VERDICTS.includes(verdict)) {
+    return res.status(400).json({ error: 'articleId and a valid verdict are required' });
+  }
+  const picked = Array.isArray(criteria) ? criteria : [];
+  if (picked.some((c) => !EXCLUSION_CRITERIA.includes(c))) {
+    return res.status(400).json({ error: 'Unknown exclusion criterion' });
+  }
+  if (verdict === 'exclude' && picked.length === 0) {
+    return res.status(400).json({
+      error: 'An exclusion needs at least one criterion, so the decision can be audited',
+    });
+  }
+  if (verdict !== 'include' && !(notes || '').trim()) {
+    return res.status(400).json({
+      error: 'A short reason is required for anything other than a plain include',
+    });
+  }
+
+  try {
+    const id = `scr_${articleId}_${req.user.id}`;
+    saveExclusionScreen(
+      id, articleId, req.user.id, verdict, picked, Boolean(foundational), notes || null
+    );
+    res.json({ ok: true, id });
+  } catch (error) {
+    console.error('[SCREENING] save failed:', error);
+    res.status(500).json({ error: 'Could not save the screening decision' });
+  }
+});
+
+// This screener's own decision on one source, for resuming.
+app.get('/api/screening/:articleId', requireAuth, (req, res) => {
+  res.json(getExclusionScreen(req.params.articleId, req.user.id) || null);
+});
+
+// Admin: all screens plus pairwise agreement. Available only once a source has
+// two independent passes, because that is when agreement means anything.
+app.get('/api/admin/screening', requireAuth, (req, res) => {
+  if (!req.user.is_admin) return res.status(403).json({ error: 'Admin only' });
+
+  const all = getAllExclusionScreens();
+  const byArticle = new Map();
+  all.forEach((s) => {
+    if (!byArticle.has(s.article_id)) byArticle.set(s.article_id, []);
+    byArticle.get(s.article_id).push(s);
+  });
+
+  let pairs = 0;
+  let agree = 0;
+  const disagreements = [];
+  byArticle.forEach((screens, articleId) => {
+    if (screens.length < 2) return;
+    for (let i = 0; i < screens.length - 1; i += 1) {
+      for (let j = i + 1; j < screens.length; j += 1) {
+        pairs += 1;
+        const a = screens[i];
+        const b = screens[j];
+        if (a.verdict === b.verdict) {
+          agree += 1;
+        } else {
+          disagreements.push({
+            articleId,
+            a: { by: a.initials, verdict: a.verdict, criteria: a.criteria, notes: a.notes },
+            b: { by: b.initials, verdict: b.verdict, criteria: b.criteria, notes: b.notes },
+          });
+        }
+      }
+    }
+  });
+
+  res.json({
+    screens: all.length,
+    sourcesScreened: byArticle.size,
+    doubleScreened: Array.from(byArticle.values()).filter((v) => v.length >= 2).length,
+    pairs,
+    rawAgreement: pairs ? agree / pairs : null,
+    disagreements,
+    note: 'Raw pairwise agreement on the verdict. Chance-corrected agreement is computed by the analysis scripts, which hold the full rater design.',
+  });
+});
 
   app.get('/api/leaderboard', requireAuth, (req, res) => {
     try {
