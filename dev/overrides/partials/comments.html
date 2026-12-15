@@ -1,0 +1,171 @@
+{% if page.meta.comments != false %}
+<!--
+  giscus comments for the GBLS Living Review.
+
+  PER-SECTION COMMENTING (David, 2026-12-11: "Provide commenting per section")
+
+  giscus maps one discussion thread per PAGE. The manuscript is a single 287 KB
+  page, so page-level mapping gives exactly one thread for the whole review --
+  which is what the public draft had, and why one reviewer's 101 comments landed
+  in an undifferentiated pile where nobody could see what had already been said.
+
+  The fix is structural, not configuration: manuscript.md is split into one page
+  per H1 section by pipeline/stages/9_verify/36_split_sections.py, and each page
+  gets its own thread automatically under mapping="pathname". The full manuscript
+  stays published as one page for reading end-to-end, printing and citation, with
+  comments disabled there (comments: false in its front matter) so a point cannot
+  be filed against "the whole review" when a section page exists for it.
+
+  The alternative -- one iframe per heading -- would mean 64 iframes, 64 network
+  round-trips and 64 discussions created on first comment. Rejected.
+
+  repo/category IDs are the REAL ones read from the GitHub GraphQL API on
+  2026-12-11, not placeholders:
+    repositoryId R_kgDOSxWLTQ        (fielddaylab/GBLS-scholarship)
+    categoryId   DIC_kwDOSxWLTc4DNMJV ("General")
+
+  Category choice, checked against the live API rather than copied from a blog:
+    - "Announcements" restricts discussion CREATION to maintainers, so the first
+      reader to comment on a page would fail. Rejected.
+    - "Q&A" has isAnswerable=true (accepted-answer semantics), wrong shape for
+      review comments. Rejected.
+    - "General" is open and non-answerable. Used.
+
+  PREREQUISITE, and it cannot be done from here: the giscus GitHub App must be
+  installed on the repository at https://github.com/apps/giscus. Until it is,
+  giscus renders "giscus is not installed on this repository". Repository
+  Discussions are already enabled (verified via the API), and installing a
+  GitHub App requires a human with admin rights to click Install -- there is no
+  API for it. The fallback below replaces the raw error with an explanation and
+  a direct link to open a discussion manually, so the page degrades into
+  something usable rather than something broken.
+-->
+<h2 id="__comments">{{ lang.t("meta.comments") }}</h2>
+
+<p id="giscus-intro" class="giscus-intro">
+  Comments on this section open a public discussion in the project repository
+  and need a GitHub account. For the review as a whole, see
+  <a href="{{ 'needs-resolution/' | url }}">Needs resolution</a>.
+</p>
+
+<div id="giscus-fallback" hidden>
+  <div class="admonition warning">
+    <p class="admonition-title">Comments could not be loaded</p>
+    <p id="giscus-fallback-reason">The comment widget did not load.</p>
+    <p>
+      You can comment directly on GitHub instead:
+      <a href="https://github.com/fielddaylab/GBLS-scholarship/discussions/new?category=general"
+         target="_blank" rel="noopener">open a discussion</a>
+      and paste this page's title so the comment can be matched to the section.
+    </p>
+  </div>
+</div>
+
+<script src="https://giscus.app/client.js"
+        data-repo="fielddaylab/GBLS-scholarship"
+        data-repo-id="R_kgDOSxWLTQ"
+        data-category="General"
+        data-category-id="DIC_kwDOSxWLTc4DNMJV"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+
+<script>
+  /* Keep giscus's theme in step with Material's light/dark toggle. */
+  function applyGiscusTheme() {
+    var scheme = null;
+    try {
+      var palette = __md_get("__palette");
+      scheme = palette && palette.color && palette.color.scheme;
+    } catch (e) { /* no palette toggle on this site */ }
+    var theme = scheme === "slate" ? "dark" : "light";
+    var frame = document.querySelector(".giscus-frame");
+    if (frame && frame.contentWindow) {
+      frame.contentWindow.postMessage(
+        { giscus: { setConfig: { theme: theme } } }, "https://giscus.app");
+    }
+  }
+
+  /* Sync on palette change AND once the iframe is ready. data-theme was
+     "preferred_color_scheme", which follows the READER'S OPERATING SYSTEM
+     rather than this page: a reader with a dark desktop got a dark comment box
+     embedded in a light page. The site has no dark palette, so the widget is
+     pinned to light and then kept in step if a palette toggle is ever added. */
+  var ref = document.querySelector("[data-md-component=palette]");
+  if (ref) {
+    ref.addEventListener("change", function () { setTimeout(applyGiscusTheme, 100); });
+  }
+
+  /* giscus announces itself when the iframe has mounted; theme it then, because
+     a theme sent before the frame exists is dropped. */
+  window.addEventListener("message", function (event) {
+    if (event.origin !== "https://giscus.app") return;
+    var data = event.data && event.data.giscus;
+    if (data && (data.discussion || data.resizeHeight)) {
+      applyGiscusTheme();
+    }
+  });
+
+  /* FALLBACK, and it must not cry wolf.
+     The first version flagged a failure whenever .giscus-frame was absent after
+     8 seconds. That is wrong twice over: giscus only adds that class once it has
+     finished initialising, so a slow network shows the fallback on a working
+     install, and the message then tells the reader the app is missing when it is
+     not. David saw exactly that after installing the app.
+
+     So: only show the fallback on an error giscus actually reports, or if
+     NOTHING has been injected at all after a generous wait. And distinguish the
+     two causes, because "not installed" and "could not load" need different
+     actions from the reader. */
+  function showFallback(reason) {
+    var box = document.getElementById("giscus-fallback");
+    if (!box || !box.hidden) return;
+    box.hidden = false;
+    var msg = document.getElementById("giscus-fallback-reason");
+    if (msg && reason) msg.textContent = reason;
+    var intro = document.getElementById("giscus-intro");
+    if (intro) intro.hidden = true;
+  }
+
+  /* "Discussion not found" is the NORMAL state of a page nobody has commented
+     on: giscus renders a working comment box and creates the GitHub discussion
+     when the first comment is posted. It arrives on the error channel, but it
+     is not a failure, and showing a warning above a functioning editor tells
+     the reader the opposite of the truth. (I wrote this reasoning in a comment
+     on the previous pass and then failed to implement it here, which is what
+     David saw.)
+
+     Only surface conditions a reader can act on. */
+  var BENIGN = /discussion not found|not found/i;
+
+  window.addEventListener("message", function (event) {
+    if (event.origin !== "https://giscus.app") return;
+    var data = event.data && event.data.giscus;
+    if (!data || !data.error) return;
+    var text = String(data.error);
+    if (BENIGN.test(text)) return;          // no thread yet: expected, stay quiet
+    showFallback(
+      /not installed/i.test(text)
+        ? "The giscus app is not installed on this repository yet."
+        : "giscus reported: " + text
+    );
+  });
+
+  /* Only if giscus injected nothing at all. 20s, because the fallback appearing
+     on a working install is worse than a slow reader waiting. */
+  setTimeout(function () {
+    if (!document.querySelector(".giscus-frame") &&
+        !document.querySelector(".giscus iframe") &&
+        !(document.querySelector(".giscus") || {}).childElementCount) {
+      showFallback("The comment widget did not load. This can be a blocked script or a network problem.");
+    }
+  }, 20000);
+</script>
+{% endif %}
